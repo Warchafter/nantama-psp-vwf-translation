@@ -108,7 +108,7 @@ def main():
         os.chdir(iso_dir)
 
         try:
-            exec(compile(code, script_path, 'exec'), {'__name__': '__main__'})
+            exec(compile(code, script_path, 'exec'), {'__name__': '__main__', '__file__': script_path})
             print()
         except Exception as e:
             print(f"  ERROR: {e}")
