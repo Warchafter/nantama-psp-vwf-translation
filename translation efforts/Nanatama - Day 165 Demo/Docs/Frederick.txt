@@ -1,0 +1,10004 @@
+Conversations with Frederick (Build.SHOP):
+------------------------------------------
+
+First conversation:
+
+Step 1 --------
+
+Welcome.
+いらっしゃいませ。(9)
+Hex lines: 00431D10 - 00431D20
+Done (as ＷＥＬＣＯＭＥ．)(9)
+
+Step 2 --------
+
+That's it.
+・・・あれっ。(7)
+Hex lines: 0043F020 - 0043F030
+Done (as ＨＭＭ．．．)(6)
+
+Step 3 --------
+
+Maybe....
+もしかして・・・、(9)
+Hex lines: 0043F030 - 0043F040
+Done (as ＭＡＹＢＥ．．．)(8)
+
+Are you the rumored dungeon maker?
+あなたが、噂のダンジョンメーカーさんですか? (21)
+Hex lines: 0043F040 - 0043F070
+Done (as ＡＲＥ ＹＯＵ ＤＵＮＧＥＯＮ ＭＡＫＥＲ？)(21)
+
+Step 4 --------
+
+Leave this one as is.
+
+Player: ....
+
+Step 5 --------
+
+Is that so.
+そうですか。(6)
+Hex lines: 0043F070 - 0043F080
+Done (as Ｉ ＲＵＮ，)(6)
+
+My name is Frederick and I run the
+僕は、この町で建材店をやっている (16)
+Hex lines: 0043F080 - 0043F0A0
+Done (as ＴＨＥ ＭＡＴＥＲＩＡＬＳ(13)
+
+Materials store in this town.
+フレデリックです。(9)
+Hex lines: 0043F0A0 - 0043F0B0
+Done (as ＳＴＯＲＥ)(5)
+
+Step 6 --------
+
+I heard you would be here
+こちらに来ていただけると聞いて、 (16)
+Hex lines: 0043F0C0 - 0043F0E0
+Done (as ＦＲＥＤＥＲＩＣＫ ＩＳ ＭＹ)(16)
+
+and I was waiting.
+待っていました。 (8)
+Hex lines: 0043F0E0 - 0043F0F0
+Done (as ＮＡＭＥ．)(5)
+
+Step 7 --------
+
+So Dungeon Maker,
+ダンジョンメーカーさんに、(13)
+Hex lines: 0043F0F0 - 0043F100
+Done (as ＤＵＮＧＥＯＮ ＭＡＫＥＲ)(13)
+
+There's something I'd like you to try.
+ぜひ、試していただきたいことがあるんです。 (21)
+Hex lines: 0043F110 - 0043F130
+Done (as Ｉ ＨＡＶＥ Ａ ＴＡＳＫ ＴＯ ＴＲＹ．)(21)
+
+Step 8 --------
+
+Leave this one as is.
+
+Player: ....
+
+Step 9 --------
+
+Ah, no, there's no need to look so sour.
+あぁ、いや、そんな渋い顔をしなくても大丈夫。 (22)
+Hex lines: 0043F130 - 0043F160
+Done (as ＮＯ ＮＥＥＤ ＴＯ ＬＯＯＫ ＳＯＵＲ．)(21)
+
+I'm not asking you to do anything difficult...
+難しいことを頼もうというわけではなくて・・・。 (23)
+Hex lines: 0043F160 - 0043F190
+Done (as ＩＴＳ ＮＯＴＨＩＮＧ ＤＩＦＦＩＣＵＬＴ．)(22)
+
+Step 10 --------
+
+It's a simple request really.
+本当に、簡単なお願いです。 (13)
+Hex lines: 0043F190 - 0043F1B0
+Done (as Ａ ＳＩＭＰＬＥ ＴＡＳＫ)(13)
+
+In terms of food, it's like an appetizer--
+料理で言うと、前菜みたいなモノで―― (18)
+Hex lines: 0043F1B0 - 0043F1D0
+Done (as ＬＩＫＥ ＡＮ ＡＰＰＥＴＩＺＥＲ．)(18)
+
+Step 11 --------
+
+Well, lightly chopped vegetables,
+そうだな、軽く野菜を刻み、 (13)
+Hex lines: 0043F1E0 - 0043F1F0
+Done (as ＶＥＧＥＴＡＢＬＥＳ，)(11)
+
+sprinkled with chopped red bat wing meat,
+赤コウモリの羽の肉を刻んだものをまぶし、(20)
+Hex lines: 0043F1F0 - 0043F220
+Done (as ＷＩＴＨ ＲＥＤ ＢＡＴ ＭＥＡＴ，)(18)
+
+Mushrooms with dressing:
+キノコとドレッシングを和えたモノ・: (18)
+Hex lines: 0043F220 - 0043F240
+Done (as ＭＵＳＨＲＯＯＭ ＤＲＥＳＳＩＮＧ．)(18)
+
+Step 12 --------
+
+I guess that's about it.
+あたりでしょうかね〜。 (11)
+Hex lines: 0043F250 - 0043F260
+Done (as ＴＯ ＦＩＮＩＳＨ．)(10)
+
+Step 13 --------
+
+...I'm sorry.
+・・・申し訳ない。 (9)
+Hex lines: 0043F260 - 0043F270
+Done (as ＩＭ ＳＯＲＲＹ．)(9)
+
+I made a sour face again.
+またしても渋い顔をさせてしまったね。 (18)
+Hex lines: 0043F280 - 0043F2A0
+Done (as Ｉ ＤＩＤ ＩＴ ＡＧＡＩＮ．)(15)
+
+This is a bad habit.
+これは悪い癖でして・・・。 (13)
+Hex lines: 0043F2A0 - 0043F2B0
+Done (as ＢＡＤ ＨＡＢＩＴ．)(10)
+
+Step 14 --------
+
+Even though I've long dreamed of becoming an architect,
+長年の夢であった建築士になったというのに、 (21)
+Hex lines: 0043F2C0 - 0043F2E0
+Done (as ＩＭ ＡＮ ＡＲＣＨＩＴＥＣＴ ＢＵＴ)(20)
+
+I can't help but think about cooking all the time. It's a
+ついつい料理のことばかり考えてしまう。 (20)
+Hex lines: 0043F2F0 - 0043F310
+Done (as Ｉ ＴＨＩＮＫ ＡＢＯＵＴ ＦＯＯＤ，)(19)
+
+bad habit.
+悪い癖です。(6)
+Hex lines: 0043F310 - 0043F320
+Done (as ＯＦＴＥＮ．)(6)
+
+Step 15 --------
+
+However, cooking is something I've been
+しかし、料理もまた、子供のころから (17)
+Hex lines: 0043F320 - 0043F340
+Done (as ＨＯＷＥＶＥＲ， ＣＯＯＫＩＮＧ)(16)
+
+passionate about and drawn to since I was a child, so once
+ずっと夢中で、のめり込んできたことなので、 (21)
+Hex lines: 0043F340 - 0043F370
+Done (as ＩＶＥ ＢＥＥＮ ＤＲＡＷＮ ＴＯ)(17)
+
+something is ingrained in me it's hard to shake it.
+染みついたものは、なかなか抜けませんね。(20)
+Hex lines: 0043F370 - 0043F390
+Done (as ＳＩＮＣＥ Ｉ ＷＡＳ Ａ ＣＨＩＬＤ．)(20)
+
+Step 16 --------
+
+...Ahh, I'm sorry.
+・・・ああぁ、申し訳ない。 (13)
+Hex lines: 0043F3A0 - 0043F3B0
+Done (as ＡＨ ＩＭ ＳＯＲＲＹ．)(12)
+
+It was about a request.
+依頼の件だった。(8)
+Hex lines: 0043F3C0
+Done (as ＴＨＥ ＴＡＳＫ)(8)
+
+Step 17 --------
+
+When I heard the dungeon maker was coming, I
+ダンジョンメーカーさんが来ると聞いて、 (19)
+Hex lines: 0043F3D0 - 0043F3F0
+Done (as ＷＨＥＮ Ｉ ＨＥＡＲＤ ＴＨＥ)(16)
+
+prepared some building materials for the dungeon. I really wanted
+迷宮用の建材をいくつか用意しておいたんです。 (22)
+Hex lines: 0043F3F0 - 0043F420
+Done (as ＤＵＮＧＥＯＮ ＭＡＫＥＲ ＷＡＳ)(17)
+
+him to use them.
+ぜひ、これを使ってほしくて。 (14)
+Hex lines: 0043F420 - 0043F440
+Done (as ＣＯＭＩＮＧ， Ｉ)(9)
+
+Step 18 --------
+
+Actually, this is my first time making building materials for a dungeon.
+実は僕、迷宮用の建材を作るのは初めてで、(20)
+Hex lines: 0043F440 - 0043F470
+Done (as ＰＲＥＰＡＲＥＤ ＢＵＩＬＤＩＮＧ)(17)
+
+I thought I'd give it a try once....
+一度、試してもらおうと思って・・・。 (18)
+Hex lines: 0043F470 - 0043F490
+Done (as ＭＡＴＥＲＩＡＬＳ．)(10)
+
+Step 19 --------
+
+I received the "Basic Corridor," "1D small room"
+『基本通路』、『1D小部屋』、 (15)
+Hex lines: 0043F490 - 0043F4B0
+Done (as 『ＢＳＣ』，『１Ｄ ＳＭ』，)(14)
+
+"Wood Grain Corridor kit," and "Guest
+『木目通路キット』、『客室キット』を (18)
+Hex lines: 0043F4B0 - 0043F4D0
+Done (as 『ＷＯＯＤ．Ｃ』，『ＧＵＥＳＴ』，)(17)
+
+Room kit."
+受け取った。 (6)
+Hex lines: 0043F4D0 - 0043F4F0
+Done (as ＧＡＩＮＥＤ)
+
+Step 20 --------
+
+I've prepared some building materials that I think will be the basis for building
+迷宮作りの基礎になると思う建材を用意したから、 (23)
+Hex lines: 0043F4F0 - 0043F510
+Done (as ＴＨＥ ＢＡＳＩＳ ＦＯＲ ＢＵＩＬＤＩＮＧ，)(23)
+
+a dungeon, so would you like you try them out?
+これらを試してもらえないかな? (14)
+Hex lines: 0043F510 - 0043F530
+Done (as Ａ ＤＵＮＧＥＯＮ． ＴＲＹ)(14)
+
+Step 21 --------
+
+Well then, please.
+じゃあ、お願いするよ。 (11)
+Hex lines: 0043F530 - 0043F540
+Done (as ＴＨＥＭ ＯＵＴ．)(9)
+
+...Umm...
+・・・えーっと・・・。 (11)
+Hex lines: 0043F550 - 0043F560
+Done (as ...ＮＩＣＥ ＴＯ)(10)
+
+Step 22 --------
+
+Leave this one as is.
+
+Player: ....
+
+Step 23 --------
+
+Nice to meet you, -player name-
+＠ＰＬＹＥＲ君、よろしくね。(14)
+Hex lines: 0043F560 - 0043F580
+Done (as ＴＡＫＥ ＣＡＲＥ．)(10)
+
+*=================================================================================================================*
+
+Conversation 02:
+
+Occurs straight after 1st, if player has not gone to the ruins.
+
+Step 1 --------
+
+Mr -player name- (space)(＠ＰＬＹＥＲ君、)(9)
+Hex lines: 0043F580 - 0043F590
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+Thank you for trying out the building materials.
+建材の試用の方、よろしくね。(14)
+Hex lines: 0043F590 - 0043F5B0
+Done (as ＴＲＹ ＴＨＥ ＩＴＥＭＳ？)(14)
+
+Step 2 --------
+
+So, if possible
+それで、できればその・・・。(14)
+Hex lines: 0043F5B0 - 0043F5D0
+Done (as ＩＦ ＰＯＳＳＩＢＬＥ...)(14)
+
+I'd be happy if you could give me your thoughts.
+感想・・・なんてくれたら、うれしんだけどな。(22)
+Hex lines: 0043F5D0 - 0043F600
+Done (as ＷＨＡＴ ＤＩＤ ＹＯＵ ＴＨＩＮＫ？)(19)
+
+Step 3 --------
+
+Oh, and by the way,
+ああ、カンソウといっても、 (13)
+Hex lines: 0043F600 - 0043F620
+Done (as ＢＹ ＴＨＥ ＷＡＹ)(10)
+
+I don't mean mandragora leaves.
+マンドラゴラの葉じゃないよ。 (14)
+Hex lines: 0043F620 - 0043F640
+Done (as ＮＯＴ ＬＥＡＶＥＳ．)
+
+Step 4 --------
+
+Dried mandragora leaves are very useful
+たしかに、あれを乾燥させたモノは、(17)
+Hex lines: 0043F640 - 0043F660
+Done (as ＬＥＡＶＥＳ ＡＲＥ ＵＳＥＦＵＬ(17)
+
+for cooking various dishes, but....
+様々な料理に使えて重宝するんだけど一(18)
+Hex lines: 0043F660 - 0043F690
+Done (as ＦＯＲ ＣＯＯＫＩＮＧ ＭＥＡＬＳ．)(18)
+
+Step 5 --------
+
+Haha...just kidding, just kidding...
+あはは・・・冗談、冗談だよ・・・。(17)
+Hex lines: 0043F690 - 0043F6B0
+Done (as ＨＡＨＡ ＪＵＳＴ ＫＩＤＤＩＮＧ)(17)
+
+Thoughts, opinions, report, because that's what it means.
+感想、ご意見、レポート・・・ということだから。(23)
+Hex lines: 0043F6B0 - 0043F6E0
+Done (as ＴＨＯＵＧＨＴＳ， ＯＰＩＮＩＯＮＳ．)(19)
+
+Step 6 --------
+
+Mr. Dungeon Maker,
+ダンジョンメーカーさんの意見を、(16)
+Hex lines: 0043F6E0 - 0043F700
+Done (as ＤＵＮＧＥＯＮ ＭＡＫＥＲ，)(14)
+
+I'd really like to hear your opinion.
+是非聞きたいんだよ。(10)
+Hex lines: 0043F700 - 0043F720
+Done (as ＦＯＲ ＦＵＴＵＲＥ)(10)
+
+For future reference.
+今後の参考にね。(8)
+Hex lines: 
+Done (as ＮＯＴＥ．)(4)
+
+*=================================================================================================================*
+
+Conversation 03:
+
+Occurs after player returns from the Ruins.
+
+Step 1 --------
+
+Dungeon Maker and Arc!
+
+What about the building materials I made?
+
+ダンジョンメーカー君、＠ＰＬＹＥＲ君！(20)
+Hex lines: 0043F730 - 0043F750
+Done (as ＤＵＮＧＥＯＮ ＭＡＫＥＲ ＠ＰＬＹＥＲ)(20)
+
+僕の作った建材は、どうだったかな?(17)
+
+Dungeon Maker ＠ＰＬＹＥＲ(20)
+Hex lines: 0043F750 - 0043F770
+Done (as ＭＡＴＥＲＩＡＬＳ ＤＯ ＯＫ？)(16)
+
+Step 2 --------
+
+I see... 
+
+I was able to place it without any problems.
+
+そうか・・・。(7)
+Hex lines: 0043F780
+Done (as ＦＲＯＭ，)(5) 
+
+問題なく配置できたんだね。(13)
+Hex lines: 0043F790 - 0043F7A0
+Done (as ＴＯＤＡＹ Ｉ ＷＩＬＬ)(12) 
+
+Step 3 --------
+
+That's fine then. 
+
+Starting today, I will be selling building materials for the labyrinth.
+
+それなら大丈夫だね。(10)
+Hex lines: 0043F7A0 - 0043F7C0
+Done (as ＢＥ ＳＥＬＬＩＮＧ)(10) 
+
+今日から迷宮用の建材を販売することにするよ。(22)
+Hex lines: 0043F7C0 - 0043F7E0
+Done (as ＢＵＩＬＤＩＮＧ ＭＡＴＥＲＩＡＬＳ ＦＯＲ)(22)
+
+Step 4 --------
+
+I guess I need to increase my production pace...
+
+生産ペースを上げないとまずいかな・・・。(20)
+Hex lines: 0043F7F0 - 0043F810
+Done (as ＴＨＥ ＤＵＮＧＥＯＮ．)(12)
+
+*=================================================================================================================*
+
+Conversation 04:
+
+Occurs day 2 onward, after conversation 3 has been done.
+
+Step 1 --------
+
+Arc, you're right on the money.
+
+＠ＰＬＹＥＲ君、ちょうどいいところに。(20)
+Hex lines: 004409E0 - 00440A00
+Done (as ＠ＰＬＹＥＲ ＹＯＵＲ ＳＰＯＴ ＯＮ。)(20)
+
+Step 2 --------
+
+Actually, when I was making the small rooms for the labyrinth,
+
+By mistake, I put in two doors.
+
+実は迷宮用の小部屋を作っている時に、(19)
+Hex lines: 00440A00 - 00440A30
+Done (as Ｉ ＭＡＤＥ ＲＯＯＭＳ ＷＩＴＨ，)(18)
+
+間違って、扉を２つ付けてしまってね。(18)(37 total)
+Hex lines: 00440A30 - 00440A50
+Done (as ２ ＤＯＯＲＳ ＢＹ ＭＩＳＴＡＫＥ)(18) 
+
+Step 3 --------
+
+Oh man, I was so careless...
+
+It's a defective product, but I wonder if I need it.
+
+いやー、うっかりしていてね・・・。(18)
+Hex lines: 00440A50 - 00440A70
+Done (as Ｉ ＷＯＮＤＥＲ ＩＦ ＹＯＵ，)(16)
+
+不良品なんだけど、いるかなあコレ。(17)(35 total)
+Hex lines: 00440A70 - 00440A90
+Done (as ＷＯＵＬＤ ＬＩＫＥ ＴＨＥＭ？)(16)
+
+Step 4 --------
+
+Of course it's a lot of money.
+
+もちろんお金は結構だよ。(13)
+Hex lines: 00440AA0 - 00440AB0
+Done (as ＵＳＥ ＩＴ ＷＥＬＬ。)(12)
+
+Step 5 --------
+
+I received a "2D small room" and a "corner room".
+
+『２Ｄ小部屋』と『角部屋』を受け取った。(21)
+Hex lines: 00440AB0 - 00440AE0
+Done (as ＧＯＴ 『２Ｄ ＳＭ』 ＆ 『ＣＮＲ』。)(20)
+
+Step 6 --------
+
+Can't change this one.
+
+Player: "..."
+
+Step 7 --------
+
+What?!
+
+Does it seem usable?
+
+何だって！？(7)
+Hex lines: 00440AE0 - 00440AF0
+Done (as ＩＳ ＩＴ，)(6)
+
+使えそう？(5)(12 total)
+Hex lines: 00440AE0
+Done (as ＯＫ？)(3)
+
+Step 8 --------
+
+I see, as a variation of the room,
+
+That's why I use it.
+
+なるほど、部屋のバリエーションとして、(20)
+Hex lines: 00440B00 - 00440B20
+Done (as Ａ ＶＡＲＩＡＴＩＯＮ ＯＦ ＴＨＥ，)(19)
+
+使うわけだね。(7)(27 total)
+Hex lines: 00440B20 - 00440B30
+Done (as ２Ｄ ＲＯＯＭ)(7)
+
+Step 9 --------
+
+Ahaha, that's fine.
+
+If this is ok, I'll make as many as you like.
+
+あはは、いいよ。(9)
+Hex lines: 00440B30 - 00440B40
+Done (as Ｉ ＷＩＬＬ，)(7)
+
+こんなのでよければ、(10)
+Hex lines: 00440B40 - 00440B60
+Done (as ＭＡＫＥ ＭＯＲＥ，)(10)
+
+いくらでも作るよ。(9)(28)
+Hex lines: 00440B60 - 00440B70
+Done (as ＦＯＲ ＵＳＥ。)(8)
+
+*=================================================================================================================*
+
+Conversation 05:
+
+Occurs after conversation 4, and after Elena conversation 7.
+
+Step 1 --------
+
+Did you hear that, -player name-?
+
+＠ＰＬＹＥＲ君、聞いたかい？(15)
+Hex lines: 00440B70 - 00440B90
+Done (as ＨＥＡＲ ＴＨＡＴ？)(10)
+
+Step 2 --------
+
+It's about the bounty.
+
+Apparently it's a ferocious needle goblin.
+
+賞金首のことだよ。(10)
+Hex lines: 00440B90 - 00440BA0
+Done (as ＴＨＥ ＢＯＵＮＴＹ)(10)
+
+なんでも凶暴なハリゴブらしいね。(16)(26 total)
+Hex lines: 00440BA0 - 00440BC0
+Done (as ＦＯＲ ＴＨＥ ＧＯＢＬＩＮ。)(15)
+
+Step 3 --------
+
+I wonder...
+
+So you need a room to lure the needle goblin.
+
+どうだろう・・・。(10)
+Hex lines: 00440BD0 - 00440BE0
+Done (as ＹＯＵ ＮＥＥＤ，)(9)
+
+そのハリゴブを誘い込むための部屋を(17)
+Hex lines: 00440BE0 - 00440C00
+Done (as Ａ ＲＯＯＭ ＴＯ ＬＵＲＥ，)(15)
+
+作るっていうのは。(9)(36)
+Hex lines: 00440C00 - 00440C10
+Done (as ＨＩＭ ＩＮ？)(7)
+
+Step 4 --------
+
+I don't know if it will work, but
+
+It's worth a try.
+
+うまくいくかは分からないけど、(16)
+Hex lines: 00440C10 - 00440C30
+Done (as ＩＴＳ ＷＯＲＴＨ Ａ ＴＲＹ，)(16)
+
+やってみる価値はあるよね。(13)(29 total)
+Hex lines: 00440C30 - 00440C50
+Done (as ＡＴ ＢＵＩＬＤＩＮＧ。)(12)
+
+Step 5 --------
+
+If you decide to...
+
+What should I do?
+
+そうと決まったら・・・(12)
+Hex lines: 00440C50 - 00440C60
+Done (as ＷＨＡＴ ＴＯ，)(8)
+
+どうしよう？(6)(18 total)
+Hex lines: 00440C70
+Done (as ＢＵＩＬＤ？)(6)
+
+Step 6 --------
+
+Can't change this one.
+
+Player: "..."
+
+Step 7 --------
+
+That's right, pond gobs tend to appear near ponds...
+
+I'll try making a room that's like a watering hole for animals.
+
+そうだった、ポンドハリゴブは池の近くに(20)
+Hex lines: 00440C80 - 00440CA0
+Done (as ＨＥ ＴＥＮＤＳ ＴＯ ＡＰＰＥＡＲ，)(19)
+
+現れるんだから・・・(10)
+Hex lines: 00440CA0 - 00440CB0
+Done (as ＮＥＡＲ ＰＯＮＤＳ)(10)
+
+獣の水飲み場のような部屋を作ってみるよ。(20)(50 total)
+Hex lines: 00440CB0 - 00440CE0
+Done (as ＳＯ Ｉ ＷＩＬＬ ＢＵＩＬＤ ＯＮＥ。)(20)
+
+Step 8 --------
+
+It's my first big job so I'm a bit nervous.
+
+Could you please come to the store again tomorrow?
+
+初めての大きな仕事なんで緊張するけどね。(21)
+Hex lines: 00440CE0 - 00440D10
+Done (as ＩＭ ＮＥＲＶＯＵＳ。ＣＯＭＥ ＢＡＣＫ，)(21)
+
+明日、また店まで来てもらえるかな。(17)(38)
+Hex lines: 00440D10 - 00440D30
+Done (as ＴＯＭＯＲＲＯＷ ＴＯ ＳＥＥ。)(16)
+
+Step 9 --------
+
+Now, regarding the materials...
+
+さて、資料資料と・・・。(13)
+Hex lines: 00440D30 - 00440D50
+Done (as ＮＯＷ ＴＯ ＳＴＡＲＴ。)(13)
+
+*=================================================================================================================*
+
+Conversation 06:
+
+Occurs from day 2, in the evening after previous conversations.
+
+Step 1 --------
+
+Good evening, -player name-.
+
+Whats troubling you?
+
+こんばんは、＠ＰＬＹＥＲ君。(15)
+Hex lines: 0043ED90 - 0043EDB0
+Done (as ＧＯＯＤ ＥＶＥＮＩＮＧ，)(13)
+
+悩みでもあるのかい？(10)
+Hex lines: 0043EDB0 - 0043EDC0
+Done (as ＹＯＵ ＯＫ？)(7)
+
+Step 2 --------
+
+If they don't sell meat, then they serve fish!
+
+In other words, you need to change your mindset.
+
+肉が売ってないなら魚料理！(14)
+Hex lines: 0043EDD0 - 0043EDE0
+Done (as ＩＦ ＹＯＵ ＣＡＮＴ，)(12)
+
+つまり、頭の切り替えが必要なんじゃないかな。(22)(36 total)
+Hex lines: 0043EDE0 - 0043EE10
+Done (as ＳＥＬＬ ＭＥＡＴ， ＣＯＯＫ ＦＩＳＨ！)(21)
+
+*=================================================================================================================*
+
+Conversation 07:
+
+Occurs from day 3, after previous conversatins have taken place.
+
+Step 1 --------
+
+-player name-, I made it!
+
+Drinking Fountain Kit.
+
+＠ＰＬＹＥＲ君、できたよ！(14)
+Hex lines: 00440D50 - 00440D60
+Done (as Ｉ ＭＡＤＥ Ａ ＰＯＮＤ，)(14)
+
+水飲み場キット。(8)(22 total)
+Hex lines: 00440D70
+Done (as ＫＩＴ！)(4)
+
+Step 2 --------
+
+It's a kit for renovating a 1D small rooms.
+
+First, create a 1D small room, then convert it into a water fountain.
+
+１Ｄ小部屋を改修するキットになっているからね。(24)
+Hex lines: 00440D80 - 00440DB0
+Done (as ＩＴＳ Ａ ＫＩＴ ＴＯ ＲＥＮＯＶＡＴＥ １Ｄ)(24) 
+
+まず、１Ｄ小部屋を作ってから、(15)
+Hex lines: 00440DB0 - 00440DD0
+Done (as ＳＭＡＬＬ ＲＯＯＭＳ ＴＯ，)(14)
+
+水飲み場に改修すればＯＫだよ。(15)(54 total)
+Hex lines: 00440DD0 - 00440DF0
+Done (as ＷＡＴＥＲ ＰＯＮＤＳ。)(11)
+
+Step 3 --------
+
+In this room, Pond Harry Gob
+
+Might walk in without even realizing it's a trap.
+
+この部屋なら、ポンドハリゴブが(16)
+Hex lines: 00440DF0 - 00440E10
+Done (as ＰＯＮＤ ＨＡＲＲＹ ＭＩＧＨＴ)(16)
+
+罠とも知らずに、入り込むかもしれないよ。(20)(36 total)
+Hex lines: 00440E10 - 00440E30
+Done (as ＣＯＭＥ ＭＡＫＥ Ａ ＶＩＳＩＴ。)(18)
+
+Step 4 --------
+
+There's a chance that other beasts will gather...
+
+他の獣が集まる可能性もあるけどね・・・。(21)
+Hex lines: 00440E40 - 00440E60
+Done (as ＯＴＨＥＲ ＢＥＡＳＴＳ ＭＡＹ ＣＯＭＥ)(21)
+
+Step 5 --------
+
+I'll give you a set so you can try it out.
+
+１セットあげるから、試してみてよ。(18)
+Hex lines: 00440E60 - 00440E80
+Done (as ＨＥＲＥ ＩＳ ＯＮＥ ＳＥＴ。)(16)
+
+Step 6 --------
+
+"1D Small Room" and "Water Pond Kit" Received.
+
+『１Ｄ小部屋』と『水飲み場キット』を(18)
+Hex lines: 00440E90 - 00440EB0
+Done (as “１Ｄ ＳＭ”＆“ＷＴ。ＰＯＮＤ”。)(18)
+
+受け取ﾁた。(6)
+Hex lines: 00440EB0 - 00440EC0
+Done (as ＧＩＶＥＮ。)(6)
+
+Step 7 --------
+
+I hope it works out.
+
+うまくいくと、いいんだけど。(15)
+Hex lines: 00440EC0 - 00440EE0
+Done (as ＧＯＯＤ ＬＵＣＫ。)(10)
+
+*=================================================================================================================*
+
+Conversation 08:
+
+Occurs from day 3, evening. Must have wild dog liver.
+
+Step 1 --------
+
+Hey there, -player name-.
+
+やあ、こんにちは、＠ＰＬＹＥＲ君。(18)
+Hex lines: 004482D0 - 004482F0
+Done (as ＨＥＹ ＴＨＥＲＥ， ＠ＰＬＹＥＲ。)(18)
+
+Step 2 --------
+
+Ugh, that smell...
+
+うっ、この臭いは・・・。(13)
+Hex lines: 00448300 - 00448310
+Done (as ＴＨＡＴ ＳＭＥＬＬ。。。)(13)
+
+Step 3 --------
+
+Mr. Arc,
+
+By any chance, you don't have the liver of a wild dog?
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 00448320 - 00448330
+Done (as ＩＳ ＴＨＡＴ Ａ)(9)
+
+ひょっとして、野犬の肝を持ってない？(18)
+Hex lines: 00448330 - 00448350
+Done (as ＷＩＬＤ ＤＯＧ ＬＩＶＥＲ？)(15)
+
+Step 4 --------
+
+Ah, as expected...
+
+Wild dog liver is difficult to process...
+
+Ugh...
+
+ああ、やっぱり・・・。(12)
+Hex lines: 00448350 - 00448360
+Done (as ＵＧＨ。。ＶＥＲＹ，)(10)
+
+野犬の肝は、処理が難しいんだよ・・・。(19)
+Hex lines: 00448370 - 00448390
+Done (as ＨＡＲＤ ＴＯ ＰＲＯＣＥＳＳ，)(16)
+
+うっ・・・。(6)
+Hex lines: 00448390 - 004483A0
+Done (as ＬＩＶＥＲ。)(6)
+
+Step 5 --------
+
+The taste is good, but the smell...
+
+It's best to store it wrapped in herbs.
+
+味はいいけど、匂いがね・・・。(16)
+Hex lines: 004483A0 - 004483C0
+Done (as ＢＥＳＴ ＴＯ ＳＴＯＲＥ ＩＴ)(16)
+
+ハーブでくるんで保存するといいよ。(17)
+Hex lines: 004483C0 - 004483E0
+Done (as ＷＲＡＰＰＥＤ ＩＮ ＨＥＲＢＳ。)(17)
+
+Step 6 --------
+
+If you use herbs in your cooking, it's fine.
+
+料理もハーブを使えば、ＯＫさ。(16)
+Hex lines: 004483E0 - 00448400
+Done (as ＢＥＳＴ ＷＩＴＨ ＨＥＲＢＳ。)(16)
+
+Step 7 --------
+
+Please wait a moment... Here you go.
+
+ちょっと、待ってて・・・。(14)
+Hex lines: 00448410 - 00448420
+Done (as ＷＡＩＴ。 ＨＥＲＥ，)(11)
+
+はい、どうぞ。(7)
+Hex lines: 00448420 - 00448430
+Done (as ＹＯＵ ＧＯ。)(7)
+
+Step 8 --------
+
+I received the recipe for "Dog Grill."
+
+『ドッググリル』のレシピを受け取った。(20)
+Hex lines: 00448430 - 00448460
+Done (as ＬＥＡＲＮＥＤ “ＤＧ。ＧＲＬ”。)(17)
+
+*=================================================================================================================*
+
+Conversation 09:
+
+Occurs from day 3, evening.
+
+Step 1 --------
+
+Wow, you're building a Dungeon up this late?
+
+やぁ、こんな遅くまで、迷宮作りかい。(19)
+Hex lines: 0043EE10 - 0043EE30
+Done (as ＷＯＷ，ＹＯＵＲ ＢＡＣＫ ＬＡＴＥ。)(19)
+
+Step 2 --------
+
+Shouldn't you take a little rest?
+
+Even bread needs to be left to rest for a while to ferment...
+
+少し休んだ方がいいんじゃない？(16)
+Hex lines: 0043EE40 - 0043EE60
+Done (as ＥＶＥＮ ＢＲＥＡＤ ＮＥＥＤＳ)(16)
+
+パンだって少しねかして発酵させないと・・・。(22)(38 total)
+Hex lines: 0043EE60 - 0043EE80
+Done (as ＴＩＭＥ ＴＯ ＰＲＯＰＥＲＬＹ ＢＡＫＥ。)(22)
+
+Step 3 --------
+
+Sorry, that's irrelevant.
+
+ごめん、それは関係ないね。(14)
+Hex lines: 0043EE90 - 0043EEA0
+Done (as ＳＯＲＲＹ ＭＹ ＢＡＤ。)(13)
+
+*=================================================================================================================*
+
+Conversation 10:
+
+Occurs after Elena H-Class permit conversation.
+
+Step 1 --------
+
+-player name-, how is the ruins investigation going?
+
+＠ＰＬＹＥＲ君、遺跡調査は順調かい？(19)
+Hex lines: 0043F818 - 0043F840
+Done (as ＨＯＷ ＧＯＥＳ ＳＵＲＶＥＹＩＮＧ？)(19)
+
+Step 2 --------
+
+yeah?
+
+Is there something I can help you with?
+
+ん？(3)
+Hex lines: 0043F840
+Done (as ＣＡＮ)(3)
+
+僕に何か用なのかな？(10)(13 total)
+Hex lines: 0043F840 - 0043F850
+Done (as Ｉ ＨＥＬＰ？)(7)
+
+Step 3 --------
+
+Got it!
+
+Your desire to build is overflowing! Looking for the next one!!
+
+分かったぞ！(7)
+Hex lines: 0043F860
+Done (as ＹＯＵＲ，)(5)
+
+君ﾌ、あふれ出る、建築への欲求！！(17)(24 total)
+Hex lines: 0043F860 - 0043F880
+Done (as ＤＥＳＩＲＥ ＴＯ ＢＵＩＬＤ！)(16)
+
+Step 4 --------
+
+It's like simmering in a pot.
+
+Like red tomato juice...
+
+まるで、鍋でぐつぐつと煮込んだ(16)
+Hex lines: 0043F880 - 0043F8B0
+Done (as ＬＩＫＥ ＳＩＭＭＥＲＩＮＧ，)(15)
+
+トマトの赤い`のような―――(14)(30 total)
+Hex lines: 0043F8B0 - 0043F8C0
+Done (as ＦＯＯＤ ＩＮ Ａ ＰＯＴ。)(14)
+
+Step 5 --------
+
+Such an image!!
+
+そんなイメージが！！(11)
+Hex lines: 0043F8D0 - 0043F8E0
+Done (as ＴＨＥ ＩＭＡＧＥ！！)(11)
+
+Step 6 --------
+
+Is it wrong?
+
+Yes, building materials are necessary, but tomatoes are not.
+
+Is that so?
+
+違うのかい？(7)
+Hex lines: 0043F8E0 - 0043F8F0
+Done (as ＢＵＩＬＤ，)(6)
+
+ああ、建築素材はいるけど、トマトは違う。(20)
+Hex lines: 0043F8F0 - 0043F920
+Done (as ＭＡＴＥＲＩＡＬＳ ＹＯＵ ＮＥＥＤ，)(19)
+
+そうなのか・・・。(9)(36 total)
+Hex lines: 0043F920 - 0043F930
+Done (as ＲＩＧＨＴ？)(6)
+
+Step 7 --------
+
+Are you talking about a staircase kit?
+
+階段キットのことか！！(12)
+Hex lines: 0043F930 - 0043F940
+Done (as Ａ ＳＴＡＩＲＣＡＳＥ？)(12)
+
+Step 8 --------
+
+Well, I heard about that from Elena at the research lab.
+
+それなら、研究所のエレナさんから聞いてるよ。(23)
+Hex lines: 0043F950 - 0043F980
+Done (as Ｉ ＨＥＡＲＤ ＦＲＯＭ ＥＬＥＮＡ。)(19)
+
+Step 9 --------
+
+Don't worry, they're already in stores.
+
+If you need it, you can buy it.
+
+心配せずとも、もう店に並んでいるから、(20)
+Hex lines: 0043F980 - 0043F9A0
+Done (as ＤＯＮＴ ＷＯＲＲＹ ＷＥ ＨＡＶＥ，)(19)
+
+必要になったら、購入してくれたらいいよ。(20)
+Hex lines: 0043F9A0 - 0043F9D0
+Done (as ＩＴ ＩＮ ＳＴＯＣＫ。)(12)
+
+*=================================================================================================================*
+
+Conversation 11:
+
+Must have Black Bat Thigh meat.
+
+Step 1 --------
+
+Hey -player name-
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 0441920 - 0441940
+Done (as ＨＥＹ ＠ＰＬＹＥＲ。)(12)
+
+Step 2 --------
+
+Huh?
+
+This unique smell...
+
+んっ？(4)
+Hex lines: 004480C0 - 004480D0
+Done (as ＨＵＨ？)(4)
+
+この独特の臭いは・・・。(12)
+Hex lines: 004480D0 - 004480E0
+Done (as ＯＤＤ ＳＭＥＬＬ。)(10)
+
+Step 3 --------
+
+-player name-, by any chance,
+
+Do you have a black bat thigh?
+
+＠ＰＬＹＥＲ君、ひょっとして、(16)
+Hex lines: 004480F0 - 00448100
+Done (as ＤＯ ＹＯＵ ＨＡＶＥ Ａ，)(14)
+
+黒コウモリのもも肉を持ってるんじゃない？(20)
+Hex lines: 00448110 - 00448130
+Done (as ＢＬＡＣＫ ＢＡＴ ＴＨＩＧＨ？)(16)
+
+Step 4 --------
+
+Ah, I knew it!
+
+I thought maybe that was the peculiar smell.
+
+ああ、やっぱり！(9)
+Hex lines: 00448130 - 00448140
+Done (as Ｉ ＴＨＯＵＧＨＴ)(9)
+
+この独特の臭いは、そうじゃないかと思ったよ。(22)
+Hex lines: 00448140 - 00448170
+Done (as ＴＨＡＴ ＷＡＳ ＴＨＥ ＳＭＥＬＬ。)(19)
+
+Step 5 --------
+
+Black bat meat has a strong smell,
+
+You can't just eat it like that, right?
+
+黒コウモリの肉は、臭いがきつくて、(18)
+Hex lines: 00448170 - 00448190
+Done (as ＹＯＵ ＣＡＮＴ ＪＵＳＴ ＥＡＴ，)(18)
+
+そのままじゃ食べられないだろ？(15)(33 total)
+Hex lines: 004481A0 - 004481B0
+Done (as ＩＴ ＬＩＫＥ ＴＨＡＴ。)(13)
+
+Step 6 --------
+
+Wait a minute...
+
+The best way to cook this meat is to...
+
+ちょっと待ってて・・・、(13)
+Hex lines: 004481C0 - 004481D0
+Done (as ＴＨＥ ＢＥＳＴ ＷＡＹ，)(13)
+
+その肉を美味しく食べる調理法が・・・。(19)(32 total)
+Hex lines: 004481D0 - 004481F0
+Done (as ＴＯ ＣＯＯＫ ＩＴ ＩＳ ＴＯ。。)(18)
+
+Step 7 --------
+
+For foods with a strong smell,
+
+If you use herbs, you'll be surprised at what you can achieve.
+
+匂いがきつい食材には、(12)
+Hex lines: 00448200 - 00448210
+Done (as ＷＩＴＨ ＨＥＲＢＳ，)(11)
+
+ハーブを使えば、驚くことに・・・と。(18)(30 total)
+Hex lines: 00448210 - 00448230
+Done (as ＣＡＮ ＤＯ ＷＯＮＤＥＲＳ。)(15)
+
+Step 8 --------
+
+Yes, this.
+
+はい、コレ。(7)
+Hex lines: 00448240 - 00448250
+Done (as ＴＨＩＳ。)(5)
+
+Step 9 --------
+
+I received the recipe for "Black Bat Sausage."
+
+『黒コウモリのソーセージ』のレシピを(19)
+Hex lines: 00448250 - 00448270
+Done (as “ＢＡＴ ＳＡＵＳＡＧＥ”)(13)
+
+受け取った。(6)
+Hex lines: 00448270 - 00448280
+Done (as ＮＯＴＥＤ。)(6)
+
+Step 10 --------
+
+This is a recipe for black bat sausage.
+
+If you like, -player name- please try making it.
+
+黒コウモリのソーセージのレシピだよ。(19)
+Hex lines: 00448280 - 004482A0
+Done (as ＩＴＳ Ａ ＲＥＣＩＰＥ ＦＯＲ，)(17)
+
+良ｩったら、＠ＰＬＹＥＲ君も作ってみてよ。(21)(40 total)
+Hex lines: 004482A0 - 004482D0
+Done (as ＢＬＡＣＫ ＢＡＴ ＳＡＵＳＡＧＥ。)(18)
+
+*=================================================================================================================*
+
+Conversation 12:
+
+Occurs from day 4, morning.
+
+Step 1 --------
+
+Morning -player name-.
+
+Do you have enough building materials for the Dungeon?
+
+おはよう、＠ＰＬＹＥＲ君。(14)
+Hex lines: 0043EB90 - 0043EBA0
+Done (as ＨＡＶＥ ＥＮＯＵＧＨ，)(12)
+
+迷宮用の建材は足りているかい？(15)(29 total)
+Hex lines: 0043EBA0 - 0043EBC0
+Done (as ＭＡＴＥＲＩＡＬＳ？)(10)
+
+Step 2 --------
+
+If you have any problems, please let me know anytime.
+
+困ったら、いつでも言ってくれよ。(17)
+Hex lines: 0043EBC0 - 0043EBE0
+Done (as ＣＯＭＥ ＢＡＣＫ ＡＮＹＴＩＭＥ)(17)
+
+*=================================================================================================================*
+
+Conversation 13:
+
+Occurs after Elena conversation 11.
+
+Step 1 --------
+
+Man-eaters...
+
+マンイーターか・・・。(12)
+Hex lines: 00440EE0 - 00440EF0
+Done (as ＭＡＮ－ＥＡＴＥＲＳ。。)(12)
+
+Step 2 --------
+
+I've heard of it.
+
+I'm pretty sure it's a monster that appears on sunny days, right?
+
+僕も聞いたことがあるよ、(13)
+Hex lines: 00440F00 - 00440F10
+Done (as ＡＰＰＥＡＲＳ ＯＮ，)(10)
+
+たしか日差しが強い日に現れる魔物だよね？(20)(33 total)
+Hex lines: 00440F10 - 00440F40
+Done (as ＳＵＮＮＹ ＤＡＹＳ， ＲＩＧＨＴ？)(18)
+
+Step 3 --------
+
+So it's a building material that protects the sun?
+
+それで太陽守護の建材か。(13)
+Hex lines: 00440F40 - 00440F60
+Done (as ＳＵＮ ＧＵＡＲＤＩＡＮ)(12)
+
+Step 4 --------
+
+That sounds interesting.
+
+The influence of the sun in the Dungeon....
+
+それは、おもしろそうだね。(14)
+Hex lines: 00440F60 - 00440F70
+Done (as ＭＡＴＥＲＩＡＬ ＷＯＵＬＤ)(14)
+
+迷宮内で太陽の影響か・・・。(14)
+Hex lines: 00440F80 - 00440F90
+Done (as ＢＥ ＮＥＥＤＥＤ。)(10)
+
+Step 5 --------
+
+I'd like to have a little time...
+
+ちょっと時間が欲しいな・・・。(16)
+Hex lines: 00440FA0 - 00440FB0
+Done (as ＧＩＶＥ ＭＥ ＴＩＭＥ。)(13)
+
+Step 6 --------
+
+I'll give it a lot of thought,
+
+I'll see you tomorrow.
+
+いろいろ考えてみるから、(13)
+Hex lines: 00440FC0 - 00440FD0
+Done (as ＳＰＥＡＫ ＴＯ ＭＥ，)(12)
+
+また明日、来てくれるかな。(13)(26 total)
+Hex lines: 00440FD0 - 00440FF0
+Done (as ＴＯＭＯＲＲＯＷ。)(9)
+
+*=================================================================================================================*
+
+Conversation 14:
+
+Occurs if player has Stone Lock.
+
+Step 1 --------
+
+Welcome, Arc.
+
+いらっしゃい、＠ＰＬＹＥＲ君。(16)
+Hex lines: 0043FFB0 - 0043FFC0
+Done (as ＷＥＬＣＯＭＥ ＠ＰＬＹＥＲ。)(15)
+
+Step 2 --------
+
+yeah?
+
+What is this key?
+
+ん？(3)
+Hex lines: 00445CE0 - 00445CF0
+Done (as ＥＨ？)(3)
+
+なんだい、この鍵は？(10)
+Hex lines: 00445CF0 - 00445D00
+Done (as Ａ ＣＨＥＳＴ？)(8)
+
+Step 3 --------
+
+A magic lock...?
+
+魔法の錠前・・・？(10)
+Hex lines: 00445D00 - 00445D10
+Done (as ＷＩＴＨ ＬＯＣＫ？)(10)
+
+Step 4 --------
+
+Wow, this is a treasure room...
+
+へぇー、これで宝部屋を・・・。(16)
+Hex lines: 00445D20 - 00445D30
+Done (as Ａ ＴＲＥＡＳＵＲＥ ＲＯＯＭ。)(16)
+
+Step 5 --------
+
+Sounds interesting.
+
+So if it's a locked room, monsters 
+
+might hide treasure there too.
+
+面白そうだね。(8)
+Hex lines: 00445D40 - 00445D50
+Done (as ＭＯＮＳＴＥＲＳ)(8)
+
+鍵のかかる部屋なら、魔物も宝を(15)
+Hex lines: 00445D50 - 00445D70
+Done (as ＭＩＧＨＴ ＨＩＤＥ，)(11)
+
+隠すかもしれないって訳か。(13)(36 total)
+Hex lines: 00445D70 - 00445D80
+Done (as ＩＴＥＭＳ ＴＨＥＲＥ。)(12)
+
+Step 6 --------
+
+Okay, let's get to work. First up is the treasure chest.
+
+よし、早速作業を始めるとするか。(17)
+Hex lines: 00445D90 - 00445DB0
+Done (as ＮＥＥＤ ＴＨＥ ＬＯＣＫ ＴＯ，)(17)
+
+まずは宝箱だな・・・。(11)(28 total)
+Hex lines: 00445DB0 - 00445DC0
+Done (as ＢＥＧＩＮ ＷＯＲＫ。)(11)
+
+Step 7 --------
+
+I gave Frederick the Stone Lock.
+
+フレデリックに『石の錠前』を渡した。(19)
+Hex lines: 0044C380 - 0044C3A0
+Done (as ＧＡＶＥ ＴＨＥ “Ｓ。ＬＫ”。)(16)
+
+*=================================================================================================================*
+
+Conversation 15:
+
+Step 1 --------
+
+Already translated as Hey -player name-.
+
+Step 2 --------
+
+I made a treasure room.
+
+作ってみたよ、宝部屋。(12)
+Hex lines: 00445E70 - 00445E90
+Done (as ＲＯＯＭ ＤＯＮＥ。)(10)
+
+Step 3 --------
+
+There are two treasure chests,
+
+The magic lock makes it very sturdy! Very sturdy!
+
+The safety is perfect.
+
+宝箱は２つで、(8)
+Hex lines: 00445E90 - 00445EA0
+Done (as ＨＡＳ ＴＷＯ，)(8)
+
+魔法の錠前のおかげでとても堅牢！(16)
+Hex lines: 00445EA0 - 00445EC0
+Done (as ＴＲＥＡＳＵＲＥ ＣＨＥＳＴＳ，)(16) 
+
+安全性はバッチリだよ。(11)(35 total)
+Hex lines: 00445EC0 - 00445ED0
+Done (as ＷＩＴＨ ＬＯＣＫＳ。)(11)
+
+Step 4 --------
+
+It's a kit for a 1D small room.
+
+１Ｄ小部屋用のキットになっているからね。(21)
+Hex lines: 00445EE0 - 00445F00
+Done (as Ａ ＫＩＴ ＦＯＲ Ａ １Ｄ ＲＯＯＭ。)(20)
+
+Step 5 --------
+
+The rest is up to -player name-
+
+You have to put yourself in the monster's 
+
+shoes and place them in the labyrinth, right?
+
+あとは、＠ＰＬＹＥＲ君の腕次第！(17)
+Hex lines: 00445F10 - 00445F30
+Done (as ＴＨＥ ＲＥＳＴ ＩＳ ＵＰ ＴＯ)(17)
+
+魔物の気持ちになって、(11)
+Hex lines: 00445F30 - 00445F40
+Done (as ＹＯＵ， ＰＬＡＣＥ)(10) 
+
+迷宮に配置するんだよね？(12)(40 total)
+Hex lines: 00445F40 - 00445F60
+Done (as ＩＴ ＷＥＬＬ， ＯＫ？)(12)
+
+Step 6 --------
+
+Received the "Stone Treasure Room Kit".
+
+『石の宝部屋キット』を受け取った。(18)
+Hex lines: 0044C400 - 0044C420
+Done (as ＧＯＴ “ＳＴＯＮＥ ＴＲ”。)(15)
+
+*=================================================================================================================*
+
+Conversation 16:
+
+Occurs the next day after Elena requests defeating Maneater monster.
+
+Step 1 --------
+
+-player name-, I've been waiting for you.
+
+＠ＰＬＹＥＲ君、待ってたよ。(15)
+Hex lines: 00440FF0 - 00441010
+Done (as ＡＨ ＹＯＵＲ ＨＥＲＥ。)(13)
+
+Step 2 --------
+
+Sun protection building material,
+
+I tried making two of them, what do you think?
+
+太陽守護の建材、(9)
+Hex lines: 00441010 - 00441020
+Done (as Ｉ ＭＡＤＥ ２，)(9)
+
+２つほど作ってみたんだけど、(14)
+Hex lines: 00441020 - 00441040
+Done (as ＳＵＮ ＰＲＯＴＥＣＴＩＯＮ)(14)
+
+どうかな？(5)(28 total)
+Hex lines: 
+Done (as ＭＡＴＳ。)(5)
+
+Step 3 --------
+
+Corner room renovation kit, "Sun Room Kit"
+
+It's a 2D small room renovation kit called the "Fruit Tree Room Kit."
+
+角部屋の改修キット、『太陽部屋キット』と(21)
+Hex lines: 00441040 - 00441080
+Done (as “ＳＵＮ。ＲＭ” ＦＯＲ ＣＯＲＮＥＲＳ，)(21)
+
+２Ｄ小部屋の改修キット、『果樹部屋キット』だよ。(24)
+Hex lines: 00441080 - 004410B0
+Done (as ＡＮＤ “ＦＲＴ。Ｔ” ＦＯＲ ２Ｄ ＳＭ。)(22)
+
+Step 4 --------
+
+I plan to mass-produce them, 
+
+but first I'd like to have -player name- try them out.
+
+どんどん、量産していくつもりだけど、(19)
+Hex lines: 004410B0 - 004410D0
+Done (as Ｉ ＰＬＡＮ ＴＯ ＭＡＫＥ ＭＯＲＥ)(19)
+
+まずは、＠ＰＬＹＥＲ君に、試してもらおうかな。(23)
+Hex lines: 004410E0 - 00441100
+Done (as ＳＯ ＤＯ ＴＲＹ ＴＨＥＭ ＯＵＴ。)(19)
+
+Step 5 --------
+
+"I received the Corner Room, 
+
+the Sun Room Kit, the 2D Small Room, 
+
+and the Fruit Tree Room Kit.
+
+「角部屋』、『太陽部屋キット』、(17)
+Hex lines: 00441100 - 00441120
+Done (as “ＣＮＲ”，“ＳＵＮ。ＲＭ”，)(15)
+
+『２Ｄ小部屋』、『果樹部屋キット』を(18)
+Hex lines: 00441120 - 00441150
+Done (as “２Ｄ ＳＭ” ＆ “ＦＲＴ。Ｔ”，)(18)
+
+受け取った。(6)
+Hex lines: 00441150
+Done (as ＧＩＶＥＮ。)(5)
+
+Step 6 --------
+
+You're an important customer, 
+
+so please give us service, service.
+
+大事なお得意様だからね、(13)
+Hex lines: 00441160 - 00441170
+Done (as ＹＯＵＲ Ａ ＶＡＬＵＥＤ)(13)
+
+サービス、サービス。(10)(23 total)
+Hex lines: 00441170 - 00441190
+Done (as ＣＵＳＴＯＭＥＲ。)(9)
+
+*=================================================================================================================*
+
+Conversation 17:
+
+Occurs from day 6, evening.
+
+Step 1 --------
+
+Already translated as "Welcome."
+
+Step 2 --------
+
+Hey -player name-.
+
+That's right, I just want to ask for your advice...
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 0043EEB0 - 0043EEC0
+Done (as ＠ＰＬＹＥＲ Ｉ，)(9)
+
+そうだ、ちょっと相談なんだけど・・・。(19)
+Hex lines: 0043EEC0 - 0043EEF0
+Done (as ＮＥＥＤ ＹＯＵＲ ＡＤＶＩＣＥ。)(17)
+
+Step 3 --------
+
+No, the building materials have nothing to do with it.
+
+I'm wondering what to cook for the next cooking class.
+
+いや、建材は関係ないんだ。(14)
+Hex lines: 0043EEF0 - 0043EF00
+Done (as ＷＯＮＤＥＲ ＷＨＡＴ Ｉ，)(14)
+
+次の料理教室の料理を何にしようか、迷っていてね。(24)
+Hex lines: 0043EF10 - 0043EF30
+Done (as ＳＨＯＵＬＤ ＣＯＯＫ ＦＯＲ ＤＩＮＮＥＲ。)(23)
+
+*=================================================================================================================*
+
+Conversation 18:
+
+Occurs from day 7, evening.
+
+Step 1 --------
+
+Arc, are you back now?
+
+It must be hard working up until this late.
+
+＠ＰＬＹＥＲ君、今お帰りかい？(16)
+Hex lines: 0043EF40 - 0043EF60
+Done (as ＨＥＹ ＠ＰＬＹＥＲ。)(11)
+
+こんなに遅くまで、大変だね。(14)
+Hex lines: 0043EF60 - 0043EF70
+Done (as ＨＡＲＤ ＷＯＲＫ？)(10)
+
+Step 2 --------
+
+I need to work a bit harder on making building materials too.
+
+僕も、もう少し建材作りがんばらないとね。(21)
+Hex lines: 0043EF80 - 0043EFA0
+Done (as Ｉ ＮＥＥＤ ＴＯ ＷＯＲＫ ＨＡＲＤＥＲ)(21)
+
+
+*=================================================================================================================*
+
+Conversation 19:
+
+Occurs from day 8, morning.
+
+Step 1 --------
+
+Hi -player name-.
+
+Do you need something?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 0043EBF0 - 0043EC00
+Done (as ＨＥＬＬＯ。ＮＥＥＤ，)(11)
+
+何か用かい？(6)
+Hex lines: 0043EC00 - 0043EC10
+Done (as ＨＥＬＰ？)(5)
+
+Step 2 --------
+
+Is it about building materials after all?
+
+やっぱり、建材のことなのかな・・・？(19)
+Hex lines: 0043EC10 - 0043EC30
+Done (as ＮＥＥＤ ＡＮＹ ＭＡＴＥＲＩＡＬＳ？)(19)
+
+*=================================================================================================================*
+
+Conversation 20:
+
+Occurs from day 8, evening.
+
+Step 1 --------
+
+Oh damn...
+
+I think I got the dimensions wrong.
+
+しまった・・・。(9)
+Hex lines: 00441370 - 00441380
+Done (as ＧＯＴ ＴＨＥ，)(8)
+
+寸法を間違っちゃったみたいだ。(15)
+Hex lines: 00441380 - 00441390
+Done (as ＳＩＺＥ ＷＲＯＮＧ。。。)(13)
+
+Step 2 --------
+
+Hahaha, such a long room
+
+I had no intention of making it.
+
+あはは、こんな長い部屋を(13)
+Hex lines: 004413A0 - 004413B0
+Done (as ＳＵＣＨ Ａ ＬＯＮＧ，)(12)
+
+作るつもりなんてなかったのに。(15)
+Hex lines: 004413B0 - 004413D0
+Done (as ＲＯＯＭ ＴＯ ＭＡＫＥ。)(13)
+
+Step 3 --------
+
+Ah!
+
+Mr. -player name-,
+
+Did you see it?
+
+あっ！(4)
+Hex lines: 004413E0
+Done (as ＡＨ！)(3)
+
+＠ＰＬＹＥＲ君、見てたのかい。(15)
+Hex lines: 004413E0 - 00441400
+Done (as ＤＩＤ ＹＯＵ ＳＥＥ ＩＴ？)(15)
+
+Step 4 --------
+
+Hmm.
+
+Again, I made a careless mistake.
+
+うーん。(5)
+Hex lines: 00441400 - 00441410
+Done (as ＭＡＤＥ，)(5)
+
+また、うっかりミスをしてしまったよ。(18)
+Hex lines: 00441410 - 00441430
+Done (as Ａ ＳＩＬＬＹ ＭＩＳＴＡＫＥ。)(16)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+It looks like we can use this long room too...?
+
+え―――？(6)
+Hex lines: 00441430 - 00441440
+Done (as ＬＯＯＫＳ，)(6)
+
+この長い部屋も使えそうだって・・・？(18)
+Hex lines: 00441440 - 00441460
+Done (as ＩＴ ＣＯＵＬＤ ＢＥ ＵＳＥＤ。)(17)
+
+Step 7 --------
+
+Is that so?
+
+Well, now that you mention it...
+
+I feel like there are a lot of things that can be done.
+
+そうかな？(6)
+Hex lines: 00441460 - 00441470
+Done (as Ｉ ＦＥＥＬ)(6)
+
+いや、そう言われると・・・。(14)
+Hex lines: 00441470 - 00441490
+Done (as ＬＩＫＥ ＭＯＲＥ，)(10)
+
+いろいろ、出来そうな気がしてくるね。(18)
+Hex lines: 00441490 - 004414B0
+Done (as ＣＯＵＬＤ ＢＥ ＤＯＮＥ。)(14)
+
+Step 8 --------
+
+So, would you accept this?
+
+It seems like a failure, and I'm sorry...
+
+じゃあ、これ受け取ってくれるかい。(18)
+Hex lines: 004414B0 - 004414D0
+Done (as ＷＯＵＬＤ ＹＯＵ ＡＣＣＥＰＴ)(16)
+
+失敗作みたいで、悪いんだけど・・・。(18)
+Hex lines: 004414E0 - 00441500
+Done (as ＩＴ？ ＩＭ ＳＯＲＲＹ。)(13)
+
+Step 9 --------
+
+I received the "Long Room".
+
+『長部屋』を受け取った。(13)
+Hex lines: 00441500 - 00441510
+Done (as ＧＯＴ “ＬＮＧ”。)(10)
+
+Step 10 --------
+
+A change of perspective?
+
+I'll think about some variations on this long room.
+
+発想の転換か・・・。(11)
+Hex lines: 00441520 - 00441530
+Done (as Ｉ ＷＩＬＬ，)(7)
+
+僕は、この長部屋のバリエーションでも考えてみるよ。(25)
+Hex lines: 00441530 - 00441560
+Done (as ＴＨＩＮＫ ＯＮ ＵＳＥＳ ＦＯＲ ＩＴ。)(21)
+
+*=================================================================================================================*
+
+Conversation 21:
+
+Occurs from the next day, following conversation 20.
+
+Step 1 --------
+
+Welcome.
+
+いらっしゃい。(7)
+Hex lines: 0042E140 - 0042E150
+Done (as ＨＥＬＬＯ。)(5)
+
+Step 2 --------
+
+Actually, there's something I 
+
+want to show you, -player name-.
+
+実は、＠ＰＬＹＥＲ君に、(13)
+Hex lines: 00441570 - 00441580
+Done (as Ｉ ＭＡＤＥ，)(7)
+
+見せたいものがあるんだ。(12)
+Hex lines: 00441580 - 004415A0
+Done (as ＳＯＭＥＴＨＩＮＧ。)(10)
+
+Step 3 --------
+
+The other day, I made...or rather, 
+
+I ended up making, and I thought up 
+
+two variations on the long room.
+
+この前、作った・・・というか、(16)
+Hex lines: 004415A0 - 004415C0
+Done (as Ｉ ＥＮＤＥＤ ＵＰ，)(11)
+
+作れてしまった長部屋のバリエーション、(19)
+Hex lines: 004415C0 - 004415E0
+Done (as ＭＡＫＩＮＧ ２ ＶＡＲＩＡＴＩＯＮＳ)(19)
+
+２つほど、考えてみたんだ。(13)
+Hex lines: 004415E0 - 00441600
+Done (as ＯＦ ＬＯＮＧ ＲＯＯＭ。)(13)
+
+Step 4 --------
+
+One of them is the "Prayer Room Kit."
+
+This is a room that has the influence of 
+
+solar protection and also has a sacred effect.
+
+ひとつは『祈りの間キット』。(15)
+Hex lines: 00441600 - 00441620
+Done (as ＯＮＥ ＯＦ ＴＨＥＭ ＩＳ，)(15)
+
+これは太陽守護の影響を持つ部屋で、(17)
+Hex lines: 00441620 - 00441640
+Done (as “ＰＲＡＹ。ＲＭ” ＷＨＩＣＨ，)(16)
+
+さらに、聖なる効果も持っているんだ。(18)
+Hex lines: 00441640 - 00441660
+Done (as ＲＡＤＩＡＴＥＳ ＨＯＬＩＮＥＳＳ。)(18)
+
+Step 5 --------
+
+The holy effect is
+
+Simply put...
+
+聖なる効果っていうのは、(13)
+Hex lines: 00441670 - 00441680
+Done (as ＩＴＳ ＨＯＬＹ，)(9)
+
+簡単にいうと・・・(9)
+Hex lines: 00441680 - 00441690
+Done (as ＥＦＦＥＣＴ。。。)(9)
+
+Step 6 --------
+
+The Undead monster,
+
+It has the effect of making them stay away...
+
+Is there any use for it?
+
+アンデットモンスターが、(13)
+Hex lines: 004416A0 - 004416B0
+Done (as ＭＡＫＥＳ ＵＮＤＥＡＤ，)(13)
+
+近寄らなくなる効果なんだけど・・・、(18)
+Hex lines: 004416B0 - 004416D0
+Done (as ＳＴＡＹ ＣＬＥＡＲ。ＭＡＹＢＥ，)(17)
+
+使い道はあるかな？(9)
+Hex lines: 004416E0 - 004416F0
+Done (as ＵＳＥＦＵＬ？)(7)
+
+Step 7 --------
+
+The other one is this "storage kit." This room is 
+
+designed to attract insect-type monsters.
+
+そして、もうひとつは、この『倉庫キット』。 (23)
+Hex lines: 004416F0 - 00441710
+Done (as ＴＨＥ ＯＴＨＥＲ ＩＳ “ＳＴＯＲＡ”。)(21)
+
+この部屋は、虫系の魔物が集まりやすい造りに(21)
+Hex lines: 00441720 - 00441740
+Done (as ＴＨＥ ＲＯＯＭ ＬＵＲＥＳ ＩＮＳＥＣＴ)(21)
+
+なってるよ。(6)
+Hex lines: 00441740 - 00441750
+Done (as ＴＹＰＥＳ。)(6)
+
+Step 8 --------
+
+I'll make one at a time,
+
+Will you try it for yourself?
+
+１つずつサービスするから、(14)
+Hex lines: 00441750 - 00441770
+Done (as ＩＬＬ ＭＡＫＥ １ Ａ，)(13)
+
+一度、使ってみてくれるかな？(14)
+Hex lines: 00441770 - 00441790
+Done (as ＤＡＹ。ＴＲＹ ＩＴ。)(11)
+
+Step 9 --------
+
+I received the ``Prayer Room Kit'' and 
+
+the ``Warehouse Kit.''
+
+『祈りの間キット』と『倉庫キット』を(19)
+Hex lines: 00441790 - 004417B0
+Done (as “ＰＲＡＹ。ＲＭ” ＆ “ＳＴＯＲＡ”)(19)
+
+受け取った。(6)
+Hex lines: 004417B0 - 004417C0
+Done (as ＧＩＶＥＮ。)(6)
+
+
+*=================================================================================================================*
+
+Conversation 22:
+
+Unlocked via Elena conversation 17 and quest "Marble Slime" started.
+
+Step 1 --------
+
+Already translated as "Welcome."
+
+Step 2 --------
+
+What?
+
+You want us to build a garbage dump?
+
+―え！？(5)
+Hex lines: 00441190 - 004411A0
+Done (as ＮＥＥＤ，)(5)
+
+ゴミ捨て場を作ってほしいだって？(16)
+Hex lines: 004411A0 - 004411C0
+Done (as Ａ ＧＡＲＢＡＧＥ ＤＵＭＰ？)(15)
+
+Step 3 --------
+
+...I see, it's called marble slime,
+
+I see that there is a marble slime, a slime that destroys garbage.
+
+・・・なるほど、マーブルスライムっていう、(22)
+Hex lines: 004411C0 - 004411E0
+Done (as Ａ ＭＡＲＢＬＥ ＳＬＩＭＥ ＴＨＡＴ，)(20)
+
+ゴミを荒らす、スライムの被害が出ているんだね。(23)
+Hex lines: 004411F0 - 00441210
+Done (as ＤＥＳＴＲＯＹＳ ＧＡＲＢＡＧＥ？Ｉ ＳＥＥ。)(23)
+
+Step 4 --------
+
+If that's the case,
+
+I'd be happy to make it.
+
+そういうことなら、(10)
+Hex lines: 00441220 - 00441230
+Done (as ＢＥ ＨＡＰＰＹ，)(9)
+
+喜んで作らせてもらうよ。(12)
+Hex lines: 00441230 - 00441240
+Done (as ＴＯ ＭＡＫＥ ＩＴ。)(11)
+
+*=================================================================================================================*
+
+Conversation 23:
+
+Occurs once player has Pork on them.
+
+Step 1 --------
+
+Hey Dungeon Maker!
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00448460 - 00448480
+Done (as ＨＥＹ ＠ＰＬＹＥＲ。)(11)
+
+Step 2 --------
+
+Huh?
+
+This wild scent...
+
+んっ？(4)
+Hex lines: 00448480
+Done (as ＨＵＨ？)(4)
+
+この野趣あふれる匂いは・・・。(15)
+Hex lines: 00448490 - 004484A0
+Done (as Ａ ＷＩＬＤ ＳＣＥＮＴ。。。)(15)
+
+Step 3 --------
+
+Mr. Arc,
+
+Maybe you have some boar meat?
+
+＠ＰＬＹＥＲ君、(8)
+Hex lines: 004484B0 - 004484C0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+ひょっとして、猪肉を持ってるんじゃ・・・？(21)
+Hex lines: 004484C0 - 004484E0
+Done (as ＩＳ ＴＨＡＴ ＢＯＡＲ ＭＥＡＴ？)(18)
+
+Step 4 --------
+
+Ah, I knew it.
+
+Pork meat has a unique smell.
+
+I knew right away.
+
+ああ、やっぱり。(9)
+Hex lines: 004484F0 - 00448500
+Done (as ＰＯＲＫ ＨＡＳ，)(9)
+
+猪肉は独特の匂いがあるからね。(15)
+Hex lines: 00448500 - 00448510
+Done (as Ａ ＵＮＩＱＵＥ ＳＭＥＬＬ。)(15)
+
+すぐに分かったよ。(9)
+Hex lines: 00448520 - 00448530
+Done (as ＫＮＥＷ ＩＴ。)(8)
+
+Step 5 --------
+
+When you think of pork, hamburger steak comes to mind.
+
+It goes perfectly with the leaves of the Alraune.
+
+猪肉と言えば、ハンバーグだよね。(16)
+Hex lines: 00448530 - 00448550
+Done (as ＰＯＲＫ ＆ ＡＬＲＡＵＮＥ，)(15)
+
+アルラウネの葉との相性抜群で・・・。(18)
+Hex lines: 00448550 - 00448570
+Done (as ＬＥＡＦＳ ＩＮ Ａ ＢＵＲＧＥＲ。)(18)
+
+Step 6 --------
+
+Huh!?
+
+Don't you know?
+
+Even though it's one of the top three dishes that kids love?
+
+えっ！？(5)
+Hex lines: 00448580
+Done (as ＨＵＨ？)(4)
+
+知らないのかい？(8)
+Hex lines: 00448580 - 00448590
+Done (as ＤＯＮＴ ＹＯＵ)(8)
+
+子供の好きなおかずのトップ３に入る料理なのに？(23)
+Hex lines: 00448590 - 004485C0
+Done (as ＫＮＯＷ？ ＫＩＤＳ ＬＯＶＥ ＩＴ。)(19)
+
+Step 7 --------
+
+Player: ・・・。
+
+Step 8 --------
+
+I can't help it...。
+
+I'll write down the recipe so you can try making it for dinner.
+
+しょうがないな・・・。(12)
+Hex lines: 004485C0 - 004485E0
+Done (as ＩＬＬ ＷＲＩＴＥ，)(10)
+
+レシピを書くから、夕食に作ってみたらどうだい。(23)
+Hex lines: 004485E0 - 00448610
+Done (as ＤＯＷＮ ＴＨＥ ＲＥＣＩＰＥ。)(16)
+
+Step 9 --------
+
+But, Arc, you are a bit naive...
+
+or strange.
+
+しかし、＠ＰＬＹＥＲ君も、(14)
+Hex lines: 00448610 - 00448620
+Done (as ＠ＰＬＹＥＲ， ＹＯＵＲ，)(13)
+
+世間知らずと言うｩ・・・、(13)
+Hex lines: 00448630 - 00448640
+Done (as ＡＮ ＯＤＤ ＯＮＥ，)(11)
+
+変わってるねぇ。(8)
+Hex lines: 00448640 - 00448650
+Done (as ＆ ＮＡＩＶＥ。)(8)
+
+Step 10 --------
+
+"I received a recipe for boar hamburger steak.
+
+『猪ハンバーグ』のレシピを受け取った。(20)
+Hex lines: 00448660 - 00448680
+Done (as ＬＥＡＲＮＥＤ “ＢＲ。ＢＧＲ”。)(17)
+
+Step 11 --------
+
+The downside of boar meat is that it's a bit tough,
+
+If you make it into a hamburger, it's easy to eat and delicious.
+
+猪肉は、ちょっと固いのが欠点だけど、(19)
+Hex lines: 00448680 - 004486B0
+Done (as ＤＯＷＮＳＩＤＥ ＩＳ ＩＴＳ，)(17)
+
+ハンバーグにすれば、食べやすくて最高だよ。(21)
+Hex lines: 004486B0 - 004486D0
+Done (as ＲＯＵＧＨ ＢＵＴ ＤＥＬＩＣＩＯＵＳ。)(20)
+
+*=================================================================================================================*
+
+Conversation 24:
+
+Occurs the following day, after player asks Frederick to make a Trash Dump.
+
+Step 1 --------
+
+Hey Arc.
+
+What you asked for has been completed.
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00441250 - 00441260
+Done (as ＲＯＯＭ ＡＳＫＥＤ，)(11)
+
+頼まれたもの、完成しているよ。(15)
+Hex lines: 00441260 - 00441280
+Done (as ＦＯＲ ＩＳ ＤＯＮＥ。)(12)
+
+Step 2 --------
+
+Here you go.
+
+Service.
+
+はい、どうぞ。(8)
+Hex lines: 00441280 - 00441290
+Done (as ＨＥＲＥ ＹＯＵ)(8)
+
+サービスだよ。(7)
+Hex lines: 00441290 - 004412A0
+Done (as ＧＯ。)(3)
+
+Step 3 --------
+
+I received the "Garbage Dump Kit".
+
+『ゴミ捨て場キット』を受け取った。(18)
+Hex lines: 004412A0 - 004412C0
+Done (as ＧＯＴ “ＴＲＡＳＨ。ＤＰ”。)(15)
+
+Step 4 --------
+
+It's on sale from today,
+
+What do you think?
+
+I think it turned out pretty well.
+
+今日から売り出してるんだけど、(16)
+Hex lines: 004412D0 - 004412E0
+Done (as ＯＮ ＳＡＬＥ ＦＲＯＭ，)(13)
+
+どうだい？(5)
+Hex lines: 004412F0
+Done (as ＮＯＷ。)(4)
+
+なかなか、うまく出来たと思うんだけど。(19)
+Hex lines: 004412F0 - 00441320
+Done (as ＷＨＡＴ ＤＯ ＹＯＵ ＴＨＩＮＫ？)(18)
+
+Step 5 --------
+
+That's right!
+
+Trash dump kit
+
+It's a corner room renovation kit.・・・Don't forget.
+
+そうだ！(5)
+Hex lines: 00441320
+Done (as ＴＲＡＳＨ)(5)
+
+ゴミ捨て場キットは(9)
+Hex lines: 00441320 - 00441330
+Done (as ＤＵＭＰ ＫＩＴ。)(9)
+
+角部屋の改修キットだから・・・忘れないでよ。(22)
+Hex lines: 00441340 - 00441360
+Done (as ＣＯＲＮＥＲ ＲＯＯＭ。ＲＥＭＥＭＢＥＲ！)(21)
+
+*=================================================================================================================*
+
+Conversation 25:
+
+Occurs from day 10, evening.
+
+Step 1 --------
+
+-player name-!
+
+Your hard work has sparked my passion!
+
+＠ＰＬＹＥＲ君！(9)
+Hex lines: 0043EFB0 - 0043EFC0
+Done (as ＹＯＵＲ ＷＯＲＫ)(9)
+
+君の頑張りが僕に火をつけたんだ！(16)
+Hex lines: 0043EFC0 - 0043EFE0
+Done (as ＩＳ ＩＮＳＰＩＲＩＮＧ。)(13)
+
+Step 2 --------
+
+It's like I just bit into a chili pepper.
+
+I can feel something burning intensely.
+
+今、唐辛子をかじったような、(15)
+Hex lines: 0043EFE0 - 0043F000
+Done (as Ｉ ＦＥＥＬ Ａ ＢＵＲＳＴ，)(15)
+
+猛烈に、燃える物を感じてるよ。(15)
+Hex lines: 0043F000 - 0043F010
+Done (as ＯＦ ＭＯＴＩＶＡＴＩＯＮ。)(14)
+
+*=================================================================================================================*
+
+Conversation 26:
+
+Occurs from day 11, morning.
+
+Step 1 --------
+
+Hello, good morning.
+
+I hope today will be a good day.
+
+やあ、おはよう。(9)
+Hex lines: 0043EC40
+Done (as Ｉ ＨＯＰＥ，)(7)
+
+今日は、いい一日になるといいね。(16)
+Hex lines: 0043EC50 - 0043EC70
+Done (as ＴＯＤＡＹ ＩＳ ＧＯＯＤ。)(14)
+
+Step 2 --------
+
+Like when there were two egg yolks in the egg.
+
+I hope it gives you a little bit of happiness.
+
+タマゴの黄身が２つ入っていた時みたいな、(21)
+Hex lines: 0043EC70 - 0043EC90
+Done (as ＬＩＫＥ ＷＨＥＮ ＴＨＥＲＥ ＩＳ ２，)(21)
+
+ちょっとした幸せな気分を味わえるといいね。(21)
+Hex lines: 0043EC90 - 0043ECC0
+Done (as ＥＧＧ ＹＯＬＫＳ ＩＮ Ａ ＥＧＧ。)(19)
+
+*=================================================================================================================*
+
+Conversation 27:
+
+Occurs from day 12, morning.
+
+Step 1 --------
+
+Hey -player name-, are you feeling well?
+
+やあ、＠ＰＬＹＥＲ君、体調は万全かい？(20)
+Hex lines: 0043ECC0 - 0043ECF0
+Done (as ＨＥＹ， ＨＯＷ ＡＲＥ ＹＯＵ？)(17)
+
+Step 2 --------
+
+I'm fine!
+
+I try to eat a balanced diet.
+
+僕は大丈夫さ！(8)
+Hex lines: 0043ECF0 - 0043ED00
+Done (as ＩＭ ＦＩＮＥ。)(8)
+
+バランスのいい食生活を心掛けているからね。(21)
+Hex lines: 0043ED00 - 0043ED30
+Done (as ＴＲＹＩＮＧ ＴＯ ＥＡＴ ＢＥＴＴＥＲ。)(21)
+
+*=================================================================================================================*
+
+Conversation 28:
+
+Occurs from day 13, morning.
+
+Step 1 --------
+
+Good morning, Arc.
+
+It seems like you're really motivated.
+
+おはよう、＠ＰＬＹＥＲ君。(14)
+Hex lines: 0043ED30 - 0043ED40
+Done (as ＧＯＯＤ ＭＯＲＮＩＮＧ。)(13)
+
+なんだか、気合が入っているね。(15)
+Hex lines: 0043ED50 - 0043ED60
+Done (as ＹＯＵ ＬＯＯＫ ＷＥＬＬ。)(14)
+
+Step 2 --------
+
+Did you eat something nutritious yesterday?
+
+昨日は栄養のあるものでも食べたのかな？(20)
+Hex lines: 0043ED70 - 0043ED90
+Done (as ＥＡＴ ＨＥＡＬＴＨＹ ＴＯＤＡＹ？)(18)
+
+*=================================================================================================================*
+
+Conversation 29:
+
+Occurs after Sophia convo 13 has happened.
+
+Step 1 --------
+
+Hey -player name-.
+
+What's wrong with you, making that face?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 004417C0 - 004417E0
+Done (as ＨＥＹ ＠ＰＬＹＥＲ。)(11)
+
+どうしたんだい、そんな顔して？(15)
+Hex lines: 004417E0 - 00441800
+Done (as ＷＨＹ ＴＨＡＴ ＬＯＯＫ？)(14)
+
+Step 2 --------
+
+Building materials to attract wind demons?
+
+風の魔物を呼び込むための建材！？(17)
+Hex lines: 00441800 - 00441820
+Done (as ＷＩＮＤ ＭＯＮＳＴＥＲＳ？)(14)
+
+Step 3 --------
+
+Wind-element building materials,
+
+So you're planning on summoning wind-element monsters...
+
+風属性の建材で、(9)
+Hex lines: 00441820 - 00441830
+Done (as ＹＯＵ ＷＩＬＬ，)(9)
+
+風属性の魔物を呼び込む気なんだね・・・。(20)
+Hex lines: 00441830 - 00441860
+Done (as ＮＥＥＤ ＷＩＮＤ ＭＡＴＥＲＩＡＬＳ。)(20)
+
+Step 4 --------
+
+Since it has the wind attribute, there are windy corridors and 
+
+rooms where the wind blows through...
+
+風属性というからには、風の吹く通路に、(20)
+Hex lines: 00441860 - 00441880
+Done (as ＷＩＮＤＹ ＣＯＲＲＩＤＯＲＳ ＡＮＤ，)(20)
+
+風の吹きぬける部屋・・・。(13)
+Hex lines: 00441880 - 004418A0
+Done (as ＲＯＯＭＳ。。。)(8)
+
+Step 5 --------
+
+Hmmm.
+
+I think the image is something like this...?
+
+I'll get right on it.
+
+うーん。(5)
+Hex lines: 004418A0 - 004418B0
+Done (as ＨＭＭ。(4)
+
+イメージはこんな感じかな・・・？(16)
+Hex lines: 004418B0 - 004418D0
+Done (as ＳＯＭＥＴＨＩＮＧ ＬＩＫＥ。。)(16)
+
+すぐにでも、取り掛かるとするよ。(16)
+Hex lines: 004418D0 - 004418F0
+Done (as ＲＩＧＨＴ。ＩＭ ＯＮ ＩＴ。)(15)
+
+Step 6 --------
+
+I can't do it right away, 
+
+so I'll see you tomorrow.
+
+すぐには無理なんで、(11)
+Hex lines: 004418F0 - 00441900
+Done (as ＢＥ ＲＥＡＤＹ ＢＹ)(11)
+
+また、明日来てくれるかな。(13)
+Hex lines: 00441900 - 00441920
+Done (as ＴＯＭＯＲＲＯＷ。)(9)
+
+*=================================================================================================================*
+
+Conversation 30:
+
+Occurs the following day, after conversation 29.
+
+Step 1 --------
+
+Already translated as "Hey -player name-."
+
+Step 2 --------
+
+The wind-element building materials you requested have been completed.
+
+頼まれた風属性の建材、完成したよ。(18)
+Hex lines: 00441940 - 00441960
+Done (as ＲＥＱＵＥＳＴ ＣＯＭＰＬＥＴＥＤ。)(18)
+
+Step 3 --------
+
+Corridor renovation kit "Wind Corridor Kit" and
+
+A 2D small room renovation kit called "Weathervane Kit".
+
+通路の改修キット『風の回廊キット』と(19)
+Hex lines: 00441970 - 00441990
+Done (as ＣＯＲＲＩＤＯＲ “ＷＩＮＤ。Ｃ”，)(18)
+
+２Ｄ小部屋の改修キット『風見鶏キット』。(20)
+Hex lines: 00441990 - 004419B0
+Done (as ＆ ２Ｄ “ＷＴＲＶＮＥ” ＲＯＯＭ。)(19)
+
+Step 4 --------
+
+Come on, take it.
+
+Service, service.
+
+さあ、受け取って。(10)
+Hex lines: 004419C0 - 004419D0
+Done (as ＣＯＭＥ ＯＮ，)(8)
+
+サービス、サービス。(10)
+Hex lines: 004419D0 - 004419E0
+Done (as ＴＡＫＥ ＴＨＥＭ。)(10)
+
+Step 5 --------
+
+I received the "Wind Corridor Kit" and the "Weathervane Kit."
+
+『風の回廊キット』と『風見鶏キット』を(20)
+Hex lines: 004419E0 - 00441A10
+Done (as “ＷＩＮＤ。Ｃ” ＆ “ＷＴＲＶＮＥ”，)(20)
+
+受け取った。(6)
+Hex lines: 00441A10
+Done (as as ＧＩＶＥＮ。)(6)
+
+Step 6 --------
+
+Now if the wind spirit can get in
+
+That's fine, but...
+
+これで、風の魔物が入り込んでくれれば(19)
+Hex lines: 00441A20 - 00441A40
+Done (as Ｉ ＨＯＰＥ ＴＨＥ ＳＰＩＲＩＴ，)(18)
+
+いいんだけど・・・。(10)
+Hex lines: 00441A40 - 00441A50
+Done (as ＡＰＰＥＡＲＳ。)(8)
+
+*=================================================================================================================*
+
+Conversation 31:
+
+Occurs on the following day, after conversation 30 has taken place.
+
+Step 1 --------
+
+Already translated as "Hello."
+
+Step 2 --------
+
+Oh, that's it...
+
+I knew it!
+
+ああ、それかい・・・。(12)
+Hex lines: 00441CE0 - 00441CF0
+Done (as ＭＡＤＥ Ａ ＮＥＷ，)(11)
+
+やっぱり、気になった？(11)
+Hex lines: 00441D00 - 00441D10
+Done (as ＲＯＯＭ。)(5)
+
+Step 3 --------
+
+It's a room that examines the gradient of floor attribute influence.
+
+それはフロアーの属性影響の傾きを調べる部屋だよ。(25)
+Hex lines: 00441D10 - 00441D40
+Done (as ＣＨＥＣＫＳ ＦＬＯＯＲ ＡＴＴＲＩＢＵＴＥＳ。)(24)
+
+Step 4 --------
+
+I made some wind-element building materials,
+
+I thought you might want to know the attribute effects on the entire floor.
+
+風属性の建材をいくつか作ったから、(18)
+Hex lines: 00441D40 - 00441D60
+Done (as ＹＯＵ ＣＡＮ ＳＥＥ ＴＨＥ，)(16)
+
+フロアー全体の属性影響を知りたいんじゃないかと、(24)
+Hex lines: 00441D70 - 00441D90
+Done (as ＥＦＦＥＣＴＳ ＯＮ Ａ ＦＬＯＯＲ。ＬＩＫＥ，)(24)
+
+思ってね。(5)
+Hex lines: 00441DA0
+Done (as ＷＩＮＤ。)(5)
+
+Step 5 --------
+
+It's called the ``Attribute Balance Room Kit.''
+
+It's a 4D small room renovation kit.
+
+『属性天秤部屋キット』っていうんだ。(19)
+Hex lines: 00441DB0 - 00441DD0
+Done (as ＣＡＬＬＥＤ ＡＮ ＡＴＴＲＩＢＵＴＥ)(19)
+
+４Ｄ小部屋の改修キットだよ。(14)
+Hex lines: 00441DD0 - 00441DF0
+Done (as ＢＡＬＡＮＣＥ ＫＩＴ。)(12)
+
+Step 6 --------
+
+In response to attribute building materials placed on the same floor,
+
+The attached scale is designed to move.
+
+同じフロアーに置かれる属性建材に反応して、(22)
+Hex lines: 00441DF0 - 00441E10
+Done (as ＩＮ ＲＥＳＰＯＮＳＥ ＴＯ，)(15)
+
+付属してある天秤が動くようになってるんだ。(21)
+Hex lines: 00441E20 - 00441E40
+Done (as ＡＴＴＲＩＢＵＴＥ ＭＡＴＥＲＩＡＬＳ。)(20)
+
+Step 7 --------
+
+Well, let's give it a try and place it in the dungeon.
+
+まあ、物は試し、迷宮に配置してみてよ。(20)
+Hex lines: 00441E40 - 00441E70
+Done (as ＭＡＫＥ ＧＯＯＤ ＵＳＥ ＯＦ ＩＴ。)(20)
+
+Step 8 --------
+
+"I received the Attribute Balance Room Kit.
+
+『属性天秤部屋キット』を受け取った。(19)
+Hex lines: 00441E70 - 00441E90
+Done (as ＧＯＴ “ＡＴＲ。ＢＡＬ”。)(14)
+
+Step 9 --------
+
+How'd you like that?
+
+I have to show you that it's not just my cooking skills
+
+I have to show you.
+
+どう、見直した？(9)
+Hex lines: 00441EA0 - 00441EB0
+Done (as ＬＩＫＥ ＩＴ？)(8)
+
+すごいのは料理の腕だけじゃないって所を(19)
+Hex lines: 00441EB0 - 00441ED0
+Done (as ＮＯＴ ＪＵＳＴ ＭＹ ＣＯＯＫＩＮＧ)(19)
+
+見せないとね。(7)
+Hex lines: 00441ED0 - 00441EE0
+Done (as ＳＫＩＬＬＳ。)(7)
+
+*=================================================================================================================*
+
+Conversation 32:
+
+Occurs after Sophia conversation 15.
+
+Step 1 --------
+
+―――なんだっ(8)
+Hex lines: 00441A60
+Done (as ＹＯＵ ＷＨＡＴ？)(5)
+
+Step 2 --------
+
+Do you need a room to lure in Rafflesia?
+
+ラフレシアを誘い込むための部屋が必要！？(21)
+Hex lines: 00441A70 - 00441AA0
+Done (as ＮＥＥＤ Ａ ＬＡＲＧＥ ＲＯＯＭ。)(18)
+
+Step 3 --------
+
+A large wind-element room, a garden...
+
+風属性の広い部屋、庭園か・・・。(17)
+Hex lines: 00441AA0 - 00441AC0
+Done (as ＴＯ ＬＵＲＥ ＲＡＦＦＬＥＳＩＡ)(17)
+
+Step 4 --------
+
+Ok, the image is perfect!
+
+I need to get to work right away.
+
+よし、イメージはバッチリだ！(15)
+Hex lines: 00441AC0 - 00441AE0
+Done (as Ａ ＬＡＲＧＥ ＧＡＲＤＥＮ，)(15)
+
+早速、作業に取り掛からないとね。(16)
+Hex lines: 00441AE0 - 00441B00
+Done (as ＷＩＮＤ ＲＯＯＭ。)(10)
+
+Step 5 --------
+
+I can't let this happen.
+
+First I need to gather the ingredients...
+
+こうしちゃいられない。(12)
+Hex lines: 00441B00 - 00441B10
+Done (as Ｉ ＷＩＬＬ ＧＥＴ，)(11)
+
+まずは材料を集めてこなくちゃ・・・。(18)
+Hex lines: 00441B20 - 00441B40
+Done (as ＴＯ ＷＯＲＫ ＯＮ ＩＴ。)(14)
+
+*=================================================================================================================*
+
+Conversation 33:
+
+Occurs the next day, following convo 32.
+
+Step 1 --------
+
+Arc, I've been waiting for you.
+
+Come see the finished garden kit soon.
+
+＠ＰＬＹＥＲ君、待ってたよ。(15)
+Hex lines: 00441B40 - 00441B60
+Done (as Ｉ ＦＩＮＩＳＨＥＤ ＴＨＥ，)(15)
+
+完成した庭園キットをはやく見てくれよ。(19)
+Hex lines: 00441B60 - 00441B80
+Done (as ＧＡＲＤＥＮ ＫＩＴ ＦＯＲ ＹＯＵ。)(19)
+
+Step 2 --------
+
+First of all, this is the "2D medium room".
+
+It's a basic room, bigger than the one we had before.
+
+There are two doors so you can walk through them.
+
+まずはこれ『２Ｄ中部屋』、(14)
+Hex lines: 00441B90 - 00441BA0
+Done (as ＦＩＲＳＴ ＯＦ ＡＬＬ，)(13)
+
+今までの部屋より広い基本部屋だよ。(17)
+Hex lines: 00441BA0 - 00441BC0
+Done (as ＩＳ ＴＨＥ ２Ｄ ＭＥＤＩＵＭ，)(17)
+
+扉は２つで、通り抜けできるようになっているからね。(25)
+Hex lines: 00441BD0 - 00441C00
+Done (as ＲＯＯＭ。Ａ ＬＡＲＧＥ ＳＴＹＬＥ ＲＯＯＭ。)(24)
+
+Step 3 --------
+
+And then there's the 2D middle room renovation kit, the "Garden Kit."
+
+It's the large wind-element room you requested.
+
+そして、２Ｄ中部屋の改修キット『庭園キット』。(24)
+Hex lines: 00441C00 - 00441C30
+Done (as ＮＥＸＴ ＩＳ ＴＨＥ ＲＥＮＯＶＡＴＩＯＮ，)(23)
+
+ご依頼の、風属性の広い部屋だよ。(16)
+Hex lines: 00441C30 - 00441C50
+Done (as “ＧＡＲＤＥＮ ＫＩＴ”。)(13)
+
+Step 4 --------
+
+Come on, get it quickly.
+
+Because I'm going to serve you.
+
+さあ、はやく受け取って。(13)
+Hex lines: 00441C50 - 00441C70
+Done (as ＣＯＭＥ ＯＮ， ＧＥＴ)(12)
+
+サービスするからさ。(10)
+Hex lines: 00441C70 - 00441C80
+Done (as ＩＴ ＱＵＩＣＫ。)(9)
+
+Step 5 --------
+
+I received a "2D medium room" and a "garden kit".
+
+『２Ｄ中部屋』と『庭園キット』を受け取った。(23)
+Hex lines: 00441C80 - 00441CB0
+Done (as ＧＯＴ “２Ｄ ＭＤ” ＆ “ＧＡＲＤＮ”。)(22)
+
+Step 6 --------
+
+I'm rooting for you so that you can get rid of the Rafflesia.
+
+ラフレシア退治できるように、(15)
+Hex lines: 00441CB0 - 00441CD0
+Done (as ＩＭ ＲＯＯＴＩＮＧ ＦＯＲ，)(15)
+
+応援しているよ。(8)
+Hex lines: 00441CD0 - 00441CE0
+Done (as ＹＯＵ！！)(5)
+
+*=================================================================================================================*
+
+Conversation 34:
+
+Occurs once player has snake oil & Wildcat Tail.
+
+Step 1 --------
+
+Already translated as "Hey -player name-."
+
+Step 2 --------
+
+Huh!?
+
+Could this smell be...?
+
+あれっ！？(6)
+Hex lines: 004486E0
+Done (as ＨＵＨ？)(4)
+
+この｢は、もしかして・・・。(15)
+Hex lines: 004486E0 - 00448700
+Done (as ＩＳ ＴＨＡＴ ＳＭＥＬＬ？(14)
+
+Step 3 --------
+
+Ah, I knew it...
+
+Do you have snake oil?
+
+ああ、やっぱり・・・。(12)
+Hex lines: 00448700 - 00448720
+Done (as Ｉ ＫＮＥＷ ＩＴ。)(10)
+
+蛇油を持っているのか。(11)
+Hex lines: 00448720 - 00448730
+Done (as ＳＮＡＫＥ ＯＩＬ。)(10)
+
+Step 4 --------
+
+In that case, how about some fried food tonight?
+
+If you want to gain strength, you need to eat something thick and robust.
+
+それなら、今晩は揚げ物でもどうかな？(19)
+Hex lines: 00448730 - 00448760
+Done (as ＩＦ ＹＯＵ ＷＡＮＴ ＴＯ ＧＡＩＮ)(19)
+
+力をつけるなら、コッテリ、がっつりだよ。(20)
+Hex lines: 00448760 - 00448780
+Done (as ＳＴＲＥＮＧＴＨ ＱＵＩＣＫＬＹ。)(17)
+
+Step 5 --------
+
+Well, how about some fried tails?
+
+そうだな、フライドテールなんて、どうだろう。(23)
+Hex lines: 00448780 - 004487B0
+Done (as ＨＯＷ ＡＢＯＵＴ ＦＲＩＥＤ ＴＡＩＬＳ？)(22)
+
+Step 6 --------
+
+Snake oil has an odor at room temperature,
+
+When you heat it up the smell goes away.
+
+蛇油は、常温だと臭いがあるけど、(17)
+Hex lines: 004487B0 - 004487D0
+Done (as ＴＨＥ ＨＥＡＴ ＧＥＴＳ ＲＩＤ)(17)
+
+加熱すると臭いが飛ぶんだ。(13)
+Hex lines: 004487D0 - 004487F0
+Done (as ＯＦ ＴＨＥ ＳＭＥＬＬ。)(13)
+
+Step 7 --------
+
+What's more, the heat conducts well, resulting in crispy fried food.
+
+それに、熱の通りが良くて、カラッと揚げあがる。(24)
+Hex lines: 004487F0 - 00448820
+Done (as ＡＮＤ ＩＴＳ Ａ ＣＲＩＳＰＹ ＭＥＡＬ。)(22)
+
+Step 8 --------
+
+If it's not fried properly, you can't eat it.
+
+It's perfect for cooking wildcat tails.
+
+しっかり揚げないと食べれない、(16)
+Hex lines: 00448830 - 00448840
+Done (as ＩＴＳ ＰＥＲＦＥＣＴ ＷＩＴＨ)(16)
+
+山猫の尻尾の調理に最適なんだよ。(16)
+Hex lines: 00448850 - 00448860
+Done (as ＷＩＬＤＣＡＴ ＴＡＩＬＳ。)(14)
+
+Step 9 --------
+
+Think you've been fooled, try it once.
+
+だまされたと思って、一度試してみて。(19)
+Hex lines: 00448870 - 00448890
+Done (as ＢＥ ＳＵＲＥ ＴＯ ＴＲＹ ＩＴ。)(18)
+
+Step 10 --------
+
+I received the recipe for "Fried Tail".
+
+『フライドテール』のレシピを受け取った。(21)
+Hex lines: 00448890 - 004488C0
+Done (as ＬＥＡＲＮＥＤ “ＦＲＩＥ。ＴＬ”。)(18)
+
+*=================================================================================================================*
+
+Conversation 35:
+
+Occurs once player gets G-Class permit.
+
+Step 1 --------
+
+Hey Arc.
+
+What can I do for you?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 0043F9D0 - 0043F9E0
+Done (as ＨＯＷ ＣＡＮ Ｉ，)(10)
+
+何か用かな？(6)
+Hex lines: 0043F9F0
+Done (as ＨＥＬＰ？)(5)
+
+Step 2 --------
+
+...What?!
+
+License is up!!
+
+・・・なんだって！？(11)
+Hex lines: 0043FA00 - 0043FA10
+Done (as ＹＯＵ ＧＯＴ Ａ，)(10)
+
+ライセンスが上がった！！(12)
+Hex lines: 0043FA10 - 0043FA20
+Done (as ＮＥＷ ＰＥＲＭＩＴ？)(11)
+
+Step 3 --------
+
+That means...
+
+Are you worried about the food at the celebration party?
+
+ということは・・・(10)
+Hex lines: 0043FA30 - 0043FA40
+Done (as ＵＮＳＵＲＥ ＦＯＲ)(10)
+
+そのお祝いパーティでの料理の心配かな？(19)
+Hex lines: 0043FA40 - 0043FA60
+Done (as ＦＯＯＤ ＡＴ ＹＯＵＲ ＰＡＲＴＹ？)(19)
+
+Step 4 --------
+
+What, no?
+
+えっ、違う？(7)
+Hex lines: 0043FA60 - 0043FA70
+Done (as ＮＯ？)(3)
+
+Step 5 --------
+
+...Oh, it's a staircase room kit...
+
+・・・なんだ、階段部屋キットか・・・。(20)
+Hex lines: 0043FA70 - 0043FAA0
+Done (as Ｉ ＨＡＶＥ Ａ ＳＴＡＩＲＣＡＳＥ。)(19)
+
+Step 6 --------
+
+Well, I've already made it...
+
+それなら、もう作ってはあるから・・・(19)
+Hex lines: 0043FAA0 - 0043FAC0
+Done (as ＷＥＬＬ Ｉ ＭＡＤＥ ＩＴ。。。)(17)
+
+Step 7 --------
+
+Well, a G-class license means
+
+You can build up to 5 floors?
+
+えーっと、Ｇクラスライセンスということは(21)
+Hex lines: 0043FAD0 - 0043FAF0
+Done (as Ｇ－ＣＬＡＳＳ ＰＥＲＭＩＴ ＭＥＡＮＳ，)(21)
+
+５フロアまで作成可能なのか。(14)
+Hex lines: 0043FAF0 - 0043FB10
+Done (as ＵＰＴＯ ５ ＦＬＯＯＲＳ。)(14)
+
+Step 8 --------
+
+Well, I'll add two more staircase room kits.
+
+I'll put it back in the store.
+
+じゃあ、追加で２つ階段部屋キットを(18)
+Hex lines: 0043FB10 - 0043FB30
+Done (as ＩＬＬ ＡＤＤ ２ ＭＯＲＥ ＦＯＲ)(18)
+
+店のほうに出しておくよ。(12)
+Hex lines: 0043FB30 - 0043FB50
+Done (as ＰＵＲＣＨＡＳＥ。)(9)
+
+Step 9 --------
+
+It's starting to look like a proper Dungeon.
+
+だんだん、立派な迷宮らしくなってきそうだね。(23)
+Hex lines: 0043FB50 - 0043FB80
+Done (as ＤＵＮＧＥＯＮＳ ＬＯＯＫＩＮＧ ＧＯＯＤ。)(22)
+
+*=================================================================================================================*
+
+Conversation 36:
+
+Occurs once player has their second "Stone Lock".
+
+Step 1 --------
+
+Oh?
+
+it is··。
+
+おや？(4)
+Hex lines: 00445DC0 - 00445DD0
+Done (as ＯＨ？)(3)
+
+それは・・・。(7)
+Hex lines: 00445DD0 - 00445DE0
+Done (as ＴＨＡＴＳ。。)(7)
+
+Step 2 --------
+
+It's a magic lock.
+
+魔法の錠前だね。(9)
+Hex lines: 00445DE0 - 00445DF0
+Done (as Ａ ＬＯＣＫ。)(7)
+
+Step 3 --------
+
+If that's what you have, you can build another treasure room.
+
+それがあるなら、宝部屋がまた作れるね。(20)
+Hex lines: 00445DF0 - 00445E10
+Done (as ＦＯＲ Ａ ＴＲＥＡＳＵＲＥ ＲＯＯＭ。)(20)
+
+Step 4 --------
+
+What should I do...
+
+Shall we make it again?
+
+どうする・・・、(9)
+Hex lines: 00445E20 - 00445E30
+Done (as ＬＩＫＥ，)(5)
+
+また作ろうか？(7)
+Hex lines: 00445E30 - 00445E40
+Done (as ＯＮＥ？)(4)
+
+Step 5 --------
+
+Well, see you tomorrow.
+
+Come and receive it.
+
+それじゃあ、また明日にでも、(15)
+Hex lines: 00445E40 - 00445E60
+Done (as ＨＡＶＥ ＩＴ ＤＯＮＥ ＢＹ)(15)
+
+受け取りに来てよ。(9)
+Hex lines: 00445E60 - 00445E70
+Done (as ＴＯＭＯＲＲＯＷ。)(9)
+
+Step 6 --------
+
+Already translated as "Gave the "S.K".
+
+*=================================================================================================================*
+
+Conversation 37:
+
+Occurs after Elena conversation 31 has happened.
+
+Step 1 --------
+
+Moon guardian building materials!?
+
+―――月守護の建材！？(12)
+Hex lines: 00441EE0 - 00441EF0
+Done (as ＭＯＯＮ ＭＡＴＳ？)(10)
+
+Step 2 --------
+
+Is that really it?
+
+Is the target a suit of armor wandering around in the moonlight?
+
+それって、やっぱりあれかい。(15)
+Hex lines: 00441F00 - 00441F20
+Done (as Ａ ＳＵＩＴ ＯＦ ＡＲＭＯＲ)(15)
+
+月夜にさまよう甲冑鎧がターゲットなのかな？(21)
+Hex lines: 00441F20 - 00441F40
+Done (as ＴＨＡＴ ＬＩＫＥＳ ＭＯＯＮＬＩＧＨＴ？)(21)
+
+Step 3 --------
+
+Yeah, I heard that rumor too.
+
+I tried making some Moon Guardian building materials.
+
+いや、僕もその噂を耳にしてね。(16)
+Hex lines: 00441F50 - 00441F70
+Done (as Ｉ ＴＲＩＥＤ ＭＡＫＩＮＧ，)(15)
+
+月守護の建材を作ってみたんだ。(15)
+Hex lines: 00441F70 - 00441F90
+Done (as ＭＯＯＮ ＭＡＴＥＲＩＡＬＳ。)(15)
+
+Step 4 --------
+
+Looks like I didn't jump to conclusions.
+
+早とちりにならずに済んだみたいだね。(19)
+Hex lines: 00441F90 - 00441FB0
+Done (as ＭＡＫＥ ＵＳＥ ＯＦ ＴＨＥＭ。)(17)
+
+Step 5 --------
+
+A corner room renovation kit called the "Moon Room Kit"
+
+It's a "Fountain Room Kit" for 2D small rooms.
+
+角部屋用の改修キット『月部屋キット』と(20)
+Hex lines: 00441FB0 - 00441FE0
+Done (as “ＭＯＯＮ。Ｒ” ＦＯＲ ＣＯＲＮＥＲＳ)(20)
+
+２Ｄ小部屋用の『噴水部屋キット』だよ。(19)
+Hex lines: 00441FE0 - 00442000
+Done (as ＆ “ＦＯＵＮＴ”ＦＯＲ ２Ｄ ＳＭ。)(19)
+
+Step 6 --------
+
+Well, I made it.
+
+Service, service.
+
+さあ、受け取った。(10)
+Hex lines: 00442000 - 00442010
+Done (as ＷＥＬＬ Ｉ，)(7)
+
+サービス、サービス。(10)
+Hex lines: 00442020 - 00442030
+Done (as ＭＡＤＥ ＴＨＥＭ。)(10)
+
+Step 7 --------
+
+I received the "Moon Room Kit" and the "Fountain Room Kit".
+
+『月部屋キット』と『噴水部屋キット』を(20)
+Hex lines: 00442030 - 00442050
+Done (as “ＭＯＯＮ。Ｒ” ＆ “ＦＯＵＮＴ”，)(19)
+
+受け取った。(6)
+Hex lines: 00442060
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 38:
+
+Occurs the day following convo 36.
+
+Step 1 --------
+
+Already translated as "Hey -player name-".
+
+Step 2 --------
+
+The treasure room is done.
+
+できてるよ、宝部屋。(11)
+Hex lines: 00445F60 - 00445F70
+Done (as ＴＲＥＡＳＵＲＥ，)(9)
+
+Step 3 --------
+
+It costs a lot!
+
+Service, service.
+
+お代は結構！(7)
+Hex lines: 00445F70 - 00445F80
+Done (as ＲＯＯＭ ＩＳ)(7)
+
+サービス、サービス。(10)
+Hex lines: 00445F80 - 00445F90
+Done (as ＤＯＮＥ。)(5)
+
+Step 4 --------
+
+Already translated as "GOT "STONE TR".
+
+*=================================================================================================================*
+
+Conversation 39:
+
+Step 1 --------
+
+Hello, Arc,
+
+It's so unusual to have a woman next to you.
+
+That's unusual.
+
+やあ、＠ＰＬＹＥＲ君、(12)
+Hex lines: 00440500 - 00440520
+Done (as ＨＩ。ＹＯＵ ＨＡＶＥ，)(12)
+
+隣に、女性を連れているなんて・・・(17)
+Hex lines: 00440520 - 00440540
+Done (as Ａ ＷＯＭＡＮ ＷＩＴＨ ＹＯＵ。(17)
+
+珍しいね。(5)
+Hex lines: 00440540 - 00440550
+Done (as ＯＤＤ。)(4)
+
+Step 2 --------
+
+Oh, what a nice guy!
+
+Please introduce me!!
+
+あら、いい男じゃないの！(13)
+Hex lines: 00440550 - 00440560
+Done (as ＩＮＴＲＯＤＵＣＥ ＭＥ，)(13)
+
+紹介しなさいよ！！(9)
+Hex lines: 00440560 - 00440570
+Done (as ＠ＰＬＹＥＲ！！)(8)
+
+Step 3 --------
+
+My name is Frederick.
+
+I am the owner of a building materials store in this town.
+
+I'm still learning though.
+
+僕はフレデリックといいます。(15)
+Hex lines: 00440580 - 004405A0
+Done (as ＩＭ ＦＲＥＤＥＲＩＣＫ。)(13)
+
+この町の建材店の店主です。(13)
+Hex lines: 004405A0 - 004405B0
+Done (as Ｉ ＲＵＮ ＴＨＥ，)(10)
+
+まだまだ勉強中ですけどね。(13)
+Hex lines: 004405B0 - 004405D0
+Done (as ＢＵＩＬＤ。ＳＨＯＰ。)(11)
+
+Step 4 --------
+
+I'm Rose...
+
+I'm into intelligent, handsome men like you.
+
+私は、ローズよ・・・。(12)
+Hex lines: 004405D0 - 004405F0
+Done (as ＩＭ ＲＯＳＥ。ＩＭ，)(11)
+
+貴方みたいな知的で二枚目な男、タイプだわぁ。(22)
+Hex lines: 004405F0 - 00440610
+Done (as ＩＮＴＯ ＭＥＮ， ＬＩＫＥ ＹＯＵ。)(19)
+
+Step 5 --------
+
+I see...
+
+Suddenly, I'm honored to be told by a beautiful woman like you....
+
+そ、そうかい・・・。(11)
+Hex lines: 00440620 - 00440630
+Done (as ＴＯ ＳＰＥＡＫ，)(9)
+
+突然だけど、君みたいな美人から言われるのは、(22)
+Hex lines: 00440630 - 00440660
+Done (as ＷＩＴＨ ＳＵＣＨ Ａ ＢＥＡＵＴＩＦＵＬ，)(22)
+
+光栄・・・かな。(8)
+Hex lines: 00440660 - 00440670
+Done (as ＷＯＭＡＮ。)(6)
+
+Step 6 --------
+
+How about you use me as a model for your piece?
+
+どう、私をモデルに作品を作ってみない？(20)
+Hex lines: 00440670 - 004406A0
+Done (as ＮＥＥＤ Ａ ＭＯＤＥＬ？)(13)
+
+Step 7 --------
+
+Yes...
+
+A stone statue of passion that will attract men.
+
+That's what we're going to make!
+
+そうだね・・・、(9)
+Hex lines: 004406A0 - 004406B0
+Done (as ＹＥＳ。。ＦＯＲ，)(9)
+
+男性を引き寄せるような情熱の石像。(17)
+Hex lines: 004406B0 - 004406D0
+Done (as Ａ ＳＴＡＴＵＥ ＴＯ，)(12)
+
+そういう物が作りあげられそうだよ！！(18)
+Hex lines: 004406D0 - 00440700
+Done (as ＡＴＴＲＡＣＴ ＭＥＮ！！)(13)
+
+Step 8 --------
+
+If so, how about starting tonight?
+
+だったら、今晩からでもどうかしら―――(20)
+Hex lines: 00440700 - 00440720
+Done (as ＨＯＷ ＡＢＯＵＴ ＴＯＮＩＧＨＴ？)(18)
+
+Step 9 --------
+
+Player: ・・・。
+
+Step 10 --------
+
+Ouch!
+
+I'm kidding. I'm kidding.
+
+いたたた！(6)
+Hex lines: 00440730
+Done (as ＪＵＳＴ，)(5)
+
+冗談よ、冗談。(7)
+Hex lines: 00440730 - 00440740
+Done (as ＪＯＫＩＮＧ。)(7)
+
+Step 11 --------
+
+What a pity.
+
+I was feeling inspired.
+
+何だ、残念だな。(9)
+Hex lines: 00440740 - 00440750
+Done (as Ａ ＰＩＴＹ， Ｉ)(9)
+
+せっかく、いいインスピレーションを感じていたのに。(25)
+Hex lines: 00440750 - 00440780
+Done (as ＷＡＳ ＦＥＥＬＩＮＧ ＩＮＳＰＩＲＥＤ。)(21)
+
+*=================================================================================================================*
+
+Conversation 40:
+
+Step 1 --------
+
+Hey Arc,
+
+How is the archaeological investigation going?
+
+やあ、＠ＰＬＹＥＲ君、(12)
+Hex lines: 00442070 - 00442080
+Done (as ＨＩ。ＨＯＷ ＧＯＥＳ，)(12)
+
+遺跡調査はどんな具合だい？(13)
+Hex lines: 00442080 - 004420A0
+Done (as ＲＵＩＮ ＳＵＲＶＥＹＳ？)(13)
+
+Step 2 --------
+
+Rumors of a black wolf appearing on a forest road?
+
+Yeah, I'm listening.
+
+It seems like things are getting pretty dangerous outside of town.
+
+林道に現れる黒狼の噂？(12)
+Hex lines: 004420A0 - 004420B0
+Done (as ＲＵＭＯＲＳ ＯＦ Ａ，)(12)
+
+うん、聞いているよ。(10)
+Hex lines: 004420B0 - 004420C0
+Done (as ＢＬＡＣＫ ＷＯＬＦ)(10)
+
+町の外はだいぶ物騒になってきているようだね。(22)
+Hex lines: 004420D0 - 004420F0
+Done (as ＯＮ ＦＯＲＥＳＴ ＲＯＡＤＳ？)(16)
+
+Step 3 --------
+
+I see.
+
+Now you're trying to lure him out.
+
+はは～ん、なるほど。(11)
+Hex lines: 00442100 - 00442110
+Done (as ＮＯＷ ＹＯＵ，)(8)
+
+今度はそいつをおびき出す気だね。(16)
+Hex lines: 00442110 - 00442130
+Done (as ＷＡＮＴ ＴＯ ＬＵＲＥ ＩＴ。)(16)
+
+Step 4 --------
+
+Then you'll need a forest road for it.
+
+You came to ask me to make it for you right.
+
+なら、そのための林道が必要になるね。(19)
+Hex lines: 00442130 - 00442150
+Done (as ＹＯＵ ＮＥＥＤ ＭＥ ＴＯ ＭＡＫＥ)(19)
+
+それを僕に作ってくれるよう依頼に来たんだろ？(22)
+Hex lines: 00442150 - 00442180
+Done (as Ａ ＦＯＲＥＳＴ ＲＯＡＤ ＦＯＲ ＹＯＵ？)(22)
+
+Step 5 --------
+
+Of course it's OK.
+
+もちろんＯＫだよ。(10)
+Hex lines: 00442180 - 00442190
+Done (as ＩＴＳ ＯＫ。)(7)
+
+Step 6 --------
+
+Leave it to me, leave it to me.
+
+I'll have it done by tomorrow.
+
+任せて、任せて。(9)
+Hex lines: 004421A0 - 004421B0
+Done (as ＣＯＭＥ ＢＡＣＫ)(9)
+
+明日までに作っておくよ。(12)
+Hex lines: 004421B0 - 004421C0
+Done (as ＴＯＭＯＲＲＯＷ。)(9)
+
+*=================================================================================================================*
+
+Conversation 41:
+
+Occurs the next day, after convo 40.
+
+Step 1 --------
+
+Here you come, Arc.
+
+来たね、＠ＰＬＹＥＲ君。(13)
+Hex lines: 004421D0 - 004421E0
+Done (as ＡＨ ＹＯＵＲ ＨＥＲＥ。)(13)
+
+Step 2 --------
+
+The Forest Road Kit is ready.
+
+出来てるよ、『林道キット』。(15)
+Hex lines: 004421E0 - 00442200
+Done (as “ＦＯＲ。Ｒ”ＩＳ ＤＯＮＥ。)(15)
+
+Step 3 --------
+
+It was made to appeal to beasts, insects, and plant-type monsters,
+
+You should be able to attract a lot of those monsters.
+
+獣、虫、植物系の魔物が好む造りにしてあるから、(23)
+Hex lines: 00442200 - 00442230
+Done (as ＩＴ ＡＰＰＥＡＬＳ ＴＯ ＢＥＡＳＴＳ，)(21)
+
+それらの魔物を多く呼び込むことができるはずだよ。(24)
+Hex lines: 00442230 - 00442260
+Done (as ＩＮＳＥＣＴＳ ＡＮＤ ＰＬＡＮＴＳ。)(19)
+
+Step 4 --------
+
+It would be 
+
+nice if the black wolf could be lured to this wooded area...
+
+黒狼も、この林道に誘われてくれると(18)
+Hex lines: 00442270 - 00442280
+Done (as ＢＬＡＣＫ ＷＯＬＦ ＡＳ ＷＥＬＬ)(18)
+
+いいんだけど・・・。(10)
+Hex lines: 00442280 - 00442290
+Done (as ＨＯＰＥＦＵＬＬＹ。)(10)
+
+*=================================================================================================================*
+
+Conversation 42:
+
+Step 1 --------
+
+Hmmm, I'm in trouble...
+
+う～ん、困ったなぁ・・・。(14)
+Hex lines: 00446730 - 00446750
+Done (as ＩＭ ＩＮ ＴＲＯＵＢＬＥ。)(14)
+
+Step 2 --------
+
+Wow!
+
+-player name-?
+
+You're here!
+
+うわぁっ！？(7)
+Hex lines: 00446750 - 00446760
+Done (as ＯＨ！)(3)
+
+＠ＰＬＹＥＲ君！？(9)
+Hex lines: 00446760 - 00446770
+Done (as ＹＯＵＲ，)(5)
+
+来てたのかい！？(8)
+Hex lines: 00446770 - 00446780
+Done (as ＨＥＲＥ！！)(6)
+
+Step 3 --------
+
+Eh?
+
+No, it's not a big deal... ......
+
+えっ？(4)
+Hex lines: 00446780 - 00446790
+Done (as ＥＨ？)(3)
+
+いや、大したことじゃないんだけどね・・・。(21)
+Hex lines: 00446790 - 004467B0
+Done (as ＩＴＳ ＮＯＴ Ａ ＢＩＧ ＤＥＡＬ。。。)(21)
+
+Step 4 --------
+
+Actually, there is an ingredient that I absolutely 
+
+need for the dish we'll be using in the next cooking class...
+
+実は、次の料理教室で使う料理に、(16) 
+Hex lines: 004467C0 - 004467E0
+Done (as ＡＣＴＵＡＬＬＹ ＴＨＥＲＥＳ，)(16)
+
+どうしても必要な食材があるんだけど・・・。(21)
+Hex lines: 004467E0 - 00446800
+Done (as ＡＮ ＩＮＧＲＥＤＩＥＮＴ Ｉ ＮＥＥＤ。)(21)
+
+Step 5 --------
+
+But I couldn't get it in the town market...
+
+それが、町の市場で手に入らなくて・・・。(21)
+Hex lines: 00446810 - 00446830
+Done (as ＭＡＲＫＥＴ ＤＩＤＮＴ ＨＡＶＥ ＩＴ。)(21)
+
+Step 6 --------
+
+It's black boar meat though...
+
+黒猪肉なんだけどね・・・。(14)
+Hex lines: 00446830 - 00446850
+Done (as ＢＯＡＲ ＭＥＡＴ。。。)(12)
+
+Step 7 --------
+
+Yes, Arc, 
+
+black boar meat, can we get it in the dungeon?
+
+そうだ、＠ＰＬＹＥＲ君、(13)
+Hex lines: 00446850 - 00446870
+Done (as ＳＰＥＣＩＦＩＣＡＬＬＹ，)(13)
+
+黒猪肉、迷宮で手に入らないかな？(16)
+Hex lines: 00446870 - 00446890
+Done (as ＢＬＡＣＫ ＢＯＡＲ ＭＥＡＴ。)(16)
+
+Step 8 --------
+
+Huh!?
+
+Is it okay?
+
+えっ！？(5)
+Hex lines: 00446890 - 004468A0
+Done (as ＩＳ ＩＴ)(5)
+
+いいのかい？(6)
+Hex lines: 004468A0
+Done (as ＯＫＡＹ？)(5)
+
+Step 9 --------
+
+That would be helpful!
+
+それは、助かるよ！(10)
+Hex lines: 004468B0 - 004468C0
+Done (as ＢＥ ＧＯＯＤ。)(8)
+
+Step 10 --------
+
+No, you don't have to push yourself.
+
+If possible, it's better to do it sooner...
+
+いや、無理はしてくれなくていいんだよ。(20)
+Hex lines: 004468C0 - 004468E0
+Done (as ＤＯＮＴ ＰＵＳＨ ＹＯＵＲＳＥＬＦ。)(19)
+
+・・・できるなら、早い方がいいんだけど・・・。(23)
+Hex lines: 004468F0 - 00446910
+Done (as ＢＵＴ ＤＯ ＴＲＹ ＴＯ ＧＥＴ ＩＴ。)(21)
+
+Step 11 --------
+
+Accepted the quest "Black Boar Meat".
+
+クエスト『黒猪肉』を引き受けた。(17)
+Hex lines: 00446920 - 00446940
+Done (as ＡＣＣＥＰＴＥＤ “ＢＢＭ”。)(15)
+
+*=================================================================================================================*
+
+Conversation 43:
+
+Occurs after Sophia convo 16.
+
+Step 1 --------
+
+Hey Arc,
+
+He looks like something's up again.
+
+やあ、＠ＰＬＹＥＲ君、(12)
+Hex lines: 004422A0 - 004422C0
+Done (as ＥＶＥＲＹＴＨＩＮＧ，)(11)
+
+また何かありそうな顔をしているな。(17)
+Hex lines: 004422C0 - 004422E0
+Done (as ＡＬＲＩＧＨＴ ＠ＰＬＹＥＲ？)(15)
+
+Step 2 --------
+
+What what...
+
+なになに・・・。(9)
+Hex lines: 004422E0 - 004422F0
+Done (as ＷＨＡＴＳ ＵＰ？)(9)
+
+Step 3 --------
+
+Now water-based building materials.....
+
+今度は水属性の建材か・・・。(15)
+Hex lines: 004422F0 - 00442310
+Done (as ＷＡＴＥＲ ＭＡＴＥＲＩＡＬＳ)(15)
+ＷＡＴＥＲ ＭＡＴＳ。(11)
+
+Step 4 --------
+
+Alright!
+
+Let's try doing it with a cool feeling.
+
+よーし！(5)
+Hex lines: 00442310 - 00442320
+Done (as ＹＯＵ，)(4)
+
+ヒンヤリする感じでやってみようか。(17)
+Hex lines: 00442320 - 00442340
+Done (as ＮＥＥＤ？ ＡＬＲＩＧＨＴ。)(14)
+
+Step 5 --------
+
+First of all, you need to prepare some cold weather gear so you don't get cold...
+
+まずは、冷えないように防寒具、(16)
+Hex lines: 00442340 - 00442360
+Done (as ＭＩＧＨＴ ＮＥＥＤ ＷＡＲＭ，)(16)
+
+用意しないと・・・。(10)
+Hex lines: 00442360 - 00442370
+Done (as ＣＬＯＴＨＥＳ。。。)(10)
+
+*=================================================================================================================*
+
+Conversation 44:
+
+Occurs the next day following convo 43.
+
+Step 1 --------
+
+-player name-, it's done!
+
+＠ＰＬＹＥＲ君、出来てるよ！(15)
+Hex lines: 00442380 - 004423A0
+Done (as ＩＴＳ ＤＯＮＥ！)(9)
+
+Step 2 --------
+
+Water-based building materials, "Ice Cave Kit" for passages, and
+
+"Cold Room Kit" is a renovation kit for a 1D small room.
+
+水属性の建材、通路用の『氷の洞窟キット』と(22)
+Hex lines: 004423A0 - 004423C0
+Done (as ＷＡＴＥＲ ＭＡＴＳ “ＩＣＥ ＣＡＶＥ，)(21)
+
+１Ｄ小部屋用の改修キット『冷蔵室キット』。(21)
+Hex lines: 004423D0 - 004423F0
+Done (as ＫＩＴ”＆“ＣＯＬＤ ＲＯＯＭ ＫＩＴ”。)(21)
+
+Step 3 --------
+
+What do you think? I think it's designed in a way that 
+
+water-element monsters would like, but... 
+
+maybe it's a bit too cold.
+
+どうだい、水属性の魔物が好みそうな造りに(21)
+Hex lines: 004423F0 - 00442420
+Done (as ＷＡＴＥＲ ＭＯＮＳＴＥＲＳ ＭＡＹ，)(19)
+
+なってると思うんだけど・・・、(15)
+Hex lines: 00442420 - 00442440
+Done (as ＬＩＫＥ ＩＴ。ＢＵＴ ＩＴＳ)(15)
+
+ちょっと、寒すぎるかな。(12)
+Hex lines: 00442440 - 00442450
+Done (as Ａ ＢＩＴ ＣＯＬＤ。)(11)
+
+Step 4 --------
+
+No, even when I was making it,
+
+I nearly froze in the fridge.
+
+いや、作ってるときも、(12)
+Hex lines: 00442460 - 00442470
+Done (as Ｉ ＮＥＡＲＬＹ，)(9)
+
+冷蔵室で凍えそうになったからね。(16)
+Hex lines: 00442470 - 00442490
+Done (as ＦＲＯＺＥ ＭＡＫＩＮＧ ＩＴ。)(16)
+
+Step 5 --------
+
+I don't think it's suitable for normal monsters.
+
+普通の魔物向きではないと思うよ。(17)
+Hex lines: 00442490 - 004424B0
+Done (as ＶＥＲＹ ＣＯＬＤ。)(10)
+
+Step 6 --------
+
+Well, let's give it a try...
+
+Service, service.
+
+まあ、試しにね・・・(11)
+Hex lines: 004424C0 - 004424D0
+Done (as ＷＥＬＬ， ＧＩＶＥ)(10)
+
+サービス、サービス。(10)
+Hex lines: 004424D0 - 004424E0
+Done (as ＩＴ Ａ ＴＲＹ。)(9)
+
+Step 7 --------
+
+I received the "Ice Cave Kit" and the "Cold Room Kit".
+
+『氷の洞窟キット』と『冷蔵室キット』を(20)
+Hex lines: 004424E0 - 00442510
+Done (as “ＩＣＥ。ＣＡＶ” ＆ “ＣＬＤ。ＲＭ”)(20)
+
+受け取った。(6)
+Hex lines: 00442510
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 45:
+
+Step 1 --------
+
+A class monster?
+
+What is that?
+
+Ａクラスモンスター？(11)
+Hex lines: 00440790 - 004407A0
+Done (as ＡＮ Ａ ＣＬＡＳＳ，)(11)
+
+なんだい、それは？(9)
+Hex lines: 004407A0 - 004407B0
+Done (as ＭＯＮＳＴＥＲ？)(8)
+
+Step 2 --------
+
+...Hmm.
+
+A strong monster related to water...
+
+・・・ふーん。(8)
+Hex lines: 004407C0
+Done (as ＳＴＲＯＮＧ，)(7)
+
+水に関連する、強い魔物か・・・。(16)
+Hex lines: 004407D0 - 004407E0
+Done (as ＷＡＴＥＲ ＭＯＮＳＴＥＲ。。。)(16)
+
+Step 3 --------
+
+That's right...
+
+そうだな・・。(8)
+Hex lines: 004407F0 - 00440800
+Done (as ＲＩＧＨＴ。。。)(8)
+
+Step 4 --------
+
+Then you've heard about the gourmet guy.
+
+それなら、グルメな男の話を聞いたことがあるな。(24)
+Hex lines: 00440800 - 00440830
+Done (as ＨＥＡＲＤ ＯＦ ＧＯＵＲＭＥＴ ＧＵＹ？)(21)
+
+Step 5 --------
+
+Talking about cooking?
+
+No, that's not it.
+
+料理の話？(6)
+Hex lines: 00440830 - 00440840
+Done (as ＮＯＴ，)(4)
+
+いや、そうじゃなくてさ。(12)
+Hex lines: 00440840 - 00440850
+Done (as ＴＨＥ ＣＯＯＫ。)(9)
+
+Step 6 --------
+
+He's a gourmet yeti.
+
+グルメな雪男だよ。(10)
+Hex lines: 00440860 - 00440870
+Done (as Ａ ＹＥＴＩ。)(7)
+
+Step 7 --------
+
+Even though he is a snowman,
+
+He is a giant...an ogre, and they say he is just big.
+
+雪男と言っても、(9)
+Hex lines: 00440870 - 00440880
+Done (as ＨＥ ＩＳ Ａ，)(8)
+
+巨人・・・オーガで、とにかく大きいらしい。(21)
+Hex lines: 00440880 - 004408B0
+Done (as ＧＩＡＮＴ ＯＧＲＥ。ＶＥＲＹ ＢＩＧ。)(20)
+
+Step 8 --------
+
+Originally, he was an ogre who lived in a snowy country where blizzards were falling,
+
+It seems like he likes cold places,
+
+It's like they're raiding freezers in town or something.
+
+元々は、吹雪舞う雪国に住んでいたオーガだから、(24)
+Hex lines: 004408B0 - 004408E0
+Done (as ＨＥ ＯＮＣＥ ＬＩＶＥＤ ＩＮ ＳＮＯＷＹ，)(23)
+
+寒いところが好きみたいで、(13)
+Hex lines: 004408E0 - 00440900
+Done (as ＬＡＮＤＳ。ＨＥ，)(9)
+
+町の冷凍庫なんかを襲うみたいだよ。(17)
+Hex lines: 00440900 - 00440920
+Done (as ＬＩＫＥＳ ＣＯＬＤ ＡＲＥＡＳ。)(27)
+
+Step 9 --------
+
+They stay there until the frozen meat runs out.
+
+そこで冷凍肉がなくなるまで居座るんだとか。(22)
+Hex lines: 00440920 - 00440950
+Done (as ＰＲＥＦＥＲＳ ＦＲＯＺＥＮ ＭＥＡＴ。)(20)
+
+Step 10 --------
+
+It's not like I actually saw them.
+
+Is it really there?
+
+I doubt it.
+
+僕が実際に見たわけじゃないからね。(18)
+Hex lines: 00440950 - 00440970
+Done (as Ｉ ＨＡＶＥＮＴ ＥＶＥＲ ＳＥＥＮ)(18)
+
+本当にいるのか・・・疑問だけどね。(17)
+Hex lines: 00440980 - 004409A0
+Done (as ＡＮＹ ＯＵＴ ＴＨＥＲＥ。)(14)
+
+Step 11 --------
+
+Did it help a little?
+
+Well, if you find it, let me know!!
+
+少しは役にたったかな？(12)
+Hex lines: 004409A0 - 004409B0
+Done (as Ｉ ＨＯＰＥ ＴＨＡＴ，)(12)
+
+まあ、見つけたら僕にも教えてよ！！(17)
+Hex lines: 004409B0 - 004409D0
+Done (as ＷＡＳ ＯＦ ＨＥＬＰ。)(12)
+
+*=================================================================================================================*
+
+Conversation 46:
+
+Step 1 --------
+
+Snowman's room!?
+
+スノーマンの部屋！？(11)
+Hex lines: 00442520 - 00442530
+Done (as ＩＣＥ ＲＯＯＭ？)(9)
+
+Step 2 --------
+
+You want to lure that gourmet yeti into the dungeon?
+
+あのグルメな雪男を迷宮に誘い込むだって？(21)
+Hex lines: 00442530 - 00442560
+Done (as ＴＯ ＬＵＲＥ ＴＨＥ ＹＥＴＩ？)(17)
+
+Step 3 --------
+
+So you need an ice house.
+
+それで氷の家が必要なんだね。(15)
+Hex lines: 00442560 - 00442580
+Done (as ＡＮ ＩＣＥ ＨＯＵＳＥ？)(13)
+
+Step 4 --------
+
+Hmm...
+
+う～む・・・。(8)
+Hex lines: 00442580 - 00442590
+Done (as ＨＭＭ。。。)(6)
+
+Step 5 --------
+
+I see··.
+
+A large water-element room?
+
+なるほど・・・、(9)
+Hex lines: 00442590 - 004425A0
+Done (as Ａ ＬＡＲＧＥ，)(8)
+
+水属性の広い部屋か。(10)
+Hex lines: 004425A0 - 004425C0
+Done (as ＷＡＴＥＲ ＲＯＯＭ)(10)
+
+Step 6 --------
+
+This is the first time I've ever made a house out of ice, but I 
+
+think it will be a good experience.
+
+氷で家を作るなんて初めてだけど、これも(20)
+Hex lines: 004425C0 - 004425E0
+Done (as ＦＩＲＳＴ ＴＩＭＥ ＭＡＫＩＮＧ Ａ，)(20)
+
+いい経験になるしね。(10)
+Hex lines: 004425E0 - 00442600
+Done (as ＩＣＥ ＨＯＵＳＥ。)(10)
+
+Step 7 --------
+
+I'll try my best to live up to your expectations.
+
+期待に応えられるよう頑張ってみるよ。(19)
+Hex lines: 00442600 - 00442620
+Done (as Ｉ ＷＩＬＬ ＴＲＹ ＭＹ ＢＥＳＴ。)(19)
+
+*=================================================================================================================*
+
+Conversation 47:
+
+Occurs the next day, after convo 46.
+
+Step 1 --------
+
+Hi, I've been waiting.
+
+やあ、待ってたよ。(10)
+Hex lines: 00442620 - 00442630
+Done (as ＩＴＳ ＤＯＮＥ。)(9)
+
+Step 2 --------
+
+I made an “ice house kit” 
+
+what do you think?
+
+『氷の家キット』作ってみたけど、(17)
+Hex lines: 00442640 - 00442660
+Done (as Ｉ ＭＡＤＥ Ａ “ＩＣＥ。ＨＳ”)(17)
+
+どうかな？(5)
+Hex lines: 00442660
+Done (as ＫＩＴ。)(4)
+
+Step 3 --------
+
+It's a 2D medium room renovation kit.
+
+２Ｄ中部屋の改修キットだからね。(17)
+Hex lines: 00442670 - 00442690
+Done (as ＩＴＳ Ａ ２Ｄ ＭＤ ＫＩＴ。)(16)
+
+Step 4 --------
+
+I received the ``Ice House Kit.''
+
+『氷の家キット』を受け取った。(16)
+Hex lines: 00442690 - 004426B0
+Done (as ＧＯＴ “ＩＣＥ。ＨＳ”。)(13)
+
+Step 5 --------
+
+I tried my best to make the room extremely cold,
+
+It was so cold I nearly froze to death.
+
+とびきり寒い部屋にしようとがんばったら、(21)
+Hex lines: 004426B0 - 004426E0
+Done (as Ｉ ＴＲＩＥＤ ＴＯ ＭＡＫＥ ＩＴ，)(19)
+
+寒すぎて凍え死にそうになったよ。(16)
+Hex lines: 004426E0 - 00442700
+Done (as ＥＸＴＲＥＭＥＬＹ ＣＯＬＤ。)(15)
+
+Step 6 --------
+
+You'd better be careful, Arc.
+
+It's dangerous to stay inside for half a day.
+
+＠ＰＬＹＥＲ君も、気をつけた方がいいよ。(21)
+Hex lines: 00442700 - 00442730
+Done (as ＳＴＡＹ ＳＡＦＥ ＠ＰＬＹＥＲ。ＤＯＮＴ)(21)
+
+半日ほど、ずっと中にいるのは、危険だからね。(22)
+Hex lines: 0442730 - 0442750
+Done (as ＳＴＡＹ ＩＮＳＩＤＥ ＴＯＯ ＬＯＮＧ。)(21)
+
+*=================================================================================================================*
+
+Conversation 48:
+
+Step 1 --------
+
+Hey Arc.
+
+...You do look tired after all.
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00442760 - 00442770
+Done (as ＨＥＬＬＯ。ＹＯＵ，)(10)
+
+・・・やっぱり疲れた顔をしているね。(18)
+Hex lines: 00442770 - 00442790
+Done (as ＬＯＯＫ ＴＩＲＥＤ。)(11)
+
+Step 2 --------
+
+Is investigating ruins difficult?
+
+遺跡調査がきついのかい？(13)
+Hex lines: 004427A0 - 004427B0
+Done (as ＡＲＥ ＹＯＵ ＯＫ？)(11)
+
+Step 3 --------
+
+I see.
+
+I'm sure it's nerve-wracking in the dungeon.
+
+・・・そうか。(8)
+Hex lines: 004427B0 - 004427C0
+Done (as ＤＵＮＧＥＯＮＳ)(8)
+
+迷宮内では緊張の連続だろうしね。(16)
+Hex lines: 004427C0 - 004427E0
+Done (as ＣＡＮ ＢＥ ＴＯＵＧＨ。)(13)
+
+Step 4 --------
+
+Could you please take a look?
+
+I tried to make a room like this.
+
+ちょっと見てもらえるかな。(14)
+Hex lines: 004427F0 - 00442800
+Done (as Ｉ ＭＡＤＥ Ａ ＲＯＯＭ，)(14)
+
+こんな部屋を作ってみたんだ。(14)
+Hex lines: 00442800 - 00442820
+Done (as ＦＯＲ ＪＵＳＴ ＴＨＡＴ。)(14)
+
+Step 5 --------
+
+With the power of healing crystals,
+
+room where you can recover your strength and magic.
+
+癒しの水晶の力で、(10)
+Hex lines: 00442820 - 00442830
+Done (as Ａ ＲＯＯＭ ＴＯ，)(10)
+
+体力と魔力を回復できる部屋さ。(15)
+Hex lines: 00442840 - 00442850
+Done (as ＲＥＣＯＶＥＲ ＨＰ＆ＭＰ。)(14)
+
+Step 6 --------
+
+However, you can only recover once a day! Well, if you create lots of rooms, 
+
+you can recover as many times as you want.
+
+ただし、回復できるのは一日一回だけ！(19)
+Hex lines: 00442860 - 00442880
+Done (as ＨＯＷＥＶＥＲ ＥＡＣＨ ＯＮＥ，)(17)
+
+まあ、部屋をたくさん作れば、(14)
+Hex lines: 00442880 - 004428A0
+Done (as ＣＡＮ ＢＥ ＵＳＥＤ，)(12)
+
+何回でも回復できるけどね。(13)
+Hex lines: 004428A0 - 004428B0
+Done (as ＯＮＣＥ Ａ ＤＡＹ。)(11)
+
+Step 7 --------
+
+Although the crystal is a bit expensive,
+
+It's sure to become an oasis within the dungeon.
+
+ちょっと水晶が高くて値が張るけど、(18)
+Hex lines: 004428C0 - 004428E0
+Done (as ＴＨＥ ＣＲＹＳＴＡＬＳ ＴＯ，)(16)
+
+迷宮内のオアシスになること、間違いなしだよ。(22)
+Hex lines: 004428E0 - 00442900
+Done (as ＭＡＫＥ ＩＴ ＡＲＥ ＥＸＰＥＮＳＩＶＥ。)(22)
+
+Step 8 --------
+
+Although it may be expensive,
+
+Our store's motto is, never forget service!
+
+Give it a try.
+
+高価だろうが、(8)
+Hex lines: 00442910 - 00442920
+Done (as ＡＬＴＨＯＵＧＨ)(8)
+
+我が店の信条は、サービスを忘れるな！(18)
+Hex lines: 00442920 - 00442940
+Done (as ＩＴ ＩＳ ＣＯＳＴＬＹ， ＢＵＴ)(17)
+
+試しに使ってみてよ。(10)
+Hex lines: 00442940 - 00442950
+Done (as ＤＯ ＴＲＹ ＩＴ。)(10)
+
+Step 9 --------
+
+I received the ``Recovery Room Kit.''
+
+『回復部屋キット』を受け取った。(17)
+Hex lines: 00442960 - 00442980
+Done (as ＧＯＴ “ＲＥＣＶ。ＲＭ”。)(14)
+
+Step 10 --------
+
+That room is a 4D small room renovation kit.
+
+その部屋、４Ｄ小部屋の改修キットだからね。(22)
+Hex lines: 00442980 - 004429A0
+Done (as ＩＴＳ Ａ ４Ｄ ＳＭ ＲＯＯＭ ＫＩＴ。)(21)
+
+*=================================================================================================================*
+
+Conversation 49:
+
+Occurs once player has Wolf Fillet.
+
+Step 1 --------
+
+Hey Arc, how's the labyrinth building going?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 004488C0 - 004488D0
+Done (as ＨＯＷ ＧＯＥＳ ＴＨＥ)(12)
+
+迷宮作りはどうかな？(10)
+Hex lines: 004488E0 - 004488F0
+Done (as ＤＵＮＧＥＯＮ？)(8)
+
+Step 2 --------
+
+Oh?
+
+Did you get some wolf meat?
+
+And it's high-quality fillet meat, too.
+
+おっ？(4)
+Hex lines: 004488F0
+Done (as ＯＨ？)(3)
+
+狼の肉を手に入れたのかい。(13)
+Hex lines: 00448900 - 00448910
+Done (as ＤＩＤ ＹＯＵ ＧＥＴ，)(12)
+
+それも、上等なヒレ肉じゃないか。(16)
+Hex lines: 00448910 - 00448930
+Done (as ＳＯＭＥ ＷＯＬＦ ＭＥＡＴ？)(15)
+
+Step 3 --------
+
+That kind of high-quality meat is best eaten as a steak.
+
+その上等な肉ならステーキで食べるに限るよ。(22)
+Hex lines: 00448940 - 00448960
+Done (as ＣＡＮ ＥＡＴ ＩＴ ＡＳ Ａ ＳＴＥＡＫ。)(22)
+
+Step 4 --------
+
+Yep, just bake it...
+
+"It's easy, right?" is what amateurs always say, talking about things like heat and preparation.
+
+そう、ただ焼くだけ・・・。(14)
+Hex lines: 00448970 - 00448980
+Done (as ＪＵＳＴ ＢＡＫＥ ＩＴ。)(13)
+
+簡単だろ・・・って素人はすぐそう言うんだよね、(23)
+Hex lines: 00448980 - 004489B0
+Done (as ＳＯＵＮＤＳ ＥＡＳＹ ＴＯ ＭＡＫＥ，)(20)
+
+火力とか、下ごしらえとかさぁ・・・。(18)
+Hex lines: 004489B0 - 004489D0
+Done (as ＲＩＧＨＴ？)(6)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+I received the recipe for "Wolf Steak."
+
+『ウルフステーキ』のレシピを受け取った。(21)
+Hex lines: 004489E0 - 00448A00
+Done (as ＬＥＡＲＮＥＤ “ＷＬＦ。ＳＴＫ”。)(18)
+
+*=================================================================================================================*
+
+Conversation 50:
+
+Occurs after getting F-Class.
+
+Step 1 --------
+
+Oh?
+
+I heard it was about time, but that face...
+
+おやっ？(5)
+Hex lines: 0043FB80 - 0043FB90
+Done (as ＷＨＹ，)(4)
+
+そろそろだとは聞いていたけど、その顔・・・。(22)
+Hex lines: 0043FB90 - 0043FBB0
+Done (as ＴＨＡＴ ＬＯＯＫ？)(10)
+
+Step 2 --------
+
+The license has been upgraded.
+
+ライセンスが上がったんだね。(15)
+Hex lines: 0043FBC0 - 0043FBD0
+Done (as ＧＯＴ ＮＥＷ ＰＥＲＭＩＴ？)(15)
+
+Step 3 --------
+
+Congratulations, Arc.
+
+おめでとう、＠ＰＬＹＥＲ君。(15)
+Hex lines: 0043FBE0 - 0043FBF0
+Done (as ＧＯＯＤ ＷＯＲＫ！！)(11)
+
+Step 4 --------
+
+Next, since it's an F-Class license ... can you create up to 7 floors?
+
+次は、Ｆクラスライセンスだから・・・、(20)
+Hex lines: 0043FC00 - 0043FC20
+Done (as ＹＯＵ ＣＡＮ ＮＯＷ ＢＵＩＬＤ，)(18)
+
+７フロアまで作成可能なのか。(14)
+Hex lines: 0043FC20 - 0043FC40
+Done (as ＵＰＴＯ ７ ＦＬＯＯＲＳ？)(14)
+
+Step 5 --------
+
+Already translated as "Ill add 2 more for
+purchase."
+
+Step 6 --------
+
+Conversation choice 1 - 
+Completion is still a long way off
+(完成はまだまだ先)(8)
+Hex lines: 0043FC70
+Done (as ＩＴＳ ＮＯＴ)(7)
+
+I want to end it already
+Conversation choice 2 - 
+もう終わりにしたい(9)
+Hex lines: 0043FC80 - 0043FC90
+Done (as ＩＴ ＩＳ)(5)
+
+Is completion in sight soon?
+
+そろそろ、完成が見えてきたのかな？(17)
+Hex lines: 0043FC40 - 0043FC60
+Done (as ＩＳ ＴＨＥ ＥＮＤ ＮＥＡＲ？)(16)
+
+Step 7A --------
+
+Is there still a long way to go...
+
+まだまだ先か・・・。(11)
+Hex lines: 0043FC90 - 0043FCA0
+Done (as ＩＴＳ ＮＯＴ。。。)(10)
+
+Step 8A --------
+
+Our best customer won't be giving it up for a while.
+
+It looks like we won't have to.
+
+一番のお得意さんは、しばらく手放さないで(21)
+Hex lines: 0043FCB0 - 0043FCD0
+Done (as ＧＬＡＤ ＴＯ ＨＥＡＲ ＩＴＳ，)(17)
+
+済みそうだね。(7)
+Hex lines: 0043FCD0 - 0043FCE0
+Done (as ＮＯＴ。)(4)
+
+Step 7B --------
+
+Are you serious?
+
+Could you please try a little harder?
+
+本気かい？(6)
+Hex lines: 0043FCE0 - 0043FCF0
+Done (as ＷＨＡＴ？)(5)
+
+もう少し、がんばってくれないかな・・・。(20)
+Hex lines: 0043FCF0 - 0043FD10
+Done (as ＰＬＥＡＳＥ ＴＲＹ ＨＡＲＤＥＲ。。。)(20)
+
+Step 8B --------
+
+Arc is my number one customer...
+
+＠ＰＬＹＥＲ君が一番のお得意さん(17)
+Hex lines: 0043FD20 - 0043FD40
+Done (as ＹＯＵＲ ＭＹ ＮＵＭＢＥＲ １，)(17)
+
+なんだから・・・。(9)
+Hex lines: 0043FD40 - 0043FD50
+Done (as ＣＵＳＴＯＭＥＲ。)(9)
+
+Step 9B --------
+
+It's going to affect my life...
+
+僕の生活の方に影響が出てしまうよ・・・。(21)
+Hex lines: 0043FD50 - 0043FD80
+Done (as ＷＯＵＬＤＮＴ ＢＥ ＴＨＥ ＳＡＭＥ。。)(21)
+
+*=================================================================================================================*
+
+Conversation 51:
+
+Occurs after Elena convo 42.
+
+Step 1 --------
+
+A story about skeletons?
+
+スケルトンの話？(9)
+Hex lines: 004429B0 - 004429C0
+Done (as ＳＫＥＬＥＴＯＮ？)(9)
+
+Step 2 --------
+
+Appears on moonless nights, under the protective influence of darkness.
+
+You're talking about skeleton soldiers.
+
+月の出ない夜、つまり闇の守護影響下に現れる(22)
+Hex lines: 004429C0 - 004429F0
+Done (as ＭＯＯＮＬＥＳＳ ＮＩＧＨＴＳ？ ＹＥＰ，)(21)
+
+骸骨兵士のことだよね。(11)
+Hex lines: 004429F0 - 0044200
+Done (as ＴＨＡＴＳ ＴＨＥＭ。)(11)
+
+Step 3 --------
+
+I've heard the rumors too.
+
+噂は僕も聞いてるよ。(11)
+Hex lines: 0044200 - 00442A20
+Done (as ＩＶＥ ＨＥＡＲＤ。)(10)
+
+Step 4 --------
+
+Maybe... Dark Guardian building materials?
+
+もしかして・・・闇守護の建材？(16)
+Hex lines: 00442A20 - 00442A40
+Done (as ＮＥＥＤ ＤＡＲＫ ＭＡＴＳ？)(15)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+Well, I've made the sun and the moon, so I 
+
+thought I might need a dark guardian as well, so I 
+
+made one ready.
+
+いや、太陽、月と作ってきたからね、(18)
+Hex lines: 00442A40 - 00442A60
+Done (as ＬＵＣＫＩＬＹ Ｉ ＡＬＲＥＡＤＹ，)(18)
+
+闇守護も必要になるかな・・・と思って、(19)
+Hex lines: 00442A60 - 00442A90
+Done (as ＭＡＤＥ ＳＯＭＥ ＤＡＲＫＮＥＳＳ，)(19)
+
+用意はしておいたんだよ。(12)
+Hex lines: 00442A90 - 00442AA0
+Done (as ＭＡＴＥＲＩＡＬＳ。)(10)
+
+Step 7 --------
+
+A renovation kit for a corner room, “Dark Room Kit” and
+
+The “Bone Dump Kit” for the 2D small room....
+
+角部屋用の改修キット、『闇部屋キット』と(21)
+Hex lines: 00442AB0 - 00442AD0
+Done (as “ＤＲＫ。ＲＭ” ＦＯＲ ＣＯＲＮＥＲＳ，)(21)
+
+２Ｄ小部屋用の『骨捨て場キット』なんだけど・・・。(25)
+Hex lines: 00442AD0 - 00442B00
+Done (as ＆ “ＢＮＥ。ＤＭＰ” ＦＯＲ ２Ｄ ＳＭ。)(22)
+
+Step 8 --------
+
+It's a free service, so please try it out.
+
+サービスするから、使ってみてよ。(17)
+Hex lines: 00442B10 - 00442B30
+Done (as ＧＩＶＥ ＴＨＥＭ Ａ ＴＲＹ。)(16)
+
+Step 9 --------
+
+"Dark Room Kit" and "Bone Dump Kit"
+
+Received.
+
+『闇部屋キット』と『骨捨て場キット』を(20)
+Hex lines: 00442B30 - 00442B50
+Done (as “ＤＲＫ。ＲＭ” ＆ “ＢＮＥ。ＤＭＰ”)(20)
+
+受け取った。(6)
+Hex lines: 00442B50 - 00442B60
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 52:
+
+Step 1 --------
+
+Hey Arc, welcome.
+
+やあ、＠ＰＬＹＥＲ君、いらっしゃい。(19)
+Hex lines: 00445FA0 - 00445FC0
+Done (as ＷＥＬＣＯＭＥ ＠ＰＬＹＥＲ。)(15)
+
+Step 2 --------
+
+What's that big orb?
+
+なんだい、その大きなオーブは？(16)
+Hex lines: 00445FC0 - 00445FE0
+Done (as ＷＨＡＴＳ ＴＨＡＴ ＯＲＢ？)(15)
+
+Step 3A --Darkness Day----
+
+A completely black orb is quite rare...
+
+真っ黒なオーブなんて、珍しいね・・・。(20)
+Hex lines: 00446010 - 00446030
+Done (as Ａ ＢＬＡＣＫ ＯＲＢ ＩＳ ＲＡＲＥ。)(20)
+
+Step 3B --Moon Day----
+
+It's an orb that looks like a full moon...
+
+まるで、満月みたいなオーブだね・・・。(20)
+Hex lines: 00446040 - 00446060
+Done (as ＬＯＯＫＳ ＬＩＫＥ Ａ ＭＯＯＮ。。。)(20)
+
+Step 3C --Sun Day----
+
+It's shining quite brightly though...
+
+ずいぶん、眩しく光ってるけど・・・。(19)
+Hex lines: 00445FE0 - 00446010
+Done (as ＩＴＳ ＳＨＩＮＩＮＧ ＢＲＩＧＨＴ。)(19)
+
+Step 4 --------
+
+A guardian orb.
+
+What's that?
+
+・・・守護オーブ。(10)
+Hex lines: 00446060 - 00446070
+Done (as Ａ ＧＵＡＲＤＩＡＮ)(10)
+
+なんだい、それ？(8)
+Hex lines: 00446080
+Done (as ＯＲＢ？)(4)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+I see, it's an orb whose properties change depending on the guardian day.
+
+So there is such an orb.
+
+なるほど、守護日によって性質が変わるオーブか。(24)
+Hex lines: 00446090 - 004460C0
+Done (as ＩＴＳ ＰＲＯＰＥＲＴＩＥＳ ＭＡＴＣＨ ＴＨＥ)(24)
+
+そんなオーブがあるんだね。(13)
+Hex lines: 004460C0 - 004460D0
+Done (as ＧＵＡＲＤＩＡＮ ＤＡＹ。)(13)
+
+Step 7 --------
+
+Frederick: ・・・。
+
+Step 8 --------
+
+If you have that orb,
+
+Looks like it's going to be an interesting room...
+
+そのオーブがあれば、(11)
+Hex lines: 00446110 - 00446130
+Done (as ＷＯＵＬＤ ＢＥ ＡＮ)(11)
+
+面白そうな部屋ができそうだな・・・。(18)
+Hex lines: 00446130 - 00446150
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ ＲＯＯＭ。。)(18)
+
+Step 9 --------
+
+Maybe I should check and see if I can get it in the city?
+
+ちょっと、都の方で手に入らないか、(18)
+Hex lines: 00446150 - 00446170
+Done (as ＷＩＬＬ ＤＯ ＳＯＭＥ ＭＯＲＥ，)(18)
+
+調べてみようかな？(9)
+Hex lines: 00446170 - 00446180
+Done (as ＲＥＳＥＡＲＣＨ。)(9)
+
+*=================================================================================================================*
+
+Conversation 53:
+
+Occurs the next day after convo 52.
+
+Step 1 --------
+
+Arc, can I ask you something?
+
+＠ＰＬＹＥＲ君、ちょっといいかい。(18)
+Hex lines: 00446190 - 004461B0
+Done (as ＣＡＮ ＷＥ ＴＡＬＫ？)(12)
+
+Step 2 --------
+
+No, you showed me the other day,
+
+An orb that changes its properties each guardian day.
+
+いや、この前、見せてもらっただろ、(18)
+Hex lines: 004461B0 - 004461D0
+Done (as ＴＨＥ ＯＲＢ ＹＯＵ ＳＨＯＷＥＤ)(18)
+
+守護日ごとに性質が変わるオーブ。(16)
+Hex lines: 004461D0 - 004461F0
+Done (as ＭＥ ＥＡＲＬＩＥＲ。)(11)
+
+Step 3 --------
+
+I also ordered that thing,
+
+I tried to make a room with the orb's properties.
+
+アレを僕も取り寄せてみてね、(15)
+Hex lines: 00446200 - 00446210
+Done (as Ｉ ＭＡＤＥ Ａ ＲＯＯＭ，)(14)
+
+オーブの性質を利用した部屋を作ってみたんだ。(22)
+Hex lines: 00446210 - 00446240
+Done (as ＢＡＳＥＤ ＯＮ ＩＴ。)(12)
+
+Step 4 --------
+
+A room whose influence on its surroundings changes depending on its guardian day.
+
+On the solar guardian day, you will feel the influence of the solar guardian.
+
+On Dark Guardian Day, the influence of the Dark Guardian is felt...and so on.
+
+守護日によって周囲に与える影響が変化する部屋。(24)
+Hex lines: 00446240 - 00446270
+Done (as Ａ ＲＯＯＭ ＷＨＯＳＥ ＩＮＦＬＵＥＮＣＥ，)(23)
+
+太陽守護日には太陽守護の影響を、(16)
+Hex lines: 00446270 - 00446290
+Done (as ＣＨＡＮＧＥＳ ＢＡＳＥＤ ＯＮ)(16)
+
+闇守護日には闇守護の影響を・・って具合にね。(22)
+Hex lines: 00446290 - 004462C0
+Done (as ＴＨＥ ＧＵＡＲＤＩＡＮ ＤＡＹ。)(17)
+
+Step 5 --------
+
+How about it, do you want to try it?
+
+どうだい、試してみるかい？(14)
+Hex lines: 00446330 - 00446350
+Done (as ＧＩＶＥ ＩＴ Ａ ＴＲＹ。)(14)
+
+Step 6 --------
+
+I received the "Guardian Jewel Room Kit."
+
+『守護宝玉部屋キット』を受け取った。(19)
+Hex lines: 00446350 - 00446370
+Done (as ＧＯＴ “ＧＵＡＲ。ＧＭ”。)(14)
+
+Step 7 --------
+
+That room is a kit for a 2D small room.
+
+その部屋、２Ｄ小部屋用のキットだからね。(21)
+Hex lines: 00446380 - 004463A0
+Done (as Ａ ＫＩＴ ＦＯＲ Ａ ２Ｄ ＳＭ。)(18)
+
+*=================================================================================================================*
+
+Conversation 54:
+
+Step 1 --------
+
+Already translated as "Welcome -player name-."
+
+Step 2 --------
+
+I tried making another Dark Guardian building material.
+
+闇守護の建材を、もう１つ作ってみたんだ。(21)
+Hex lines: 00442B60 - 00442B90
+Done (as ＭＡＤＥ Ａ ＮＥＷ ＤＡＲＫ ＭＡＴ。)(20)
+
+Step 3 --------
+
+It's called a “morgue kit” for a long room,
+
+It's a room where you can leave a dead body.
+
+長部屋用の『安置室キット』といって、(19)
+Hex lines: 00442B90 - 00442BB0
+Done (as ＣＡＬＬＥＤ “ＣＲＹＰＴ” ＦＯＲ，)(19)
+
+死体を置いておける部屋さ。(13)
+Hex lines: 00442BB0 - 00442BD0
+Done (as Ａ ＬＯＮＧ ＲＯＯＭ。)(12)
+
+Step 4 --------
+
+This room has a "death" effect.
+
+It even has the power to attract undead monsters.
+
+この部屋にはなんと、『死』の効果があってね、(23)
+Hex lines: 00442BD0 - 00442C00
+Done (as ＩＴ ＨＡＳ Ａ ＤＥＡＴＨ ＡＦＦＥＣＴ，)(22)
+
+アンデットモンスターを(11)
+Hex lines: 00442C00 - 00442C10
+Done (as ＆ ＡＴＴＲＡＣＴＳ，)(11)
+
+呼び寄せる効力だってあるんだよ。(16)
+Hex lines: 00442C10 - 00442C40
+Done (as ＵＮＤＥＡＤ ＭＯＮＳＴＥＲＳ。)(16)
+
+Step 5 --------
+
+It's a tricky room, isn't it?
+
+...But,
+
+I think -player name- could put it to good use.
+
+やっかいな部屋だろ？(11)
+Hex lines: 00442C40 - 00442C50
+Done (as Ｉ ＴＨＯＵＧＨＴ，)(10)
+
+・・・でも、(6)
+Hex lines: 00442C50 - 00442C60
+Done (as ＹＯＵ，)(4)
+
+＠ＰＬＹＥＲ君なら、うまく使いそうだけどね。(22)
+Hex lines: 00442C60 - 00442C90
+Done (as ＣＯＵＬＤ ＰＵＴ ＩＴ ＴＯ ＵＳＥ。)(20)
+
+Step 6 --------
+
+Service, service,
+
+...but handle with care.
+
+サービス、サービス、(11)
+Hex lines: 00442C90 - 00442CA0
+Done (as ＨＡＮＤＬＥ ＩＴ，)(10)
+
+・・・だけど、取り扱いには注意してね。(19)
+Hex lines: 00442CA0 - 00442CD0
+Done (as ＷＩＴＨ ＣＡＲＥ。)(10)
+
+Step 7 --------
+
+Received the “Morgue Kit”.
+
+『安置室キット』を受取った。(15)
+Hex lines: 00442CD0 - 00442CF0
+Done (as ＧＯＴ “ＣＲＹＰＴ”。)(12)
+
+*=================================================================================================================*
+
+Conversation 55:
+
+Occurs after Elena convo 45.
+
+Step 1 --------
+
+Are you talking about a wanted man, a wicked monk?
+
+賞金首、悪僧の話かい？(12)
+Hex lines: 00442CF0 - 00442D00
+Done (as Ａ ＢＡＤ ＭＯＮＫ？)(11)
+
+Step 2 --------
+
+This time the target is a villain.
+
+今度は悪僧がターゲットなんだね。(17)
+Hex lines: 00442D10 - 00442D30
+Done (as ＷＨＯ ＩＳ Ａ ＢＡＮＤＩＴ。)(16)
+
+Step 3 --------
+
+What kind of room would be best?
+
+どんな部屋がいいんだろう・・・？(17)
+Hex lines: 00442D30 - 00442D50
+Done (as ＢＥＳＴ ＲＯＯＭ？ ＨＭＭ。。)(16)
+
+Step 4 --------
+
+He has an eye for valuable things and likes flashy things.
+
+fallen monk・・・。
+
+金目のものに目がなくて、派手好き、(18)
+Hex lines: 00442D50 - 00442D70
+Done (as ＬＩＫＥＳ ＶＡＬＵＡＢＬＥ，)(15)
+
+堕落した僧・・・。(9)
+Hex lines: 00442D80 - 00442D90
+Done (as ＴＨＩＮＧＳ。)(7)
+
+Step 5 --------
+
+It's a luxuriously designed room.
+
+贅沢なつくりの部屋ね・・・。(15)
+Hex lines: 00442D90 - 00442DB0
+Done (as ＬＵＸＵＲＩＯＵＳ ＲＯＯＭ。)(15)
+
+Step 6 --------
+
+I see, I see, I can see it now.
+
+なるほどなるほど、(10)
+Hex lines: 00442DB0 - 00442DC0
+Done (as Ｉ ＣＡＮ ＳＥＥ，)(10)
+
+イメージ出来てきたよ。(11)
+Hex lines: 00442DC0 - 00442DD0
+Done (as ＩＴ ＮＯＷ。)(7)
+
+Step 7 --------
+
+I'll try to make a room that the evil monk will like.
+
+悪僧好みの部屋を作ってみるよ。(16)
+Hex lines: 00442DE0 - 00442DF0
+Done (as ＣＯＭＥ ＢＡＣＫ ＬＡＴＥＲ。)(16)
+
+*=================================================================================================================*
+
+Conversation 56:
+
+Step 1 --------
+
+Mr. Arc,
+
+That face, perhaps!
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 004469A0 - 004469B0
+Done (as ＹＯＵ ＧＯＴ，)(8)
+
+その顔は、もしかして！(11)
+Hex lines: 004469B0 - 004469C0
+Done (as ＴＨＥ ＭＥＡＴ？)(9)
+
+Step 2 --------
+
+He handed Frederick the Black Boar Meat.
+
+フレデリックに『黒猪肉』を手渡した。(19)
+Hex lines: 004469D0 - 004469F0
+Done (as ＧＡＶＥ “ＢＢＭ”。)(11)
+
+Step 3 --------
+
+ah!
+
+This unique odor・・・Exactly black boar meat!
+
+ああ！(4)
+Hex lines: 004469F0 - 00446A00
+Done (as ＭＭＭ，)(4)
+
+この独特の臭みは・・・まさに黒猪肉！(18)
+Hex lines: 00446A00 - 00446A20
+Done (as ＴＨＡＴ ＵＮＩＱＵＥ ＯＤＯＲ。。)(18)
+
+Step 4 --------
+
+Well, thank you, Arc.
+
+That was helpful.
+
+いやぁ、ありがとう、＠ＰＬＹＥＲ君。(19)
+Hex lines: 00446A20 - 00446A50
+Done (as ＴＨＡＮＫ ＹＯＵ ＶＥＲＹ，)(15)
+
+助かったよ。(6)
+Hex lines: 00446A50
+Done (as ＭＵＣＨ。)(5)
+
+Step 5 --------
+
+This is a little small, but it's just a token of my gratitude.
+
+I wonder if you'll accept it?
+
+これ、ちょっと少ないけど、心ばかりのお礼。(22)
+Hex lines: 00446A60 - 00446A80
+Done (as ＨＥＲＥ ＩＳ Ａ ＴＯＫＥＮ ＯＦ ＭＹ，)(22)
+
+受け取ってくれるかな。(11)
+Hex lines: 00446A80 - 00446AA0
+Done (as ＧＲＡＴＩＴＵＤＥ。)(10)
+
+Step 6 --------
+
+I received 500 GIL.
+
+５００ＧＩＬを受け取った。(14)
+Hex lines: 00446AA0 - 00446AB0
+Done (as ＧＯＴ ５００ ＧＩＬ。)(12)
+
+Step 7 --------
+
+Huh?
+
+What do you make with this meat?
+
+えっ？(4)
+Hex lines: 00446AC0
+Done (as ＣＡＮ，)(4)
+
+この肉で、何を作るのか、だって？(16)
+Hex lines: 00446AC0 - 00446AE0
+Done (as ＩＴ ＢＥ ＣＯＯＫＥＤ？)(13)
+
+Step 8 --------
+
+It's a dish called cigar-sauteed black boar meat.
+
+黒猪肉の葉巻ソテーって料理なんだけどね。(21)
+Hex lines: 00446AF0 - 00446B10
+Done (as ＩＮＴＯ Ａ ＳＡＵＴＥＥＤ ＤＩＳＨ。)(20)
+
+Step 9 --------
+
+...That's right.
+
+If you can get the ingredients, Arc, why don't you try making it?
+
+・・・そうだ。(8)
+Hex lines: 00446B10 - 00446B20
+Done (as ＷＨＹ ＮＯＴ，)(8)
+
+＠ＰＬＹＥＲ君も食材が手に入るんなら、(19)
+Hex lines: 00446B20 - 00446B50
+Done (as ＴＲＹ ＭＡＫＩＮＧ ＩＴ ＦＯＲ，)(18)
+
+作ってみたらどうだい？(11)
+Hex lines: 00446B50 - 00446B60
+Done (as ＹＯＵＲＳＥＬＦ？)(9)
+
+Step 10 --------
+
+I was taught the recipe for "Cigar-fried Black Boar Meat."
+
+『黒猪肉の葉巻ソテー』のレシピを教わった。(22)
+Hex lines: 00446B60 - 00446B90
+Done (as ＬＥＡＲＮＥＤ “ＳＡＵＴ。ＢＯＡＲ”。)(20)
+
+Step 11 --------
+
+Huh?
+
+A cooking class at a building materials store is unusual, you say?
+
+えっ？(4)
+Hex lines: 00446B90 - 00446BA0
+Done (as ＯＤＤ，)(4)
+
+建材店で料理教室なんて、(12) 
+Hex lines: 00446BA0 - 00446BB0
+Done (as ＰＬＡＣＥ ＴＯ ＲＵＮ)(12)
+
+珍しい、だって？(8)
+Hex lines: 00446BB0 - 00446BC0
+Done (as Ａ ＣＬＡＳＳ？)(8)
+
+Step 12 --------
+
+No, even though I look like this, I'm a former chef.
+
+いや、こう見えても、僕、元コックなんだよ。(22)
+Hex lines: 00446BD0 - 00446BF0
+Done (as ＷＥＬＬ ＩＭ Ａ ＦＯＲＭＥＲ ＣＨＥＦ。)(22)
+
+Step 13 --------
+
+So you hold cooking classes regularly.
+
+それで、定期的に料理教室を開いているんだよね。(24)
+Hex lines: 00446C00 - 00446C20
+Done (as ＡＮＤ ＲＵＮ ＴＨＥ ＣＬＡＳＳＥＳ。)(20)
+
+Step 14 --------
+
+Elena from the research lab also sometimes comes by.
+
+研究所のエレナさんも、(12)
+Hex lines: 00446C30 - 00446C40
+Done (as ＥＬＥＮＡ ＯＦＴＥＮ，)(12)
+
+いらっしゃることがあるよ。(13)
+Hex lines: 00446C40 - 00446C60
+Done (as ＣＯＭＥＳ ＢＹ。)(9)
+
+Step 15 --------
+
+Arc, why don't you join us?
+
+＠ＰＬＹＥＲ君も、一緒にどうだい？(18)
+Hex lines: 00446C60 - 00446C80
+Done (as ＹＯＵ ＳＨＯＵＬＤ ＪＯＩＮ。)(16)
+
+*=================================================================================================================*
+
+Conversation 57:
+
+Occurs the day following convo 55.
+
+Step 1 --------
+
+I just finished it now.
+
+Luxuriously designed rooms and hallways.
+
+ちょうど今、完成したところだよ。(17)
+Hex lines: 00442E00 - 00442E20
+Done (as ＦＩＮＩＳＨＥＤ ＴＷＯ ＮＥＷ，)(17)
+
+贅沢な造りの部屋と通路。(12)
+Hex lines: 00442E20 - 00442E30
+Done (as ＭＡＴＥＲＩＡＬＳ。)(10)
+
+Step 2 --------
+
+A long room renovation kit, the "Bedroom Kit"
+
+"Stone walkway kit" for walkways.
+
+長部屋用の改修キット、『寝室キット』と(20)
+Hex lines: 00442E40 - 00442E60
+Done (as ＫＩＴＳ ＦＯＲ ＬＯＮＧ ＲＯＯＭＳ，)(20)
+
+通路用の『石の通路キット』。(14)
+Hex lines: 00442E60 - 00442E80
+Done (as ＡＮＤ ＣＯＲＲＩＤＯＲＳ。)(14)
+
+Step 3 --------
+
+If you place this building material, a humanoid monster will appear.
+
+You'll be able to get more involved than ever before.
+
+この建材を配置すれば、人型の魔物が(18)
+Hex lines: 00442E80 - 00442EA0
+Done (as ＰＬＡＣＥ ＴＨＥＳＥ ＡＮＤ，)(16)
+
+今まで以上に入り込むようになるはずだよ。(20)
+Hex lines: 00442EA0 - 00442ED0
+Done (as ＨＵＭＡＮＯＩＤＳ ＭＡＹ ＳＨＯＷ。)(19)
+
+Step 4 --------
+
+For a hideout for evil monks,
+
+I think that's more than enough.
+
+悪僧の隠れ家にしては、(12)
+Hex lines: 00442ED0 - 00442EE0
+Done (as ＳＵＩＴＡＢＬＥ ＦＯＲ)(12)
+
+十分すぎるぐらいだと思うよ。(14)
+Hex lines: 00442EF0 - 00442F00
+Done (as ＢＡＤ ＭＯＮＫＳ。)(10)
+
+Step 5 --------
+
+Try this first.
+
+まずはこれで試してみて。(13)
+Hex lines: 00442F10 - 00442F20
+Done (as ＤＯ ＴＲＹ ＴＨＥＭ。)(12)
+
+Step 6 --------
+
+I received the ``Bedroom Kit'' and the ``Stone Passage Kit.''
+
+『寝室キット』と『石の通路キット』を(18)
+Hex lines: 00442F20 - 00442F50
+Done (as “ＢＥＤＲＭ”＆“ＳＴＯＮＥ。Ｃ”，)(18)
+
+受け取った。(6)
+Hex lines: 00442F50
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 58:
+
+Occurs after Sophia convo 19.
+
+Step 1 --------
+
+You have a troubled look on your face, Arc.
+
+Is there some kind of request?
+
+悩ましい顔をしているな、＠ＰＬＹＥＲ君。(21)
+Hex lines: 00442F60 - 00442F80
+Done (as ＳＯＭＥＴＨＩＮＧ ＹＯＵ ＮＥＥＤ，)(19)
+
+何か、依頼でもあるのかな？(13)
+Hex lines: 00442F80 - 00442FA0
+Done (as ＠ＰＬＹＥＲ？)(7)
+
+Step 2 --------
+
+Hmmmm,
+
+This time it's made with earth-element building materials...
+
+ふむふむ、(6)
+Hex lines: 00442FA0 - 00442FB0
+Done (as ＥＡＲＴＨ，)(6)
+
+今度は、地属性の建材で作ったものねぇ・・・。(22)
+Hex lines: 00442FB0 - 00442FD0
+Done (as ＢＵＩＬＤＩＮＧ ＭＡＴＥＲＩＡＬＳ？)(19)
+
+Step 3 --------
+
+Of course I'll accept it.
+
+I have a pretty good idea of ​​what it will be like, so there's no problem.
+
+もちろん、引き受けるよ。(13)
+Hex lines: 00442FE0 - 00442FF0
+Done (as ＮＯ ＰＲＯＢＬＥＭ。Ｉ，)(13)
+
+ある程度イメージも出来ているし、問題なしだよ。(23)
+Hex lines: 00442FF0 - 00443020
+Done (as ＨＡＶＥ ＳＯＭＥ ＩＤＥＡＳ。)(16)
+
+Step 4 --------
+
+Now we need to secure a lot of stone...
+
+さあ、石材を大量に確保しないと・・・。(20)
+Hex lines: 00443030 - 00443050
+Done (as ＮＥＥＤＳ ＬＯＴＳ ＯＦ ＳＴＯＮＥ。)(20)
+
+*=================================================================================================================*
+
+Conversation 59:
+
+Occurs the day following convo 58.
+
+Step 1 --------
+
+Hey Arc.
+
+It's completely covered in mud.
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00443050 - 00443070
+Done (as ＭＡＤＥ ２ ＮＥＷ，)(11)
+
+すっかり泥だらけだよ。(11)
+Hex lines: 00443070 - 00443080
+Done (as ＭＡＴＥＲＩＡＬＳ。)(10)
+
+Step 2 --------
+
+No, I was making earth-element building materials.
+
+いや、地属性の建材を作っていたからね。(20)
+Hex lines: 00443080 - 004430B0
+Done (as ＭＡＤＥ ＵＳＩＮＧ ＳＴＯＮＥ。)(17)
+
+Step 3 --------
+
+It was hard work with the mud, but it's done.
+
+"Muddy Road Kit" for the passageway and
+
+"Stone Statue Gate Kit" for 2D small rooms.
+
+泥には苦労したけど、完成してるよ。(18)
+Hex lines: 004430B0 - 004430D0
+Done (as ＫＩＴＳ ＭＡＤＥ ＡＲＥ ＦＯＲ，)(18)
+
+通路用の『泥沼の道キット』と(14)
+Hex lines: 004430D0 - 004430F0
+Done (as ＣＯＲＲＩＤＯＲＳ ＡＮＤ，)(14)
+
+２Ｄ小部屋用の『石像の門キット』。(17)
+Hex lines: 004430F0 - 00443110
+Done (as ＦＯＲ ２Ｄ ＳＭ ＲＯＯＭＳ。)(16)
+
+Step 4 --------
+
+Please accept the newly finished building materials.
+
+できたばっかりの建材、受け取ってよ。(19)
+Hex lines: 00443120 - 00443140
+Done (as ＰＬＥＡＳＥ ＴＡＫＥ ＴＨＥＭ。)(17)
+
+Step 5 --------
+
+I received the "Muddy Road Kit" and the "Stone Statue Gate Kit".
+
+『泥沼の道キット』と『石像の門キット』を(21)
+Hex lines: 00443140 - 0044370
+Done (as “ＳＷＡＭＰ。Ｒ” ＆ “ＳＴＯＮＥ。Ｆ”)(21)
+
+受け取った。(6)
+Hex lines: 0044370
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 60:
+
+Occurs once player has some Wild Dog Belly.
+
+Step 1 --------
+
+Hello -player name0.
+
+こんにちは、＠ＰＬＹＥＲ君。(15)
+Hex lines: 00448BE0 - 00448C00
+Done (as ＨＥＹ ＠ＰＬＹＥＲ。)(11)
+
+Step 2 --------
+
+Already translated as "HUH?
+ODD SMELL."
+
+Step 3 --------
+
+Mr. Arc,
+
+You got some weird meat again, huh?
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 00448C00 - 00448C10
+Done (as ＹＯＵ ＨＡＶＥ，)(9)
+
+また、変わった肉を手に入れたね？(16)
+Hex lines: 00448C10 - 00448C30
+Done (as ＳＯＭＥ ＷＥＩＲＤ ＭＥＡＴ？)(16)
+
+Step 4 --------
+
+Ah, I knew it, it's wild dog belly meat.
+
+ああ、やっぱり、山犬のバラ肉だ。(17)
+Hex lines: 00448C30 - 00448C50
+Done (as ＷＩＬＤ ＤＯＧ ＢＥＬＬＹ。)(15)
+
+Step 5 --------
+
+It's a bit quirky, but
+
+Compared to the liver of a wild dog,
+
+It doesn't have a strong smell so it's easy to eat.
+
+ちょっとクセがあるけど、(13)
+Hex lines: 00448C60 - 00448C70
+Done (as ＩＴＳ ＮＩＣＥＲ，)(10)
+
+野犬の肝と比べたら、(10)
+Hex lines: 00448C70 - 00448C80
+Done (as ＳＭＥＬＬＩＮＧ，)(9)
+
+匂いがきつくないから食べやすいよ。(17)
+Hex lines: 00448C90 - 00448CB0
+Done (as ＴＨＡＮ ＤＯＧ ＬＩＶＥＲ。)(15)
+
+Step 6 --------
+
+Especially eating in the mountains.
+
+The deliciousness of barabara skewers is something special.
+
+特に、山で食べる、(10)
+Hex lines: 00448CB0 - 00448CC0
+Done (as ＲＯＡＳＴＥＤ，)(8)
+
+バラバラ串焼きの美味さと言ったら格別だよ。(21)
+Hex lines: 00448CC0 - 00448CF0
+Done (as ＲＩＢＳ ＩＳ ＳＯ ＤＥＬＩＣＩＯＵＳ。)(21)
+
+Step 7 --------
+
+What?
+
+You don't know...?
+
+えっ？(4)
+Hex lines: 00448CF0
+Done (as ＮＯＴ，)(4)
+
+知らない・・・？(8)
+Hex lines: 00448CF0 - 00448D00
+Done (as ＨＡＤ ＩＴ？)(7)
+
+Step 8 --------
+
+Because cooking is easy
+
+I'm sure you can make it too, Arc.
+
+調理は簡単だから、(10)
+Hex lines: 00448D10 - 00448D20
+Done (as ＩＴＳ ＶＥＲＹ，)(9)
+
+＠ＰＬＹＥＲ君も、きっと作れるよ。(17)
+Hex lines: 00448D20 - 00448D40
+Done (as ＥＡＳＹ ＴＯ ＣＯＯＫ。)(13)
+
+Step 9 --------
+
+So, here's the recipe...
+
+それじゃあ、レシピを・・・。(15)
+Hex lines: 00448D40 - 00448D60
+Done (as ＮＯＴＥ ＴＨＩＳ ＤＯＷＮ。)(15)
+
+Step 10 --------
+
+I received the recipe for "Bara Bara Skewers."
+
+『バラバラ串焼き』のレシピを受け取った。(21)
+Hex lines: 00448D60 - 00448D90
+Done (as ＬＥＡＲＮＥＤ “ＲＳＴ。ＲＩＢ”。)(18)
+
+*=================================================================================================================*
+
+Conversation 61:
+
+Occurs after Sophia convo 21.
+
+Step 1 --------
+
+Hey, Arc.
+
+How is your labyrinth building going?
+
+おや、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00443180 - 00443190
+Done (as ＤＵＮＧＥＯＮ，)(8)
+
+迷宮作りは順調かい。(10)
+Hex lines: 00443190 - 004431A0
+Done (as ＧＯＩＮＧ ＯＫ？)(9)
+
+Step 2 --------
+
+That worried face...
+
+その思いつめた顔・・・。(13)
+Hex lines: 004431B0 - 004431C0
+Done (as ＮＥＥＤ Ａ ＲＯＯＭ？)(12)
+
+Step 3 --------
+
+What kind of room is this time?
+
+今回はどんな部屋なのかな？(14)
+Hex lines: 004431C0 - 004431E0
+Done (as ＢＩＧ ＥＡＲＴＨ ＲＯＯＭ)(14)
+
+Step 4 --------
+
+・A large space to summon giant earthworms?
+
+・・・巨大蚯蚓を呼ぶための広い空間か。(20)
+Hex lines: 004431E0 - 00443210
+Done (as ＦＯＲ Ａ ＢＩＧ ＥＡＲＴＨＷＯＲＭ？)(20)
+
+Step 5 --------
+
+It's an earth-element building material.
+
+It's muddy again...
+
+地属性の建材だね。(10)
+Hex lines: 00443210 - 00443220
+Done (as Ｉ ＷＩＬＬ ＧＥＴ)(10)
+
+また、泥だらけか・・・。(12)
+Hex lines: 00443220 - 00443240
+Done (as ＴＯ ＷＯＲＫ。。。)(10)
+
+*=================================================================================================================*
+
+Conversation 62:
+
+Occurs the day following convo 61.
+
+Step 1 --------
+
+Hey, you're here.
+
+If you're looking for a grounded hall, you've come to the right place.
+
+やあ、来たね。(8)
+Hex lines: 00443240 - 00443250
+Done (as ＦＩＮＩＳＨＥＤ)(8)
+
+地属性の広間ならできてるよ。(14)
+Hex lines: 00443250 - 00443270
+Done (as ＴＨＥ ＨＡＬＬ ＲＯＯＭ。)(14)
+
+Step 2 --------
+
+It's a renovation kit for a 2D middle room.
+
+２Ｄ中部屋用の改修キットだからね。(18)
+Hex lines: 00443270 - 00443290
+Done (as ＩＴＳ ＦＯＲ Ａ ２Ｄ ＭＤ。)(16)
+
+Step 3 --------
+
+I don't know how the giant worm feels...
+
+I hope you like it.
+
+巨大蚯蚓の気持ちは分からないからね・・・(21)
+Hex lines: 004432A0 - 004432C0
+Done (as Ｉ ＨＯＰＥ ＴＨＥ ＧＩＡＮＴ ＷＯＲＭ)(21)
+
+気に入ってくれるといいんだけど。(16)
+Hex lines: 004432C0 - 004432E0
+Done (as ＬＩＫＥＳ ＩＴ。)(9)
+
+Step 4 --------
+
+I received the "Stone Figure Hall Kit."
+
+『石像の広間キット』を受け取った。(18)
+Hex lines: 004432E0 - 00443300
+Done (as ＧＯＴ “ＳＴＦＩＧＨＡＬ”。)(15)
+
+*=================================================================================================================*
+
+Conversation 63:
+
+Occurs once player gets E-class permit.
+
+Step 1 --------
+
+How is the labyrinth construction going, Arc?
+
+迷宮作りは順調かい、＠ＰＬＹＥＲ君。(19)
+Hex lines: 0043FD80 - 0043FDA0
+Done (as ＤＵＮＧＥＯＮ ＧＯＩＮＧ ＷＥＬＬ？)(19)
+
+Step 2 --------
+
+Player: ・・・。
+
+Step 3 --------
+
+So, the license has been upgraded?
+
+Congratulations on that.
+
+そうか、ライセンスが上がったのか。(18)
+Hex lines: 0043FDB0 - 0043FDD0
+Done (as ＹＯＵ ＧＯＴ Ａ ＮＥＷ，)(14)
+
+それは、おめでとう。(10)
+Hex lines: 0043FDD0 - 0043FDE0
+Done (as ＰＥＲＭＩＴ？)(7)
+
+Step 4 --------
+
+So it's a staircase room kit.
+
+ということは、階段部屋キットだね。(18)
+Hex lines: 0043FDE0 - 0043FE00
+Done (as ＵＰ ＴＯ ９ ＦＬＯＯＲＳ？)(15)
+
+Step 5 --------
+
+If you have an E class license...
+
+That's up to 9 floors.
+
+Ｅクラスライセンスなら・・・、(16)
+Hex lines: 0043FE10 - 0043FE30
+Done (as ＩＬＬ ＡＤＤ ２ ＭＯＲＥ，)(15)
+
+９フロアまでの分だね。(11)
+Hex lines: 0043FE30 - 0043FE40
+Done (as ＳＴＡＩＲＣＡＳＥＳ。)(11)
+
+Step 6 --------
+
+Well then, I'll put it in the store as usual.
+
+それじゃあ、いつものように店に出しておくよ。(23)
+Hex lines: 0043FE40 - 0043FE70
+Done (as ＡＮＤ ＰＵＴ ＴＨＥＭ ＦＯＲ ＳＡＬＥ。)(22)
+
+Step 7 --------
+
+The labyrinth is likely to get even bigger.
+
+まだまだ、迷宮は大きくなりそうだね。(19)
+Hex lines: 0043FE70 - 0043FEA0
+Done (as ＤＵＮＧＥＯＮ ＩＳ ＧＲＯＷＩＮＧ。)(19)
+
+*=================================================================================================================*
+
+Conversation 64:
+
+Step 1 --------
+
+Huh?
+
+This doesn't look right...
+
+I must have done it!
+
+あれ！？(5)
+Hex lines: 00443310
+Done (as ＨＵＨ？)(4)
+
+これおかしいな・・・。(11)
+Hex lines: 00443310 - 00443330
+Done (as ＴＨＩＳ ＩＳＮＴ，)(10)
+
+やっちゃったか！(8)
+Hex lines: 00443330 - 00443340
+Done (as ＲＩＧＨＴ！)(6)
+
+Step 2 --------
+
+Ah, Arc.
+
+Looks like I've made another mistake.
+
+ああ、＠ＰＬＹＥＲ君か。(13)
+Hex lines: 00443340 - 00443360
+Done (as ＠ＰＬＹＥＲ Ｉ ＭＡＤＥ)(13)
+
+また失敗作を作ってしまったみたいだよ。(19)
+Hex lines: 00443360 - 00443380
+Done (as ＡＮＯＴＨＥＲ ＭＩＳＴＡＫＥ。)(16)
+
+Step 3 --------
+
+It's a middle room, but I forgot to put in two doors.
+
+This is just a spacious room.
+
+中部屋なんだけど、扉を二つ付けるのを忘れてね。(24)
+Hex lines: 00443380 - 004433B0
+Done (as Ｉ ＭＡＤＥ Ａ ＭＥＤＩＵＭ ＲＯＯＭ ＢＵＴ)(24)
+
+これじゃあ、ただ広いだけの部屋だ。(17)
+Hex lines: 004433B0 - 004433D0
+Done (as ＷＩＴＨ ＯＮＬＹ １ ＤＯＯＲ。)(17)
+
+Step 4 --------
+
+This is not for sale,
+
+I would appreciate it if you would accept it...
+
+こんなの売り物にならないし、(15)
+Hex lines: 004433E0 - 004433F0
+Done (as Ｉ ＨＯＰＥ ＹＯＵ ＷＩＬＬ)(15)
+
+もらってくれると有難いんだけど・・・。(19)
+Hex lines: 004433F0 - 00443420
+Done (as ＡＣＣＥＰＴ ＩＴ。。。)(12)
+
+Step 5 --------
+
+Eh, is that okay?
+
+That would be a big help.
+
+え、いいのかい？(9)
+Hex lines: 00443420 - 00443430
+Done (as ＩＳ ＴＨＡＴ，)(8)
+
+そいつは助かるなぁ。(10)
+Hex lines: 00443430 - 00443440
+Done (as ＯＫＡＹ？)(5)
+
+Step 6 --------
+
+I received a "1D medium room."
+
+『１Ｄ中部屋』を受け取った。(15)
+Hex lines: 00443450 - 00443460
+Done (as ＧＯＴ “１Ｄ ＭＤ”。)(12)
+
+Step 7 --------
+
+It's possible that something like this 
+
+might happen again, so if that 
+
+happens, I'll ask for your help again.
+
+もしかしたら、こんなことが(14)
+Hex lines: 00443470 - 00443480
+Done (as ＩＦ ＩＴ ＨＡＰＰＥＮＳ，)(14)
+
+またあるかもしれないから、(13) 
+Hex lines: 00443480 - 004434A0
+Done (as ＡＧＡＩＮ ＩＬＬ ＡＳＫ)(13)
+
+その時は、またよろしく頼むね。(15)
+Hex lines: 004434A0 - 004434C0
+Done (as ＦＯＲ ＹＯＵＲ ＨＥＬＰ。)(14)
+
+Step 8 --------
+
+What?
+
+You'd rather they make it again?
+
+え・・・？(6)
+Hex lines: 004434C0 - 004434D0
+Done (as ＹＯＵ，)(4)
+
+むしろ今度も作ってくれると助かるって？(19)
+Hex lines: 004434D0 - 004434F0
+Done (as ＷＡＮＴ ＭＯＲＥ ＯＦ ＴＨＥＭ？)(18)
+
+Step 9 --------
+
+Ahaha, that's fine.
+
+If this is okay, I can make as many as you like.
+
+あはは、いいよ。(9)
+Hex lines: 004434F0 - 00443500
+Done (as ＴＨＡＴＳ ＯＫ。)(9)
+
+こんなものでよければ、いくらでも作るよ。(20)
+Hex lines: 00443500 - 00443530
+Done (as Ｉ ＣＡＮ ＭＡＫＥ ＭＯＲＥ。)(16)
+
+*=================================================================================================================*
+
+Conversation 65:
+
+Step 1 --------
+
+Oh, is that it?
+
+I made a remodeling kit for the 1D middle room a while back... what do you think?
+
+ああ、これかい？(9)
+Hex lines: 00443530 - 00443540
+Done (as Ｉ ＭＡＤＥ Ａ，)(9)
+
+この前の１Ｄ中部屋用の改修キットを(17)
+Hex lines: 00443540 - 00443560
+Done (as ＲＥＮＯＶＡＴＩＯＮ ＫＩＴ ＴＯ)(17)
+
+作ってみたんだけど・・・どうかな？(17)
+Hex lines: 00443560 - 00443580
+Done (as ＴＨＥ ＭＥＤＩＵＭ ＲＯＯＭ。)(16)
+
+Step 2 --------
+
+With a bit of flair,
+
+I made a bar.
+
+ちょっと趣向をこらして、(13)
+Hex lines: 00443590 - 004435A0
+Done (as Ｉ ＭＡＤＥ Ａ，)(9)
+
+酒場を作ってみたんだけどね。(14)
+Hex lines: 004435A0 - 004435C0
+Done (as ＢＡＲ ＫＩＴ。)(8)
+
+Step 3 --------
+
+A room for collecting many humanoid monsters,
+
+It might be a little dangerous if we gather too much.
+
+人型の魔物をたくさん集めるための部屋、(20)
+Hex lines: 004435C0 - 004435F0
+Done (as Ａ ＲＯＯＭ ＦＯＲ ＬＵＲＩＮＧ，)(18)
+
+集まりすぎると、ちょっと危険かもしれないけどね。(24)
+Hex lines: 004435F0 - 00443620
+Done (as ＨＵＭＡＮＯＩＤ ＭＯＮＳＴＥＲＳ。)(18)
+
+Step 4 --------
+
+Could you please try it once?
+
+一度、試してもらえるかい。(14)
+Hex lines: 00443620 - 00443640
+Done (as ＧＩＶＥ ＩＴ Ａ ＴＲＹ。)(14)
+
+Step 5 --------
+
+I received the "Bar Kit".
+
+『酒場キット』を受け取った。(15)
+Hex lines: 00443640 - 00443660
+Done (as ＧＯＴ “ＢＡＲ”。)(10)
+
+*=================================================================================================================*
+
+Conversation 66:
+
+Occurs after Sophia Quest Hints - Pumpkin leader.
+
+Step 1 --------
+
+Wearing a pumpkin mask?
+
+What kind of festival are we talking about here?
+
+パンプキンマスクをかぶる・・・？(17)
+Hex lines: 00443660 - 00443680
+Done (as ＷＥＡＲＩＮＧ Ａ ＰＵＭＰＫＩＮ)(17)
+
+何かの祭りの話かい？(10)
+Hex lines: 00443680 - 00443690
+Done (as ＭＡＳＫ？ ＨＵＨ？)(10)
+
+Step 2 --------
+
+What?!
+
+A group of people destroying fields!?
+
+何だって！？(7)
+Hex lines: 004436A0
+Done (as ＲＵＩＮＩＮＧ)(7)
+
+畑を荒らす集団！？(9)
+Hex lines: 004436A0 - 004436B0
+Done (as ＦＩＥＬＤＳ？)(7)
+
+Step 3 --------
+
+What the hell are those guys?!
+
+I can't forgive that!
+
+なんなんだ、その連中は！(13)
+Hex lines: 004436C0 - 004436D0
+Done (as Ｉ ＣＡＮＴ，)(7)
+
+許せないぞ、そんなことは！(13)
+Hex lines: 004436D0 - 004436F0
+Done (as ＦＯＲＧＩＶＥ ＴＨＡＴ！)(13)
+
+Step 4 --------
+
+Destroying fields is the enemy of farmers!
+
+An enemy of chefs and, ultimately, consumers.
+
+In short, he is everyone's enemy.
+
+畑を荒らすなんて、農家の敵！(15)
+Hex lines: 004436F0 - 00443710
+Done (as ＲＵＩＮＩＮＧ ＦＩＥＬＤＳ，)(15)
+
+料理人の敵、ひいては消費者の敵。(16)
+Hex lines: 00443710 - 00443730
+Done (as ＩＳ ＴＨＥ ＥＮＥＭＹ ＯＦ，)(16)
+
+ようするに、皆の敵だな。(12)
+Hex lines: 00443730 - 00443750
+Done (as ＥＶＥＲＹＯＮＥ。)(9)
+
+Step 5 --------
+
+Of course I will cooperate.
+
+I used to be a chef, so I can't just let people who 
+
+destroy ingredients get away with it.
+
+もちろん協力させてもらうよ。(15)
+Hex lines: 00443750 - 00443770
+Done (as Ｉ ＷＩＬＬ ＨＥＬＰ。)(12)
+
+僕も元は料理人、食材を荒らす奴らを(17)
+Hex lines: 00443770 - 00443790
+Done (as ＴＨＥＹ ＣＡＮＴ ＧＥＴ，)(14)
+
+野放しになんて、できないからね。(16)
+Hex lines: 00443790 - 004437B0
+Done (as ＡＷＡＹ ＷＩＴＨ ＴＨＡＴ！)(15)
+
+*=================================================================================================================*
+
+Conversation 67:
+
+Occurs the next day following convo 66.
+
+Step 1 --------
+
+I made a pumpkin field!
+
+作ったよ、カボチャ畑！(12)
+Hex lines: 004437B0 - 004437D0
+Done (as ＦＩＥＬＤ ＭＡＤＥ！)(11)
+
+Step 2 --------
+
+What about a "field kit" for a 1D medium room?
+
+１Ｄ中部屋用の『畑キット』、(15) 
+Hex lines: 004437D0 - 004437F0
+Done (as ＩＴＳ ＦＯＲ Ａ １Ｄ ＭＤ)(15)
+
+どうかな？(5)
+Hex lines: 004437F0
+Done (as ＲＯＯＭ。)(5)
+
+Step 3 --------
+
+If you're growing pumpkins, 
+
+you'll need the influence of the sun's protection, 
+
+so make sure you place them close by.
+
+カボチャを育てるなら、(12)
+Hex lines: 00443800 - 00443810
+Done (as ＩＦ ＹＯＵ ＷＡＮＴ，)(12)
+
+太陽守護の影響が必要だろうから、(16) 
+Hex lines: 00443810 - 00443830
+Done (as ＰＵＭＰＫＩＮＳ，ＰＵＴ ＳＵＮ)(16)
+
+近くに配置しないとダメだよ。(14)
+Hex lines: 00443830 - 00443850
+Done (as ＡＲＥＡＳ ＮＥＡＲＢＹ。)(13)
+
+Step 4 --------
+
+But I'm also not going to let this field be destroyed.
+
+That's unforgivable!
+
+しかし、この畑が荒らされるのも(16)
+Hex lines: 00443850 - 00443870
+Done (as ＫＥＥＰ ＴＨＥ ＦＩＥＬＤＳ，)(16)
+
+許せないな！(6)
+Hex lines: 00443870 - 00443880
+Done (as ＳＡＦＥ！)(5)
+
+Step 5 --------
+
+Mr. Arc,
+
+"Please find that group of people destroying the fields as soon as possible.
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 00443880 - 00443890
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+畑を荒らす集団ってやつら、(13) 
+Hex lines: 00443890 - 004438B0
+Done (as ＧＥＴ ＲＩＤ ＯＦ，)(11)
+
+なるべく早く見つけてくれよ。(14)
+Hex lines: 004438B0 - 004438D0
+Done (as ＴＨＯＳＥ ＫＯＢＯＬＤＳ！)(14)
+
+Step 6 --------
+
+I received the "Field Kit".
+
+『畑キット』を受け取った。(14)
+Hex lines: 004438D0 - 004438F0
+Done (as ＧＯＴ “ＦＬＤ”。)(10)
+
+*=================================================================================================================*
+
+Conversation 68:
+
+Occurs once player has some poisonous alraune leaves.
+
+Step 1 --------
+
+Hey there.
+
+Ugh... this smell...
+
+やあ、こんにちは。(10)
+Hex lines: 00448D90 - 00448DA0
+Done (as ＨＩ。ＵＧＨ。。。)(9)
+
+うっ・・・こ、この匂いは・・・。(16)
+Hex lines: 00448DA0 - 00448DC0
+Done (as ＴＨＡＴ ＳＭＥＬＬ。。。)(13)
+
+Step 2 --------
+
+Huh?
+
+The liver of a cave cat?
+
+After all, I see.
+
+えっ？(4)
+Hex lines: 00448DC0 - 00448DD0
+Done (as ＣＡＶＥ)(4)
+
+穴猫の肝？(5)
+Hex lines: 00448DD0
+Done (as ＣＡＴ，(4)
+
+やっぱり、そうか。(9)
+Hex lines: 00448DE0 - 00448DF0
+Done (as ＬＩＶＥＲ？)(6)
+
+Step 3 --------
+
+This can't just be wrapped in herbs.
+
+これは、ハーブで包むだけじゃダメなんだよね。(23)
+Hex lines: 00448DF0 - 00448E20
+Done (as ＮＥＥＤＳ ＨＥＲＢＳ ＆ ＳＯＭＥ。。。)(21)
+
+Step 4 --------
+
+Mr. Arc,
+
+Do you have any poisonous alraune leaves?
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 00448E20 - 00448E30
+Done (as ＰＵＲＰＬＥ，)(7)
+
+毒アルラウネの葉は持ってるかい？(16)
+Hex lines: 00448E30 - 00448E50
+Done (as ＡＬＲＡＵＮＥ ＬＥＡＶＥＳ。)(15)
+
+Step 5 --------
+
+Then on top of the herbs,
+
+Wrap it further and preserve it.
+
+それなら、ハーブの上から、(14)
+Hex lines: 00448E50 - 00448E70
+Done (as ＴＨＥＮ ＷＲＡＰ ＩＴ，)(13)
+
+さらに包んで保存して。(11)
+Hex lines: 00448E70 - 00448E80
+Done (as ＡＬＬ ＵＰ。)(7)
+
+Step 6 --------
+
+Arc, are you up to it?
+
+The liver of a cave cat is so tough.
+
+＠ＰＬＹＥＲ君、いける口かい。(16)
+Hex lines: 00448E80 - 00448EA0
+Done (as ＣＡＶＥ ＣＡＴ ＬＩＶＥＲ，)(15)
+
+穴猫の肝なんて渋いねぇ。(12)
+Hex lines: 00448EA0 - 00448EC0
+Done (as ＩＳ ＳＯ ＴＯＵＧＨ。)(12)
+
+Step 7 --------
+
+The materials are all there, 
+
+How about some steamed liver leaves?
+
+材料も揃ってるし、(10)
+Hex lines: 00448EC0 - 00448ED0
+Done (as ＭＡＫＥＳ ＦＯＲ，)(10)
+
+『肝の葉蒸し』なんてどうだい。(15)
+Hex lines: 00448ED0 - 00448EF0
+Done (as ＳＴＥＡＭＥＤ ＬＩＶＥＲ。)(14)
+
+Step 8 --------
+
+Wrapped in poisonous alder leaves,
+
+Just steam it as it is.
+
+毒アルラウネの葉で包んで、(14)
+Hex lines: 00448EF0 - 00448F10
+Done (as ＷＲＡＰＰＥＤ ＩＮ ＴＨＥ)(14)
+
+そのまま蒸し焼きにすればいいんだ。(17)
+Hex lines: 00448F10 - 00448F30
+Done (as ＰＵＲＰＬＥ ＬＥＡＶＥＳ。)(14)
+
+Step 9 --------
+
+That way, the sterilization works and
+
+It's also excellent for preservation.
+
+そうすれば、殺菌作用が働いて(15)
+Hex lines: 00448F30 - 00448F50
+Done (as ＥＸＣＥＬＬＥＮＴ ＦＯＲ，)(14)
+
+保存性にも優れるんだよ。(12)
+Hex lines: 00448F50 - 00448F70
+Done (as ＳＴＡＭＩＮＡ。)(8)
+
+Step 10 --------
+
+For humans, it is poisonous as it is,
+
+but we make effective use of it in cooking.
+
+The world of cooking is very deep, isn't it?
+
+人間にとって、そのままでは毒だけど、(19)
+Hex lines: 00448F70 - 00448F90
+Done (as ＰＯＩＳＯＮＯＵＳ ＲＡＷ。ＳＯ ＢＥ)(19)
+
+それを調理に有効活用するんだ。(15)
+Hex lines: 00448F90 - 00448FB0
+Done (as ＳＵＲＥ ＴＯ ＣＯＯＫ ＩＴ)(15)
+
+料理の世界は、奥が深いよね・・・。(17)
+Hex lines: 00448FB0 - 00448FD0
+Done (as ＴＨＯＵＧＨＬＹ。)(11)
+
+Step 11 --------
+
+I received a recipe for "Steamed Liver Leaves."
+
+『肝の葉蒸し』のレシピを受け取った。(19)
+Hex lines: 00448FE0 - 00449000
+Done (as ＬＥＡＲＮＥＤ “ＳＴ。ＬＶＳ”。)(17)
+
+*=================================================================================================================*
+
+Conversation 69:
+
+Occurs after Sophia convo 25.
+
+Step 1 --------
+
+Already translated as "Welcome -player name-".
+
+Step 2 --------
+
+What's wrong...?
+
+どうしたんだい・・・。(12)
+Hex lines: 00443B50 - 00443B60
+Done (as ＷＨＡＴＳ ＷＲＯＮＧ？)(12)
+
+Step 3 --------
+
+Fire-based building materials?
+
+炎属性の建材？(8)
+Hex lines: 00443B60 - 00443B70
+Done (as ＹＯＵ ＮＥＥＤ)(8)
+
+Step 4 --------
+
+At last!
+
+The last attribute building materials!
+
+The image is already solidified.
+
+ついに来たね！(8)
+Hex lines: 00443B80
+Done (as ＦＩＲＥ，)(5)
+
+最後の属性建材！(8)
+Hex lines: 00443B90
+Done (as ＭＡＴＳ？ＴＨＥ)(8)
+
+イメージはもう固まってるよ。(14)
+Hex lines: 00443BA0 - 00443BB0
+Done (as ＦＩＮＡＬ ＴＹＰＥ！)(11)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+Do you need a blast furnace?
+
+Is it a blast furnace to attract the fiery demon?
+
+溶鉱炉が必要だって？(11)
+Hex lines: 00443BC0 - 00443BD0
+Done (as ＹＯＵ ＮＥＥＤ Ａ，)(11)
+
+炎の魔人を呼び込むための溶鉱炉か・・・。(20)
+Hex lines: 00443BD0 - 00443BF0
+Done (as ＢＬＡＳＴ ＦＵＲＮＡＣＥ？)(17)
+
+Step 7 --------
+
+Well, I'll try making one, including 
+
+the smelting furnace.
+
+じゃあ、溶鉱炉も含めて、(13)
+Hex lines: 00443C00 - 00443C10
+Done (as ＩＬＬ ＧＥＴ ＲＩＧＨＴ)(13)
+
+作ってみるよ。(7)
+Hex lines: 00443C10 - 00443C20
+Done (as ＯＮ ＩＴ。)(6)
+
+Step 8 --------
+
+I wonder if they had heat resistant gloves...
+
+耐熱手袋あったかな・・・。(14)
+Hex lines: 00443C20 - 00443C40
+Done (as ＢＥ Ａ ＨＯＴ ＲＯＯＭ。)(14)
+
+*=================================================================================================================*
+
+Conversation 70:
+
+Occurs the next day after convo 69.
+
+Step 1 --------
+
+Did I keep you waiting?
+
+The fire-element building materials are complete.
+
+お待たせしたかな？(10)
+Hex lines: 00443C40 - 00443C50
+Done (as ＦＩＲＥ ＭＡＴＳ，)(10)
+
+炎属性の建材、完成したよ。(13)
+Hex lines: 00443C60 - 00443C70
+Done (as ＡＲＥ ＣＯＭＰＬＥＴＥ。)(13)
+
+Step 2 --------
+
+For the passageway, we have the "Volcano Path Kit"
+
+"Blacksmith kit" for 1D small room.
+
+通路用の『火山の道キット』に、(16)
+Hex lines: 00443C70 - 00443C90
+Done (as ＯＮＥ ＦＯＲ ＨＡＬＬＷＡＹＳ)(16)
+
+１Ｄ小部屋用の『鍛冶場キット』。(16)
+Hex lines: 00443C90 - 00443CB0
+Done (as ＆ ＯＮＥ ＦＯＲ １Ｄ ＳＭ。)(16)
+
+Step 3 --------
+
+And, to summon the Fire Demon,
+
+"Furnace Kit" for 2D medium-sized rooms.
+
+それと、炎の魔人を呼び込むための、(18)
+Hex lines: 00443CC0 - 00443CE0
+Done (as ＡＮＤ Ａ ＦＵＲＮＡＣＥ ＫＩＴ，)(18)
+
+２Ｄ中部屋用の『溶鉱炉キット』。(16)
+Hex lines: 00443CE0 - 00443D00
+Done (as ＦＯＲ ２Ｄ ＭＤ ＲＯＯＭＳ。)(16)
+
+Step 4 --------
+
+Anyway, the hallways and rooms are hot.
+
+It's pretty unpleasant, but that means there are monsters that like it.
+
+とにかく暑い通路と部屋だよ。(15)
+Hex lines: 00443D00 - 00443D20
+Done (as ＴＨＥＩＲ ＨＯＴ ＲＯＯＭＳ)(15)
+
+不快度数が相当高いけど、コレを好む魔物が(20)
+Hex lines: 00443D20 - 00443D40
+Done (as ＢＵＴ ＦＩＲＥ ＭＯＮＳＴＥＲＳ，)(18)
+
+いるってことだよね。(10)
+Hex lines: 00443D50 - 00443D60
+Done (as ＬＩＫＥ ＴＨＥＭ。)(10)
+
+Step 5 --------
+
+Well, on the other hand, I'm sure there 
+
+are monsters that don't like hot places...
+
+まあ、逆に暑い場所が嫌いな魔物だって(19)
+Hex lines: 00443D60 - 00443D80
+Done (as ＴＨＥＲＥ ＡＲＥ ＰＬＥＮＴＹ，)(17)
+
+いるんだろうけどね・・・。(13)
+Hex lines: 00443D80 - 00443DA0
+Done (as ＷＨＩＣＨ ＤＯＮＴ。。。)(13)
+
+Step 6 --------
+
+"Volcano Path Kit", "Blacksmith Kit",
+
+I received the "Furnace Kit".
+
+『火山の道キット』、『鍛冶場キット』、(20)
+Hex lines: 00443DA0 - 00443DD0
+Done (as “ＶＯＬ。ＴＲＬ”，“ＢＳＭＩＴＨ” ＆)(20)
+
+『溶鉱炉キット』を受け取った。(15)
+Hex lines: 00443DD0 - 00443DF0
+Done (as “ＢＬ。ＦＵＲ” ＧＩＶＥＮ。)(15)
+
+*=================================================================================================================*
+
+Conversation 71:
+
+Occurs after Sophia Quest Hints - Ravenous Orc.
+
+Step 1 --------
+
+What!!
+
+The next bounty hunter will wreak havoc in the kitchen?
+
+何だって！！(7)
+Hex lines: 004438F0 - 00443900
+Done (as Ａ ＯＲＣ，)(6)
+
+今度の賞金首は厨房を荒らす！？(15)
+Hex lines: 00443900 - 00443920
+Done (as ＴＨＡＴＳ ＢＥＥＮ。。。)(13)
+
+Step 2 --------
+
+A gluttonous orc wreaking havoc in the kitchen...
+
+厨房を荒らす、暴食オーク・・・。(17)
+Hex lines: 00443920 - 00443940
+Done (as ＲＵＩＮＩＮＧ ＫＩＴＣＨＥＮＳ？)(17)
+
+Step 3 --------
+
+How dare you defile a place that is sacred to the cook,
+
+Shall I make him pay for it with death?
+
+料理人にとって神聖な場所を汚すとは、(19)
+Hex lines: 00443940 - 00443970
+Done (as ＹＯＵ ＷＡＮＴ ＴＯ ＬＵＲＥ ＩＴ)(19)
+
+死をもって償ってもらいましょうか・・・。(20)
+Hex lines: 00443970 - 00443990
+Done (as ＩＮＴＯ Ａ ＫＩＴＣＨＥＮ？)(15)
+
+Step 4 --------
+
+Orc extermination is
+
+I'll leave that to Arc, but I'll be building the kitchen...
+
+オーク退治は、(8)
+Hex lines: 00443990 - 004439A0
+Done (as Ｉ ＷＩＬＬ，)(7)
+
+＠ＰＬＹＥＲ君にまかせるとして、(16)
+Hex lines: 004439A0 - 004439C0
+Done (as ＧＥＴ ＯＮ ＴＯ ＭＡＫＩＮＧ)(16)
+
+僕は厨房作りだね・・・。(12)
+Hex lines: 004439C0 - 004439E0
+Done (as ＯＮＥ ＦＯＲ ＹＯＵ。)(12)
+
+Step 5 --------
+
+A cooler box and a kettle.
+
+クーラーボックスと・・・釜と・・・。(19)
+Hex lines: 004439E0 - 00443A00
+Done (as ＳＴＯＶＥ ＆ Ａ ＫＥＴＴＬＥ。。。)(19)
+
+*=================================================================================================================*
+
+Conversation 72:
+
+Occurs the next day after convo 71.
+
+Step 1 --------
+
+-player name-, take a look!
+
+＠ＰＬＹＥＲ君、見てくれよ！(15)
+Hex lines: 00443A10 - 00443A20
+Done (as ＣＨＥＣＫ ＩＴ ＯＵＴ！)(13)
+
+Step 2 --------
+
+It's a "kitchen kit" for long rooms.
+
+長部屋用の『厨房キット』だ。(15)
+Hex lines: 00443A30 - 00443A40
+Done (as ＫＩＴＣＨＥＮＳ ＤＯＮＥ。)(14)
+
+Step 3 --------
+
+Because it's a specialized genre.
+
+I think it's pretty well made.
+
+専門ジャンルだからね、(12)
+Hex lines: 00443A50 - 00443A60
+Done (as Ｉ ＴＨＩＮＫ ＩＴＳ，)(12)
+
+なかなかうまく作れてると思うんだけど。(19)
+Hex lines: 00443A60 - 00443A80
+Done (as ＰＲＥＴＴＹ ＷＥＬＬ ＭＡＤＥ。)(17)
+
+Step 4 --------
+
+I made it so that demi-humans would like it.
+
+And if you're in the dungeon...
+
+Maybe slime will gather there too.
+
+亜人が好みそうな造りにしておいたよ。(19)
+Hex lines: 00443A90 - 00443AB0
+Done (as ＤＥＭＩ－ＨＵＭＡＮＳ ＷＩＬＬ，)(17)
+
+それと、迷宮内なら・・・、(13)
+Hex lines: 00443AB0 - 00443AC0
+Done (as ＬＩＫＥ ＩＴ。ＭＡＹＢＥ)(13)
+
+スライムも集まるかもしれないな。(16)
+Hex lines: 00443AD0 - 00443AF0
+Done (as ＳＬＩＭＥＳ ＡＳ ＷＥＬＬ。)(15)
+
+Step 5 --------
+
+Please use this trap to capture the hungry Orc.
+
+Mr. Arc.
+
+この罠で、暴食オークを捕らえてくれよ、(20)
+Hex lines: 00443AF0 - 00443B10
+Done (as ＧＥＴ ＴＨＡＴ ＨＵＮＧＲＹ ＯＲＣ，)(20)
+
+＠ＰＬＹＥＲ君。(8)
+Hex lines: 00443B10 - 00443B20
+Done (as ＷＩＴＨ ＩＴ。)(8)
+
+Step 6 --------
+
+I received the kitchen kit.
+
+『厨房キット』を受け取った。(15)
+Hex lines: 00443B30 - 00443B40
+Done (as ＧＯＴ “ＫＩＴＣＨ”。)(12)
+
+*=================================================================================================================*
+
+Conversation 73:
+
+Occurs once player receives D-Class permit.
+
+Step 1 --------
+
+Looks like it's going well, @PLYER.
+
+順調そうだね、＠ＰＬＹＥＲ君。(16)
+Hex lines: 0043FEA0 - 0043FEC0
+Done (as ＤＯＩＮＧ ＷＥＬＬ？)(11)
+
+Step 2 --------
+
+Player: ・・・。
+
+Step 3 --------
+
+License upgrade?!
+
+ライセンスが昇格！？(11)
+Hex lines: 0043FEC0 - 0043FED0
+Done (as ＮＥＷ ＰＥＲＭＩＴ？)(11)
+
+Step 4 --------
+
+That is great news!!
+
+それは、おめでたい！！(12)
+Hex lines: 0043FEE0 - 0043FEF0
+Done (as ＴＨＡＴＳ ＧＲＥＡＴ！)(12)
+
+Step 5 --------
+
+D class license means...
+
+It looks like you can create a labyrinth up to 11 floors high.
+
+Ｄクラスライセンスということは・・・、(20)
+Hex lines: 0043FEF0 - 0043FF20
+Done (as ＹＯＵ ＣＡＮ ＮＯＷ ＢＵＩＬＤ ＵＰ)(20)
+
+１１フロアまで迷宮を作れるようだね。(18)
+Hex lines: 0043FF20 - 0043FF40
+Done (as ＴＯ １１ ＦＬＯＯＲＳ ＤＯＷＮ？)(18)
+
+Step 6 --------
+
+Well, as always, the staircase room kit is
+
+I'll take it to the store.
+
+それじゃあ、いつものように階段部屋キットは(22)
+Hex lines: 0043FF40 - 0043FF70
+Done (as ＩＬＬ ＡＤＤ ＭＯＲＥ ＳＴＡＩＲＣＡＳＥ)(22)
+
+店に出しておくよ。(9)
+Hex lines: 0043FF70 - 0043FF80
+Done (as ＲＯＯＭＳ。)(6)
+
+Step 7 --------
+
+Now again, The dungeon is getting bigger.
+
+これでまた、迷宮が大きくなるね。(17)
+Hex lines: 0043FF80 - 0043FFA0
+Done (as ＤＵＮＧＥＯＮＳ ＧＲＯＷＩＮＧ。)(17)
+
+*=================================================================================================================*
+
+Conversation 74:
+
+Occurs after Elena convo 60.
+
+Step 1 --------
+
+Hmm, so this time a witch appeared in the library.
+
+へぇ、今度は図書館に現れた魔女か。(18)
+Hex lines: 00443DF0 - 00443E10
+Done (as ＷＩＴＣＨ ＩＮ Ａ ＬＩＢＲＡＹ？)(18)
+
+Step 2 --------
+
+Building materials to attract monsters who seek knowledge...
+
+知識を求める魔物を呼び込むための建材・・・。(23)
+Hex lines: 00443E10 - 00443E40
+Done (as Ａ ＲＯＯＭ ＦＯＲ ＳＥＥＫＩＮＧ，)(19)
+
+Step 3 --------
+
+It's a type never seen before.
+
+今までにないタイプだね。(13)
+Hex lines: 00443E40 - 00443E60
+Done (as ＫＮＯＷＬＥＤＧＥ？)(10)
+
+Step 4 --------
+
+But one after the other... It's not easy, Arc.
+
+しかし、次から次へと・・・、(15)
+Hex lines: 00443E60 - 00443E80
+Done (as ＯＮＥ ＡＦＴＥＲ ＴＨＥ，)(14)
+
+大変だね、＠ＰＬＹＥＲ君。(13)
+Hex lines: 00443E80 - 00443E90
+Done (as ＯＴＨＥＲ ＠ＰＬＹＥＲ。)(13)
+
+Step 5 --------
+
+But thanks to that, I'm able 
+
+to make all kinds of building materials like 
+
+this.
+
+でも、そのおかげで、(11)
+Hex lines: 00443EA0 - 00443EB0
+Done (as ＢＵＴ Ｉ ＷＩＬＬ，)(11)
+
+僕は、こうしていろんな建材を(14)
+Hex lines: 00443EB0 - 00443ED0
+Done (as ＣＯＭＥ ＵＰ ＷＩＴＨ，)(13)
+
+作れているわけなんだけどね。(14)
+Hex lines: 00443ED0 - 00443EF0
+Done (as ＳＯＭＥＴＨＩＮＧ。)(10)
+
+Step 6 --------
+
+It might cost a little bit, but
+
+I'll try making it.
+
+少しコストがかかるかもしれないけど、(19)
+Hex lines: 00443EF0 - 00443F10
+Done (as Ｉ ＷＩＬＬ ＧＥＴ ＳＴＡＲＴＥＤ，)(19)
+
+作ってみるよ。(7)
+Hex lines: 00443F10 - 00443F20
+Done (as ＯＮ ＩＴ。)(6)
+
+*=================================================================================================================*
+
+Conversation 75:
+
+Step 1 --------
+
+Already translated as "Welcome -player name-."
+
+Step 2 --------
+
+What's that big crystal?
+
+なんだい、その大きなクリスタルは？(18)
+Hex lines: 004463A0 - 004463C0
+Done (as Ａ ＮＥＷ ＣＲＹＳＴＡＬ？)(14)
+
+Step 3A --------
+
+It's very light...
+
+Even my body feels lighter.
+
+すごい軽いね・・・(10)
+Hex lines: 00446430 - 00446440
+Done (as ＩＴ ＦＥＥＬＳ，)(9)
+
+僕の体まで軽くなったみたいだよ。(16)
+Hex lines: 00446440 - 00446460
+Done (as ＶＥＲＹ ＬＩＧＨＴ。。。)(13)
+
+Step 3B --------
+
+It feels kind of chilly.
+
+Maybe ice...?
+
+なんだかヒンヤリしてるなぁ。(15)
+Hex lines: 00446400 - 00446420
+Done (as ＩＴ ＦＥＥＬＳ ＫＩＮＤ，)(14)
+
+もしかして氷・・・？(10)
+Hex lines: 00446420 - 00446430
+Done (as ＯＦ ＣＨＩＬＬＹ。)(10)
+
+Step 3C --------
+
+It's very heavy...
+
+You have to stand firmly on the ground...it's tough.
+
+ずっしりと重いね・・・。(13)
+Hex lines: 00446470 - 00446480
+Done (as ＩＴ ＦＥＥＬＳ ＶＥＲＹ)(13)
+
+大地にしっかり踏ん張らないと・・・キツイ。(21)
+Hex lines: 00446480 - 004464B0
+Done (as ＨＥＡＶＹ。。。ＩＴＳ ＴＯＵＧＨ。)(18)
+
+Step 3D --------
+
+Isn't it kind of hot?
+
+Do you have a fever...?
+
+なんだか熱くないかい？(12)
+Hex lines: 004463D0 - 004463E0
+Done (as ＩＴ ＦＥＥＬＳ，)(9)
+
+熱を持ってる・・・？(10)
+Hex lines: 004463E0 - 004463F0
+Done (as ＶＥＲＹ ＨＯＴ。。)(10)
+
+Step 4 --------
+
+...Attribute crystal.
+
+What is that?
+
+・・・属性クリスタル。(12)
+Hex lines: 004464B0 - 004464C0
+Done (as ＡＮ ＡＴＴＲＩＢＵＴＥ)(12)
+
+なんだい、それ？(8)
+Hex lines: 004464D0
+Done (as ＣＲＹＳＴＡＬ？)(8)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+I see, it's a crystal whose properties change depending on the attribute day.
+
+There is such a crystal.
+
+なるほど、属性日によって性質が変わる水晶か。(23) 
+Hex lines: 004464E0 - 00446510
+Done (as ＩＴＳ ＥＦＦＥＣＴ ＭＡＴＣＨＥＳ ＴＨＥ，)(23)
+
+そんなクリスタルがあるんだね。(15)
+Hex lines: 00446510 - 00446520
+Done (as ＡＴＴＲＩＢＵＴＥ ＤＡＹ。)(14)
+
+Step 7 --------
+
+Huh, deja vu?
+
+Has something like this happened before?
+
+あれっ、デジャヴ？(10)
+Hex lines: 004460E0 - 004460F0
+Done (as ＴＨＩＳ ＡＬＬ，)(9)
+
+前にも、こんなことあったかな・・・？(18)
+Hex lines: 004460F0 - 00446110
+Done (as ＳＯＵＮＤＳ ＦＡＭＩＬＩＡＲ？)(17)
+
+Step 8 --------
+
+Frederick: ・・・。
+
+Step 9 --------
+
+But if you have that crystal,
+
+Looks like it's going to be an interesting room...
+
+しかし、そのクリスタルがあれば、(17)
+Hex lines: 00446530 - 00446550
+Done (as ＷＯＵＬＤ ＭＡＫＥ ＡＮ，)(14)
+
+面白そうな部屋ができそうだな・・・。(18)
+Hex lines: 00446550 - 00446570
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ ＲＯＯＭ。)(17)
+
+Step 10 --------
+
+Let's check it out, shall we?
+
+ちょっと、調べてみようかな？(15)
+Hex lines: 00446570 - 00446590
+Done (as ＬＥＴＳ ＴＲＹ ＩＴ。ＯＫ？)(15)
+
+*=================================================================================================================*
+
+Conversation 76:
+
+Occurs the next day after convo 74.
+
+Step 1 --------
+
+I've been waiting for you, Arc.
+
+待ってたよ、＠ＰＬＹＥＲ君。(15)
+Hex lines: 00443F30 - 00443F40
+Done (as ＢＥＥＮ ＷＡＩＴＩＮＧ。)(13)
+
+Step 2 --------
+
+I tried making a few but...
+
+いくつか作ってみたんだけど・・・。(18)
+Hex lines: 00443F50 - 00443F70
+Done (as ＭＡＤＥ Ａ ＦＥＷ ＲＯＯＭＳ。。)(18)
+
+Step 3 --------
+
+"Marble walkway kit" for walkways,
+
+A "study kit" for a 1D small room.
+
+通路用の『大理石通路キット』、(16)
+Hex lines: 00443F70 - 00443F90
+Done (as １ ＦＯＲ ＨＡＬＬＷＡＹＳ ＆)(16)
+
+１Ｄ小部屋用の『書斎キット』。(15)
+Hex lines: 00443F90 - 00443FB0
+Done (as １ ＦＯＲ １Ｄ ＳＭ。)(12)
+
+Step 4 --------
+
+Plus, there's a "library kit" for the 2D middle room.
+
+それに、２Ｄ中部屋用の『図書庫キット』。(21)
+Hex lines: 00443FB0 - 00443FE0
+Done (as ＡＮＤ ＬＩＢＲＡＹ ＦＯＲ ２Ｄ ＭＤ。)(21)
+
+Step 5 --------
+
+Please accept all the knowledge-based building materials in one go.
+
+まとめて知識系の建材、受け取ってよ。(19)
+Hex lines: 00443FE0 - 00444000
+Done (as ＰＬＥＡＳＥ ＡＣＣＥＰＴ ＴＨＥＭ。)(19)
+
+Step 6 --------
+
+"Marble Corridor Kit", "Study Kit" and
+
+I received the Library Kit.
+
+『大理石通路キット』、『書斎キット』と(20)
+Hex lines: 00444000 - 00444030
+Done (as “ＭＡＲＢＬＥ。Ｃ”，“ＳＴＵＤＹ” ＆)(20)
+
+『図書庫キット』を受け取った。(15)
+Hex lines: 00444030 - 00444050
+Done (as “ＬＩＢＲＡＹ” ＧＩＶＥＮ。)(15)
+
+Step 7 --------
+
+Now even highly intelligent monsters can
+
+I hope it will become more accessible.
+
+これで知能が高い魔物も、(13)
+Hex lines: 00444050 - 00444060
+Done (as ＴＨＥＹ ＭＡＹ，)(9)
+
+入り込むようになればいいんだけど。(17)
+Hex lines: 00444060 - 00444080
+Done (as ＬＵＲＥ ＩＮＴＥＬＬＩＧＥＮＴ)(16)
+
+Step 8 --------
+
+By the way, when it comes to highly intelligent 
+
+monsters, I have the image of them being strong 
+
+monsters, but is it okay to collect them?
+
+ところで、知能が高い魔物となると、(18)
+Hex lines: 00444090 - 004440B0
+Done (as ＭＯＮＳＴＥＲＳ ＴＯ ＹＯＵＲ，)(17)
+
+強い魔物っていうイメージがあるんだけど、(20)
+Hex lines: 004440B0 - 004440D0
+Done (as ＤＵＮＧＥＯＮ。ＷＨＩＣＨ ＭＡＹ ＢＥ)(20)
+
+そんなの集めちゃって大丈夫かい？(16)
+Hex lines: 004440E0 - 00444100
+Done (as ＳＴＲＯＮＧＥＲ ＴＯＯ。)(13)
+
+*=================================================================================================================*
+
+Conversation 77:
+
+Occurs the next day after convo 75.
+
+Step 1 --------
+
+Already translated as "Can we talk?"
+
+Step 2 --------
+
+No, I showed it to you before,
+
+A crystal whose properties change depending on the attribute day.
+
+いや、この前、見せてもらっただろ、(18)
+Hex lines: 00446590 - 004465B0
+Done (as ＴＨＡＴ ＣＲＹＳＴＡＬ ＹＯＵ，)(17)
+
+属性日ごとに性質が変わるクリスタル。(18)
+Hex lines: 004465C0 - 004465E0
+Done (as ＳＨＯＷＥＤ ＭＥ ＥＡＲＬＩＥＲ。)(18)
+
+Step 3 --------
+
+Please order that for me too.
+
+I tried to create a room that takes advantage of this property.
+
+アレを僕も取り寄せてみてね、(15)
+Hex lines: 004465E0 - 00446600
+Done (as Ｉ ＭＡＤＥ Ａ ＲＯＯＭ，)(14)
+
+その性質を利用した部屋を作ってみたんだ。(20)
+Hex lines: 00446600 - 00446620
+Done (as ＴＨＡＴ ＲＥＰＬＩＣＡＴＥＳ ＩＴ。)(19)
+
+Step 4 --------
+
+A room whose influence on the surroundings changes depending on the attribute day.
+
+On fire days, the effect of the fire attribute is
+
+On windy days, the wind element will have an effect...
+
+属性日によって周囲に与える影響が変化する部屋。(24)
+Hex lines: 00446630 - 00446650
+Done (as Ａ ＲＯＯＭ ＷＨＯＳＥ ＥＦＦＥＣＴ，)(20)
+
+炎日には炎属性の影響を、(12)
+Hex lines: 00446660 - 00446670
+Done (as ＭＡＴＣＨＥＳ ＴＨＥ，)(12)
+
+風日には風属性の影響を・・って具合にね。(20)
+Hex lines: 00446670 - 004466A0
+Done (as ＡＴＴＲＩＢＵＴＥ ＤＡＹ。)(14)
+
+Step 5 --------
+
+It looks similar to the Guardian Jewel Room I made before.
+
+That changes depending on the guardian day,
+
+This time, it's a room that changes depending on the attribute day.
+
+以前作った、守護宝玉部屋に似てるよね。(20)
+Hex lines: 004466A0 - 004466C0
+Done (as ＩＴ ＬＯＯＫＳ ＳＩＭＩＬＡＲ ＴＯ，)(20)
+
+あれは守護日によって変化、(13)
+Hex lines: 004466C0 - 004466E0
+Done (as ＴＨＥ ＧＵＡＲＤＩＡＮ，)(13)
+
+今回のは、属性日によって変化する部屋。(19)
+Hex lines: 004466E0 - 00446700
+Done (as ＧＥＭ ＲＯＯＭ Ｉ ＭＡＤＥ。)(16)
+
+Step 6 --------
+
+Already translated as "Give it a try."
+
+Step 7 --------
+
+I received the "Attribute Crystal Room Kit".
+
+『属性水晶部屋キット』を受け取った。(19)
+Hex lines: 00446710 - 00446730
+Done (as ＧＯＴ “ＡＴＲ。ＣＲＹ”。)(14)
+
+Step 8 --------
+
+Already translated as "A kit for a 2D SM."
+
+*=================================================================================================================*
+
+Conversation 78:
+
+Step 1 --------
+
+Hey Arc.
+
+What's wrong...?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00449000 - 00449010
+Done (as ＷＨＡＴ ＤＯ ＹＯＵ，)(12)
+
+どうしたんだい・・・？(11)
+Hex lines: 00449020 - 00449030
+Done (as ＨＡＶＥ ＴＨＥＲＥ？)(11)
+
+Step 2 --------
+
+What what?
+
+Dishes made with fire rabbit meat?
+
+なになに？(6)
+Hex lines: 00449030 - 00449040
+Done (as ＦＩＲＥ，)(5)
+
+火ウサギの肉を使った料理？(13)
+Hex lines: 00449040 - 00449050
+Done (as ＨＡＲＥ ＭＥＡＴ？)(10)
+
+Step 3 --------
+
+Yeah.
+
+Fire rabbit meat...
+
+う～ん。(5)
+Hex lines: 00449060
+Done (as ＹＯＵ，)(4)
+
+火ウサギの肉か・・・。(11)
+Hex lines: 00449060 - 00449070
+Done (as ＣＯＵＬＤ ＭＡＫＥ。)(11)
+
+Step 4 --------
+
+Then maybe that hot pie.
+
+それなら、ホットな、あのパイかな。(18)
+Hex lines: 00449080 - 004490A0
+Done (as ＭＡＹＢＥ， Ａ ＭＥＡＴ ＰＩＥ。)(18)
+
+Step 5 --------
+
+A very hot all-red pie made with red 
+
+bat thigh meat and red alraune leaves!
+
+赤蝙蝠のもも肉と赤アルラウネの葉も使う、(21)
+Hex lines: 004490A0 - 004490D0
+Done (as ＭＡＤＥ ＷＩＴＨ ＲＥＤ ＢＡＴ，)(18)
+
+ベリーホットな赤尽くしパイ！！(15)
+Hex lines: 004490D0 - 004490F0
+Done (as ＴＨＩＧＨ ＡＮＤ ＲＥＤ)(13)
+
+Step 6 --------
+
+If you eat it when it's cold,
+
+It warms your body from the inside out.
+
+寒い時に食べると、(10)
+Hex lines: 004490F0 - 00449100
+Done (as ＡＬＲＡＵＮＥ，)(8)
+
+体が芯から温まるんだよね。(13)
+Hex lines: 00449100 - 00449120
+Done (as ＬＥＡＶＥＳ。)(7)
+
+Step 7 --------
+
+On hot days, it helps you sweat a lot and 
+
+also increases your appetite.
+
+暑い日にも、たくさん汗かいて、(16)
+Hex lines: 00449120 - 00449140
+Done (as ＩＴ ＲＡＩＳＥＳ ＹＯＵＲ，)(15)
+
+食欲増進効果もあるし。(11)
+Hex lines: 00449140 - 00449150
+Done (as ＡＰＰＥＴＩＴＥ。)(9)
+
+Step 8 --------
+
+Yes, I wrote the recipe.
+
+はい、レシピを書いたよ。(13)
+Hex lines: 00449160 - 00449170
+Done (as ＮＯＴＥ ＩＴ ＤＯＷＮ。)(13)
+
+Step 9 --------
+
+I received the recipe for "Bright Red Meat Pie."
+
+『真っ赤なミートパイ』のレシピを受け取った。(23)
+Hex lines: 00449170 - 004491A0
+Done (as ＬＥＡＲＮＥＤ “ＭＥＡＴ ＰＩＥ”。)(19)
+
+*=================================================================================================================*
+
+Conversation 79:
+
+Step 1 --------
+
+Hey Arc.
+
+What happened?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00444100 - 00444110
+Done (as ＨＥＬＬＯ。ＷＨＡＴＳ，)(12)
+
+どうしたんだい？(8)
+Hex lines: 00444110 - 00444120
+Done (as ＷＲＯＮＧ？)(6)
+
+Step 2 --------
+
+···I see.
+
+・・・なるほど。(9)
+Hex lines: 00444130 - 00444140
+Done (as Ｉ ＳＥＥ。。。)(8)
+
+Step 3 --------
+
+A pack of silver wolves...
+
+Do you need a slightly larger room to accommodate a group?
+
+銀狼の群れか・・・。(11)
+Hex lines: 00444140 - 00444150
+Done (as ＷＯＬＦ ＰＡＣＫ。)(10)
+
+群れとなると少し大きな部屋じゃないとダメかな？(23)
+Hex lines: 00444150 - 00444180
+Done (as ＹＯＵ ＮＥＥＤ Ａ ＬＡＲＧＥ ＲＯＯＭ？)(22)
+
+Step 4 --------
+
+I understand.
+
+I'd be in trouble too if I couldn't buy wool scarves anymore.
+
+Let's consider a trap for animals.
+
+分かったよ。(7)
+Hex lines: 00444180 - 00444190
+Done (as ＩＤ ＢＥ，)(6)
+
+僕もウールのマフラーが買えなくなると困るからね。(24)
+Hex lines: 00444190 - 004441C0
+Done (as ＣＯＬＤ ＴＯＯ ＩＦ Ｉ ＣＯＵＬＤ ＮＯＴ，)(24)
+
+獣向きの罠を考えてみよう。(13)
+Hex lines: 004441C0 - 004441E0
+Done (as ＧＥＴ Ａ ＳＣＡＲＦ。)(12)
+
+*=================================================================================================================*
+
+Conversation 80:
+
+Occurs once player has some blue alraune leaves.
+
+Step 1 --------
+
+Already translated as "Hey -player name-".
+
+Step 2 --------
+
+Huh?
+
+This refreshing scent・・・
+
+By any chance, have you got some blue alraune leaves?
+
+んっ？(4)
+Hex lines: 00448A10
+Done (as ＩＳ，)(3)
+
+この清々しい香りは・・・、(13)
+Hex lines: 00448A10 - 00448A30
+Done (as ＴＨＡＴ Ｉ ＳＭＥＬＬ，)(13)
+
+ひょっとして、青アルラウネの葉を手に入れた？(22)
+Hex lines: 00448A30 - 00448A50
+Done (as ＢＬＵＥ ＡＬＲＡＵＮＥ ＬＥＡＶＥＳ？)(20)
+
+Step 3 --------
+
+Ah, I knew it.
+
+The scent of these leaves is very nice.
+
+ああ、やっぱり。(9)
+Hex lines: 00448A60 - 00448A70
+Done (as ＩＴ ＨＡＳ，)(7)
+
+この葉の香り、とても良い香りだよね。(18)
+Hex lines: 00448A70 - 00448A90
+Done (as Ａ ＮＩＣＥ ＳＣＥＮＴ。)(13)
+
+Step 4 --------
+
+I want to eat that stew.
+
+あのシチューを食べたくなるなぁ。(17)
+Hex lines: 00448A90 - 00448AB0
+Done (as ＣＡＮ ＭＡＫＥ Ａ ＳＴＥＷ。)(16)
+
+Step 5 --------
+
+Hey Arc, do you have any 
+
+blue bat thighs or green frog meat?
+
+そうだ、＠ＰＬＹＥＲ君、(13)
+Hex lines: 00448AC0 - 00448AD0
+Done (as ＷＩＴＨ ＢＬＵＥ ＢＡＴ)(13)
+
+青コウモリのもも肉と青蛙の肉、(15) 
+Hex lines: 00448AD0 - 00448AF0
+Done (as ＴＨＩＧＨ ＆ ＴＯＡＤ，)(13)
+
+持ってないかな？(8)
+Hex lines: 00448AF0 - 00448B00
+Done (as ＭＥＡＴ。)(5)
+
+Step 6 --------
+
+Yay!
+
+If you have both, you can make a refreshing stew.
+
+やった！(5)
+Hex lines: 00448B00 - 00448B10
+Done (as ＭＡＫＥＳ)(5)
+
+両方あるなら、気分爽快シチューが作れるよ。(21)
+Hex lines: 00448B10 - 00448B30
+Done (as ＦＯＲ ＲＥＦＲＥＳＨＩＮＧ ＳＴＥＷ。)(20)
+
+Step 7 --------
+
+The refreshing scent of blue alder leaves
+
+It goes straight through your nose and has a very refreshing taste.
+
+青アルラウネの葉の清々しい香りが(17)
+Hex lines: 00448B40 - 00448B60
+Done (as ＧＯＥＳ ＴＨＲＯＵＧＨ ＹＯＵＲ)(17)
+
+鼻腔に抜けて、なかなか爽やかな味わいだよ。(21)
+Hex lines: 00448B60 - 00448B80
+Done (as ＮＯＳＥ ＦＯＲ Ａ ＮＩＣＥ ＭＥＡＬ。)(21)
+
+Step 8 --------
+
+If you like, please give it a try.
+
+よかったら、一度試してみてよ。(16)
+Hex lines: 00448B90 - 00448BB0
+Done (as ＧＩＶＥ ＩＴ Ａ ＴＲＹ。)(14)
+
+Step 9 --------
+
+I received the recipe for "Refreshing Stew."
+
+『気分爽快シチュー』のレシピを受け取った。(22)
+Hex lines: 00448BB0 - 00448BE0
+Done (as ＬＥＡＲＮＥＤ “ＲＥＦ。ＳＴＥＷ”。)(19)
+
+*=================================================================================================================*
+
+Conversation 81:
+
+Occurs the next day after convo 79.
+
+Step 1 --------
+
+Arc, I made it.
+
+A room for inviting beasts.
+
+＠ＰＬＹＥＲ君、出来てるよ。(15)
+Hex lines: 004441E0 - 00444200
+Done (as Ｉ ＭＡＤＥ Ａ ＲＯＯＭ，)(14)
+
+獣を呼び込むための部屋。(12)
+Hex lines: 00444200 - 00444210
+Done (as ＦＯＲ ＢＥＡＳＴＳ。)(11)
+
+Step 2 --------
+
+It's a "beast's nest kit" for long rooms!
+
+It's large enough for a pack of wolves to rest together!
+
+長部屋用の『獣の巣キット』だ！(16)
+Hex lines: 00444220 - 00444230
+Done (as Ａ “ＢＥＡＳＴ ＬＡＩＲ”，)(15)
+
+狼の群れもまとめて休めるゆとりのサイズ！(20)
+Hex lines: 00444240 - 00444260
+Done (as ＦＯＲ ＴＨＥ ＷＯＬＶＥＳ。)(15)
+
+Step 3 --------
+
+This should be able to attract a pack of silver wolves.
+
+これなら、銀狼の群れも呼び込めるはずだよ。(22)
+Hex lines: 00444260 - 00444290
+Done (as ＥＶＥＮ ＳＩＬＶＥＲ ＷＯＬＶＥＳ。)(19)
+
+Step 4 --------
+
+Of course this is a service!
+
+もちろんこれはサービスさ！(14)
+Hex lines: 00444290 - 004442B0
+Done (as ＧＩＶＥ ＩＴ Ａ ＴＲＹ！)(14)
+
+Step 5 --------
+
+I received the Beast's Lair Kit.
+
+『獣の巣キット』を受け取った。(16)
+Hex lines: 004442B0 - 004442D0
+Done (as ＧＯＴ “ＢＳＴ。ＬＲ”。)(13)
+
+*=================================================================================================================*
+
+Conversation 82:
+
+Unlocked via Sophia convo 26.
+
+Step 1 --------
+
+Frederick:
+
+East country style building material?
+
+You need it to lure out your daughter's avengers, don't you?
+
+―――東国風の建材？(11)
+Hex lines: 004442E0 - 004442F0
+Done (as ＹＯＵ ＮＥＥＤ Ａ，)(11)
+
+そちらのお嬢さんの仇を誘い出すために(18)
+Hex lines: 004442F0 - 00444310
+Done (as ＯＲＩＥＮＴＡＬ ＳＴＹＬＥ，)(15)
+
+必要なんだね？(7)
+Hex lines: 00444310 - 00444320
+Done (as ＲＯＯＭ？)(5)
+
+Step 2 --------
+
+Aoi:
+
+yes.
+
+Apparently so.
+
+はい。(4)
+Hex lines: 00444320 - 00444330
+Done (as ＹＥＳ。)(4)
+
+どうやら、そのようです。(12)
+Hex lines: 00444330 - 00444340
+Done (as ＡＰＰＡＲＥＮＴＬＹ。)(11)
+
+Step 3 --------
+
+Frederick:
+
+An oriental-style room...。
+
+In that case, that might be a good choice.
+
+東国風の部屋か・・・。(12)
+Hex lines: 00444350 - 00444360
+Done (as ＯＲＩＥＮＴＡＬ，)(9)
+
+それなら、あれがいいかもしれないな。(18)
+Hex lines: 00444360 - 00444380
+Done (as ＳＴＹＬＥ ＲＯＯＭ。。。)(13)
+
+Step 4 --------
+
+I came up with a good motif.
+
+That's definitely it.
+
+いいモチーフを思いついたよ。(15)
+Hex lines: 00444390 - 004443A0
+Done (as Ｉ ＣＡＮ ＴＨＩＮＫ ＯＦ，)(15)
+
+あれならきっと間違いなしだ。(14)
+Hex lines: 004443A0 - 004443C0
+Done (as Ａ ＧＯＯＤ ＣＨＯＩＣＥ。)(14)
+
+Step 5 --------
+
+Aoi:
+
+I'm sorry.
+
+Well then, Mr. Frederick, I look forward to working with you.
+
+かたじけない。(8)
+Hex lines: 004443C0 - 004443D0
+Done (as ＴＨＡＮＫ，)(6)
+
+それでは、フレデリック殿、(13) 
+Hex lines: 004443D0 - 004443F0
+Done (as ＹＯＵ ＳＯ ＭＵＣＨ，)(12)
+
+よろしくお願いします。(11)
+Hex lines: 004443F0 - 00444400
+Done (as ＦＲＥＤＥＲＩＣＫ。)(10)
+
+*=================================================================================================================*
+
+Conversation 83:
+
+Occurs the following day, after convo 82.
+
+Step 1 --------
+
+Frederick:
+
+When I heard that this was the oriental style,
+
+That's what I came up with.
+
+これが東国風と聞いてまっさきに(16)
+Hex lines: 00444410 - 00444420
+Done (as Ｉ ＭＡＤＥ ＳＯＭＥ，)(11)
+
+思いついたものだよ。(10)
+Hex lines: 00444430 - 00444440
+Done (as ＮＥＷ ＲＯＯＭＳ。)(10)
+
+Step 2 --------
+
+Tatami room in the tea room.
+
+It perfectly expresses the atmosphere of wabi-sabi, doesn't it?
+
+茶室に座敷。(6)
+Hex lines: 00444440 - 00444450
+Done (as ＢＯＴＨ，)(5)
+
+侘び寂びの雰囲気が見事に表現されてるだろ？(21)
+Hex lines: 00444450 - 00444470
+Done (as ＳＨＯＵＬＤ ＢＥ ＳＵＩＴＡＢＬＥ。)(19)
+
+Step 3 --------
+
+The "Tea Room Kit" is for a 1D small room,
+
+The "Zashiki Kit" is a renovation kit for a 1D middle room.
+
+『茶室キット』は１Ｄ小部屋用、(16)
+Hex lines: 00444480 - 004444A0
+Done (as ＴＥＡ ＲＯＯＭ ＩＳ ＦＯＲ，)(16)
+
+『座敷キット』は１Ｄ中部屋用の改修キットだからね。(25)
+Hex lines: 004444A0 - 004444D0
+Done (as １Ｄ ＳＭ ＆ ＰＡＲＬＯＲ ＦＯＲ １Ｄ ＭＤ。)(25)
+
+Step 4 --------
+
+It took a lot of effort to express this quaintness.
+
+この趣を表現するには、ずいぶんと苦労したよ。(23)
+Hex lines: 004444D0 - 00444500
+Done (as ＩＴ ＴＯＯＫ ＳＯＭＥ ＥＦＦＯＲＴ。)(20)
+
+Step 5 --------
+
+What do you think?
+
+I think it has a nice flavor...
+
+どうかな？(6)
+Hex lines: 00444500 - 00444510
+Done (as ＷＨＡＴ，)(5)
+
+いい味でてると思うんだけど・・・。(17)
+Hex lines: 00444510 - 00444530
+Done (as ＤＯ ＹＯＵ ＴＨＩＮＫ？)(13)
+
+Step 6 --------
+
+Aoi:
+
+It's perfect!
+
+Lord Frederick!!
+
+完璧です！！(7)
+Hex lines: 00444530 - 00444540
+Done (as ＴＨＥＩＲ，)(6)
+
+フレデリック殿！！(9)
+Hex lines: 00444540 - 00444550
+Done (as ＰＥＲＦＥＣＴ！)(8)
+
+Step 7 --------
+
+It somehow makes me feel calm.
+
+It's a nostalgic, hometown smell.
+
+なんだか、落ち着きますね～。(15)
+Hex lines: 00444550 - 00444570
+Done (as ＲＥＭＩＮＤＳ ＭＥ ＯＦ，)(14)
+
+懐かしい、ふるさとの匂いです。(15)
+Hex lines: 00444570 - 00444590
+Done (as ＨＯＭＥ。ＴＨＥ ＳＭＥＬＬ。)(15)
+
+Step 8 --------
+
+This room will surely lure him out.
+
+この部屋なら、ヤツも誘い出されるでしょう。(22)
+Hex lines: 00444590 - 004445C0
+Done (as ＴＨＥＹ ＷＩＬＬ ＬＵＲＥ ＨＩＭ。)(19)
+
+Step 9 --------
+
+Now let me go back to taking care of the kunai.
+
+Doron!
+
+それでは、クナイの手入れに戻らせていただきます。(25)
+Hex lines: 004445C0 - 004445F0
+Done (as ＮＯＷ Ｉ ＣＡＮ ＴＡＫＥ ＣＡＲＥ ＯＦ，)(23)
+
+どろん！！(5)
+Hex lines: 004445F0 - 00444600
+Done (as ＨＩＭ！！)(5)
+
+Step 10 --------
+
+Frederick: ・・・。
+
+Step 11 --------
+
+Well then, I think I'll start mass-producing an Eastern style room.
+
+Oh, here's a free gift, so take it.
+
+それじゃあ、東国風の部屋も量産に入ろうかな。(23)
+Hex lines: 00444600 - 00444630
+Done (as Ｉ ＷＩＬＬ ＭＡＫＥ ＭＯＲＥ。ＯＨ，)(20)
+
+ああ、これはサービスするから、受け取って。(21)
+Hex lines: 00444630 - 00444660
+Done (as ＨＥＲＥ ＩＳ Ａ ＦＲＥＥ ＧＩＦＴ。)(20)
+
+Step 12 --------
+
+I received the "Tea Room Kit" and the "Zashiki Kit".
+
+『茶室キット』と『座敷キット』を(17)
+Hex lines: 00444660 - 00444680
+Done (as “ＰＡＲＬＯＲ”＆“ＴＥＡ。Ｒ”，)(17)
+
+受け取った。(6)
+Hex lines: 00444680 - 00444690
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 84:
+
+Occurs once player gets C-Class permit.
+
+Step 1 --------
+
+Already translated as "Welcome -player name-."
+
+Step 2 --------
+
+Player: ・・・。
+
+Step 3 --------
+
+Already translated as "New permit?"
+
+Step 4 --------
+
+Congratulations on that.
+
+それは、おめでとう。(11)
+Hex lines: 0043FFD0 - 0043FFE0
+Done (as ＧＯＯＤ ＷＯＲＫ。)(10)
+
+Step 5 --------
+
+C class license means...
+
+It looks like you can create a dungeon up to 13 floors.
+
+Ｃクラスライセンスということは・・・、(20)
+Hex lines: 0043FFE0 - 00440010
+Done (as ＹＯＵ ＣＡＮ ＮＯＷ ＢＵＩＬＤ ＵＰ)(20)
+
+１３フロアまで迷宮を作れるようだね。(18)
+Hex lines: 00440010 - 00440030
+Done (as ＴＯ １３ ＦＬＯＯＲＳ ＤＯＷＮ？)(18)
+
+Step 6 --------
+
+Already translated as "Ill add more staircase
+Rooms."
+
+Step 7 --------
+
+If you come this far, you want to go as far as you can.
+
+Hey.
+
+ここまできたら、行ける所まで行って欲しくなる(23)
+Hex lines: 00440030 - 00440060
+Done (as ＧＯ ＡＳ ＦＡＲ ＡＳ ＹＯＵ ＣＡＮ。)(21)
+
+*=================================================================================================================*
+
+Conversation 85:
+
+Unlocked via Elena convo 70.
+
+Step 1 --------
+
+A doll from a haunted house?!
+
+幽霊屋敷の人形だって！？(13)
+Hex lines: 00444690 - 004446B0
+Done (as Ａ ＤＥＭＯＮ ＤＯＬＬ？)(13)
+
+Step 2 --------
+
+Yeah.
+
+That's fine though.
+
+う～ん。(5)
+Hex lines: 004446B0
+Done (as ＴＨＡＴ，)(5)
+
+それは、いいけど。(9)
+Hex lines: 004446B0 - 004446C0
+Done (as ＩＳ ＦＩＮＥ。)(8)
+
+Step 3 --------
+
+Is that really a demon?
+
+There's no way it's a ghost...
+
+それって本当に魔物なのかい？(15)
+Hex lines: 004446D0 - 004446F0
+Done (as ＴＨＥＲＥ ＩＳ ＮＯ ＷＡＹ)(15)
+
+まさか、幽霊なんてことは・・・。(16)
+Hex lines: 004446F0 - 00444710
+Done (as ＩＴＳ Ａ ＧＨＯＳＴ。。。)(14)
+
+Step 4 --------
+
+It's the job of a labyrinth master to confirm such unlikely possibilities!
+
+...Isn't it?
+
+そんなまさかも確かめるのが迷宮師の仕事！！(22)
+Hex lines: 00444710 - 00444730
+Done (as ＩＴＳ ＹＯＵＲ ＪＯＢ ＴＯ ＦＩＮＤ，)(21)
+
+・・・ではないか？(9)
+Hex lines: 00444740 - 00444750
+Done (as ＴＨＡＴ ＯＵＴ？)(9)
+
+Step 5 --------
+
+An old mansion...
+
+Deliberately creating an old-fashioned feel tickles the artisan's spirit.
+
+古びた屋敷ね・・・。(11)
+Hex lines: 00444750 - 00444760
+Done (as ＡＮ ＯＬＤ，)(7)
+
+あえて、古びた感じを演出するのが、(17)
+Hex lines: 00444760 - 00444780
+Done (as ＷＥＳＴＥＲＮ ＳＴＹＬＥ，)(14)
+
+職人魂をくすぐるじゃないか。(14)
+Hex lines: 00444780 - 004447A0
+Done (as ＭＡＮＳＩＯＮ。。。)(10)
+
+*=================================================================================================================*
+
+Conversation 86:
+
+Occurs the next day after convo 85.
+
+Step 1 --------
+
+-player name-, are you ready?
+
+＠ＰＬＹＥＲ君、覚悟は出来てるかい。(19)
+Hex lines: 004447A0 - 004447D0
+Done (as ＡＲＥ ＹＯＵ ＲＥＡＤＹ？)(14)
+
+Step 2 --------
+
+A room for inviting evil spirits
+
+I even felt a bit creeped out while making it.
+
+悪霊を呼び込むための部屋、(14)
+Hex lines: 004447D0 - 004447E0
+Done (as Ｉ ＭＡＤＥ ＲＯＯＭＳ，)(14)
+
+作ってて自分でも気味が悪くなったよ。(18)
+Hex lines: 004447F0 - 00444810
+Done (as ＦＯＲ ＥＶＩＬ ＳＰＩＲＩＴＳ。)(17)
+
+Step 3 --------
+
+"Demon Room Kit" for 1D small rooms and
+
+"Ghost Garden Kit" for 2D medium-sized rooms,
+
+I made two types, but was that too much?
+
+１Ｄ小部屋用の『悪霊の間キット』と(18)
+Hex lines: 00444810 - 00444830
+Done (as “ＳＰ。Ｒ” ＦＯＲ １Ｄ ＳＭ ＆)(18)
+
+２Ｄ中部屋用の『亡霊の庭キット』、(17)
+Hex lines: 00444830 - 00444850
+Done (as “ＧＳ。Ｇ” ＦＯＲ ２Ｄ ＭＤ，)(17)
+
+２種類作ったけど余計だったかな？(16)
+Hex lines: 00444860 - 00444870
+Done (as ＴＹＰＥ ＲＯＯＭＳ。)(11)
+
+Step 4 --------
+
+I'm scared too, so can you please take it away quickly?
+
+僕も怖いから早く持って行ってくれるかな・・・。(24)
+Hex lines: 00444880 - 004448B0
+Done (as ＴＨＥＹ ＣＲＥＥＰ ＭＥ ＯＵＴ。。。)(20)
+
+Step 5 --------
+
+I received the "Demon's Chamber Kit" and the "Ghost Garden Kit."
+
+『悪霊の間キット』と『亡霊の庭キット』を(21)
+Hex lines: 004448B0 - 004448E0
+Done (as “ＳＰ。Ｒ” ＆ “ＧＳ。Ｇ”，)(16)
+
+受け取った。(6)
+Hex lines: 004448E0
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 87:
+
+Exactly the same conversation as convo 36, except for the final step. This one is when player has a iron
+lock.
+
+Step 1 --------
+
+Already translated as "Oh?
+Thats..."
+
+Step 2 --------
+
+Already translated as "A lock."
+
+Step 3 --------
+
+Already translated as "For a treasure room."
+
+Step 4 --------
+
+Already translated as "Like one?"
+
+Step 5 --------
+
+Already translated as "Have it done by
+Tomorrow."
+
+Step 6 --------
+
+I gave the Iron Lock to Frederick.
+
+フレデリックに『鉄の錠前』を渡した。(19)
+Hex lines: 0044C3B0 - 0044C3D0
+Done (as ＧＡＶＥ “Ｉ。ＬＫ”。)(12)
+
+*=================================================================================================================*
+
+Conversation 88:
+
+Exactly the same conversation as convo 38, except for the final step.
+
+Step 1 --------
+
+Already translated as "Hey -player name-."
+
+Step 2 --------
+
+Already translated as "Treasure,"
+
+Step 3 --------
+
+Already translated as "Room is
+Done."
+
+Step 4 --------
+
+I received the "Iron Treasure Room Kit."
+
+『鉄の宝部屋キット』を受け取った。(18)
+Hex lines: 0044C420 - 0044C440
+Done (as ＧＯＴ “ＩＲＯＮ。ＴＲ”。)(14)
+
+*=================================================================================================================*
+
+Conversation 89:
+
+Occurs once player has B-Class permit.
+
+Step 1 --------
+
+Are you worried, Arc?
+
+悩み事かい、＠ＰＬＹＥＲ君。(15)
+Hex lines: 00440070 - 00440090
+Done (as ＷＨＡＴＳ ＷＲＯＮＧ？)(12)
+
+Step 2 --------
+
+Player: ・・・。
+
+Step 3 --------
+
+License promotion!?
+
+ライセンス昇格！？(10)
+Hex lines: 00440090 - 004400A0
+Done (as Ｂ－ＣＬＡＳＳ？)(8)
+
+Step 4 --------
+
+Thats great!!
+
+それは、良かったじゃないか！！(16)
+Hex lines: 004400A0 - 004400C0
+Done (as ＴＨＡＴＳ ＧＲＥＡＴ！！)(13)
+
+Step 5 --------
+
+...It seems like there's some kind of situation going on.
+
+Is the road closed?
+
+・・・なんだか、事情がありそうだけど。(20)
+Hex lines: 004400D0 - 004400F0
+Done (as ＩＳ ＴＨＥＲＥ Ａ ＰＡＴＨ，)(16)
+
+道は閉ざされてしまったのかい？(15)
+Hex lines: 004400F0 - 00440110
+Done (as ＦＯＲＷＡＲＤ？)(8)
+
+Step 6 --------
+
+The path to follow... A
+
+Well...if there's still a path we can take, then let's give it our best shot.
+
+進むべき道・・・、(10)
+Hex lines: 00440110 - 00440120
+Done (as ＩＦ ＴＨＥＲＥ，)(9)
+
+いや・・・進むことの出来る道がまだあるなら、(22) 
+Hex lines: 00440120 - 00440150
+Done (as ＩＳ Ａ ＰＡＴＨ ＦＯＲＷＡＲＤ ＬＥＴＳ)(22)
+
+がんばってみようじゃない。(13)
+Hex lines: 00440150 - 00440170
+Done (as ＴＲＹ ＯＵＲ ＢＥＳＴ。)(13)
+
+Step 7 --------
+
+All I can do is provide the building materials.
+
+・・・僕には建材を用意することしかできないけどね。(26)
+Hex lines: 00440170 - 004401A0
+Done (as ＩＬＬ ＭＡＫＥ ＭＯＲＥ ＳＴＡＩＲＣＡＳＥＳ。)(25)
+
+Step 8 --------
+
+I'll have the staircase room kit in stock.
+
+階段部屋キットは店に出しておくよ。(18)
+Hex lines: 004401A0 - 004401C0
+Done (as ＢＥ ＲＥＡＤＹ ＴＯＭＯＲＲＯＷ。)(18)
+
+*=================================================================================================================*
+
+Conversation 90:
+
+Step 1 --------
+
+You want to summon a monster that is skilled in magic...?
+
+今度は魔法を得意とする魔物を(15)
+Hex lines: 00444B50 - 00444B70
+Done (as ＷＡＮＴ ＴＯ ＬＵＲＥ，)(13)
+
+呼び込みたい・・・？(10)
+Hex lines: 00444B70 - 00444B80
+Done (as ＭＯＮＳＴＥＲＳ)(8)
+
+Step 2 --------
+
+Sounds interesting.
+
+I'll give it a try.
+
+おもしろそうだね。(10)
+Hex lines: 00444B80 - 00444B90
+Done (as ＳＫＩＬＬＥＤ ＩＮ)(10)
+
+やってみるよ。(7)
+Hex lines: 00444BA0
+Done (as ＭＡＧＩＣ？)(6)
+
+Step 3 --------
+
+The image of a wizard, perhaps...
+
+魔法使いのイメージか・・・。(15)
+Hex lines: 00444BB0 - 00444BC0
+Done (as Ａ ＷＩＺＡＲＤ ＭＡＹＢＥ？)(15)
+
+Step 4 --------
+
+Vivi, the witch girl at the pharmacy, I'm sure she said she was good at magic.
+
+...I'll ask her for advice.
+
+薬屋の魔女っ子ヴィヴィちゃん、(16)
+Hex lines: 00444BD0 - 00444BE0
+Done (as Ｉ ＷＩＬＬ ＡＳＫ ＶＩＶＩ，)(16)
+
+確か魔法が得意って言ってたな。(15)
+Hex lines: 00444BF0 - 00444C00
+Done (as ＡＴ ＴＨＥ ＰＨＡＲＭＡＣＹ)(15)
+
+・・・相談してみるか。(11)
+Hex lines: 00444C10 - 00444C20
+Done (as ＦＯＲ ＡＤＶＩＣＥ。)(11)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+yeah!?
+
+-player name-, what's wrong?
+
+ん！？(4)
+Hex lines: 00444C20
+Done (as ＨＵＨ？)(4)
+
+＠ＰＬＹＥＲ君、どうかしたかい？(16)
+Hex lines: 00444C30 - 00444C40
+Done (as ＠ＰＬＹＥＲ， ＹＯＵ ＯＫ？)(15)
+
+*=================================================================================================================*
+
+Conversation 91:
+
+Unlocked via Sophia Quest Hints - Thief King's Disciple
+
+Step 1 --------
+
+The town is abuzz with rumors
+
+Should we lure in the disciple of the King of Thieves...?
+
+町で噂になっている(10)
+Hex lines: 004448F0 - 00444900
+Done (as ＴＨＩＥＦ，)(6)
+
+盗賊王の弟子を誘い込むか・・・。(16)
+Hex lines: 00444900 - 00444920
+Done (as ＫＩＮＧＳ ＤＩＳＣＩＰＬＥ？)(15)
+
+Step 2 --------
+
+I've heard the rumors too.
+
+I'm pretty sure he's a thief who targets expensive weapons...
+
+僕も噂は耳にしたことがあるよ。(16)
+Hex lines: 00444920 - 00444940
+Done (as ＴＨＥ ＴＨＩＥＦ ＬＩＫＥＳ，)(16)
+
+確か、高価な武具を狙う盗賊なんだっけ・・・？(22)
+Hex lines: 00444940 - 00444970
+Done (as ＥＸＰＥＮＳＩＶＥ ＷＥＡＰＯＮＳ？)(18)
+
+Step 3 --------
+
+Player: ・・・。
+
+Step 4 --------
+
+I see...
+
+Will it attract monsters obsessed with weapons?
+
+なるほど・・・、(9)
+Hex lines: 00444970 - 00444980
+Done (as ＹＯＵ ＮＥＥＤ，)(9)
+
+武具に執着する魔物を呼ぶ込むか・・・。(19)
+Hex lines: 00444980 - 004449A0
+Done (as Ａ ＲＯＯＭ ＴＯ ＬＵＲＥ ＨＩＭ？)(19)
+
+Step 5 --------
+
+Got it, Arc.
+
+I'll cooperate with you.
+
+分かったよ、＠ＰＬＹＥＲ君。(15)
+Hex lines: 004449B0 - 004449D0
+Done (as Ｉ ＷＩＬＬ ＨＥＬＰ ＹＯＵ)(15)
+
+協力させてもらうよ。(10)
+Hex lines: 004449D0 - 004449E0
+Done (as ＯＵＴ。)(4)
+
+Step 6 --------
+
+Or weapons...?
+
+Maybe I should talk to Guido about it...
+
+武具か・・・。(8)
+Hex lines: 004449E0 - 004449F0
+Done (as Ｉ ＷＩＬＬ，)(7)
+
+ギドさんに相談してみようかな・・・。(18)
+Hex lines: 004449F0 - 00444A10
+Done (as ＳＰＥＡＫ ＷＩＴＨ ＧＵＩＤＯ。。)(18)
+
+*=================================================================================================================*
+
+Conversation 92:
+
+Occurs after convo 91, the following day.
+
+Step 1 --------
+
+I tried making an armory, but what do you think?
+
+武具庫、作ってみたけど、どうかな？(18)
+Hex lines: 00444A20 - 00444A40
+Done (as Ｉ ＭＡＤＥ ＡＮ ＡＲＭＯＲＹ。)(17)
+
+Step 2 --------
+
+Yes, it's a room to lure the King of Thieves' apprentices.
+
+そう、盗賊王の弟子を誘いこむための部屋だよ。(23)
+Hex lines: 00444A40 - 00444A70
+Done (as ＴＯ ＬＵＲＥ ＴＨＥ ＤＩＳＣＩＰＬＥ。)(21)
+
+Step 3 --------
+
+Would you like to see the "Armory Kit" for the corner room?
+
+角部屋用の『武具庫キット』、見てくれないか？(23)
+Hex lines: 00444A70 - 00444AA0
+Done (as ＩＴＳ ＦＯＲ ＣＯＲＮＥＲ ＲＯＯＭＳ。)(21)
+
+Step 4 --------
+
+What do you think...?
+
+どうだろう・・・？(10)
+Hex lines: 00444AA0 - 00444AB0
+Done (as ＬＩＫＥ ＩＴ？)(8)
+
+Step 5 --------
+
+It seems like humanoid monsters will gather there though.
+
+人型の魔物は集まりそうではあるけどね。(20)
+Hex lines: 00444AC0 - 00444AE0
+Done (as ＨＵＭＡＮＯＩＤＳ ＬＩＫＥ ＩＴ。)(18)
+
+Step 6 --------
+
+Nothing ventured, nothing gained!
+
+Just like vintage wine,
+
+you never know until you open it.
+
+モノは試し！(7)
+Hex lines: 00444AE0 - 00444AF0
+Done (as ＧＩＶＥ ＩＴ)(7)
+
+年代物のワインと一緒で、(12)
+Hex lines: 00444AF0 - 00444B10
+Done (as Ａ ＴＲＹ ＩＮ，)(9)
+
+開けてみるまで分からないよね。(15)
+Hex lines: 00444B10 - 00444B30
+Done (as ＹＯＵＲ ＤＵＮＧＥＯＮ。)(13)
+
+Step 7 --------
+
+I received the Armory Kit.
+
+『武具庫キット』を受け取った。(16)
+Hex lines: 00444B30 - 00444B50
+Done (as ＧＯＴ “ＡＲＭＯＲＹ”。)(13)
+
+*=================================================================================================================*
+
+Conversation 93:
+
+Occurs after convo 90, the following day.
+
+Step 1 --------
+
+What's with that worried look?
+
+何だい、その心配そうな顔は？(15)
+Hex lines: 00444C50 - 00444C70
+Done (as ＹＯＵ ＯＫ ＠ＰＬＹＥＲ？)(14)
+
+Step 2 --------
+
+It's perfectly finished, magical building materials.
+
+ちゃんと完成しているよ、魔法の建材。(19)
+Hex lines: 00444C70 - 00444C90
+Done (as ＭＡＧＩＣ ＭＡＴＳ ＭＡＤＥ。)(16)
+
+Step 3 --------
+
+"Magic Passageway Kit" for the passageway and
+
+"Magic Room Kit" for a 1D medium-sized room.
+
+通路用の『魔法通路キット』と(15)
+Hex lines: 00444C90 - 00444CB0
+Done (as “ＭＡＧＩＣ。Ｃ” ＡＮＤ，)(14)
+
+１Ｄ中部屋用の『魔法部屋キット』。(17)
+Hex lines: 00444CB0 - 00444CD0
+Done (as “ＭＡＧＩＣ。Ｒ”。)(10)
+
+Step 4 --------
+
+This time, the witch has given her approval,
+
+It's perfect.
+
+今回は、魔女のお墨付きだから、(16)
+Hex lines: 00444CE0 - 00444CF0
+Done (as ＶＩＶＩ ＡＰＰＲＯＶＥＤ，)(14)
+
+バッチリだよ。(7)
+Hex lines: 00444D00
+Done (as ＴＨＥＭ。)(5)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+Huh?
+
+Is there something that bothers you?
+
+あれ？(4)
+Hex lines: 00444D10
+Done (as ＩＳ，)(3)
+
+何か気になることでもあるのかい？(16)
+Hex lines: 00444D10 - 00444D30
+Done (as ＳＯＭＥＴＨＩＮＧ ＷＲＯＮＧ？)(16)
+
+Step 7 --------
+
+Oh, I see!
+
+If lots of wizards settle in, it'll be tough to defeat them, right?
+
+そうか！(5)
+Hex lines: 00444D30 - 00444D40
+Done (as ＹＯＵ，)(4)
+
+魔法使いがたくさん住みついたら、(16)
+Hex lines: 00444D40 - 00444D60
+Done (as ＭＡＹ ＳＥＥ ＷＩＺＡＲＤＳ，)(16)
+
+倒すのに苦労するよね。(11)
+Hex lines: 00444D60 - 00444D70
+Done (as ＳＨＯＷＩＮＧ ＵＰ。)(11)
+
+Step 8 --------
+
+Well, if we gradually increase the number of rooms,
+
+I guess it's okay.
+
+Hahahaha...
+
+まあ、徐々に部屋数を増やしていけば(18)
+Hex lines: 00444D80 - 00444DA0
+Done (as ＩＴ ＭＡＹ ＢＥ ＨＡＲＤ ＩＦ，)(18)
+
+いいんじゃないかな。(10)
+Hex lines: 00444DA0 - 00444DB0
+Done (as ＬＯＴＳ ＭＯＶＥ，)(10)
+
+アハハハ・・・。(8)
+Hex lines: 00444DB0 - 00444DC0
+Done (as ＩＮ。)(3)
+
+Step 9 --------
+
+I received the "Magic Passage Kit" and the "Magic Room Kit".
+
+『魔法通路キット』と『魔法部屋キット』を(21)
+Hex lines: 00444DC0 - 00444DF0
+Done (as “ＭＡＧＩＣ。Ｃ” ＆ “ＭＡＧＩＣ。Ｒ”)(21)
+
+受け取った。(6)
+Hex lines: 00444DF0 - 00444E00
+Done (as ＧＩＶＥＮ。)(6)
+
+*=================================================================================================================*
+
+Conversation 94:
+
+Step 1 --------
+
+Ugh, this is tough...
+
+はぁぁ、弱ったなぁ・・・。(14)
+Hex lines: 00446C90 - 00446CA0
+Done (as ＩＴＳ ＴＯＵＧＨ。。。)(12)
+
+Step 2 --------
+
+Oh, Arc, welcome...
+
+あ、＠ＰＬＹＥＲ君、いらっしゃい・・・。(21)
+Hex lines: 00446CB0 - 00446CD0
+Done (as ＯＨ ＠ＰＬＹＥＲ， ＷＥＬＣＯＭＥ。)(19) 
+
+Step 3 --------
+
+Arc,
+
+I'm sorry to ask, but could you do me another favor?
+
+・・・＠ＰＬＹＥＲ君、(12)
+Hex lines: 00446CD0 - 00446CF0
+Done (as ＣＯＵＬＤ ＹＯＵ，)(10)
+
+悪いんだけど、また頼まれてくれないかな。(20)
+Hex lines: 00446CF0 - 00446D10
+Done (as ＤＯ ＭＥ Ａ ＦＡＶＯＲ？)(14)
+
+Step 4 --------
+
+Actually, I couldn't get the ingredients for the next cooking class again...
+
+実は、次の料理教室で使う食材が、(17)
+Hex lines: 00446D20 - 00446D40
+Done (as Ｉ ＮＥＥＤ Ａ ＣＯＯＫＩＮＧ，)(17)
+
+また、手に入らなくて・・・。(14)
+Hex lines: 00446D40 - 00446D50
+Done (as ＩＮＧＲＥＤＩＥＮＴ。)(11)
+
+Step 5 --------
+
+It's a cursed cat's tail...
+
+Can't you get it in the labyrinth?
+
+呪い猫の尻尾なんだけど・・・、(16)
+Hex lines: 00446D60 - 00446D70
+Done (as ＩＴＳ Ａ ＣＵＲＳＥ，)(12)
+
+迷宮で手に入らないかな？(12)
+Hex lines: 00446D80 - 00446D90
+Done (as ＣＡＴＳ ＴＡＩＬ。)(10)
+
+Step 6 --------
+
+Really?!
+
+Wow, that's a huge help, Arc.
+
+本当かい！(6)
+Hex lines: 00446D90 - 00446DA0
+Done (as ＷＯＵＬＤ，)(6)
+
+いやぁ、助かるよ、＠ＰＬＹＥＲ君。(17)
+Hex lines: 00446DA0 - 00446DC0
+Done (as ＢＥ Ａ ＨＵＧＥ ＨＥＬＰ。)(15)
+
+Step 7 --------
+
+For the ladies waiting for the cooking class,
+
+Do your best!
+
+料理教室を待ってるご婦人達のためにも、(20)
+Hex lines: 00446DC0 - 00446DF0
+Done (as ＮＥＥＤ ＩＴ ＦＯＲ ＣＯＯＫＩＮＧ，)(20)
+
+がんばってください！(10)
+Hex lines: 00446DF0 - 00446E00
+Done (as ＣＬＡＳＳ。)(6)
+
+Step 8 --------
+
+Accepted the quest "Cursed Cat's Tail."
+
+クエスト『呪い猫の尻尾』を引き受けた。(20)
+Hex lines: 00446E00 - 00446E30
+Done (as ＡＣＣＥＰＴＥＤ “ＣＡＴ。ＴＬ”。)(18)
+
+*=================================================================================================================*
+
+Conversation 95:
+
+Step 1 --------
+
+Ah, Arc-kun,
+
+What do you think?
+
+What about the cursed cat's tail?
+
+あ、＠ＰＬＹＥＲ君、(11)
+Hex lines: 00446E30 - 00446E40
+Done (as ＦＩＮＤ ＴＨＥ，)(9)
+
+どうだい？(5)
+Hex lines: 00446E40 - 00446E50
+Done (as ＣＡＴＳ，)(5)
+
+呪い猫の尻尾は？(8)
+Hex lines: 00446E50 - 00446E60
+Done (as ＴＡＩＬ？)(5)
+
+Step 2 --------
+
+I see...
+
+Haha.
+
+そうか・・・。(8)
+Hex lines: 00446E60 - 00446E70
+Done (as Ｉ ＳＥＥ。。。)(8)
+
+はああ。(4)
+Hex lines: 00446E70 - 00446E80
+Done (as ＨＡＨＡ)(4)
+
+*=================================================================================================================*
+
+Conversation 96:
+
+Occurs once player gets some Curse Cat Tail.
+
+Step 1 --------
+
+Hey there, Arc.
+
+What do you think of the labyrinth?
+
+やあ、＠ＰＬＹＥＲ君。(12)
+Hex lines: 00446E80 - 00446E90
+Done (as ＨＥＹ ＴＨＥＲＥ。)(10)
+
+どうだい、迷宮は・・・？(12)
+Hex lines: 00446EA0 - 00446EB0
+Done (as ＨＯＷ ＡＲＥ ＹＯＵ？)(12)
+
+Step 2 --------
+
+That!
+
+That shiny fur・・・A cursed cat's tail?
+
+あれ！(4)
+Hex lines: 00446EB0 - 00446EC0
+Done (as ＩＳ，)(3)
+
+その艶やかな毛並み・・・呪い猫の尻尾かい！？(22)
+Hex lines: 00446EC0 - 00446EE0
+Done (as ＴＨＡＴ Ａ ＣＵＲＳＥ ＣＡＴ ＴＡＩＬ？)(22)
+
+Step 3 --------
+
+He handed Frederick the Cursed Cat's Tail.
+
+フレデリックに『呪い猫の尻尾』を手渡した。(22)
+Hex lines: 00446EF0 - 00446F10
+Done (as ＧＡＶＥ ＦＲＥＤ “ＣＡＴ。ＴＬ”。)(19)
+
+Step 4 --------
+
+Thank you, Arc.
+
+Now we can start a cooking class.
+
+ありがとう、＠ＰＬＹＥＲ君。(15)
+Hex lines: 00446F20 - 00446F40
+Done (as ＮＯＷ Ｉ ＣＡＮ ＳＴＡＲＴ)(15)
+
+これで、料理教室が開けるよ。(14)
+Hex lines: 00446F40 - 00446F50
+Done (as ＭＹ ＣＬＡＳＳ。)(9)
+
+Step 5 --------
+
+As a token of my appreciation...
+
+お礼にこれを・・・。(11)
+Hex lines: 00446F60 - 00446F70
+Done (as ＡＳ ＴＨＡＮＫＳ。。)(11)
+
+Step 6 --------
+
+500GIL and
+
+I received the recipe for "Cursed Cat's Tail Soup."
+
+５００ＧＩＬと(8)
+Hex lines: 00446F70 - 00446F80
+Done (as ５００ ＧＩＬ，)(8)
+
+『呪い猫のテールスープ』のレシピを受け取った。(23)
+Hex lines: 00446F80 - 00446FB0
+Done (as ＆ “ＣＵＲ。ＣＡＴ。ＳＰ” ＬＥＡＲＮＥＤ。)(23)
+
+Step 7 --------
+
+What's up?
+
+You mean it had to be this recipe?
+
+なんだい？(6)
+Hex lines: 00446FB0 - 00446FC0
+Done (as ＩＴ ＨＡＤ)(6)
+
+このレシピじゃないとダメだったのか、だって？(22)
+Hex lines: 00446FC0 - 00446FE0
+Done (as ＴＯ ＢＥ ＴＨＩＳ ＲＥＣＩＰＥ？)(18)
+
+Step 8 --------
+
+Well...
+
+それは、まあ・・・。(11)
+Hex lines: 00446FF0 - 00447000
+Done (as ＷＥＬＬ。。。)(7)
+
+Step 9 --------
+
+Before planing,
+
+You can't just hammer nails in there, can you?
+
+I mean, that's what it is.
+
+カンナがけの前に、(10)
+Hex lines: 00447000 - 00447010
+Done (as ＥＶＥＲＹ ＭＥＡＬ)(10)
+
+釘を打つわけにはいかないだろ？(15)
+Hex lines: 00447020 - 00447030
+Done (as ＨＡＳ ＴＯ ＳＴＡＲＴ，)(13)
+
+つまり、そういうことだよ。(13)
+Hex lines: 00447040 - 00447050
+Done (as ＳＯＭＥＷＨＥＲＥ。)(10)
+
+Step 10 --------
+
+There's a certain order to teaching me how to cook...
+
+料理を教えるのも、順番がね・・・。(18)
+Hex lines: 00447050 - 00447070
+Done (as ＴＨＥＲＥＳ Ａ ＯＲＤＥＲ。。。)(17)
+
+*=================================================================================================================*
+
+Conversation 97:
+
+Step 1 --------
+
+It seems to be the talk of the town.
+
+There's a ghost in the prison.
+
+町で噂になってるみたいだね。(15)
+Hex lines: 00444E00 - 00444E20
+Done (as ＴＨＥＲＥＳ ＴＡＬＫ ＯＦ，)(15)
+
+牢獄に亡霊が出るって。(11)
+Hex lines: 00444E20 - 00444E30
+Done (as Ａ ＧＨＯＳＴ。)(8)
+
+Step 2 --------
+
+Hahaha, I thought so.
+
+Next time, let's build a prison and get rid of ghosts.
+
+あはは、やっぱりね。(11)
+Hex lines: 00444E30 - 00444E50
+Done (as ＹＯＵ ＮＥＥＤ Ａ，)(11)
+
+今度は牢獄を作ってゴースト退治か。(17)
+Hex lines: 00444E50 - 00444E70
+Done (as ＪＡＩＬ ＴＯ ＬＵＲＥ ＩＴ？)(16)
+
+Step 3 --------
+
+Leave it to me.
+
+It's an order from an important customer.
+
+Hahahaha.
+
+お任せあれ。(7)
+Hex lines: 00444E70 - 00444E80
+Done (as ＬＥＡＶＥ，)(6)
+
+大事なお得意様のご注文ですからね。(17)
+Hex lines: 00444E80 - 00444EA0
+Done (as ＩＴ ＴＯ ＭＥ。ＢＥ ＤＯＮＥ，)(17)
+
+アハハハ・・・。(8)
+Hex lines: 00444EA0 - 00444EB0
+Done (as ＳＯＯＮ。)(5)
+
+*=================================================================================================================*
+
+Conversation 98:
+
+Occurs the next after convo 97.
+
+Step 1 --------
+
+Arc, you've got it.
+
+＠ＰＬＹＥＲ君、出来てるよ。(15)
+Hex lines: 00444EB0 - 00444ED0
+Done (as ＲＯＯＭ ＩＳ ＤＯＮＥ。)(13)
+
+Step 2 --------
+
+A "prison kit" for corner rooms.
+
+角部屋用の『牢獄キット』。(14)
+Hex lines: 00444ED0 - 00444EF0
+Done (as Ａ ＪＡＩＬ ＫＩＴ。)(11)
+
+Step 3 --------
+
+It was made to resemble the town's jail,
+
+You should be able to summon Prison Ghosts too.
+
+町の牢獄に似せて作ったから、(15)
+Hex lines: 00444EF0 - 00444F10
+Done (as ＳＨＯＵＬＤ ＢＥ ＡＢＬＥ，)(15)
+
+プリズンゴーストも呼び込めるはずだよ。(19)
+Hex lines: 00444F10 - 00444F30
+Done (as ＴＯ ＬＵＲＥ ＴＨＥ ＧＨＯＳＴ。)(18)
+
+Step 4 --------
+
+Well, I'll give you a free gift, so give it a try.
+
+ほら、サービスするから、試してみてよ。(20)
+Hex lines: 00444F40 - 00444F60
+Done (as ＨＥＲＥ ＩＳ ＯＮＥ Ｉ ＭＡＤＥ。)(19)
+
+Step 5 --------
+
+I received the Prison Kit.
+
+『牢獄キット』を受け取った。(15)
+Hex lines: 00444F70 - 00444F80
+Done (as ＧＯＴ “ＪＡＩＬ”。)(11)
+
+*=================================================================================================================*
+
+Conversation 99:
+
+Occurs after Guido convo 36.
+
+Step 1 --------
+
+Already translated as "Welcome."
+
+Step 2 --------
+
+A forest?
+
+森林だって？(7)
+Hex lines: 00444F90
+Done (as ＦＯＲＥＳＴ？)(7)
+
+Step 3 --------
+
+Plants—specifically tree-like monsters—are the target this time.
+
+植物、それも樹木型の魔物が今度のターゲットか。(24)
+Hex lines: 00444FA0 - 00444FC0
+Done (as ＴＯ ＬＵＲＥ Ａ ＤＥＶＩＬ ＴＲＥＥ？)(21)
+
+Step 4 --------
+
+It'll be a bit of a big undertaking, but it's not impossible to do!
+
+ちょっと大掛かりになるけど、(15)
+Hex lines: 00444FD0 - 00444FF0
+Done (as ＢＥ Ａ ＢＩＴ ＯＦ Ａ，)(14)
+
+やって出来ないことはない！(13)
+Hex lines: 00444FF0 - 00445000
+Done (as ＵＮＤＥＲＴＡＫＩＮＧ！)(12)
+
+Step 5 --------
+
+Now, let's get ready for some mountain work.
+
+さて、山仕事の準備、準備と。(15)
+Hex lines: 00445010 - 00445020
+Done (as ＮＯＷ ＴＯ ＭＡＫＥ ＩＴ。)(15)
+
+*=================================================================================================================*
+
+Conversation 100:
+
+Occurs the next day after convo 99.
+
+Step 1 --------
+
+Already translated as "Its done."
+
+Step 2 --------
+
+The "Forest Kit" is complete.
+
+I wish I had built this sooner so I could be surrounded 
+
+by nature and breathe fresh air.
+
+『森林キット』が完成したよ。(15)
+Hex lines: 00445030 - 00445040
+Done (as “ＦＲＳＴ” ＩＳ，)(10)
+
+自然に囲まれて、新鮮な空気が吸えるなんて、(21)
+Hex lines: 00445040 - 00445070
+Done (as ＣＯＭＰＬＥＴＥ。Ａ ＲＯＯＭ ＦＵＬＬ，)(21)
+
+もっと早く作っておけばよかったかな。(18)
+Hex lines: 00445070 - 00445090
+Done (as ＯＦ ＮＡＴＵＲＥ。)(10)
+
+Step 3 --------
+
+Try out this first completed version.
+
+It's a 1D middle room renovation kit.
+
+この完成第一号を試してみてよ。(16)
+Hex lines: 004450A0 - 004450B0
+Done (as ＴＲＹ ＯＵＴ ＴＨＩＳ ＯＮＥ)(16)
+
+１Ｄ中部屋の改修キットだから。(15)
+Hex lines: 004450C0 - 004450D0
+Done (as Ｉ ＡＬＲＥＡＤＹ ＭＡＤＥ。)(15)
+
+Step 4 --------
+
+I received the "Forest Kit."
+
+『森林キット』を受け取った。(15)
+Hex lines: 004450E0 - 004450F0
+Done (as ＧＯＴ “ＦＲＳＴ”。)(11)
+
+*=================================================================================================================*
+
+Conversation 101:
+
+Occurs after player gets A-Class permit.
+
+Step 1 --------
+
+You got your Class A license!?
+
+Ａクラスライセンス取得だって！？(17)
+Hex lines: 004401D0 - 004401F0
+Done (as ＹＯＵ ＧＯＴ Ａ－ＣＬＡＳＳ？)(16)
+
+Step 2 --------
+
+That's amazing, Arc.
+
+すごいじゃないか、＠ＰＬＹＥＲ君。(18)
+Hex lines: 004401F0 - 00440210
+Done (as ＴＨＡＴＳ ＡＭＡＺＩＮＧ！)(14)
+
+Step 3 --------
+
+Well, congratulations.
+
+いやー、おめでとう。(11)
+Hex lines: 00440220 - 00440230
+Done (as ＧＲＥＡＴ ＷＯＲＫ。)(11)
+
+Step 4 --------
+
+I'm also proud that I was able to meet a top-class adventurer 
+
+and help out with the investigation, even if 
+
+only a little.
+
+最高クラス持ちの冒険者と知り合えて、(19)
+Hex lines: 00440230 - 00440250
+Done (as ＩＭ ＰＲＯＵＤ ＴＯ ＨＥＬＰ Ａ，)(19)
+
+多少なりと、調査の手伝いが出来たんだから(20)
+Hex lines: 00440250 - 00440280
+Done (as ＴＯＰ－ＣＬＡＳＳ ＡＤＶＥＮＴＵＲＥＲ)(20)
+
+僕も鼻が高いよ。(8)
+Hex lines: 00440280 - 00440290
+Done (as Ａ ＢＩＴ。)(6)
+
+Step 5 --------
+
+Well then, I'll prepare a staircase kit to complete the 
+
+ultimate labyrinth.
+
+それじゃあ、至高の迷宮を仕上げるための(20)
+Hex lines: 00440290 - 004402C0
+Done (as ＩＬＬ ＭＡＫＥ ＳＯＭＥ ＭＯＲＥ，)(19)
+
+階段キットを用意しておくよ。(14)
+Hex lines: 004402C0 - 004402D0
+Done (as ＳＴＡＩＲＣＡＳＥＳ。)(11)
+
+Step 6 --------
+
+What should we serve at the Class A license celebration party...?
+
+This is tough.
+
+Ａクラスライセンス取得記念パーティーの料理は(23)
+Hex lines: 004402E0 - 00440310
+Done (as ＷＥ ＳＨＯＵＬＤ ＣＥＬＥＢＲＡＴＥ，)(20)
+
+どうしようか・・・。(10)
+Hex lines: 00440310 - 00440320
+Done (as ＹＯＵＲ ＢＩＧ，)(9)
+
+悩むなぁ。(5)
+Hex lines: 00440320 - 00440330
+Done (as ＮＥＷＳ。)(5)
+
+*=================================================================================================================*
+
+Conversation 102:
+
+Occurs after Elena convo 
+
+Step 1 --------
+
+Rumors about the chapel?
+
+礼拝堂の噂？(7)
+Hex lines: 00445100
+Done (as ＣＨＡＰＥＬ？)(7)
+
+Step 2 --------
+
+Someone saw something like a glowing soul, or something like that, right?
+
+光る魂のようなものを見た人がいるとか、(20)
+Hex lines: 00445110 - 00445130
+Done (as Ｉ ＨＥＡＲＤ ＡＢＯＵＴ ＴＨＥ，)(18)
+
+そういう話だっけ。(9)
+Hex lines: 00445130 - 00445140
+Done (as ＧＬＯＷＩＮＧ。)(8)
+
+Step 3 --------
+
+I see, that's where you come in.
+
+なるほど、それで君の出番となった訳だ。(20)
+Hex lines: 00445140 - 00445170
+Done (as ＳＯ ＹＯＵ ＮＥＥＤ ＯＮＥ？)(16)
+
+Step 4 --------
+
+So I guess I should build a chapel.
+
+で、僕は礼拝堂を作ればいいんだね。(18)
+Hex lines: 00445170 - 00445190
+Done (as ＩＬＬ ＧＥＴ ＴＯ ＷＯＲＫ。)(16)
+
+Step 5 --------
+
+Ok.
+
+I'll try making it based on the town chapel.
+
+ＯＫ。(4)
+Hex lines: 004451A0
+Done (as ＣＯＭＥ)(4)
+
+町の礼拝堂を参考に作ってみるよ。(16)
+Hex lines: 004451A0 - 004451C0
+Done (as ＢＡＣＫ ＴＯＭＯＲＲＯＷ。)(14)
+
+*=================================================================================================================*
+
+Conversation 103:
+
+Occurs the next day following convo 102.
+
+Step 1 --------
+
+Oh, Arc.
+
+We're in a bit of a pickle.
+
+あ、＠ＰＬＹＥＲ君。(11)
+Hex lines: 004451C0 - 004451E0
+Done (as ＩＭ ＩＮ ＢＩＧ，)(10)
+
+困ったことになってね。(11)
+Hex lines: 004451E0 - 004451F0
+Done (as ＴＲＯＵＢＬＥ。)(8)
+
+Step 2 --------
+
+I was building a chapel, you see...
+
+I was using the town chapel as a reference,
+
+but the room ended up a bit too big.
+
+礼拝堂を作っていたんだけどね・・・、(19)
+Hex lines: 004451F0 - 00445220
+Done (as ＴＨＥ ＣＨＡＰＥＬ ＲＯＯＭ，)(16)
+
+町の礼拝堂を参考にしていたら、(15)
+Hex lines: 00445220 - 00445230
+Done (as Ｉ ＢＵＩＬＴ ＥＮＤＥＤ，)(14)
+
+すこしばかり部屋が大きくなってしまって。(20)
+Hex lines: 00445240 - 00445260
+Done (as ＵＰ ＱＵＩＴＥ ＬＡＲＧＥ。)(15)
+
+Step 3 --------
+
+Is it okay?
+
+大丈夫かな？(7)
+Hex lines: 00445260 - 00445270
+Done (as ＯＫ？)(3)
+
+Step 4 --------
+
+In that case, please accept this basic room, the 
+
+"Large Room," and the "Chapel Kit."
+
+それなら、これが基本部屋の『大部屋』、(20)
+Hex lines: 00445270 - 004452A0
+Done (as ＴＡＫＥ ＴＨＥＳＥ “Ｌ。Ｒ” ＆，)(19)
+
+それと『礼拝堂キット』、(12)
+Hex lines: 004452A0 - 004452B0
+Done (as “ＣＨＡＰＥＬ”，)(9)
+
+受け取ってよ。(7)
+Hex lines: 004452B0 - 004452C0
+Done (as ＲＯＯＭＳ。)(6)
+
+Step 5 --------
+
+『大部屋』と『礼拝堂キット』を(16)
+Hex lines: 004452D0 - 004452E0
+Done (as “Ｌ。Ｒ” ＆ “ＣＨＡＰＥＬ”)(16)
+
+受け取った。(6)
+Hex lines: 004452F0
+Done (as ＧＩＶＥＮ。)(6)
+
+Step 6 --------
+
+The chapel radiates solar protection and divine influence.
+
+礼拝堂は太陽守護と聖の影響を放つよ。(19)
+Hex lines: 00445300 - 00445320
+Done (as ＣＨＡＰＥＬ ＥＭＩＴＳ ＨＯＬＹ。)(18)
+
+Step 7 --------
+
+First, we'll build a large room and then renovate it into a chapel.
+
+まず、大部屋を作ってから(13)
+Hex lines: 00445320 - 00445340
+Done (as ＩＴ ＧＯＥＳ ＩＮＴＯ，)(13)
+
+礼拝堂に改修だからね。(11)
+Hex lines: 00445340 - 00445350
+Done (as ＴＨＥ “Ｌ。Ｒ”。)(10)
+
+*=================================================================================================================*
+
+Conversation 104:
+
+Step 1 --------
+
+Hey Arc,
+
+I have something to ask you for a bit, is that okay?
+
+やあ、＠ＰＬＹＥＲ君、(12)
+Hex lines: 00447080 - 00447090
+Done (as ＨＩ ＠ＰＬＹＥＲ。)(10)
+
+ちょっと、相談があるんだけど、いいかな。(20)
+Hex lines: 00447090 - 004470C0
+Done (as Ｉ ＮＥＥＤ ＹＯＵＲ ＨＥＬＰ。)(17)
+
+Step 2 --------
+
+No, in the next cooking class,
+
+I'm thinking of making a magical cake.
+
+いや、今度の料理教室では、(14)
+Hex lines: 004470C0 - 004470E0
+Done (as Ｉ ＮＥＥＤ ＴＯ ＭＡＫＥ)(14)
+
+マジカルケーキを作ろうと思ってるんだ。(19)
+Hex lines: 004470E0 - 00447100
+Done (as Ａ ＭＡＧＩＣＡＬ ＣＡＫＥ。)(15)
+
+Step 3 --------
+
+Huh!?
+
+Haven't you ever eaten it?
+
+えっ！？(5)
+Hex lines: 00447100 - 00447110
+Done (as ＮＥＶＥＲ)(5)
+
+食べたことないのかい？(11)
+Hex lines: 00447110 - 00447120
+Done (as ＥＡＴＥＮ ＩＴ？)(9)
+
+Step 4 --------
+
+...That's perfect then.
+
+・・・それなら、ちょうどいい。(16)
+Hex lines: 00447130 - 00447140
+Done (as ＴＨＡＴＳ ＡＬＲＩＧＨＴ。)(14)
+
+Step 5 --------
+
+There's one ingredient missing.
+
+It's a mandrake leaf. Could you please find it for me?
+
+１つ食材が足らなくてね。(13)
+Hex lines: 00447150 - 00447160
+Done (as ＩＴ ＲＥＱＵＩＲＥＳ，(12)
+
+マンドラゴラリーフなんだけど、(15)
+Hex lines: 00447160 - 00447180
+Done (as ＭＡＮＤＲＡＧＯＲＡ ＬＥＡＦ)(15)
+
+見つけてきてくれないかな。(13)
+Hex lines: 00447180 - 004471A0
+Done (as ＷＨＩＣＨ Ｉ ＮＥＥＤ。)(13)
+
+Step 6 --------
+
+With that, Arc can eat the magical cake...
+
+それがあれば、(8)
+Hex lines: 004471A0 - 004471B0
+Done (as ＩＦ ＷＥ，)(6)
+
+＠ＰＬＹＥＲ君にマジカルケーキを(16)
+Hex lines: 004471B0 - 004471D0
+Done (as ＧＥＴ ＴＨＡＴ ＹＯＵ ＣＡＮ)(16)
+
+食べてもらえるし・・・。(12)
+Hex lines: 004471D0 - 004471F0
+Done (as ＴＲＹ ＳＯＭＥ。)(9)
+
+Step 7 --------
+
+By the way, I could also hold cooking classes.
+
+ついでに、料理教室も開けるしね。(17)
+Hex lines: 004471F0 - 00447210
+Done (as ＡＣＴＵＡＬＬＹ。。。)(11)
+
+Step 8 --------
+
+···sorry,
+
+I definitely need it for my next cooking class.
+
+・・・ごめん、(8)
+Hex lines: 00447210 - 00447220
+Done (as Ｉ ＮＥＥＤ，)(7)
+
+確かに次の料理教室で、どうしても必要なんだ。(22)
+Hex lines: 00447220 - 00447250
+Done (as ＩＴ ＦＯＲ ＣＯＯＫＩＮＧ ＣＬＡＳＳ。)(21)
+
+Step 9 --------
+
+But magical cake is a specialty of this town.
+
+でも、この町の名物だからね、(15)
+Hex lines: 00447250 - 00447270
+Done (as ＩＴＳ Ａ ＶＥＲＹ ＮＩＣＥ)(15)
+
+マジカルケーキは。(9)
+Hex lines: 00447270 - 00447280
+Done (as ＭＥＡＬ。)(5)
+
+Step 10 --------
+
+I'd love for Arc to try it too.
+
+＠ＰＬＹＥＲ君にも、(11)
+Hex lines: 00447290 - 004472A0
+Done (as ＢＥ ＳＵＲＥ ＴＯ，)(11)
+
+ぜひ食べてもらいたいなぁ。(13)
+Hex lines: 004472A0 - 004472B0
+Done (as ＴＲＹ ＩＴ ＯＵＴ。)(11)
+
+Step 11 --------
+
+Accepted the quest "Mandragora Leaf."
+
+クエスト『マンドラゴラリーフ』を引き受けた。(23)
+Hex lines: 004472C0 - 004472F0
+Done (as ＡＣＣＥＰＴＥＤ “ＭＡＮＤ。ＬＥＡＦ”。)(21)
+
+*=================================================================================================================*
+
+Conversation 105:
+
+Step 1 --------
+
+Mr. Arc,
+
+Did you find the Mandragora Leaf?
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 004472F0 - 00447300
+Done (as ＤＩＤ ＹＯＵ，)(8)
+
+マンドラゴラリーフ見つかったかい？(17)
+Hex lines: 00447300 - 00447320
+Done (as ＦＩＮＤ ＴＨＥ ＬＥＡＦ？)(14)
+
+Step 2 --------
+
+Ah, what's a magical cake without mandrake leaves?
+
+あぁ、マンドラゴラリーフ抜きの(16)
+Hex lines: 00447320 - 00447340
+Done (as Ｉ ＮＥＥＤ ＩＴ ＦＯＲ，)(14)
+
+マジカルケーキなんて・・・。(14)
+Hex lines: 00447340 - 00447360
+Done (as ＴＨＥ ＣＡＫＥ。。。)(11)
+
+*=================================================================================================================*
+
+Conversation 106:
+
+Occurs once player gets the mandragora leaf.
+
+Step 1 --------
+
+Already translated as "Did you
+find the leaf?"
+
+Step 2 --------
+
+Found it!?
+
+見つかった！？(8)
+Hex lines: 00447360 - 00447370
+Done (as ＹＥＳ？)(4)
+
+Step 3 --------
+
+Really!?
+
+ホントに！？(7)
+Hex lines: 00447380
+Done (as ＲＥＡＬＬＹ？)(7)
+
+Step 4 --------
+
+He handed the Mandragora Leaf to Frederick.
+
+フレデリックに『マンドラゴラリーフ』を手渡した。(25)
+Hex lines: 00447390 - 004473C0
+Done (as ＧＡＶＥ “ＭＡＮＤ。ＬＥＡＦ” ＴＯ ＦＲＥＤ。)(25)
+
+Step 5 --------
+
+Thank you Arc, I'm always sorry.
+
+ありがとう、＠ＰＬＹＥＲ君、(15)
+Hex lines: 004473C0 - 004473E0
+Done (as ＴＨＡＮＫ ＹＯＵ，)(10)
+
+いつもいつもすまない。(11)
+Hex lines: 004473E0 - 004473F0
+Done (as ＠ＰＬＹＥＲ。)(7)
+
+Step 6 --------
+
+Well, as promised...
+
+それじゃあ、約束どおり・・・。(16)
+Hex lines: 004473F0 - 00447410
+Done (as ＡＳ ＰＲＯＭＩＳＥＤ。。。)(14)
+
+Step 7 --------
+
+500GIL and
+
+I received the recipe for "Magical Cake."
+
+５００ＧＩＬと、(9)
+Hex lines: 00447420 - 00447430
+Done (as ５００ ＧＩＬ，) (9)
+
+『マジカルケーキ』のレシピを受け取った。(20)
+Hex lines: 00447430 - 00447450
+Done (as ＆ ＬＥＡＲＮＥＤ “ＭＡＧ。ＣＡＫ”。)(20)
+
+Step 8 --------
+
+It's easy, so be sure to give it a try.
+
+簡単だから、ぜひ作ってみて。(15)
+Hex lines: 00447450 - 00447470
+Done (as ＧＩＶＥ ＩＴ Ａ ＴＲＹ。)(14)
+
+Step 9 --------
+
+The scent of mandragora leaves
+
+It's a nice accent and really tasty...
+
+マンドラゴラリーフの香りが(14)
+Hex lines: 00447470 - 00447490
+Done (as ＩＴ ＨＡＳ Ａ ＮＩＣＥ，)(14)
+
+良いアクセントになって本当に美味しいから・・・。(24)
+Hex lines: 00447490 - 004474C0
+Done (as ＳＣＥＮＴ ＆ ＩＳ ＲＥＡＬＬＹ ＴＡＳＴＹ。)(24)
+
+*=================================================================================================================*
+
+Conversation 107:
+
+Step 1 --------
+
+Hey Arc,
+
+Welcome.
+
+やあ、＠ＰＬＹＥＲ君、(12)
+Hex lines: 00445350 - 00445370
+Done (as ＷＥＬＣＯＭＥ，)(8)
+
+いらっしゃい。(7)
+Hex lines: 00445370 - 00445380
+Done (as ＠ＰＬＹＥＲ。)(7)
+
+Step 2 --------
+
+The investigation into the ruins is going well...
+
+遺跡の調査は順調かい・・・。(15)
+Hex lines: 00445380 - 004453A0
+Done (as ＨＯＷ ＡＲＥ ＴＨＩＮＧＳ？)(15)
+
+Step 3 --------
+
+Ah!
+
+That's right.
+
+あっ！(4)
+Hex lines: 004453A0
+Done (as ＡＨ！，)(4)
+
+そうだ。(4)
+Hex lines: 004453A0 - 004453B0
+Done (as ＹＥＳ。)(4)
+
+Step 4 --------
+
+I may have made a defective product 
+
+again, so if you'd like, I'd like to have it.
+
+また、不良品を作ってしまって、(16)
+Hex lines: 004453B0 - 004453D0
+Done (as Ｉ ＭＡＤＥ Ａ ＭＩＳＴＡＫＥ)(16)
+
+よかったら、もらってくれるかな。(16)
+Hex lines: 004453D0 - 004453F0
+Done (as ＩＮ ＭＡＫＩＮＧ ＲＯＯＭＳ。)(16)
+
+Step 5 --------
+
+Yeah, it's a corner room.
+
+It's hard to tell if there's a door from inside the room
+
+The room ended up looking like an optical illusion.
+
+うん、それが、角部屋なんだけど、(17)
+Hex lines: 004453F0 - 00445410
+Done (as Ｉ ＭＡＤＥ Ａ ＣＯＲＮＥＲ，)(16)
+
+部屋の中からだと扉があるか分かりづらい(19)
+Hex lines: 00445410 - 00445440
+Done (as ＲＯＯＭ ＷＩＴＨ Ａ ＨＩＤＤＥＮ，)(19)
+
+なんだか、騙し絵みたいな部屋になっちゃって。(22)
+Hex lines: 00445440 - 00445470
+Done (as ＤＯＯＲ ＯＮ ＴＨＥ ＯＴＨＥＲ ＥＮＤ。)(22)
+
+Step 6 --------
+
+Oh, sounds interesting?
+
+...I guess so.
+
+えっ、おもしろそう？(11)
+Hex lines: 00445470 - 00445480
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ)(11)
+
+・・・そうかなぁ。(9)
+Hex lines: 00445480 - 00445490
+Done (as ＲＯＯＭ？)(5)
+
+Step 7 --------
+
+In that case, I think I'll put it up in the store too.
+
+なら、店の方にも出しておこうかな。(18)
+Hex lines: 004454A0 - 004454C0
+Done (as ＨＥＲＥＳ ＯＮＥ Ｉ ＭＡＤＥ。)(17)
+
+Step 8 --------
+
+I received a Trick Room Kit.
+
+『トリックルームキット』を受け取った。(20)
+Hex lines: 004454C0 - 004454E0
+Done (as ＧＯＴ “ＴＲＩＣＫ。Ｒ”。)(14)
+
+*=================================================================================================================*
+
+Conversation 108:
+
+Occurs once player has some sliced flying snake.
+
+Step 1 --------
+
+Already translated as "Welcome -player name."
+
+Step 2 --------
+
+Huh?
+
+This peculiar smell...
+
+ん？(3)
+Hex lines: 004492C0
+Done (as ＯＤＤ)(3)
+
+この個性的な臭いは・・・。(13)
+Hex lines: 004492C0 - 004492E0
+Done (as ＳＭＥＬＬ。。。)(8)
+
+Step 3 --------
+
+Arc, do you happen to have some 
+
+Quetzalcoatl meat or a slice of flying snake?
+
+＠ＰＬＹＥＲ君、ひょっとして、(16)
+Hex lines: 004492E0 - 00449300
+Done (as ＩＳ ＴＨＡＴ ＳＬＩＣＥＤ，)(15)
+
+ケツアルカトルの肉、(10)
+Hex lines: 00449300 - 00449310
+Done (as ＦＬＹＩＮＧ，)(7)
+
+飛蛇の輪切りを持ってる？(12)
+Hex lines: 00449320 - 00449330
+Done (as ＳＮＡＫＥ ＭＥＡＴ？)(11)
+
+Step 4 --------
+
+Ah, I knew it.
+
+It has a very distinctive scent so I knew it right away.
+
+ああ、やっぱり。(9)
+Hex lines: 00449330 - 00449340
+Done (as ＩＴ ＨＡＳ Ａ，)(9)
+
+個性の強い匂いだから、すぐに分かったよ。(20)
+Hex lines: 00449340 - 00449370
+Done (as ＶＥＲＹ ＤＩＳＴＩＮＣＴ ＳＭＥＬＬ。)(20)
+
+Step 5 --------
+
+If you leave it as it is, it will have a strong smell 
+
+and you won't be able to eat it.
+
+そのままだと臭いがきつくて、(15)
+Hex lines: 00449370 - 00449390
+Done (as ＹＯＵ ＣＡＮＴ ＥＡＴ ＩＴ)(15)
+
+食べられないよね。(9)
+Hex lines: 00449390 - 004493A0
+Done (as ＲＡＷ。)(4)
+
+Step 6 --------
+
+But this can be transformed just by adding seasonings.
+
+でも、調味料だけで化けるんだよね、コレ。(21)
+Hex lines: 004493A0 - 004493D0
+Done (as ＩＴＳ ＧＲＥＡＴ ＷＩＴＨ ＨＥＲＢＳ。)(21)
+
+Step 7 --------
+
+The seasonings listed in this recipe
+
+If you boil it thoroughly,
+
+It's delicious even when cold and can be stored for a long time.
+
+このレシピに書いてある調味料で、(17)
+Hex lines: 004493D0 - 004493F0
+Done (as ＢＯＩＬ ＩＴ ＷＩＴＨ ＴＨＥ，)(17)
+
+しっかり煮付ければ、(10)
+Hex lines: 004493F0 - 00449400
+Done (as ＨＥＲＢＳ。ＩＴＳ，)(10)
+
+冷めても美味しい、保存の利く料理になるよ。(21)
+Hex lines: 00449410 - 00449430
+Done (as ＤＥＬＩＣＩＯＵＳ。ＥＶＥＮ ＣＯＬＤ。)(20)
+
+Step 8 --------
+
+I received the recipe for "Braised Flying Snake."
+
+『飛蛇の煮付け』のレシピを受け取った。(20)
+Hex lines: 00449430 - 00449460
+Done (as ＬＥＡＲＮＥＤ “ＢＯＩ。ＳＮ”。)(17)
+
+*=================================================================================================================*
+
+Conversation 109:
+
+Occurs the day after player gets S-Class permit.
+
+Step 1 --------
+
+S class license!?
+
+Ｓクラスライセンス！？(12)
+Hex lines: 00440330 - 00440340
+Done (as ＧＯＴ Ｓ－ＣＬＡＳＳ？)(12)
+
+Step 2 --------
+
+Wh-What?!
+
+な、なんだって！？(10)
+Hex lines: 00440350 - 00440360
+Done (as ＷＨ－ＷＨＡＴ？)(8)
+
+Step 3 --------
+
+Player: ・・・。
+
+Step 4 --------
+
+Special license?
+
+特別なライセンス？(10)
+Hex lines: 00440360 - 00440370
+Done (as ＳＰＥＣＩＡＬ？)(8)
+
+Step 5 --------
+
+Oh, that's right...
+
+そ、そうなの・・・。(11)
+Hex lines: 00440380 - 00440390
+Done (as ＯＨ ＯＫ。。。)(8)
+
+Step 6 --------
+
+In that case...
+
+I suppose I could give you the staircase room kit.
+
+そういうことなら・・・、(13)
+Hex lines: 00440390 - 004403B0
+Done (as Ｉ ＨＡＶＥ ＯＮＥ，)(11)
+
+階段部屋キットを渡してもいいのかな。(18)
+Hex lines: 004403B0 - 004403D0
+Done (as ＳＴＡＩＲＣＡＳＥ ＬＥＦＴ。)(15)
+
+Step 7 --------
+
+This makes the dungeon 20 floors long.
+
+It's a depth that normally wouldn't be allowed to exist, as it's too close to the demon realm...
+
+これで迷宮は２０フロアになるわけだね。(20)
+Hex lines: 004403D0 - 004403F0
+Done (as ＷＨＩＣＨ ＷＯＵＬＤ ＭＡＫＥ，)(17)
+
+魔界に近づきすぎるため、(12)
+Hex lines: 00440400 - 00440410
+Done (as ＹＯＵＲ ＤＵＮＧＥＯＮ)(12)
+
+通常は存在を許されない深さ・・・。(17)
+Hex lines: 00440410 - 00440430
+Done (as ２０ ＦＬＯＯＲＳ ＤＥＥＰ。。。)(17)
+
+Step 8 --------
+
+Player: ・・・。
+
+Step 9 --------
+
+I'll give you the last staircase room kit as a gift.
+
+最後の階段部屋キットはプレゼントするよ。(21)
+Hex lines: 00440440 - 00440460
+Done (as ＴＡＫＥ ＩＴ ＡＳ Ａ ＧＩＦＴ。)(18)
+
+Step 10 --------
+
+I received the "Staircase Room Kit".
+
+『階段部屋キット』を受け取った。(17)
+Hex lines: 00440460 - 00440480
+Done (as ＧＯＴ “ＳＴＡＩＲ”。)(12)
+
+Step 11 --------
+
+But -player name- never ceases to amaze me.
+
+しかし、＠ＰＬＹＥＲ君には(14)
+Hex lines: 00440490 - 004404A0
+Done (as ＹＯＵ ＮＥＶＥＲ ＳＴＯＰ)(14)
+
+驚かされっぱなしだなぁ。(12)
+Hex lines: 004404A0 - 004404C0
+Done (as ＡＭＡＺＩＮＧ ＭＥ。)(11)
+
+Step 12 --------
+
+I thought it was great to be in the A class, but it surpassed that...
+
+Ａクラスですごいと思ってたら、(16)
+Hex lines: 004404C0 - 004404E0
+Done (as ＩＴ ＳＵＲＰＡＳＳＥＳ，)(13) 
+
+それを超えてしまうなんて・・・。(16)
+Hex lines: 004404E0 - 00440500
+Done (as ＥＶＥＮ Ａ－ＣＬＡＳＳ。。。)(15)
+
+*=================================================================================================================*
+
+Conversation 110:
+
+Occurs after Sophia - Quest Hints - Under Giant.
+
+Step 1 --------
+
+Is there something I can help you with, Arc?
+
+何か用かい、＠ＰＬＹＥＲ君。(15)
+Hex lines: 00445AC0 - 00445AE0
+Done (as ＨＯＷ ＣＡＮ Ｉ ＨＥＬＰ？)(15)
+
+Step 2 --------
+
+Hell giant?
+
+You mean the rumored skeleton?
+
+ヘルジャイアント？(10)
+Hex lines: 00445AE0 - 00445AF0
+Done (as ＵＮＤＥＲ，)(6)
+
+あの噂のスケルトンのことだね。(15)
+Hex lines: 00445AF0 - 00445B10
+Done (as ＧＩＡＮＴ ＳＫＥＬＥＴＯＮ？)(15)
+
+Step 3 --------
+
+This time it's a giant skeleton...
+
+今回は巨人のスケルトンか・・・。(17)
+Hex lines: 00445B10 - 00445B30
+Done (as ＮＥＥＤ ＡＮ ＡＬＴＡＲ？)(14)
+
+Step 4 --------
+
+Let's try making a room that summons the dead.
+
+死者を呼ぶ部屋、作ってみようか。(17)
+Hex lines: 00445B30 - 00445B50
+Done (as ＩＬＬ ＧＥＴ ＳＴＡＲＴＥＤ。)(16)
+
+*=================================================================================================================*
+
+Conversation 111:
+
+Occurs the next day following convo 110.
+
+Step 1 --------
+
+Already translated as "Hey -player name-."
+
+Step 2 --------
+
+I put a little bit of effort into making it.
+
+ちょっと気合を入れて作ってみたよ。(18)
+Hex lines: 00445B60 - 00445B80
+Done (as ＩＴ ＴＯＯＫ ＳＯＭＥ ＷＯＲＫ。)(18)
+
+Step 3 --------
+
+It's an "Altar Room Kit" for a large room, what do you think?
+
+大部屋用の『祭壇の間キット』なんだけど、(21)
+Hex lines: 00445B80 - 00445BB0
+Done (as Ｉ ＭＡＤＥ ＡＮ “ＡＬＴＡＲ”，)(18)
+
+どうかな？(5)
+Hex lines: 00445BB0
+Done (as ＲＯＯＭ。)(5)
+
+Step 4 --------
+
+I thought I needed to make an impact like this to summon 
+
+the rumored Under Giants, but it ended up being the size of a large room.
+
+噂のヘルジャイアントを呼ぶには、(17)
+Hex lines: 00445BC0 - 00445BE0
+Done (as ＩＴ ＳＨＯＵＬＤ ＢＥ ＢＩＧ，)(17)
+
+このぐらいのインパクトがないとダメだと思ったら、(24)
+Hex lines: 00445BE0 - 00445C10
+Done (as ＥＮＯＵＧＨ ＴＯ ＬＵＲＥ ＴＨＥ ＵＮＤＥＲ)(24)
+
+大部屋サイズになってしまったよ。(16)
+Hex lines: 00445C10 - 00445C30
+Done (as ＧＩＡＮＴ ＦＯＲ ＹＯＵ。)(14)
+
+Step 5 --------
+
+The altar room not only radiates the influence of 
+
+death, but also the influence of dark protection.
+
+祭壇の間は死の影響だけでなく、(16)
+Hex lines: 00445C30 - 00445C50
+Done (as ＩＴ ＥＭＩＴＳ ＤＡＲＫ ＆，)(16)
+
+闇守護の影響も放つからね。(13)
+Hex lines: 00445C50 - 00445C70
+Done (as ＤＥＡＴＨ。)(6)
+
+Step 6 --------
+
+Be careful, because it might summon undead monsters
+more than you think.
+
+考えてる以上に、アンデットモンスターを(20)
+Hex lines: 00445C70 - 00445C90
+Done (as ＢＥ ＣＡＲＥＦＵＬ。ＩＴ ＭＡＹ，)(18)
+
+呼び込む可能性もあるから気をつけてくれよ。(21)
+Hex lines: 00445C90 - 00445CC0
+Done (as ＬＵＲＥ ＯＴＨＥＲ ＵＮＤＥＡＤ。)(18)
+
+Step 7 --------
+
+I received the Altar Room Kit.
+
+『祭壇の間キット』を受け取った。(17)
+Hex lines: 00445CC0 - 00445CE0
+Done (as ＧＯＴ “ＡＬＴＡＲ”。)(12)
+
+*=================================================================================================================*
+
+Conversation 112:
+
+Step 1 --------
+
+Already translated as "Welcome -player name-."
+
+Step 2 --------
+
+How to cook Tusked Boar meat?
+
+牙猪肉の料理法だって？(12)
+Hex lines: 004495D0 - 004495E0
+Done (as ＴＵＳＫ ＢＯＡＲ？)(10)
+
+Step 3 --------
+
+The meat of the tusk boar has a strong smell and 
+
+is tough and wild.
+
+牙猪肉は、クセのある臭いもあるし、(18) 
+Hex lines: 004495F0 - 00449610
+Done (as ＴＨＥＩＲ ＭＥＡＴ ＩＳ ＷＩＬＤ)(18)
+
+肉質も野生的で固いんだよね。(14)
+Hex lines: 00449610 - 00449630
+Done (as ＡＮＤ ＴＯＵＧＨ。)(10)
+
+Step 4 --------
+
+But by wrapping it in pie dough and baking it,
+
+It is steamed and baked until it becomes soft.
+
+でも、パイで包んで焼くことで、(16)
+Hex lines: 00449630 - 00449650
+Done (as ＷＲＡＰ ＩＴ ＩＮ ＰＩＥ，)(15)
+
+蒸し焼きにされて、柔らかくなるんだ。(18)
+Hex lines: 00449650 - 00449670
+Done (as ＤＯＵＧＨ ＆ ＢＡＫＥ ＩＴ。)(16)
+
+Step 5 --------
+
+Adding mandragola leaves to it,
+
+The peculiar smell disappears,
+
+The moment I opened the pie, I was hit with a wonderful aroma.
+
+それに、マンドラゴラリーフを加えることで、(22)
+Hex lines: 00449680 - 004496A0
+Done (as ＡＤＤＩＮＧ ＭＡＮＤＲＡＧＯＲＡ，)(18)
+
+クセのある臭いも消えて、(12)
+Hex lines: 004496A0 - 004496C0
+Done (as ＬＥＡＶＥＳ ＨＥＬＰＳ)(12)
+
+パイを開いた瞬間、良い香りが・・・。(18)
+Hex lines: 004496C0 - 004496E0
+Done (as ＩＭＰＲＯＶＥ ＴＨＥ ＳＭＥＬＬ。)(18)
+
+Step 6 --------
+
+Ugh, just thinking about it makes me want to eat it.
+
+ううっ、想像したら、食べたくなってきたよ。(22)
+Hex lines: 004496E0 - 00449710
+Done (as ＨＡＳ Ａ ＷＯＮＤＥＲＦＵＬ ＡＲＯＭＡ。)(22)
+
+Step 7 --------
+
+I received the recipe for "Tusk Boar Pie."
+
+『牙猪のパイ包み』のレシピを受け取った。(21)
+Hex lines: 00449710 - 00449740
+Done (as ＬＥＡＲＮＥＤ “ＴＢ。ＰＩＥ”。)(17)
+
+*=================================================================================================================*
+
+Conversation 113:
+
+Occurs once player gets a Silver Lock.
+
+Step 1 --------
+
+Already translated as "Oh?
+Thats.."
+
+Step 2 --------
+
+Already translated as "A lock."
+
+Step 3 --------
+
+Already translated as "For a treasure room."
+
+Step 4 --------
+
+Already translated as "Like,
+One?"
+
+Step 5 --------
+
+Already translated as "Have it done by
+tomorrow."
+
+Step 6 --------
+
+I gave the Silver Lock to Frederick.
+
+フレデリックに『銀の錠前』を渡した。(19)
+Hex lines: 0044C3D0 - 0044C3F0
+Done (as ＧＡＶＥ “ＳＩ。Ｌ”。)(12)
+
+*=================================================================================================================*
+
+Conversation 114:
+
+Occurs the next day, after convo 113.
+
+Step 1 --------
+
+Already translated as "Hey -player name-."
+
+Step 2 --------
+
+Already translated as "Treasure,"
+
+Step 3 --------
+
+Already translated as "Room is
+Done."
+
+Step 4 --------
+
+I received the "Silver Treasure Room Kit."
+
+『銀の宝部屋キット』を受け取った。(18)
+Hex lines: 0044C450 - 0044C470
+Done (as ＧＯＴ “ＳＩＬＶ。ＴＲ”。)(14)
+
+*=================================================================================================================*
+
+Conversation 115:
+
+Step 1 --------
+
+Hmm, this is tough...
+
+What should I do...?
+
+う～ん、弱ったなぁ・・・(13)
+Hex lines: 004474C0 - 004474E0
+Done (as ＷＨＡＴ ＳＨＯＵＬＤ，)(12)
+
+どうしたものか・・・。(11)
+Hex lines: 004474E0 - 004474F0
+Done (as Ｉ ＤＯ。。。)(7)
+
+Step 2 --------
+
+Ah, Arc-kun,
+
+Sorry sorry, I didn't notice...
+
+あ、＠ＰＬＹＥＲ君、(11)
+Hex lines: 00447500 - 00447510
+Done (as ＳＯＲＲＹ Ｉ ＤＩＤ)(11)
+
+ごめんごめん、気づかなくて・・・。(17)
+Hex lines: 00447510 - 00447530
+Done (as ＮＯＴ ＮＯＴＩＣＥ ＹＯＵ。。。)(17)
+
+Step 3 --------
+
+You knew, didn't you!?
+
+Wh-what are you talking about?
+
+気づいてたろって！？(11)
+Hex lines: 00447530 - 00447550
+Done (as ＨＵＨ？ ＹＯＵ，)(9)
+
+な、何のことだい。(9)
+Hex lines: 00447550 - 00447560
+Done (as ＫＮＥＷ？)(5)
+
+Step 4 --------
+
+Well, listen up.
+
+Actually, the ingredients we're going to use for the next cooking class...
+
+まあ、聞いてよ。(9)
+Hex lines: 00447560 - 00447570
+Done (as Ｉ ＮＥＥＤ，)(7)
+
+実は、次の料理教室で使う食材が・・・。(19)
+Hex lines: 00447570 - 00447590
+Done (as Ａ ＦＯＯＤ ＩＮＧＲＥＤＩＥＮＴ。。)(19)
+
+Step 5 --------
+
+...Come on, you don't have to make that face like,
+“Not again...”
+
+・・・そんな、あからさまに、(15)
+Hex lines: 004475A0 - 004475B0
+Done (as ＹＯＵ ＤＯＮＴ ＨＡＶＥ，)(14)
+
+またか・・・って顔しなくても良いじゃないか。(22)
+Hex lines: 004475C0 - 004475E0
+Done (as ＴＯ ＧＩＶＥ ＭＥ ＴＨＡＴ ＬＯＯＫ。。)(22)
+
+Step 6 --------
+
+To cut to the chase without beating around the bush...
+
+小細工抜きに結論を言うと・・・。(17)
+Hex lines: 004475F0 - 00447610
+Done (as ＴＯ ＣＵＴ ＴＯ ＩＴ。。。)(15)
+
+Step 7 --------
+
+Please get me some Komodo thigh meat.
+
+コモドのもも肉を手に入れて来てください。(21)
+Hex lines: 00447610 - 00447630
+Done (as Ｉ ＮＥＥＤ ＫＯＭＯＤＯ ＴＨＩＧＨ，)(20)
+
+お願いします。(7)
+Hex lines: 00447630 - 00447640
+Done (as ＭＥＡＴ。)(5)
+
+Step 8 --------
+
+Player: ・・・。
+
+Step 9 --------
+
+Phew.
+
+Now I can relax and get ready.
+
+ふぅー。(5)
+Hex lines: 00447650
+Done (as ＮＯＷ Ｉ)(5)
+
+これで安心して準備に入れるよ。(15)
+Hex lines: 00447650 - 00447670
+Done (as ＣＡＮ ＲＥＬＡＸ。)(10)
+
+Step 10 --------
+
+Accepted the quest "Komodo Thigh Meat."
+
+クエスト『コモドのもも肉』を引き受けた。(21)
+Hex lines: 00447670 - 004476A0
+Done (as ＡＣＣＥＰＴＥＤ “ＫＯＭ。ＴＭＴ”。)(19)
+
+*=================================================================================================================*
+
+Conversation 116:
+
+Step 1 --------
+
+-player name-,
+
+Komodo thigh meat... I wonder if I found it?・・・?
+
+＠ＰＬＹＥＲ君、(9)
+Hex lines: 004476A0 - 004476B0
+Done (as ＤＩＤ ＹＯＵ，)(8)
+
+コモドのもも肉・・・見つかったかな・・・？(21)
+Hex lines: 004476B0 - 004476E0
+Done (as ＦＩＮＤ ＴＨＥ ＫＯＭＯＤＯ ＭＥＡＴ？)(21)
+
+Step 2 --------
+
+No, I'm not trying to rush you or anything...
+
+But I get the feeling the next dish is waiting for you, Arc...
+
+いや、急かすわけじゃないんだけど・・・、(21)
+Hex lines: 004476E0 - 00447710
+Done (as ＮＯ ＩＭ ＮＯＴ ＴＲＹＩＮＧ ＴＯ，)(20)
+
+次の料理が＠ＰＬＹＥＲ君を、(14)
+Hex lines: 00447710 - 00447720
+Done (as ＲＵＳＨ ＹＯＵ ＯＲ，)(12)
+
+待ってるような気がしてね・・・。(16)
+Hex lines: 00447730 - 00447740
+Done (as ＡＮＹＴＨＩＮＧ。。。)(11)
+
+*=================================================================================================================*
+
+Conversation 117:
+
+Occurs once player gets some Komodo Thigh Meat.
+
+Step 1 --------
+
+Arc, the event day is coming up soon...
+
+＠ＰＬＹＥＲ君、そろそろイベントの日が・・・。(24)
+Hex lines: 00447750 - 00447780
+Done (as ＴＨＥ ＥＶＥＮＴ ＷＩＬＬ ＢＥ ＳＯＯＮ。。)(24)
+
+Step 2 --------
+
+Wait, did you get it?
+
+も、もしかして、手に入れた？(15)
+Hex lines: 00447780 - 004477A0
+Done (as ＹＯＵ ＧＯＴ ＩＴ？)(11)
+
+Step 3 --------
+
+I handed over the Komodo thigh to Frederick.
+
+フレデリックに『コモドのもも肉』を手渡した。(23)
+Hex lines: 004477A0 - 004477D0
+Done (as ＧＡＶＥ “ＫＯＭ。ＴＭＴ”。)(15)
+
+Step 4 --------
+
+You're something else, Arc.
+
+Making it to the event at the very last minute like that—
+
+How endearing.
+
+さすが、＠ＰＬＹＥＲ君、(13)
+Hex lines: 004477D0 - 004477F0
+Done (as ＲＩＧＨＴ ＡＴ ＴＨＥ，)(13)
+
+ぎりぎりイベントに間に合わせるとは、(18)
+Hex lines: 004477F0 - 00447810
+Done (as ＬＡＳＴ ＭＩＮＵＴＥ ＷＨＥＮ Ｉ)(18)
+
+いじらしいなぁ。(8)
+Hex lines: 00447810 - 00447820
+Done (as ＮＥＥＤ ＩＴ。)(8)
+
+Step 5 --------
+
+event?
+
+It's BBQ!
+
+イベント？(6)
+Hex lines: 00447820 - 00447830
+Done (as ＩＴＳ Ａ，)(6)
+
+ＢＢＱだよ！(6)
+Hex lines: 00447830 - 00447840
+Done (as ＢＢＱ！)(4)
+
+Step 6 --------
+
+BBQ!
+The next cooking class will be held outdoors,
+and we'll include the kids.
+
+バーベキュー！(8)
+Hex lines: 00447840 - 00447850
+Done (as ＭＹ ＮＥＸＴ，)(8)
+
+今度の料理教室は屋外で、(12)
+Hex lines: 00447850 - 00447860
+Done (as ＣＬＡＳＳ ＷＨＩＣＨ，)(12)
+
+子供達も交えてやることになっているんだ。(20)
+Hex lines: 00447870 - 00447890
+Done (as ＷＩＬＬ ＢＥ ＯＵＴＤＯＯＲＳ。)(17)
+
+Step 7 --------
+
+Without some Komodo dragon thigh meat,
+
+the barbecue just won't get started, right?
+
+コモドのもも肉がなくちゃ、(14)
+Hex lines: 00447890 - 004478B0
+Done (as ＫＯＭＯＤＯ ＭＥＡＴ ＩＳ)(14)
+
+バーベキューは、始まらないだろ？(16)
+Hex lines: 004478B0 - 004478D0
+Done (as ＮＥＥＤＥＤ ＦＯＲ Ａ ＢＢＱ)(16)
+
+Step 8 --------
+
+No way?
+
+What...?
+
+そんなことない？(9)
+Hex lines: 004478D0 - 004478E0
+Done (as ＹＯＵ ＤＯＮＴ，)(9)
+
+なんだって・・・？(9)
+Hex lines: 004478E0 - 004478F0
+Done (as ＴＨＩＮＫ ＳＯ？)(9)
+
+Step 9 --------
+
+No way.
+
+That's not happening.
+
+...Around here, that's just common sense.
+
+ないない。(6)
+Hex lines: 00447900
+Done (as ＩＴＳ，)(4)
+
+それは、ないよ。(8)
+Hex lines: 00447910
+Done (as ＪＵＳＴ。。。)(7)
+
+・・・この辺では、それが常識だよ。(17)
+Hex lines: 00447920 - 00447940
+Done (as ＣＯＭＭＯＮ ＳＥＮＳＥ。)(13)
+
+Step 10 --------
+
+Frederick: ・・・。
+
+Step 11 --------
+
+Maybe this is just common knowledge in my family...
+
+もしかして、僕の実家だけの常識なのかな・・・。(24)
+Hex lines: 00447940 - 00447970
+Done (as ＭＡＹＢＥ ＪＵＳＴ ＩＮ ＭＹ ＦＡＭＩＬＹ。)(24)
+
+Step 12 --------
+
+Well, anyway,
+
+If you try it, you'll understand.
+
+まあ、とにかく、(9)
+Hex lines: 00447970 - 00447980
+Done (as ＴＲＹ ＩＴ，)(7)
+
+食べてもらえれば分かってくれるはずだよ。(20)
+Hex lines: 00447980 - 004479B0
+Done (as ＡＮＤ ＹＯＵ ＷＩＬＬ ＳＥＥ。)(17)
+
+Step 13 --------
+
+As a thank you, I received 500 GIL.
+
+I received the recipe for "Komodo Meat Barbecue."
+
+お礼に５００ＧＩＬと、(12)
+Hex lines: 004479B0 - 004479C0
+Done (as ＧＯＴ ５００ ＧＩＬ，)(12)
+
+『コモド肉のバーベキュー』のレシピを受け取った。(24)
+Hex lines: 004479D0 - 004479F0
+Done (as ＆ ＬＥＡＲＮＥＤ “ＫＯＭ。ＭＴ。ＢＢＱ”。)(23)
+
+Step 14 --------
+
+Thank you for your help this time too, Arc-kun.
+
+thank you.
+
+今回も助かったよ、＠ＰＬＹＥＲ君、(18)
+Hex lines: 00447A00 - 00447A20
+Done (as ＴＨＡＮＫ ＹＯＵ ＦＯＲ ＹＯＵＲ)(18)
+
+ありがとう。(6)
+Hex lines: 00447A20 - 00447A30
+Done (as ＨＥＬＰ。)(5)

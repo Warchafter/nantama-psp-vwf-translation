@@ -1,0 +1,2753 @@
+Miscellaneous Convos:
+=====================
+
+Angel Conversation.................................................................#ANGELCONVO
+Blue Fairy Convo...............................................................#BLUEFAIRYCONVO
+Butterfly conversation.........................................................#BUTTERFLYCONVO
+Earth Root Spirit Convo 01.............................................#EARTHROOTSPIRITCONVO01
+Earth Root Spirit Convo 02.............................................#EARTHROOTSPIRITCONVO02
+Earth Root Spirit Convo 02.............................................#EARTHROOTSPIRITCONVO03
+Fire Root Spirit Convo 01...............................................#FIREROOTSPIRITCONVO01
+Fire Root Spirit Convo 02...............................................#FIREROOTSPIRITCONVO02
+Fire Root Spirit Convo 03...............................................#FIREROOTSPIRITCONVO03
+Gnome Convo........................................................................#GNOMECONVO
+Gryphin Convo 01...............................................................#GRYPHINCONVO01
+Gryphin Convo 02...............................................................#GRYPHINCONVO02
+Phantom Beast Convo.........................................................#PHANTOMBEASTCONVO
+Pixie Conversation.................................................................#PIXIECONVO
+Salamander Convo..............................................................#SALAMANDERCONVO
+Sylph Conversation.................................................................#SYLPHCONVO
+Unicorn Conversation.............................................................#UNICORNCONVO
+Wind Root Spirit Convo 01...............................................#WINDROOTSPIRITCONVO01
+Wind Root Spirit Convo 02...............................................#WINDROOTSPIRITCONVO02
+Wind Root Spirit Convo 03...............................................#WINDROOTSPIRITCONVO03
+Undine Convo......................................................................#UNDINECONVO
+Water Root Spirit Convo 01..............................................#WATERROOTSPRITCONVO01
+Water Root Spirit Convo 02..............................................#WATERROOTSPRITCONVO02
+Water Root Spirit Convo 03..............................................#WATERROOTSPRITCONVO03
+Wyvn Convo 01.....................................................................#WYVNCONVO01
+Wyvn Convo 02.....................................................................#WYVNCONVO01
+
+Conversations with Angel:
+#ANGELCONVO
+-------------------------
+
+First conversation:
+
+Step 1 --------
+
+fault?
+
+This orb is....
+
+あら？(3)
+Hex lines: 0044C030
+Done (as ＥＨ？)(3)
+
+このオーブは・・・。(10)
+Hex lines: 0044C040 - 0044C050
+Done (as ＡＮ ＯＲＢ．．．)(10)
+
+Step 2 --------
+
+This orb...
+
+Maybe someone else has been sealed 
+
+away, like me...
+
+このオーブ・・・。(9)
+Hex lines: 0044C050 - 0044C060
+Done (as ＭＡＹＢＥ．．．)(9)
+
+ひょっとしたら、私のように、(14) 
+Hex lines: 0044C060 - 0044C070
+Done (as ＳＯＭＥＯＮＥ ＥＬＳＥ，)(13) 
+
+誰か封印されているのかも・・・。(16)(39 total)
+Hex lines: 0044C070 - 0044C090
+Done (as ＨＡＳ ＢＥＥＮ ＳＥＡＬＥＤ．)(16)
+
+Step 3 --------
+
+Hmm...
+
+My head is feeling fuzzy...
+
+うーん・・・:(7)
+Hex lines: 003FFFD0 - 003FFFE0
+Done (as ＭＹ ＨＥＡＤ)(7)
+
+頭がボーッとする・・・。(12)
+Hex lines: 003FFFE0 - 003FFFF0
+Done (as ＦＥＥＬＳ ＦＵＺＺＹ．)(12)
+
+Step 4 --------
+
+But I feel good somehow.
+
+でも、何だか気分がいいぞ。(13)
+Hex lines: 0400000 - 0400010
+Done (as ＢＵＴ ＧＯＯＤ．)(9)
+
+Step 5 --------
+
+I see!
+
+Your brother helped you!
+
+そうか！(4)
+Hex lines: 004000020
+Done (as ＡＨ！)(3)
+
+お兄ちゃんが助けてくれたんだね！(16)
+Hex lines: 004000020 - 004000030
+Done (as ＨＥ ＨＥＬＰＥＤ ＹＯＵ！)(15)
+
+Step 6 --------
+
+I have to give something back...
+
+何か恩返しをしなくちゃ・・・。(16)
+Hex lines: 004000030 - 004000060
+Done (as ＭＵＳＴ ＧＩＶＥ ＢＡＣＫ．)(15)
+
+Step 7 --------
+
+Leave this one as is.
+
+Player: ・・・。
+
+Step 8 --------
+
+Yes, my brother,
+
+It seems like he has summoning powers...
+
+そうだ、お兄ちゃんは、(12)
+Hex lines: 004000070 - 004000080
+Done (as ＳＥＥＭＳ ＨＥ ＨＡＳ)(12)
+
+召喚能力を持ってるみたいだし・・・。(18)
+Hex lines: 004000080 - 0040000A0
+Done (as ＳＵＭＭＯＮＩＮＧ ＰＯＷＥＲＳ．)(18)
+
+Step 9 --------
+
+Unclean demons, undead monsters
+
+I'll take them down with my sacred bow and arrow.
+
+不浄な魔物、アンデットモンスターを(17)
+Hex lines: 0040000B0 - 0040000D0
+Done (as ＴＡＫＥ ＤＯＷＮ ＵＮＤＥＡＤ，)(17)
+
+僕の聖なる弓矢で、やっつけてあげるよ。(19)(36 total)
+Hex lines: 0040000D0 - 0040000F0
+Done (as ＷＩＴＨ ＭＹ ＳＡＣＲＥＤ ＢＯＷ．)(19)
+
+Step 10 --------
+
+For my brother who helped me,
+
+I'll lend you as much power as I can!
+
+僕を助けてくれたお兄ちゃんのためなら、(19)
+Hex lines: 0040000F0 - 004000120
+Done (as Ｉ ＷＩＬＬ ＬＥＮＤ ＹＯＵ ＴＨＥ)(19)
+
+いくらでも力を貸すからね！(13)(32 total)
+Hex lines: 004000120 - 004000130
+Done (as ＰＯＷＥＲ Ｉ ＣＡＮ！)(12)
+
+Step 11 --------
+
+I got the Angel Orb.
+
+『エンジェルのオーブ』を手に入れた。(18)
+Hex lines: 00400140 - 00400160
+Done (as ＧＯＴ 『ＡＮＧＥＬ ＯＲＢ』．)(16)
+
+Step 12 --------
+
+You can now summon an Angel.
+
+『エンジェル』を召喚できるようになった。(21)
+Hex lines: 00400160 - 00400190
+Done (as ＣＡＮ ＮＯＷ ＳＵＭＭＯＮ『ＡＮＧＥＬ』)(21)
+
+*=====================================================================================================================*
+
+Blue Fairy Convo...........................................................#BLUEFAIRYCONVO
+
+Step 1 --------
+
+Bern:
+
+What!!
+
+Is this also an orb...?
+
+なんじゃ！！(7)
+Hex lines: 0044C0E0 - 0044C0F0
+Done (as ＷＨＡＴＳ，)(5)
+
+これもオーブかの・・・？(12)
+Hex lines: 0044C0F0 - 0044C110
+Done (as ＩＮ ＴＨＥ ＯＲＢ？)(11)
+
+Step 2 --------
+
+Stay focused.
+
+気を引き締めておけよ。(12)
+Hex lines: 0044C110 - 0044C120
+Done (as ＢＥ ＣＡＲＥＦＵＬ。)(11)
+
+Step 3 --------
+
+Blue Fairy:
+
+Have I been... set free?
+
+我は・・・解放されたのか・・・？(17)
+Hex lines: 004006A0 - 004006C0
+Done (as ＡＭ Ｉ ＳＥＴ ＦＲＥＥ？)(14)
+
+Step 4 --------
+
+Player: ・・・。
+
+Step 5 --------
+
+So... you set me free?
+
+そうか・・・汝が我を解放してくれたのか。(21)
+Hex lines: 004006D0 - 004006F0
+Done (as ＹＯＵ ＳＥＴ ＭＥ ＦＲＥＥ？)(16)
+
+Step 6 --------
+
+In that case, I will help you.
+
+I am a barrier, a guardian spirit.
+
+ならば、我は汝に助太刀せん。(15)
+Hex lines: 004006F0 - 00400710
+Done (as Ｉ ＡＭ ＢＡＲＲＩＥＲ， Ａ)(15)
+
+我はバリア、守護精霊の一つなり。(16)
+Hex lines: 00400710 - 00400730
+Done (as ＧＵＡＲＤＩＡＮ ＳＰＩＲＩＴ。)(16)
+
+Step 7 --------
+
+In your time of danger, call upon me.
+
+My shield will ward off any magic that may come against you.
+
+汝が危機に、我を呼ぶべし。(14)
+Hex lines: 00400730 - 00400750
+Done (as ＭＹ ＳＨＩＥＬＤ ＷＩＬＬ)(14)
+
+我が盾は、汝に襲いくる魔法のことごとくを防がん。(24)
+Hex lines: 00400750 - 00400780
+Done (as ＰＲＯＴＥＣＴ ＹＯＵ ＦＲＯＭ ＭＡＧＩＣ。)(23)
+
+Step 8 --------
+
+However, my shield is ineffective against physical attacks.
+
+The only thing I can defend against is magical power.
+
+されど、我が盾は物理攻撃には効かぬ。(19)
+Hex lines: 00400780 - 004007B0
+Done (as ＢＵＴ ＮＯＴ ＰＨＹＳＩＣＡＬ，)(17)
+
+我が防げるのは、魔力のみ。(13)
+Hex lines: 004007B0 - 004007C0
+Done (as ＡＴＴＡＣＫＳ。)(8)
+
+Step 9 --------
+
+Never ever forget...
+
+I will protect you from all magic...
+
+ゆめゆめ忘れるな・・・。(13)
+Hex lines: 004007D0 - 004007E0
+Done (as ＤＯＮＴ ＦＯＲＧＥＴ，)(12)
+
+我は、魔法のことごとくから、汝を守る・・・。(22)
+Hex lines: 004007E0 - 00400810
+Done (as ＴＯ ＵＳＥ ＭＹ ＰＲＯＴＥＣＴＩＯＮ。)(21)
+
+Step 10 --------
+
+This is a pact...
+
+This is a new promise to repay your kindness...
+
+これは盟約・・・(9)
+Hex lines: 00400810 - 00400820
+Done (as ＯＮＬＹ ＦＡＩＲ)(9)
+
+汝の恩に報いるための、新たなる契りなり・・・。(23)
+Hex lines: 00400820 - 00400850
+Done (as ＴＯ ＲＥＰＡＹ ＹＯＵＲ ＫＩＮＤＮＥＳＳ。)(23)
+
+Step 11 --------
+
+Obtained the "Barrier Orb."
+『バリアのオーブ』を手に入れた。(17)
+Hex lines: 00400850 - 00400870
+Done (as ＧＯＴ “ＢＡＲ。ＯＲＢ”。)(14)
+
+Step 12 --------
+
+You can now summon "Barrier".
+
+『バリア』を召喚できるようになった。(19)
+Hex lines: 00400880 - 004008A0
+Done (as ＣＡＮ ＳＵＭＭＯＮ “ＢＡＲ”。)(17)
+
+*=====================================================================================================================*
+
+Butterfly Conversation:
+#BUTTERFLYCONVO:
+------------------
+
+Step 1 --------
+
+Leo:
+
+I found a beautiful stone.
+
+キレイな石、見つけた。(12)
+Hex lines: 0044C190 - 0044C1A0
+Done (as ＮＩＣＥ ＳＴＯＮＥ。)(11)
+
+Step 2 --------
+
+Is there anyone?
+
+誰か、いるか？(8)
+Hex lines: 0044C1B0 - 0044C1C0
+Done (as ＩＳ ＴＨＡＴ？)(8)
+
+Step 3 --------
+
+Oh?
+
+Was I freed?!
+
+おっ？(4)
+Hex lines: 00400470 - 00400480
+Done (as ＯＨ？)(3)
+
+ひょっとして、解放されたのかっ！？(17)
+Hex lines: 00400480 - 004004A0
+Done (as ＷＡＳ Ｉ ＦＲＥＥＤ？)(12)
+
+Step 4 --------
+
+Yay!
+
+I'm free!
+
+やったーっ！(7)
+Hex lines: 004004A0 - 004004B0
+Done (as ＹＡＹ！)(4)
+
+解放されたぞーっ！(9)
+Hex lines: 004004B0 - 004004C0
+Done (as ＩＭ ＦＲＥＥ！)(8)
+
+Step 5 --------
+
+Who are you?
+
+・・・って、誰？(9)
+Hex lines: 004004C0 - 004004D0
+Done (as ＷＨＯ ＡＲＥ，)(8)
+
+アンタ。(4)
+Hex lines: 004004D0 - 004004E0
+Done (as ＹＯＵ？)(4)
+
+Step 6 --------
+
+Player: ・・・。
+
+Step 7 --------
+
+Your my savior!
+
+そっか、アンタ、俺っちの恩人か！(17)
+Hex lines: 004004E0 - 00400500
+Done (as ＹＯＵＲ ＭＹ ＳＡＶＩＯＲ！)(15)
+
+Step 8 --------
+
+Alright!
+
+This is a way to repay the favour for all the help I received!
+
+よっしゃ！(6)
+Hex lines: 00400500 - 00400510
+Done (as ＡＳ Ａ，)(5)
+
+ここは一つ、助けてもらった恩返しだ！(18)
+Hex lines: 00400510 - 00400530
+Done (as ＷＡＹ ＯＦ ＴＨＡＮＫＳ。)(14)
+
+Step 9 --------
+
+I'm a shield!
+
+I am the spirit of physical guard!
+
+俺っちはシールド！(10)
+Hex lines: 00400540 - 00400550
+Done (as ＩＭ Ａ，)(5)
+
+物理ガードの精霊さ！(10)
+Hex lines: 00400550 - 00400560
+Done (as ＳＨＩＥＬＤ！)(7)
+
+Step 10 --------
+
+If you call me when you're in trouble,
+
+I'll risk my life to protect you!
+
+アンタのピンチに呼んでくれれば、(17)
+Hex lines: 00400560 - 00400580
+Done (as ＣＡＬＬ ＭＥ ＩＦ ＹＯＵ，)(15)
+
+俺っちが命がけでアンタを守ってやるぜぃ！(20)
+Hex lines: 00400580 - 004005B0
+Done (as ＮＥＥＤ ＨＥＬＰ ＡＧＡＩＮＳＴ，)(18)
+
+Step 11 --------
+
+But I can only protect you 
+
+from physical attacks.
+
+あ、ただし、俺っちが防げるのは(16)
+Hex lines: 004005B0 - 004005D0
+Done (as ＰＨＹＳＩＣＡＬ，)(9)
+
+物理攻撃だけだぜ？(9)
+Hex lines: 004005D0 - 004005E0
+Done (as ＡＴＴＡＣＫＳ。)(8)
+
+Step 12 --------
+
+It's not going to help you with magic attacks,
+
+Don't forget!
+
+魔法攻撃にゃとことん役に立てねぇから、(20)
+Hex lines: 004005E0 - 00400610
+Done (as ＷＯＮＴ ＨＥＬＰ ＷＩＴＨ ＭＡＧＩＣ)(20)
+
+忘れないでおくれよ！(10)
+Hex lines: 00400610 - 00400620
+Done (as ＡＴＴＡＣＫＳ！)(8)
+
+Step 13 --------
+
+Well then, call me in a pinch!
+
+それじゃ、ピンチの時は呼んでくれよなっ！(21)
+Hex lines: 00400620 - 00400650
+Done (as ＣＡＬＬ ＭＥ ＩＮ Ａ ＰＩＮＣＨ！)(19)
+
+Step 14 --------
+
+I got the Shield Orb.
+
+『シールドのオーブ』を手に入れた。(18)
+Hex lines: 00400650 - 00400670
+Done (as ＧＯＴ “ＳＨＬＤ。ＯＲＢ”。)(15)
+
+Step 15 --------
+
+"I can now summon a Shield.
+
+『シールド』を召喚できるようになった。(20)
+Hex lines: 00400670 - 004006A0
+Done (as ＣＡＮ ＳＵＭＭＯＮ ＳＨＩＥＬＤ。)(18)
+
+*=====================================================================================================================*
+
+Earth Root Spirit Convo 01
+#EARTHROOTSPIRITCONVO01
+
+Step 1 --------
+
+Ah, what an unusual guest...
+
+ほう、珍しい客人が来たものだ・・・。(19)
+Hex lines: 003FEE40 - 003FEE60
+Done (as ＡＮ ＵＮＵＳＵＡＬ ＶＩＳＩＴＯＲ。)(19)
+
+Step 2 --------
+
+I am a resident of the earth.
+
+It is the spirit that resides in this earth's netsuke.
+
+私は大地のレジデント。(12)
+Hex lines: 003FEE70 - 003FEE80
+Done (as ＩＭ ＴＨＥ ＦＩＲＥ，)(12)
+
+この大地の根付に宿る精霊なり。(15)
+Hex lines: 003FEE80 - 003FEEA0
+Done (as ＲＯＯＴ ＳＰＩＲＩＴ。)(12)
+
+Step 3 --------
+
+From what I see, you seem to have quite a bit of talent.
+
+見たところ、お主はなかなかの素養があるようだ。(24)
+Hex lines: 003FEEA0 - 003FEED0
+Done (as ＹＯＵ ＳＥＥＭ ＴＯ ＨＡＶＥ ＴＡＬＥＮＴ。)(24)
+
+Step 4 --------
+
+But that's not enough...
+
+If you want the help of our residents, you need something related to each attribute...::
+
+だが、それだけでは足りぬ・・・。(17)
+Hex lines: 003FEED0 - 003FEEF0
+Done (as ＩＦ ＹＯＵ ＷＡＮＴ ＭＹ，)(15)
+
+我らレジデントの助力を欲すれば、(16)
+Hex lines: 003FEEF0 - 003FEF10
+Done (as ＨＥＬＰ Ｉ ＷＩＬＬ ＮＥＥＤ)(16)
+
+それぞれの属性に関する物が必要・・・。(19)
+Hex lines: 003FEF20 - 003FEF40
+Done (as ＳＯＭＥＴＨＩＮＧ ＦＲＯＭ ＹＯＵ。)(19)
+
+Step 5 --------
+
+I have no interest in someone who doesn't even have the wings of a rock bug...
+
+岩虫の羽すら持たぬ者に、(13)
+Hex lines: 003FEF40 - 003FEF60
+Done (as ＢＲＩＮＧ ＭＥ ＲＯＣＫ)(13)
+
+興味などない・・・。(10)
+Hex lines: 003FEF60 - 003FEF70
+Done (as ＢＵＧ ＷＩＮＧＳ。)(10)
+
+*=====================================================================================================================*
+
+Earth Root Spirit Convo 02
+
+Step 1 --------
+
+The wings of the rock insect...
+
+岩虫の羽は・・・。(10)
+Hex lines: 003FEF70 - 003FEF80
+Done (as ＲＯＣＫ ＷＩＮＧ。)(10)
+
+Step 2 --------
+
+Looks like you haven't got it yet.
+
+まだ手に入れておらんようだな。(16)
+Hex lines: 003FEF90 - 003FEFA0
+Done (as ＤＯ ＹＯＵ ＨＡＶＥ ＩＴ？)(15)
+
+*=====================================================================================================================*
+
+Earth Root Spirit Convo 02
+#EARTHROOTSPIRITCONVO03
+
+Step 1 --------
+
+Oh... you brought back some rock bug wings.
+
+If you give it to me, I'll have a little chat.
+
+ほう・・・岩虫の羽を取って来たか。(18)
+Hex lines: 003FEFB0 - 003FEFD0
+Done (as ＯＨ ＹＯＵ ＨＡＶＥ ＴＨＥ，)(16)
+
+それを私にくれるなら、少し話をしてやろう。(21)
+Hex lines: 003FEFD0 - 003FF000
+Done (as ＲＯＣＫ ＢＵＧ ＷＩＮＧＳ。ＧＩＭＭＥ。)(21)
+
+Step 2 --------
+
+I gave the Earth resident "Rock Insect Wing".
+
+大地のレジデントに『岩虫の羽』をあげた。(21)
+Hex lines: 003FF000 - 003FF020
+Done (as ＧＡＶＥ “ＲＫ。Ｗ”。)(12)
+
+Step 3 --------
+
+Hmmm....very tasty wings.
+
+うむ・・・なかなかうまい羽だ。(16)
+Hex lines: 003FF030 - 003FF040
+Done (as ＴＡＳＴＹ ＷＩＮＧＳ。。。)(14)
+
+Step 4 --------
+
+I thank you for the rockworm's wings,
+
+If you don't mind, you can take me...
+
+岩虫の羽の礼だ、(9)
+Hex lines: 003FF050 - 003FF060
+Done (as ＡＳ ＴＨＡＮＫＳ)(9)
+
+おぬしが構わぬなら、私を連れて行くといい・・・。(24)
+Hex lines: 003FF060 - 003FF090
+Done (as Ｉ ＷＩＬＬ ＪＯＩＮ ＹＯＵ。)(14)
+
+Step 5 --------
+
+I got the "Earth Root."
+
+『大地の根付』を手に入れた。(15)
+Hex lines: 003FF090 - 003FF0B0
+Done (as ＧＯＴ “ＥＡＲ。Ｒ”。)(12)
+
+*=====================================================================================================================*
+
+Fire Root Spirit Convo 01
+#FIREROOTSPIRITCONVO01
+
+Step 1 --------
+
+What the hell?
+
+You're an unusual visitor.
+
+なんだなんだ？(8)
+Hex lines: 003FE810 - 003FE820
+Done (as ＵＮＵＳＵＡＬ，)(8)
+
+珍しいお客さんだね。(10)
+Hex lines: 003FE820 - 003FE830
+Done (as ＶＩＳＩＴＯＲ。)(8)
+
+Step 2 --------
+
+I'm a resident of flames.
+
+The spirit that resides in this flame root.
+
+オイラ、炎のレジデント。(13)
+Hex lines: 003FE840 - 003FE850
+Done (as ＩＭ ＴＨＥ ＦＩＲＥ，)(12)
+
+この炎の根付に宿る精霊さ。(13)
+Hex lines: 003FE850 - 003FE870
+Done (as ＲＯＯＴ ＳＰＩＲＩＴ。)(12)
+
+Step 3 --------
+
+If you want to own me,
+
+At least bring some Firebug wings.
+
+オイラを物にしたければ、(13)
+Hex lines: 003FE870 - 003FE890
+Done (as ＢＲＩＮＧ ＦＩＲＥＢＵＧ)(13)
+
+炎虫の羽くらいは持っておいでよ。(16)
+Hex lines: 003FE890 - 003FE8B0
+Done (as ＷＩＮＧＳ。)(6)
+
+Step 4 --------
+
+I don't even want to talk to someone 
+
+who doesn't have a flame bug wings.
+
+炎虫の羽も持ってないヤツとは、(16)
+Hex lines: 003FE8B0 - 003FE8D0
+Done (as ＴＨＥＮ Ｉ ＷＩＬＬ ＪＯＩＮ)(16)
+
+話だってしたくないねっ。(12)
+Hex lines: 003FE8D0 - 003FE8E0
+Done (as ＹＯＵ。)(4)
+
+*=====================================================================================================================*
+
+Fire Root Spirit Convo 02
+#FIREROOTSPIRITCONVO02
+
+Step 1 --------
+
+The wings of the firefly...
+
+Sigh...
+
+Don't you have it?
+
+炎虫の羽は・・・。(10)
+Hex lines: 003FE8F0 - 003FE900
+Done (as ＦＩＲＥＢＵＧ，)(8)
+
+はぁ・・・。(6)
+Hex lines: 003FE900 - 003FE910
+Done (as ＷＩＮＧＳ。)(6)
+
+持ってないのかぁ。(9)
+Hex lines: 003FE910 - 003FE920
+Done (as ＨＡＶＥ ＩＴ？)(8)
+
+*=====================================================================================================================*
+
+Fire Root Spirit Convo 03
+#FIREROOTSPIRITCONVO03
+
+Step 1 --------
+
+Oh? Those are firebug wings.
+
+Give that to me.
+
+おっ？そいつは炎虫の羽じゃないか。(19)
+Hex lines: 003FE920 - 003FE950
+Done (as ＴＨＡＴＳ ＦＩＲＥＢＵＧ ＷＩＮＧＳ)(19)
+
+そいつをオイラにおくれよ。(13)
+Hex lines: 003FE950 - 003FE960
+Done (as ＧＩＭＭＥ ＧＩＭＭＥ。)(12)
+
+Step 2 --------
+
+I gave the "Fire Bug Wing" to the Fire Resident.
+
+『炎虫の羽』を炎のレジデントにあげた。(19)
+Hex lines: 003FE970 - 003FE990
+Done (as ＧＡＶＥ “ＦＩ。Ｗ”。)(12)
+
+Step 3 --------
+
+Mmm, it's delicious!
+
+It's been a long time since I've had such delicious Fire Bug wings!
+
+うんっ、うまいっ！(10)
+Hex lines: 003FE990 - 003FE9A0
+Done (as ＹＵＭ。ＮＯＴ，)(8)
+
+こんなうまい炎虫の羽はひさしぶりだよっ！(20)
+Hex lines: 003FE9B0 - 003FE9D0
+Done (as ＥＡＴＥＮ ＴＨＡＴ ＩＮ ＡＧＥＳ。)(19)
+
+Step 4 --------
+
+I've decided to follow the master firebug hunter!
+
+オイラ、炎虫狩りの名人に(13)
+Hex lines: 003FE9D0 - 003FE9F0
+Done (as Ｉ ＷＩＬＬ ＪＯＩＮ，)(12)
+
+ついていくことに決めたっ！(13)
+Hex lines: 003FE9F0 - 003FEA00
+Done (as ＷＩＴＨ ＹＯＵ！)(9)
+
+Step 5 --------
+
+If I'm with you,
+
+Looks like we'll get to eat lots of tasty feathers and fangs!
+
+アンタといっしょなら、(12)
+Hex lines: 003FEA10 - 003FEA20
+Done (as ＴＨＡＴ ＷＡＹ Ｉ，)(11)
+
+うまい羽や牙がいっぱい食えそうだもんねっ！(21)
+Hex lines: 003FEA20 - 003FEA50
+Done (as ＧＥＴ ＭＯＲＥ ＴＡＳＴＹ ＷＩＮＧＳ！)(21)
+
+Step 6 --------
+
+I got the "Fire Root".
+
+『炎の根付』を手に入れた。(14)
+Hex lines: 003FEA50 - 003FEA70
+Done (as ＧＯＴ “ＦＩ。Ｒ”。)(11)
+
+*=====================================================================================================================*
+
+Gnome Convo
+#GNOMECONVO
+
+Step 1 --------
+
+Feel:
+
+One of the four elemental spirits, the Gnome of the Earth...
+
+四大精霊の一人、(9) 
+Hex lines: 003FF9B0 - 003FF9C0
+Done (as ＩＴＳ ＧＮＯＭＥ)(9)
+
+大地のノーム・・・。(10)
+Hex lines: 003FF9C0 - 003FF9D0
+Done (as ＯＦ ＥＡＲＴＨ。。)(10)
+
+Step 2 --------
+
+Gnome: 
+
+What business do you have in our city?
+
+An elf sister and a human brother!
+
+俺たちの都に何の用だ？(12)
+Hex lines: 003FF9D0 - 003FF9F0
+Done (as ＷＨＡＴ ＤＯ ＹＯＵ，)(12)
+
+エルフの姉ちゃんに、人間の兄ちゃん！(18)
+Hex lines: 003FF9F0 - 003FFA10
+Done (as ＳＥＥＫ， ＨＵＭＡＮ ＆ ＥＬＦ？)(18)
+
+Step 3 --------
+
+Already translated as "We survey ruins,
+to destroy evil."
+
+Step 4 --------
+
+Gnome:
+
+Evil monster?
+
+悪しき魔物？(7)
+Hex lines: 003FFA10 - 003FFA20
+Done (as ＥＶＩＬ？)(5)
+
+Step 5 --------
+
+Already translated as "A being nests in
+the Ruins.
+Attacking all."
+
+Step 6 --------
+
+Feel:
+
+I too was sealed away by that monster, 
+
+and with his help, 
+
+the seal has only been broken temporarily.
+
+私も、その魔物に封印されて、(15)
+Hex lines: 003FFA20 - 003FFA40
+Done (as ＡＴ ＴＨＥ ＲＵＩＮＳ Ｉ，)(15)
+
+彼の助力で、何とか一時的に、(14) 
+Hex lines: 003FFA40 - 003FFA60
+Done (as ＷＡＳ ＳＥＡＬＥＤ ＢＵＴ)(14)
+
+封印が解けているに過ぎません。(15)
+Hex lines: 003FFA60 - 003FFA80
+Done (as ＡＭ ＮＯＷ ＦＲＥＥ。)(12)
+
+Step 7 --------
+
+Feel:
+
+Please, Gnome!
+
+Please lend us your strength to defeat this monster!
+
+お願いです、ノーム！(11)
+Hex lines: 003FFA80 - 003FFA90
+Done (as ＰＬＥＡＳＥ ＬＥＮＤ)(11)
+
+その魔物を倒すため、我々に力をお貸し下さい！(22)
+Hex lines: 003FFA90 - 003FFAC0
+Done (as ＵＳ ＹＯＵＲ ＡＩＤ ＧＮＯＭＥ。)(18)
+
+Step 8 --------
+
+Gnome:
+
+Hmm, that's a problem...
+
+But for us, it's none of our business...
+
+ふーん、そりゃ大変だねぇ・・・。(17)
+Hex lines: 003FFAC0 - 003FFAE0
+Done (as ＴＨＡＴ ＩＳＳＵＥ ＩＳ，)(14)
+
+でも、俺たちにゃ、他人事だしねぇ・・・。(20)
+Hex lines: 003FFAE0 - 003FFB10
+Done (as ＮＯＮＥ ＯＦ ＭＹ ＢＵＳＩＮＥＳＳ。)(20)
+
+Step 9 --------
+
+Feel:
+
+Oh no...
+
+そんな・・・。(8)
+Hex lines: 003FFB10 - 003FFB20
+Done (as ＯＨ ＮＯ。。。)(8)
+
+Step 10 --------
+
+Gnome:
+
+Basically, we're just going at our own pace.
+
+Even after leaving the cave,
+
+I don't feel like doing anything.
+
+基本的に、俺たちはマイペースなんだ。(19)
+Hex lines: 003FFB20 - 003FFB50
+Done (as ＢＡＳＩＣＡＬＬＹ ＩＭ ＪＵＳＴ，)(18)
+
+あなぐらから出ばってまで、(13)
+Hex lines: 003FFB50 - 003FFB60
+Done (as ＧＯＩＮＧ ＡＴ ＭＹ，)(12)
+
+何かしようなんて思わない。(13)
+Hex lines: 003FFB60 - 003FFB80
+Done (as ＯＷＮ ＰＡＣＥ。)(9)
+
+Step 11 --------
+
+Gnome:
+
+But it looks like that guy over there has summoning abilities.
+
+けど、そっちの兄ちゃんは、(14)
+Hex lines: 003FFB80 - 003FFBA0
+Done (as ＢＵＴ Ｉ ＳＥＮＳＥ，)(12)
+
+召喚能力を持ってるみたいだね。(15)
+Hex lines: 003FFBA0 - 003FFBC0
+Done (as ＰＯＷＥＲ ＩＮ ＨＩＭ。)(13)
+
+Step 12 --------
+
+Gnome: 
+
+It looks like he opened the magic hole in the earth all by himself.
+
+大地の魔穴を、自力で開いたみたいだし。(20)
+Hex lines: 003FFBC0 - 003FFBE0
+Done (as ＭＡＫＩＮＧ ＩＴ ＨＥＲＥ。)(15)
+
+Step 13 --------
+
+Gnome: 
+
+With my brother's strength,
+
+You can call me from anywhere.
+
+兄ちゃんの力なら、(10)
+Hex lines: 003FFBF0 - 003FFC00
+Done (as ＹＯＵ ＭＡＹ，)(8)
+
+俺をどっからでも呼べるかもね。(15)
+Hex lines: 003FFC00 - 003FFC20
+Done (as ＣＡＬＬ ＭＹ ＰＯＷＥＲ。)(14)
+
+Step 14 --------
+
+As long as my brother summons me,
+
+I can lend you my strength.
+
+兄ちゃんが召喚で呼び出すぶんには、(18)
+Hex lines: 003FFC20 - 003FFC40
+Done (as Ｉ ＷＩＬＬ ＬＥＮＤ ＹＯＵ ＭＹ)(18)
+
+俺の力、貸してやってもいいぜ。(15)
+Hex lines: 003FFC40 - 003FFC60
+Done (as ＳＴＲＥＮＧＴＨ。)(9)
+
+Step 15 --------
+
+Gnome..."
+
+thank you!
+
+ノーム・・・！(8)
+Hex lines: 003FFC60 - 003FFC70
+Done (as ＧＮＯＭＥ。。。)(8)
+
+ありがとうございます！(11)
+Hex lines: 003FFC70 - 003FFC90
+Done (as ＴＨＡＮＫ ＹＯＵ！)(10)
+
+Step 16 --------
+
+That's good.
+
+Well, call me if you need anything.
+
+いいってことよ～。(10)
+Hex lines: 003FFC90 - 003FFCA0
+Done (as ＣＡＬＬ ＭＥ ＩＦ)(10)
+
+じゃ、用がある時は呼びな～。(14)
+Hex lines: 003FFCA0 - 003FFCC0
+Done (as ＹＯＵ ＮＥＥＤ ＨＥＬＰ。)(14)
+
+Step 17 --------
+
+I got the Earth Spirit Orb.
+
+『地精霊のオーブ』を手に入れた。(17)
+Hex lines: 003FFCC0 - 003FFCE0
+Done (as ＧＯＴ “ＥＡＲ。ＯＲＢ”。)(14)
+
+Step 18 --------
+
+It became possible to summon ``Gnome''.
+
+『ノーム』を召喚できるようになった。(19)
+Hex lines: 003FFCE0 - 003FFD10
+Done (as ＣＡＮ ＳＵＭＭＯＮ “ＧＮＯ”。)(17)
+
+*=====================================================================================================================*
+
+Gryphin Convo 01
+#GRYPHINCONVO01
+
+Step 1 --------
+
+The head of an eagle and the body of a lion...
+
+The demonic beast Griffin!
+
+大鷲の頭部と、獅子の体・・・。(16)
+Hex lines: 003FDE20 - 003FDE30
+Done (as ＩＴＳ Ａ ＧＲＹＰＨＩＮ，)(14)
+
+魔獣グリフォンよ！！(10)
+Hex lines: 003FDE40 - 003FDE50
+Done (as ＢＥＡＳＴ！)(6)
+
+Step 2 --------
+
+Spin, spin, spin...
+
+ぐるるるるる・・・。(11)
+Hex lines: 003FDE50 - 003FDE60
+Done (as ＳＰＩＮ， ＳＰＩＮ。)(11)
+
+Step 3 --------
+
+He seems to be on guard for something...
+
+It's obvious hostility...
+
+何か身構えてるし・・・。(13)
+Hex lines: 003FDE70 - 003FDE80
+Done (as ＩＴ ＳＥＥＭＳ，)(9)
+
+敵意むき出しなんだけど・・・。(15)
+Hex lines: 003FDE80 - 003FDEA0
+Done (as ＨＯＳＴＩＬＥ。。。)(10)
+
+Step 4 --------
+
+Gaaaahhh!
+
+ぐああああああああっ！！(13)
+Hex lines: 003FDEA0 - 003FDEC0
+Done (as ＧＡＡＡＡＨＨＨ！)(9)
+
+*=====================================================================================================================*
+
+Gryphin Convo 02
+#GRYPHINCONVO02
+
+Step 1 --------
+
+Kuuuu...
+
+くぅぅ・・・。(8)
+Hex lines: 003FDEF0 - 003FDF00
+Done (as ＫＵＵＵＵ。。。)(8)
+
+Step 2 --------
+
+Yeah...!
+
+くぇぇ・・・！(8)
+Hex lines: 003FDF00 - 003FDF10
+Done (as ＨＵＨ。。。！)(7)
+
+Step 3 --------
+
+Noble aura...
+
+If it's this girl now,
+
+I can understand why they sometimes call him a holy beast.
+
+気高いオーラ・・・。(11)
+Hex lines: 003FDF10 - 003FDF30
+Done (as Ｉ ＳＥＥ ＷＨＹ，)(10)
+
+今のこの子なら、(8)
+Hex lines: 003FDF30 - 003FDF40
+Done (as ＩＴＳ，)(4)
+
+聖獣と呼ばれることがあるのも納得できるわね。(22)
+Hex lines: 003FDF40 - 003FDF60
+Done (as ＣＡＬＬＥＤ Ａ ＨＯＬＹ ＢＥＡＳＴ。)(20)
+
+Step 4 --------
+
+Kuuuu...(8)
+
+くうう・・・。(8)
+Hex lines: 
+Done (as ＫＵＵＵＵ。。。)(8)
+
+Step 5 --------
+
+Oh, she's probably trying to help us out....
+
+あら、この子ひょっとして、(14)
+Hex lines: 003FDF70 - 003FDF80
+Done (as ＯＨ， ＳＨＥ ＷＡＮＴＳ，)(14)
+
+力を貸してくれるつもりなんじゃ・・・。(19)
+Hex lines: 003FDF90 - 003FDFB0
+Done (as ＴＯ ＨＥＬＰ ＵＳ ＯＵＴ。。。)(17)
+
+Step 6 --------
+
+Kuuuu...!
+
+くぇぇっ・・・！(9)
+Hex lines: 003FDFB0 - 003FDFC0
+Done (as ＫＵＵＵＵ。。。！)(9)
+
+Step 7 --------
+
+I got the "Winged Beast Orb".
+
+『翼獣のオーブ』を手に入れた。(15)
+Hex lines: 003FDFC0 - 003FDFE0
+Done (as ＧＯＴ “ＷＢ。ＯＲＢ”。)(13)
+
+*=====================================================================================================================*
+
+Phantom Beast Convo
+#PHANTOMBEASTCONVO
+
+Step 1 --------
+
+Phantom Beast:
+
+Mya?
+
+みゃー？(5)
+Hex lines: 003FE280
+Done (as ＭＥＯＷ？)(5)
+
+Step 2 --------
+
+Feel:
+
+Well, it's cute.
+
+But I sense a mysterious magical power...
+
+まあ、可愛い。(8)
+Hex lines: 003FE280 - 003FE290
+Done (as Ｉ ＳＥＮＳＥ，)(8)
+
+でも、ふしぎな魔力を感じる・・・。(17)
+Hex lines: 003FE290 - 003FE2B0
+Done (as Ａ ＭＡＧＩＣＡＬ ＰＯＷＥＲ。。)(17)
+
+Step 3 --------
+
+Phantom Beast:
+
+Meow.
+
+Meow meow meow.
+
+みゃー。(5)
+Hex lines: 003FE2C0
+Done (as ＭＥＯＷ。)(5)
+
+みゃみゃーみゃー。(9)
+Hex lines: 003FE2C0 - 003FE2D0
+Done (as ＭＥＯＷ。)(5)
+
+Step 4 --------
+
+Feel:
+
+This kid seems to have taken a liking to Arc.
+
+He's getting really attached, isn't he?
+
+この子、＠ＰＬＹＥＲのことが気に入ったみたい。(24)
+Hex lines: 003FE2E0 - 003FE300
+Done (as ＴＨＩＳ ＣＡＴ ＳＥＥＭＳ ＴＯ ＬＩＫＥ，)(23)
+
+とても、なついてるじゃない。(14)
+Hex lines: 003FE310 - 003FE320
+Done (as ＹＯＵ ＠ＰＬＹＥＲ。)(11)
+
+Step 5 --------
+
+Phantom Beast:
+
+Meow meow meow, meow meow meow.
+
+Meow meow meow, meow meow meow.
+
+Meow meow, meow meow, meow meow meow.
+
+みゃみゃーみゃ、みゃーみゃみゃー。(18)
+Hex lines: 003FE330 - 003FE350
+Done (as ＭＥＯＷ ＭＥＯＷ ＭＥＯＷ。)(15)
+
+みゃみゃみゃーみゃ、みゃーみゃみゃ。(18)
+Hex lines: 003FE350 - 003FE370
+Done (as ＭＥＯＷ ＭＥＯＷ ＭＥＯＷ。)(15)
+
+みゃみゃー、みゃみゃみゃ、みゃみゃーみゃ。(21)
+Hex lines: 003FE370 - 003FE3A0
+Done (as ＭＥＯＷ ＭＥＯＷ ＭＥＯＷ ＭＥＯＷ。)(20)
+
+Step 6 --------
+
+Feel:
+
+“I want to repay you for helping me.” This child seems to be saying that.
+
+『助けてくれたあなたに、恩を返したい』(20)
+Hex lines: 003FE3A0 - 003FE3C0
+Done (as Ｉ ＴＨＩＮＫ ＩＴ ＷＡＮＴＳ ＴＯ，)(20)
+
+この子、そう言ってるみたいね。(15)
+Hex lines: 003FE3D0 - 003FE3E0
+Done (as ＨＥＬＰ ＵＳ。)(8)
+
+Step 7 --------
+
+Phantom Beast:
+
+Meow meow.
+
+みゃみゃー。(7)
+Hex lines: 003FE3F0
+Done (as ＭＥＯＷ。)(5)
+
+Step 8 --------
+
+Feel:
+
+Being sealed within an orb means...
+
+Could it be that this child possesses a special power?
+
+オーブに封印されていたということは・・・、(22)
+Hex lines: 003FE400 - 003FE420
+Done (as ＣＯＵＬＤ ＴＨＩＳ ＣＡＴ ＰＯＳＳＥＳＳ)(22)
+
+この子が、特殊な力を持っているということかしら？(24)
+Hex lines: 003FE420 - 003FE450
+Done (as ＳＰＥＣＩＡＬ ＭＡＧＩＣＡＬ ＰＯＷＥＲＳ？)(23)
+
+Step 9 --------
+
+Player: ・・・。
+
+Step 10 --------
+
+Phantom Beast:
+
+Meow meow!
+
+みゃみゃーんっ！(9)
+Hex lines: 003FE460 - 003FE470
+Done (as ＭＥＯＷ！)(5)
+
+Step 11 --------
+
+Obtained the "Phantom Beast Orb."
+
+『幻獣のオーブ』を手に入れた。(16)
+Hex lines: 003FE470 - 003FE490
+Done (as ＧＯＴ “ＰＨ。ＯＲＢ”。)(13)
+
+*=====================================================================================================================*
+
+Pixie Conversation:
+#PIXIECONVO:
+------------------
+
+Occurs on checking Green Orb in West section of Ruins.
+
+Step 1 --------
+
+There's an orb here too...
+
+Feel:
+
+ここにもオーブが・・・。(13)
+Hex lines: 00344C340 - 00344C350
+Done (as ＩＴＳ Ａ ＯＲＢ。。(11)
+
+Step 2 --------
+
+I wonder who's been sealed away...
+
+誰が封印されているのかしら・・・。(18)
+Hex lines: 00344C360 - 00344C380
+Done (as ＷＯＮＤＥＲ ＷＨＯＳ ＳＥＡＬＥＤ)(18)
+
+Step 3 --------
+
+Pixie:
+
+Too late!
+
+It's too late to come to help!
+
+おっそーーーいっ！(10)
+Hex lines: 00400280 - 00400290
+Done (as ＩＴＳ ＴＯＯ，)(8)
+
+助けに来るの、遅すぎーーーっ！(15)
+Hex lines: 00400290 - 004002B0
+Done (as ＬＡＴＥ ＴＯ ＨＥＬＰ！)(13)
+
+Step 4 --------
+
+Oh my god!
+
+I thought I was going to get claustrophobic being stuck in that orb all the time
+
+もーっ！(5)
+Hex lines: 004002B0 - 004002C0
+Done (as Ｉ ＷＡＳ)(5)
+
+ずっとオーブの中に閉じ込められて、(17)
+Hex lines: 004002C0 - 004002E0
+Done (as ＳＴＵＣＫ ＩＮ ＴＨＡＴ ＯＲＢ)(17)
+
+閉所恐怖症になっちゃうかと思ったわよ！(19)(41 total)
+Hex lines: 004002E0 - 00400300
+Done (as ＦＯＲ Ａ ＬＯＮＧ ＴＩＭＥ！)(16)
+
+Step 5 --------
+
+I won't thank you for saving my life! I won't say thank you!
+
+・・・助けてくれたからって、(15)
+Hex lines: 00400310 - 00400330
+Done (as Ｉ ＷＯＮＴ ＴＨＡＮＫ，)(13)
+
+お礼なんか言わないからねっ！(14)
+Hex lines: 00400330 - 00400340
+Done (as ＹＯＵ ＦＯＲ ＳＡＶＩＮＧ)(14)
+
+ありがとうなんて言わないからねっ！(17)(46 total)
+Hex lines: 00400350 - 00400370
+Done (as ＭＹ ＬＩＦＥ！)(8)
+
+Step 6 --------
+
+You can call me, 
+
+but I won't help you!
+
+あたしのこと呼んだって、(13)
+Hex lines: 00400370 - 00400380
+Done (as ＹＯＵ ＣＡＮ ＣＡＬＬ，)(13)
+
+助けてなんかあげないんだからっ！(16)(29 total)
+Hex lines: 00400380 - 004003A0
+Done (as ＢＵＴ Ｉ ＷＯＮＴ ＨＥＬＰ！)(16)
+
+Step 7 --------
+
+I'm never, never, never going to help you...........................
+
+ raaaa-------?
+
+絶対絶対、助けてあげないんだか・・・(19)
+Hex lines: 004003B0 - 004003D0
+Done (as ＩＭ ＮＥＶＥＲ ＧＯＩＮＧ ＴＯ，)(18)
+
+らぁ-------ーーっ！？(14)(33 total)
+Hex lines: 004003D0 - 004003F0
+Done (as ＨＥＬＰ ＹＯＵ。ＨＵＨ？)(13)
+
+Step 8 --------
+
+Feel:
+
+What was that?
+
+Now....
+
+な、何だったの？(9)
+Hex lines: 004003F0 - 00400400
+Done (as ＷＨＡＴ ＷＡＳ，)(9)
+
+今の・・・。(6)
+Hex lines: 00400400 - 00400410
+Done (as ＴＨＡＴ？)(5)
+
+Step 9 --------
+
+I got the Fairy Orb.
+
+『フェアリーのオーブ』を手に入れた。(19)
+Hex lines: 00400410 - 00400430
+Done (as ＧＯＴ “ＦＡＩＲＹ ＯＲＢ”。)(16)
+
+Step 10 --------
+
+You can now summon Fairy.
+
+「フェアリー』を召喚できるようになった(20)
+Hex lines: 00400430 - 00400460
+Done (as ＹＯＵ ＣＡＮ ＮＯＷ ＳＵＭＭＯＮ，)(19)
+
+・・・と、思われる。(10)
+Hex lines: 00400460 - 00400470
+Done (as “ＦＡＩＲＹ”。)(6)
+
+*=====================================================================================================================*
+
+Salamander Convo..........................................................................#SALAMANDERCONVO
+
+Step 1 --------
+
+Kyuuuuuuu!!
+
+きゅーーーーーっ！！(11)
+Hex lines: 003FFD60 - 003FFD70
+Done (as ＫＹＵＵＵＵＵＵＵ！)(10)
+
+Step 2 --------
+
+Ah, that's...
+
+あっ、あれは・・・。(11)
+Hex lines: 003FFD70 - 003FFD90
+Done (as ＴＨＡＴＳ ＴＨＥ。。(11)
+
+Step 3 --------
+
+One of the four great spirits,
+
+Salamander, the fire master........
+
+四大精霊の一人、(9)
+Hex lines: 003FFD90 - 003FFDA0
+Done (as ＳＰＩＲＩＴ。。。(9)
+
+炎を司るサラマンダー・・・。(14)
+Hex lines: 003FFDA0 - 003FFDC0
+Done (as ＳＡＬＡＭＡＮＤＥＲ。。。)(13)
+
+Step 4 --------
+
+Squeak!
+
+きゅきゅーーっ！(9)
+Hex lines: 003FFDC0 - 003FFDD0
+Done (as ＳＱＵＥＡＫ！)(7)
+
+Step 5 --------
+
+Salamander!
+
+We need your help to defeat evil monsters.
+
+サラマンダー！(8)
+Hex lines: 003FFDD0 - 003FFDE0
+Done (as ＷＥ ＮＥＥＤ，)(8)
+
+私たちは、悪しき魔物を倒すため、(16)
+Hex lines: 003FFDE0 - 003FFE00
+Done (as ＹＯＵＲ ＨＥＬＰ ＴＯ，)(13)
+
+力を必要としています。(11)
+Hex lines: 003FFE00 - 003FFE10
+Done (as ＦＩＧＨＴ ＥＶＩＬ。)(11)
+
+Step 6 --------
+
+It is a vicious monster that attacks all living beings indiscriminately.
+
+生きとし生ける者すべてを、(14)
+Hex lines: 003FFE20 - 003FFE30
+Done (as Ａ ＥＶＩＬ ＢＥＩＮＧ，)(13)
+
+無差別に攻撃しようとする、(13) 
+Hex lines: 003FFE40 - 003FFE50
+Done (as ＴＨＡＴ ＡＴＴＡＣＫＳ，)(13)
+
+凶悪な魔物です。(8)
+Hex lines: 003FFE50 - 003FFE60
+Done (as ＡＬＬ。)(4)
+
+Step 7 --------
+
+If you lend me your strength,
+
+We couldn't be more encouraged.
+
+あなたが力を貸して下されば、(15)
+Hex lines: 003FFE70 - 003FFE80
+Done (as ＰＬＥＡＳＥ ＬＥＮＤ ＵＳ，)(15)
+
+私たちも、これ以上心強いことはありません。(21)
+Hex lines: 003FFE80 - 003FFEB0
+Done (as ＹＯＵＲ ＳＴＲＥＮＧＴＨ。)(14)
+
+Step 8 --------
+
+Please, Salamander!
+
+Please lend us your strength!
+
+お願いです、サラマンダー！(14)
+Hex lines: 003FFEB0 - 003FFED0
+Done (as ＰＬＥＡＳＥ，)(7)
+
+私たちに、力を貸して下さい！(14)
+Hex lines: 003FFED0 - 003FFEF0
+Done (as ＳＡＬＡＭＡＮＤＥＲ！)(11)
+
+Step 9 --------
+
+Squeak. Squeak!!
+
+きゅきゅ。きゅーっ！！(12)
+Hex lines: 003FFEF0 - 003FFF00
+Done (as ＳＱＵＥＡＫ！！)(8)
+
+Step 10 --------
+
+Thank you, Salamander..."
+
+ありがとうございます、(12)
+Hex lines: 003FFF10 - 003FFF20
+Done (as ＴＨＡＮＫ ＹＯＵ，)(10)
+
+サラマンダー・・・！(10)
+Hex lines: 003FFF20 - 003FFF30
+Done (as ＳＡＬＡＭＡＮＤＥＲ)(10)
+
+Step 11 --------
+
+good·:
+
+It looks like the salamanders will also lend us their strength.
+
+よかった・・・(8)
+Hex lines: 003FFF40 - 003FFF50
+Done (as ＩＴ ＬＯＯＫＳ)(8)
+
+サラマンダーも、力を貸してくれるみたい。(20)
+Hex lines: 003FFF50 - 003FFF70
+Done (as ＬＩＫＥ ＩＴ ＷＩＬＬ ＨＥＬＰ ＵＳ)(20)
+
+Step 12 --------
+
+I got the "Flame Spirit Orb".
+
+『炎精霊のオーブ』を手に入れた。(17)
+Hex lines: 003FFF80 - 003FFFA0
+Done (as ＧＯＴ “ＦＩＲ。ＯＲＢ”。)(14)
+
+Step 13 --------
+
+You can now summon "Salamander".
+
+『サラマンダー』を召喚できるようになった。(22)
+Hex lines: 003FFFA0 - 003FFFC0
+Done (as ＣＡＮ ＳＵＭＭＯＮ “ＳＡＬＡＭＡ”。)(20)
+
+*=====================================================================================================================*
+
+Sylph Conversation
+#SYLPHCONVO
+
+Step 1 --------
+
+Sylph:
+
+I thought it was a rare guest, a spirit of the forest....
+
+珍しく客人かと思えば、森の精霊か・・・。(21)
+Hex lines: 003FF170 - 003FF190
+Done (as ＯＨ， Ａ ＲＡＲＥ ＧＵＥＳＴ。)(17)
+
+Step 2 --------
+
+Feel:
+
+As expected...Sylph...
+
+やはり・・・シルフ・・・。(14)
+Hex lines: 003FF1A0 - 003FF1B0
+Done (as ＩＴＳ ＳＹＬＰＨ。。。)(12)
+
+Step 3 --------
+
+Sylph:
+
+A human and a forest fairy, quite an unusual combination.
+
+What do you want with our Wind Realm?
+
+人間と森の妖精とは、(11)
+Hex lines: 003FF1C0 - 003FF1D0
+Done (as Ａ ＨＵＭＡＮ ＆ Ａ)(11)
+
+なかなか珍しい組み合わせだな。(15)
+Hex lines: 003FF1D0 - 003FF1F0
+Done (as ＥＬＦ。ＷＨＡＴ ＤＯ ＹＯＵ)(15)
+
+我らが風の領域に何用か？(12)
+Hex lines: 003FF1F0 - 003FF210
+Done (as ＳＥＥＫ？)(5)
+
+Step 4 --------
+
+Feel:
+
+We are the ones who are investigating 
+
+certain ruins on earth to destroy the evil ones.
+
+私達は、悪しき者を滅ぼすため、(16)
+Hex lines: 003FF210 - 003FF230
+Done (as ＷＥ ＳＵＲＶＥＹ ＲＵＩＮＳ，)(16)
+
+地上のある遺跡を調査している者です。(18)
+Hex lines: 003FF230 - 003FF250
+Done (as ＴＯ ＤＥＳＴＲＯＹ ＥＶＩＬ。)(16)
+
+Step 5 --------
+
+Feel:
+
+I happened to find an escape route to this place among the 
+
+ruins, and decided to visit.
+
+その遺跡で、偶然ここへの抜け穴を見つけ、(21)
+Hex lines: 003FF250 - 003FF280
+Done (as ＷＥ ＣＡＭＥ ＨＥＲＥ ＦＲＯＭ，)(18)
+
+ここを訪れたしだいです。(12)
+Hex lines: 003FF280 - 003FF290
+Done (as ＴＨＡＴ ＰＬＡＣＥ。)(11)
+
+Step 6 --------
+
+Sylph:
+
+The Evil One . : 
+
+What evil is it doing ?
+
+悪しき者・・・(8)
+Hex lines: 003FF2A0
+Done (as ＷＨＡＴ，)(5)
+
+それはどのような悪事を働いている？(17)
+Hex lines: 003FF2B0 - 003FF2D0
+Done (as ＥＶＩＬ ＩＳ ＩＴ ＤＯＩＮＧ？)(17)
+
+Step 7 --------
+
+Feel:
+
+It appears to be nesting in the ruins and 
+
+eliminating anyone who approaches it.
+
+どうやら、遺跡に巣食い、(13)
+Hex lines: 003FF2D0 - 003FF2E0
+Done (as ＩＴ ＥＬＩＭＩＮＡＴＥＳ)(13)
+
+そこに近づくものを排除しているようなのです。(22)
+Hex lines: 003FF2E0 - 003FF310
+Done (as ＡＮＹ ＷＨＯ ＡＰＰＲＯＡＣＨ ＩＴ。)(20)
+
+Step 8 --------
+
+Feel:
+
+Just by setting foot in the ruins,
+
+I was sealed away in the orb.
+
+私も、遺跡に足を踏み入れただけで、(18)
+Hex lines: 003FF310 - 003FF330
+Done (as ＡＴ ＴＨＥ ＲＵＩＮＳ Ｉ ＷＡＳ)(18)
+
+オーブに封印されてしまいました。(16)
+Hex lines: 003FF340 - 003FF350
+Done (as ＳＥＡＬＥＤ ＡＷＡＹ。)(12)
+
+Step 9 --------
+
+Feel:
+
+If he wasn't there to break the seal, I wouldn't be able to talk to 
+
+you like this now.
+
+そこにいる彼に封印を解いてもらわなければ、(22)
+Hex lines: 003FF360 - 003FF380
+Done (as Ｉ ＡＭ ＦＲＥＥ ＯＦ ＴＨＥ ＳＥＡＬ，)(22)
+
+今こうして話すこともできません。(16)
+Hex lines: 003FF390 - 003FF3A0
+Done (as ＴＨＡＮＫＳ ＴＯ ＨＩＭ。)(14)
+
+Step 10 --------
+
+Sylph:
+
+Hmm... he seems a bit mischievous...
+
+ふむ・・・悪戯にすぎる者のようだな・・・(21)
+Hex lines: 003FF3B0 - 003FF3D0
+Done (as ＩＴ ＳＥＥＭＳ ＭＡＬＩＣＩＯＵＳ。)(19)
+
+Step 11 --------
+
+Feel:
+
+please.
+
+I'm not the only one who has been sealed away; there are others too.
+
+お願いします。(8)
+Hex lines: 003FF3E0
+Done (as ＴＨＥＲＥ，)(6)
+
+私だけでなく、他にも封印されてしまった者達は(22)
+Hex lines: 003FF3F0 - 003FF410
+Done (as ＡＲＥ ＭＡＮＹ ＭＯＲＥ ＳＥＡＬＥＤ，)(21)
+
+います。(4)
+Hex lines: 003FF410 - 003FF420
+Done (as ＵＰ。)(3)
+
+Step 12 --------
+
+Feel:
+
+Please help us save everyone.
+
+皆を救うためにも、我々にお力をお貸し下さい。(23)
+Hex lines: 003FF420 - 003FF450
+Done (as ＨＥＬＰ ＵＳ ＳＡＶＥ ＥＶＥＲＹＯＮＥ。)(22)
+
+Step 13 --------
+
+Sylph:
+
+... We are the wind.
+
+We are the wind, flowing as it pleases.
+
+Our reason is that we are not bound by anything.
+
+・・・我らは風。(9)
+Hex lines: 003FF450 - 003FF460
+Done (as ＷＥ ＡＲＥ，)(7)
+
+ただ、趣くままに流れるのみ。(14)
+Hex lines: 003FF460 - 003FF480
+Done (as ＴＨＥ ＷＩＮＤ。ＢＯＵＮＤ)(14)
+
+何者の束縛も受けぬことが我らの理・・・。(20)
+Hex lines: 003FF480 - 003FF4A0
+Done (as ＢＹ ＮＯＴＨＩＮＧ。)(11)
+
+Step 14 --------
+
+Sylph:
+
+However, I will not let evil go unchecked.
+
+I will gladly help you to exterminate the wicked...
+
+されど、悪事は見逃せぬ。(13)
+Hex lines: 003FF4B0 - 003FF4C0
+Done (as Ｉ ＷＩＬＬ ＧＬＡＤＬＹ)(13)
+
+悪しき者を退治するためならば、(15)
+Hex lines: 003FF4C0 - 003FF4E0
+Done (as ＨＥＬＰ ＹＯＵ ＤＥＦＥＡＴ)(15)
+
+喜んで力を貸そう・・・。(12)
+Hex lines: 003FF4E0 - 003FF500
+Done (as ＴＨＥ ＷＩＣＫＥＤ。)(11)
+
+Step 15 --------
+
+Feel:
+
+Thank you, Sylph.
+
+ありがとうございます、シルフ様。(17)
+Hex lines: 003FF500 - 003FF520
+Done (as ＴＨＡＮＫＳ ＳＹＬＰＨ。)(13)
+
+Step 16 --------
+
+Sylph:
+
+The man who opened the wind hole.
+
+It seems you have the powers of a summoner.
+
+風の魔穴を開いた人間よ。(13)
+Hex lines: 003FF520 - 003FF540
+Done (as ＹＯＵ ＨＡＶＥ ＴＨＥ，)(13)
+
+召喚士としての力を備えているようだな。(19)
+Hex lines: 003FF540 - 003FF560
+Done (as ＰＯＷＥＲ ＴＯ ＳＵＭＭＯＮ。)(16)
+
+Step 17 --------
+
+Player: ・・・。
+
+Step 18 --------
+
+Sylph:
+
+If you need my strength,
+
+Call upon this orb.
+
+我の力が必要になったなら、(14)
+Hex lines: 003FF570 - 003FF580
+Done (as ＣＡＬＬ ＭＹ ＯＲＢ ＩＦ)(14)
+
+このオーブに呼びかけるが良い。(15)
+Hex lines: 003FF580 - 003FF5A0
+Done (as ＹＯＵ ＮＥＥＤ ＨＥＬＰ。)(14)
+
+Step 19 --------
+
+I got the Wind Spirit Orb.
+
+『風精霊のオーブ』を手に入れた。(17)
+Hex lines: 003FF5A0 - 003FF5C0
+Done (as ＧＯＴ “ＷＮＤ。ＯＲＢ”。)(14)
+
+Step 20 --------
+
+You can now summon Sylph.
+
+『シルフ』を召喚できるようになった。(19)
+Hex lines: 003FF5D0 - 003FF5F0
+Done (as ＣＡＮ ＳＵＭＭＯＮ “ＳＹＬ”。)(17)
+
+*===================================================================================================================*
+
+Unicorn Conversation
+#UNICORNCONVO
+
+Step 1 --------
+
+Aoi:
+
+-player name-, there's an orb here too.
+
+＠ＰＬＹＥＲ殿、ここにもオーブがありますね。(23)
+Hex lines: 0044C130 - 0044C150
+Done (as ＴＨＥＲＥＳ ＡＮ ＯＲＢ ＨＥＲＥ。)(19)
+
+Step 2 --------
+
+I don't know what will happen.
+
+Please be careful.
+
+何が起きるか分かりません。(14)
+Hex lines: 0044C160 - 0044C170
+Done (as ＰＬＥＡＳＥ ＢＥ，)(10)
+
+気をつけてくださいませ。(12)
+Hex lines: 0044C170 - 0044C190
+Done (as ＣＡＲＥＦＵＬ。)(8)
+
+Step 3 --------
+
+Unicorn: ・・・。
+
+Step 4 --------
+
+Feel:
+
+Yes, you were sealed away too...
+
+But it's okay now. Don't worry.
+
+そう、あなたも封印されていたのね・・・。(21)
+Hex lines: 00400190 - 004001B0
+Done (as ＹＯＵ ＷＥＲＥ ＳＥＡＬＥＤ ＡＷＡＹ，)(21)
+
+でも、もう大丈夫よ、安心して。(15)
+Hex lines: 004001B0 - 004001D0
+Done (as ＴＯＯ。ＩＴＳ ＯＫ ＮＯＷ。)(15)
+
+Step 5 --------
+
+Unicorn: ・・・。
+
+Step 6 --------
+
+Feel:
+
+Will you lend us your strength too? Yes, thank you...
+
+あなたも力を貸してくれるの？(15)
+Hex lines: 004001E0 - 004001F0
+Done (as ＰＬＥＡＳＥ ＬＥＮＤ ＵＳ，)(15)
+
+そう、ありがとう・・・。(12)
+Hex lines: 004001F0 - 00400210
+Done (as ＹＯＵＲ ＡＩＤ。)(9)
+
+Step 7 --------
+
+Unicorn:
+
+Brrrrrn, Heeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+
+ブルルン、ヒヒーーンッ！(13)
+Hex lines: 00400210 - 00400230
+Done (as ＢＲＲＲＲＲＮ ＨＥＥＥ！)(13)
+
+Step 8 --------
+
+I got the Unicorn Orb.
+
+『ユニコーンのオーブ』を手に入れた。(19)
+Hex lines: 00400230 - 00400250
+Done (as ＧＯＴ “ＵＮＩＣＮ。ＯＲＢ”。)(16)
+
+Step 9 --------
+
+You can now summon a "Unicorn".
+
+『ユニコーン』を召喚できるようになった。(21)
+Hex lines: 00400250 - 00400280
+Done (as ＣＡＮ ＳＵＭＭＯＮ “ＵＮＩＣＯＲＮ”。)(21)
+
+*===================================================================================================================*
+
+Wind Root Spirit Convo 01
+#WINDROOTSPIRITCONVO01
+
+Step 1 --------
+
+What is it?
+
+That's a rare customer.
+
+なんだなんだ？(8)
+Hex lines: 003FE490 - 003FE4A0
+Done (as ＵＮＵＳＵＡＬ，)(8)
+
+珍しいお客だな。(8)
+Hex lines: 003FE4A0 - 003FE4B0
+Done (as ＶＩＳＩＴＯＲ。)(8)
+
+Step 2 --------
+
+I am a resident of the wind.
+
+The spirit that dwells in the wind root.
+
+ボクは風のレジデント。(12)
+Hex lines: 003FE4B0 - 003FE4D0
+Done (as ＩＭ ＴＨＥ ＷＩＮＤ，)(12)
+
+この風の根付に宿る精霊さ。(13)
+Hex lines: 003FE4D0 - 003FE4E0
+Done (as ＲＯＯＴ ＳＰＩＲＩＴ。)(12)
+
+Step 3 --------
+
+You've got the chops.
+
+But that's not going to be enough to bring me down.
+
+キミは素養はあるようだね。(14)
+Hex lines: 003FE4F0 - 003FE500
+Done (as ＹＯＵ ＨＡＶＥ ＣＨＯＰＳ)(14)
+
+けど、それだけじゃ、このボクを落とせはしないよ。(24)
+Hex lines: 003FE500 - 003FE530
+Done (as ＢＵＴ ＴＨＡＴＳ ＮＯＴ ＥＮＯＵＧＨ。)(21)
+
+Step 4 --------
+
+At the very least, I'll get some Wind insect Wings.
+
+Come back later.
+
+せめて、風虫の羽くらい手に入れてから(19)
+Hex lines: 003FE540 - 003FE560
+Done (as ＢＲＩＮＧ ＷＩＮＤ ＩＮＳＥＣＴ，)(18)
+
+出直しておいで。(8)
+Hex lines: 003FE560 - 003FE570
+Done (as ＷＩＮＧＳ。)(6)
+
+Step 5 --------
+
+I'm not even interested in 
+
+a guy who doesn't even have the wings of a wind insect.
+
+風虫の羽すら持ってないヤツには、(17)
+Hex lines: 003FE570 - 003FE590
+Done (as ＴＨＥＮ Ｉ ＷＩＬＬ ＪＯＩＮ)(16)
+
+興味もわかないな。(9)
+Hex lines: 003FE590 - 003FE5A0
+Done (as ＹＯＵ。)(4)
+
+*=====================================================================================================================*
+
+Wind Root Spirit Convo 02
+#WINDROOTSPIRITCONVO02
+
+Step 1 --------
+
+I don't seem to have any wind insect wings...
+
+風虫の羽は・・・(9)
+Hex lines: 003FE5B0 - 003FE5C0
+Done (as Ｉ ＷＡＮＴ，)(7)
+
+持ってないみたいだね。(11)
+Hex lines: 003FE5C0 - 003FE5D0
+Done (as ＷＩＮＤ ＩＮＳＥＣＴ)(11)
+
+Step 2 --------
+
+You still can't get it?
+
+まだ手に入らないのかい。(13)
+Hex lines: 003FE5D0 - 003FE5F0
+Done (as ＷＩＮＧＳ。ＯＫ？)(9)
+
+*=====================================================================================================================*
+
+Wind Root Spirit Convo 03
+#WINDROOTSPIRITCONVO03
+
+Step 1 --------
+
+Oh?
+
+That's a wind insect's wing, isn't it?
+
+おっ？(4)
+Hex lines: 003FE5F0
+Done (as ＯＨ！)(3)
+
+それは風虫の羽じゃないか。(13)
+Hex lines: 003FE600 - 003FE610
+Done (as ＩＳ ＴＨＡＴ Ａ。。。)(12)
+
+Step 2 --------
+
+That's my favorite.
+
+I'll tell you a story, and you can give it to me.
+
+それ、ボクの大好物なんだ。(14)
+Hex lines: 003FE610 - 003FE640
+Done (as ＷＩＮＤ ＩＮＳＥＣＴ，)(12)
+
+話してやるから、それをボクにおくれよ。(19)
+Hex lines: 003FE640 - 003FE650
+Done (as ＷＩＮＧ？ＣＡＮ Ｉ ＨＡＶＥ ＩＴ？)(19)
+
+Step 3 --------
+
+I gave "Wind Insect's Wing" to the Wind Spirit.
+
+『風虫の羽』を風のレジデントにあげた。(20)
+Hex lines: 003FE660 - 003FE680
+Done (as ＧＡＶＥ “ＷＩ。Ｗ”。)(12)
+
+Step 4 --------
+
+Yes, it's good!
+
+After all, wind insect wings are the best.
+
+うん、うまいっ！(9)
+Hex lines: 003FE680 - 003FE690
+Done (as ＴＨＥＩＲ ＴＨＥ)(9)
+
+やっぱり、風虫の羽はサイコーだねっ。(18)
+Hex lines: 003FE690 - 003FE6C0
+Done (as ＢＥＳＴ。ＳＯ ＧＯＯＤ。)(13)
+
+Step 5 --------
+
+Okay, as a reward for giving me the wind insects wings.
+
+You can take me with you.
+
+よし、風虫の羽をくれたごほうびだ。(18)
+Hex lines: 003FE6C0 - 003FE6E0
+Done (as ＡＳ ＲＥＷＡＲＤ ＹＯＵ ＣＡＮ，)(18)
+
+ボクを連れてってくれてかまわないよ。(18)
+Hex lines: 003FE6E0 - 003FE700
+Done (as ＴＡＫＥ ＭＥ ＷＩＴＨ ＹＯＵ。)(17)
+
+Step 6 --------
+
+In return, of course, you'll feed me more of your wind insect wings, 
+
+I suppose?
+
+その代わり、当然、風属性の羽や牙を、(19)
+Hex lines: 003FE710 - 003FE730
+Done (as ＦＥＥＤ ＭＥ ＹＯＵＲ ＷＩＮＤ，)(18)
+
+もっと食べさせてくれるんだろうね？(17)
+Hex lines: 003FE730 - 003FE750
+Done (as ＩＮＳＥＣＴ ＷＩＮＧＳ。ＯＫ？)(16)
+
+Step 7 --------
+
+If you don't give me wind insect wings, 
+
+I won't help you.
+
+風属性の羽や牙をくれないと、(15)
+Hex lines: 003FE750 - 003FE770
+Done (as ＯＴＨＥＲＷＩＳＥ Ｉ，)(12)
+
+ボクは力を貸してなんかあげないよ。(17)
+Hex lines: 003FE770 - 003FE790
+Done (as ＷＯＮＴ ＨＥＬＰ ＹＯＵ。)(14)
+
+Step 8 --------
+
+I got the "Wind Root".
+
+『風の根付』を手に入れた。(14)
+Hex lines: 003FE7A0 - 003FE7B0
+Done (as ＧＯＴ “ＷＤ。Ｒ”。)(11)
+
+*=====================================================================================================================*
+
+Undine Convo
+#UNDINECONVO
+
+Step 1 --------
+
+Feel:
+
+One of the four great spirits,
+
+Undine of the water...
+
+四大精霊の一人、(9)
+Hex lines: 003FF620 - 003FF630
+Done (as ＡＨ ＩＴＳ，)(7)
+
+水のウンディーネ・・・。(12)
+Hex lines: 003FF630 - 003FF650
+Done (as ＵＮＤＩＮＥ。)(7)
+
+Step 2 --------
+
+Undine:
+
+The little spirits were making a lot of noise so I came out and 
+
+found out they were forest spirits and humans.
+
+小精霊たちが騒がしいから出てきてみれば、(21)
+Hex lines: 003FF650 - 003FF670
+Done (as ＨＵＭＡＮＳ ＡＮＤ ＳＰＩＲＩＴＳ，)(19)
+
+森の精霊と人間ですか・・・。(14)
+Hex lines: 003FF670 - 003FF690
+Done (as ＭＡＫＩＮＧ ＮＯＩＳＥ。)(13)
+
+Step 3 --------
+
+Feel:
+
+in your area,
+
+I apologize for the rudeness of intruding on your premises, Undine.
+
+あなた方の領域に、(10)
+Hex lines: 003FF690 - 003FF6A0
+Done (as ＳＯＲＲＹ ＴＯ，)(9)
+
+無断で足を踏み入れた無礼は謝罪いたします、(21)
+Hex lines: 003FF6B0 - 003FF6D0
+Done (as ＩＮＴＲＵＤＥ ＩＮ ＹＯＵＲ ＨＯＭＥ，)(21)
+
+ウンディーネ。(7)
+Hex lines: 003FF6D0 - 003FF6E0
+Done (as ＵＮＤＩＮＥ。)(7)
+
+Step 4 --------
+
+Undine:
+
+No problem.
+
+What do humans and forest spirits want?
+
+構いません・・・(9)
+Hex lines: 003FF6E0 - 003FF6F0
+Done (as ＩＴＳ ＯＫ。)(7)
+
+それより、人間と森の精霊が何用ですか？(19)
+Hex lines: 003FF6F0 - 003FF720
+Done (as ＷＨＡＴ ＤＯ ＹＯＵ ＳＥＥＫ？)(17)
+
+Step 5 --------
+
+Feel:
+
+We are investigating some ruins on Earth 
+
+in order to defeat evil monsters.
+
+私たちは、悪しき魔物を倒すため、(17)
+Hex lines: 003FF720 - 003FF740
+Done (as ＷＥ ＳＵＲＶＥＹ ＲＵＩＮＳ，)(16)
+
+地上のある遺跡を調査している者です。(18)
+Hex lines: 003FF740 - 003FF760
+Done (as ＴＯ ＤＥＳＴＲＯＹ ＥＶＩＬ。)(16)
+
+Step 6 --------
+
+Feel:
+
+Apparently, the monster was nesting in the ruins.
+
+It seems to indiscriminately attack anyone that comes close.
+
+どうやら、その魔物は遺跡に巣食い、(18)
+Hex lines: 003FF770 - 003FF790
+Done (as Ａ ＢＥＩＮＧ ＮＥＳＴＳ ＩＮ，)(17)
+
+そこに近づくものを、(10)
+Hex lines: 003FF790 - 003FF7A0
+Done (as ＴＨＥ ＲＵＩＮＳ。)(10)
+
+無差別に襲っているようなのです。(16)
+Hex lines: 003FF7A0 - 003FF7C0
+Done (as ＡＴＴＡＣＫＩＮＧ ＡＬＬ。)(14)
+
+Step 7 --------
+
+Undine: ・・・。
+
+Step 8 --------
+
+Feel:
+
+To defeat that monster,
+
+Please lend us your strength, Undine.
+
+その魔物を倒すため、(11)
+Hex lines: 003FF7C0 - 003FF7E0
+Done (as ＰＬＥＡＳＥ ＬＥＮＤ)(11)
+
+我々に力をお貸し下さい、ウンディーネ。(19)
+Hex lines: 003FF7E0 - 003FF800
+Done (as ＵＳ ＹＯＵＲ ＳＴＲＥＮＧＴＨ。)(17)
+
+Step 9 --------
+
+Undine:
+
+What you're saying has 
+
+nothing to do with us.
+
+・・・あなた方の話は、(12)
+Hex lines: 003FF800 - 003FF820
+Done (as ＴＨＡＴ ＩＳ ＮＯＴ，)(12)
+
+あたしたちには関係の無いこと。(15)
+Hex lines: 003FF820 - 003FF840
+Done (as ＯＦ ＭＹ ＢＵＳＩＮＥＳＳ。)(15)
+
+Step 10 --------
+
+Feel:
+
+Undine...
+
+ウンディーネ・・・。(11)
+Hex lines: 003FF840 - 003FF850
+Done (as ＵＮＤＩＮＥ。。。)(9)
+
+Step 11 --------
+
+Undine:
+
+...but..,
+
+I sense in you..,
+
+I sense in you the power to cleanse the great stagnation.
+
+・・・けれど、(8)
+Hex lines: 003FF850 - 003FF860
+Done (as ＢＵＴ Ｉ，)(6)
+
+あなた達には、(7)
+Hex lines: 003FF860 - 003FF870
+Done (as ＳＥＮＳＥ，)(6)
+
+大きなよどみを清める力を感じるわ。(17)
+Hex lines: 003FF870 - 003FF890
+Done (as ＰＯＷＥＲ ＩＮ ＹＯＵ。)(13)
+
+Step 12 --------
+
+Through that power,
+
+Use my power.
+
+その力を通して、(9)
+Hex lines: 003FF8A0 - 003FF8B0
+Done (as ＹＯＵ ＭＡＹ，)(8)
+
+あたしの力をふるいなさい。(13)
+Hex lines: 003FF8B0 - 003FF8C0
+Done (as ＵＳＥ ＭＹ ＰＯＷＥＲ。)(13)
+
+Step 13 --------
+
+Feel:
+
+Undine...!
+
+thank you!
+
+ウンディーネ・・・！(11)
+Hex lines: 003FF8D0 - 003FF8E0
+Done (as ＵＮＤＩＮＥ！)(7)
+
+ありがとうございます！(11)
+Hex lines: 003FF8E0 - 003FF8F0
+Done (as ＴＨＡＮＫ ＹＯＵ！)(10)
+
+Step 14 --------
+
+I got the Water Spirit Orb.
+
+『水精霊のオーブ』を手に入れた。(17)
+Hex lines: 003FF900 - 003FF920
+Done (as ＧＯＴ “ＷＴＲ。ＯＲＢ”。)(14)
+
+Step 15 --------
+
+It is now possible to summon Undine.
+
+『ウンディーネ』を召喚できるようになった。(22)
+Hex lines: 003FF920 - 003FF940
+Done (as ＣＡＮ ＳＵＭＭＯＮ “ＵＮＤＩＮＥ”。)(20)
+
+*=====================================================================================================================*
+
+Water Root Spirit Convo 01
+#WATERROOTSPRITCONVO01
+
+Step 1 --------
+
+Well, this is unusual.
+
+How long has it been since we had a visitor at the altar?
+
+まあ、珍しい。(8)
+Hex lines: 003FEAD0 - 003FEAE0
+Done (as ＵＮＵＳＵＡＬ，)(8)
+
+この祭壇にお客さまなんて、何年ぶりかしら・・・？(24)
+Hex lines: 003FEAE0 - 003FEB10
+Done (as ＶＩＳＩＴＯＲ ＡＴ ＴＨＩＳ ＡＬＴＡＲ。)(22)
+
+Step 2 --------
+
+I am the resident of ice.
+
+The spirit that resides in this ice root.
+
+私は氷のレジデント。(11)
+Hex lines: 003FEB10 - 003FEB20
+Done (as ＩＭ Ａ ＷＡＴＥＲ，)(11)
+
+この氷の根付に宿る精霊。(12)
+Hex lines: 003FEB20 - 003FEB40
+Done (as ＲＯＯＴ ＳＰＩＲＩＴ。)(12)
+
+Step 3 --------
+
+You seem to have quite a few qualities in you.
+
+But alas, that is not enough to win me over.
+
+あなたは、なかなかの素養を秘めているようね。(23)
+Hex lines: 003FEB40 - 003FEB70
+Done (as ＹＯＵ ＨＡＶＥ ＴＡＬＥＮＴ，)(16)
+
+でも残念、それだけでは、私を手にするには足りない。(25)
+Hex lines: 003FEB70 - 003FEBA0
+Done (as ＢＵＴ ＴＨＡＴＳ ＮＯＴ ＥＮＯＵＧＨ。)(21)
+
+Step 4 --------
+
+At the very least, I'll get some ice bug wings,
+
+You should come back later.
+
+せめて、氷虫の羽くらいは手にしてから、(20)
+Hex lines: 003FEBA0 - 003FEBD0
+Done (as ＢＲＩＮＧ ＩＣＥ ＢＵＧ，)(14)
+
+出直して来るといいわ。(11)
+Hex lines: 003FEBD0 - 003FEBE0
+Done (as ＷＩＮＧＳ。)(6)
+
+Step 5 --------
+
+I have no interest in anyone who doesn't even 
+
+have ice bug wings.
+
+氷虫の羽すら持ってない人には、(16) 
+Hex lines: 003FEBE0 - 003FEC00
+Done (as ＴＨＥＮ Ｉ ＷＩＬＬ ＪＯＩＮ)(16)
+
+興味も持てないの。(9)
+Hex lines: 003FEC00 - 003FEC10
+Done (as ＹＯＵ。)(4)
+
+*=====================================================================================================================*
+
+Water Root Spirit Convo 02
+#WATERROOTSPRITCONVO02
+
+Step 1 --------
+
+The ice bug's wings...
+
+氷虫の羽は・・・。(10)
+Hex lines: 003FEC20 - 003FEC30
+Done (as Ｉ ＷＡＮＴ。)(7)
+
+Step 2 --------
+
+Looks like you haven't got it yet.
+
+I can't wait forever.
+
+まだ、手に入れていないようね。(16)
+Hex lines: 003FEC30 - 003FEC50
+Done (as ＩＣＥ ＢＵＧ ＷＩＮＧＳ。)(14)
+
+いつまでも、待ってはいられないわよ。(18)
+Hex lines: 003FEC50 - 003FEC70
+Done (as ＴＨＥＮ ＩＬＬ ＪＯＩＮ ＹＯＵ。)(18)
+
+*=====================================================================================================================*
+
+Water Root Spirit Convo 03
+#WATERROOTSPRITCONVO03
+
+Occurs once player has a ice bug wing.
+
+Step 1 --------
+
+Well, you have ice bug wings, don't you?
+
+Could you please give that to me?
+
+まあ、氷虫の羽を持っているのね？(17)
+Hex lines: 003FEC80 - 003FECA0
+Done (as ＩＳ ＴＨＡＴ Ａ ＩＣＥ ＢＵＧ)(17)
+
+それを私にいただけないかしら？(15)
+Hex lines: 003FECA0 - 003FECB0
+Done (as ＷＩＮＧ？ ＧＩＭＭＥ。)(12)
+
+Step 2 --------
+
+I gave the Ice Bug Wing to the Ice Resident.
+
+『氷虫の羽』を氷のレジデントにあげた。(20)
+Hex lines: 003FECC0 - 003FECE0
+Done (as ＧＡＶＥ “ＩＣ。Ｗ”。)(12)
+
+Step 3 --------
+
+Yeah, it's been a while and it's delicious...
+
+うん、ひさしぶりで美味しいわ・・・。(19)
+Hex lines: 003FECF0 - 003FED10
+Done (as ＹＵＭ。ＳＯ ＤＥＬＩＣＩＯＵＳ。。。)(19)
+
+Step 4 --------
+
+Will you promise to give me more water-element 
+
+feathers and fangs? If so, I'll follow you...
+
+もっと、水属性の羽や牙をくれると約束して下さる？(24)
+Hex lines: 003FED10 - 003FED40
+Done (as ＫＥＥＰ ＧＩＶＩＮＧ ＭＥ ＩＣＥ ＢＵＧ，)(23)
+
+それなら、あなたについて行ってあげても(19)
+Hex lines: 003FED40 - 003FED60
+Done (as ＷＩＮＧＳ ＡＮＤ Ｉ ＷＩＬＬ，)(17)
+
+いいのだけど・・・。(10)
+Hex lines: 003FED70 - 003FED80
+Done (as ＨＥＬＰ ＹＯＵ。)(9)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+The contract is done.
+
+Pick up the root.
+
+I'll go with you...
+
+契約成立ね。(7)
+Hex lines: 003FED80 - 003FED90
+Done (as ＡＳ，)(3)
+
+根付を手に取りなさい。(11)
+Hex lines: 003FED90 - 003FEDA0
+Done (as ＡＧＲＥＥＤ Ｉ，)(9)
+
+ついて行ってあげるわ・・・。(14)
+Hex lines: 003FEDA0 - 003FEDC0
+Done (as ＷＩＬＬ ＪＯＩＮ ＹＯＵ。)(14)
+
+Step 7 --------
+
+I got an "Ice Root".
+
+『氷の根付』を手に入れた。(14)
+Hex lines: 003FEDC0 - 003FEDE0
+Done (as ＧＯＴ “ＩＣ。Ｒ”。)(11)
+
+*=====================================================================================================================*
+
+Wyvn Convo 01
+#WYVNCONVO01
+
+Occurs on encountering the Wyvern.
+
+Step 1 --------
+
+Feel:
+
+Well, a black wyvern...
+
+I've heard that black wyverns are a rare species.
+
+But something seems strange...
+
+まあ、黒いワイバーン・・・。(15)
+Hex lines: 003FDFF0 - 003FE000
+Done (as ＩＴＳ Ａ ＢＬＡＣＫ，)(12)
+
+黒いワイバーンは貴重種だと聞いたことがあるわ。(23)
+Hex lines: 003FE000 - 003FE030
+Done (as ＷＹＶＥＲＮ。。。ＢＵＴ ＳＯＭＥＴＨＩＮＧ，)(23)
+
+でも、何だか様子が変・・・。(14)
+Hex lines: 003FE030 - 003FE050
+Done (as ＳＥＥＭＳ ＳＴＲＡＮＧＥ。)(14)
+
+Step 2 --------
+
+Wyvern:
+
+Gyaaa...:
+
+ぎゃぁ・・・。(8)
+Hex lines: 003FE050 - 003FE060
+Done (as ＧＹＡＡＡ。。。)(8)
+
+Step 3 --------
+
+Feel:
+
+He seems to be in a bad mood after being trapped in the orb for so long...
+
+Yeah, I know how you feel.
+
+長い間オーブに閉じ込められていたから、(20)
+Hex lines: 003FE070 - 003FE090
+Done (as ＩＴ ＳＥＥＭＳ ＡＮＧＲＹ ＡＦＴＥＲ)(20)
+
+機嫌が悪いようね・・・。(12)
+Hex lines: 003FE090 - 003FE0A0
+Done (as ＢＥＩＮＧ ＩＮ ＴＨＥ)(12)
+
+うん、分かるわよ、その気持ち。(15)
+Hex lines: 003FE0B0 - 003FE0C0
+Done (as ＯＲＢ ＦＯＲ ＡＧＥＳ。)(13)
+
+Step 4 --------
+
+-player name-,
+
+Help wake it up.
+
+＠ＰＬＹＥＲ、(8)
+Hex lines: 003FE0D0 - 003FE0E0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この子の目を覚ましてあげて。(14)
+Hex lines: 003FE0E0 - 003FE0F0
+Done (as ＷＡＫＥ ＩＴ ＵＰ。)(11)
+
+Step 5 --------
+
+Player: ・・・。
+
+Step 6 --------
+
+Wyvern:
+
+Gyaatsu!
+
+Gyaaaaaaaaaaaaaaa!!
+
+ぎゃあつ！(6)
+Hex lines: 003FE100
+Done (as ＧＹＡＡＴＳ)(6)
+
+ぎゃぁぉぉぉおおｨおおっ！！(14)
+Hex lines: 003FE110 - 003FE120
+Done (as ＧＹＡＡＡＡＡＡＡＡＡＡ！！)(14)
+
+*=====================================================================================================================*
+
+Wyvn Convo 02
+#WYVNCONVO02
+
+Occurs on defeat of Wyvern.
+
+Step 1 --------
+
+Wyvern:
+
+Gyaaaa...
+
+ぎゃぁぉ・・・。(9)
+Hex lines: 003FE190
+Done (as ＧＹＡＡＡＡ。。。)(9)
+
+Step 2 --------
+
+Gyaa... Gyaaaaoooo!
+
+ぎゃぁ・・・ぎゃぁぉおおお！(15)
+Hex lines: 003FE1A0 - 003FE1C0
+Done (as ＧＹＡＡ。。。ＧＹＡＡＯＯ！！)(15)
+
+Step 3 --------
+
+Feel:
+
+Oh, this kid.
+
+It's like he's pleading for something...
+
+あら、この子、(8)
+Hex lines: 003FE1C0 - 003FE1D0
+Done (as ＩＴＳ ＬＩＫＥ)(8)
+
+何かを訴えかけているような・・・。(17)
+Hex lines: 003FE1D0 - 003FE1F0
+Done (as ＨＥＳ ＰＬＥＡＤＩＮＧ。。。)(15)
+
+Step 4 --------
+
+Wyvern:
+
+ぎゃぁ、ぎゃぉぉぉおおおおおんっ！(18)
+Hex lines: 003FE1F0 - 003FE210
+Done (as ＧＹＡＡ， ＧＹＡＡＡＡＡＡＡＡＡ！)(18)
+
+Step 5 --------
+
+Feel:
+
+It seems that...
+
+It seems that they will cooperate with us.
+
+どうやら・・・(8)
+Hex lines: 003FE220
+Done (as ＩＴ ＷＡＮＴＳ)(8)
+
+私たちに協力してくれる、ってことみたいね。(21)
+Hex lines: 003FE230 - 003FE250
+Done (as ＴＯ ＨＥＬＰ ＵＳ ＯＵＴ。)(15)
+
+Step 6 --------
+
+Obtained the Black Dragon Orb.
+
+『黒飛竜のオーブ』を手に入れた。(17)
+Hex lines: 003FE250 - 003FE270
+Done (as ＧＯＴ “ＷＹＶ。ＯＲＢ”。)(14)

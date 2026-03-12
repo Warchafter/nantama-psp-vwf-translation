@@ -1,0 +1,330 @@
+Conversations with Rose:
+------------------------
+
+Conversation 01:
+
+Step 1 --------
+
+Hmm?
+
+This is...
+
+ん？(3)
+Hex lines: 003FA8B0
+Done (as ＩＭ，)(3)
+
+ここは・・・。(7)
+Hex lines: 003FA8B0 - 003FA8C0
+Done (as ＦＲＥＥ？)(5)
+
+Step 2 --------
+
+Did you break my seal?
+
+あんたがわたしの封印を解いたの？(17)
+Hex lines: 003FA8C0 - 003FA8E0
+Done (as ＹＯＵ ＦＲＥＥＤ ＭＥ？(13)
+
+Step 3 --------
+
+Hmm...:
+
+He's not a very good looking guy.
+
+ふ～ん・・・(7)
+Hex lines: 003FA8E0 - 003FA8F0
+Done (as ＨＭＭ。。。)(6)
+
+なかなかイイ男じゃない。(12)
+Hex lines: 003FA8F0 - 003FA8910
+Done (as Ａ ＮＩＣＥ ＧＵＹ。)(11)
+
+Step 4 --------
+
+I especially like the fact that you seem to have such a strong core.
+
+特に、その芯の強そうなところがいいわね。(21)
+Hex lines: 003FA8910 - 003FA8930
+Done (as ＹＯＵ ＳＥＥＭ ＳＴＲＯＮＧ。)(16)
+
+Step 5 --------
+
+I like it.
+
+I am Rose of Succubus.
+
+気に入ったわ。(8)
+Hex lines: 003FA8940
+Done (as ＩＭ ＲＯＳＥ，)(8)
+
+わたしは、サキュバスのローズ。(15)
+Hex lines: 003FA8950 - 003FA8960
+Done (as ＴＨＥ ＳＵＣＣＵＢＵＳ。)(13)
+
+Step 6 --------
+
+I'll make you my servant.
+
+あんたをわたしの下僕にして・・・(17)
+Hex lines: 003FA8970 - 003FA8990
+Done (as ＩＬＬ ＭＡＫＥ ＹＯＵ ＭＹ，)(16)
+
+あ・げ・るっ。(7)
+Hex lines: 003FA8990
+Done (as ＳＬＡＶＥ。)(6)
+
+*===========================================================================================================*
+
+Conversation 02:
+
+Occurs after Rose is defeated in battle following convo 01.
+
+Step 1 --------
+
+Ah, I lost, I lost.
+
+All right, I lost.
+
+あ～、負けた負けたっ。(12)
+Hex lines: 003FAB40 - 003FAB50
+Done (as ＡＬＲＩＧＨＴ。)(8)
+
+分かったわ、わたしの負けよ。(14)
+Hex lines: 003FAB60 - 003FAB70
+Done (as ＡＨ， Ｉ ＬＯＳＴ。)(11)
+
+Step 2 --------
+
+You're a human being,
+
+You're pretty good, you know that?
+
+人間のくせに、(8)
+Hex lines: 003FAB80
+Done (as ＮＯＴ ＢＡＤ，)(8)
+
+なかなかやるじゃない、あんた。(15)
+Hex lines: 003FAB90 - 003FABA0
+Done (as ＦＯＲ Ａ ＨＵＭＡＮ。)(12)
+
+Step 3 --------
+
+“If it were you,
+
+Maybe we can get rid of that monster too...
+
+「あんただったら、(10)
+Hex lines: 003FABB0 - 003FABC0
+Done (as ＷＥ ＣＯＵＬＤ，)(9)
+
+あの魔物も始末できるかもね・・・。(17)
+Hex lines: 003FABC0 - 003FABE0
+Done (as ＤＥＦＥＡＴ ＴＨＥ ＢＥＩＮＧ，)(17)
+
+Step 4 --------
+
+The monster that sealed me away.
+
+わたしを封印した魔物のことよ。(16)
+Hex lines: 003FABE0 - 003FAC00
+Done (as ＴＨＡＴ ＳＥＡＬＥＤ ＭＥ。)(15)
+
+Step 5 --------
+
+“Such a thing must have been growing around here,
+
+“If that kind of thing is growing around here, it must be very harmful to humans, too.
+
+「そんなのがこの辺りにのさばってたんじゃ、(22)
+Hex lines: 003FAC00 - 003FAC30
+Done (as ＩＦ ＩＴ ＩＳ ＨＥＲＥ， ＩＳ ＩＴ)(20)
+
+人間にとってもか~な~り有害なんじゃない？(21)
+Hex lines: 003FAC30 - 003FAC60
+Done (as ＨＡＲＭＦＵＬ ＴＯ ＨＵＭＡＮＳ？)(18)
+
+Step 6 --------
+
+If you want to get rid of him,
+
+I can help you with something special, okay?
+
+そいつを始末するなら、(12)
+Hex lines: 003FAC60 - 003FAC70
+Done (as Ｉ ＣＡＮ ＨＥＬＰ，)(11)
+
+特別に、わたしが協力してあげても良いのよ？(21)
+Hex lines: 003FAC70 - 003FACA0
+Done (as ＹＯＵ ＤＥＦＥＡＴ ＩＴ。)(14)
+
+Step 7 --------
+
+Anyway, the seal you can break is
+
+It seems like it's for a limited time.
+
+どうせ、あんたが解ける封印は、(16)
+Hex lines: 003FACA0 - 003FACC0
+Done (as ＩＭ ＯＮＬＹ ＨＥＲＥ ＦＯＲ)(16)
+
+時間限定みたいだしね。(11)
+Hex lines: 003FACC0 - 003FACD0
+Done (as ＳＨＯＲＴ ＢＩＴＳ。)(11)
+
+Step 8 --------
+
+Well, if you like, call me.
+
+I'll help you kill time.
+
+ま、気が向いたら、わたしを呼びなさい。(20)
+Hex lines: 003FACE0 - 003FAD00
+Done (as ＩＦ ＹＯＵ ＬＩＫＥ， ＣＡＬＬ ＭＥ)(20)
+
+退屈しのぎに力を貸してあげるわよ。(17)
+Hex lines: 003FAD00 - 003FAD20
+Done (as ＴＯ ＨＥＬＰ ＹＯＵ。)(12)
+
+Step 9 --------
+
+You'll have the help of Master Rose here,
+
+You should feel honored.
+
+Ha-ha-ha-ha.
+
+このローズ様の助力が得られるんだから、(20)
+Hex lines: 003FAD20 - 003FAD50
+Done (as ＹＯＵ ＳＨＯＵＬＤ ＦＥＥＬ，)(16)
+
+光栄に思いなさいよ？(10)
+Hex lines: 003FAD50 - 003FAD60
+Done (as ＨＯＮＯＲＥＤ。(8)
+
+あははははっ。(7)
+Hex lines: 003FAD60 - 003FAD70
+Done (as ＨＡＨＡ。)(5)
+
+Step 10 --------
+
+I obtained the Nightmare Orb.
+
+『夢魔のオーブ』を手に入れた。(16)
+Hex lines: 003FAD70 - 003FAD90
+Done (as ＧＯＴ “ＤＲ。ＯＲＢ”。)(13
+
+*===========================================================================================================*
+
+Conversation 03:
+
+Occurs on opening chest in Mystery Dungeon 10F.
+
+Step 1 --------
+
+Oh, that's quite a nasty whip, just the way I like it.
+
+あら、なかなかエグイ鞭ね、(14) 
+Hex lines: 003FB4D0 - 003FB4E0
+Done (as ＴＨＡＴＳ Ａ ＮＡＳＴＹ，)(14)
+
+わたし好みだわ。(8)
+Hex lines: 003FB4E0 - 003FB4F0
+Done (as ＷＨＩＰ。)(5)
+
+Step 2 --------
+
+It's lighter than I thought, which is great.
+
+思ったより軽いし、これはいいわ。(17)
+Hex lines: 003FB500 - 003FB520
+Done (as ＡＮＤ ＶＥＲＹ ＬＩＧＨＴ。)(15)
+
+Step 3 --------
+
+I'm the one who went through all that trouble,
+
+I deserve to have it, don't I?
+
+わたしが苦労したんだもの、(14)
+Hex lines: 003FB520 - 003FB530
+Done (as Ｉ ＤＥＳＥＲＶＥ ＴＯ，)(13)
+
+当然、わたしがもらっちゃって良いわよね？(20)
+Hex lines: 003FB540 - 003FB560
+Done (as ＨＡＶＥ ＩＴ， ＤＯＮＴ Ｉ？)(16)
+
+Step 4 --------
+
+Rose exclusive form
+
+I got the Chain Whip.
+
+ローズ専用フォーム(10)
+Hex lines: 003FB560 - 003FB570
+Done (as ＧＯＴ ＲＯＳＥ，)(9)
+
+『チェーンウィップ』を手に入れた。(17)
+Hex lines: 003FB580 - 003FB5A0
+Done (as ＦＯＲＭ “ＣＨＡＩＮ。ＷＰ”。)(16)
+
+*===========================================================================================================*
+
+Conversation 04:
+
+Occurs on 13F if player attempts to open door, after Feel convo 36 and hasn't returned to town yet.
+
+Step 1 --------
+
+Hey, wait a minute.
+
+ちょ、ちょっと待ちなさいよ。(15)
+Hex lines: 003FAF10 - 003FAF20
+Done (as ＷＥ ＮＥＥＤ ＴＯ ＧＥＴ)(14)
+
+Step 2 --------
+
+After finding the anti-sealing item,
+
+Please try again.
+
+封印対策のアイテムを見つけてから、(18)
+Hex lines: 003FAF30 - 003FAF50
+Done (as ＡＮＴＩ－ＳＥＡＬＩＮＧ ＩＴＥＭＳ)(18)
+
+また、出直しなさい。(10)
+Hex lines: 003FAF50 - 003FAF60
+Done (as ＦＩＲＳＴ。)(6)
+
+*===========================================================================================================*
+
+Conversation 05:
+
+Occurs on losing to Devil Tree.
+
+Step 1 --------
+
+What's with that look on your face...?
+
+・・・何よ、その顔は・・・？(15)
+Hex lines: 00402100 - 00402120
+Done (as ＷＨＹ ＴＨＡＴ ＬＯＯＫ？)14)
+
+Step 2 --------
+
+You ran out of energy in the ruins.
+
+あんたは遺跡で力尽きたのよ。(15)
+Hex lines: 00402120 - 00402140
+Done (as ＹＯＵ ＦＡＩＮＴＥＤ。)(12)
+
+Step 3 --------
+
+I don't want you to drag me down with you. Be a bit more responsible.
+
+あたしまで道連れにされちゃ困るのよ。(19)
+Hex lines: 00402140 - 00402170
+Done (as Ｉ ＤＯＮＴ ＷＡＮＴ ＹＯＵ ＴＯ，)(19)
+
+もう少し、しっかりしなさい。(14)
+Hex lines: 00402170 - 00402180
+Done (as ＤＲＡＧ ＭＥ ＤＯＷＮ。)(13)

@@ -1,0 +1,3714 @@
+Conversations with Claire (Market/MK):
+-------------------------------------
+
+1st conversation
+
+Step 1 --------
+
+Oh brother, a customer? - 
+あら、お兄さん、お客さん?(13)
+Hex lines: 004320B0 - 004320D0
+Done (as Ａ ＣＵＳＴＯＭＥＲ？)(11)
+
+Step 2 --------
+
+Nice to meet you...right?
+はじめまして・・・ですよね?(14)
+Hex lines: 004320D0 - 004320F0
+Done (as ＮＩＣＥ ＴＯ ＭＥＥＴ．)(13)
+
+Is it your first time here?
+ここは初めてですか?(10)
+Hex lines: 004320F0 - 00432100
+Done (１ＳＴ ＴＩＭＥ？)(9)
+
+Step 3 --------
+
+Leave this one as is.
+
+Player: "..."
+
+Step 4 --------
+
+This is a market that sells a variety of items.
+(Space)ここは様々なものを扱う市場ですよ。(18)
+Hex lines: 00432100 - 00432120
+Done (as ＷＥ ＳＥＬＬ ＭＡＮＹ ＩＴＥＭＳ)(18)
+
+My name is Claire and I work part-time here.
+わたくしはアルバイトのクレアと申します。(20)
+Hex lines: 00432130 - 00432150
+Done (as ＭＹ ＮＡＭＥ ＩＳ ＣＬＡＩＲＥ．)(18)
+
+Please be aware of this from now on.
+以後、お見知りおきを(10)
+Hex lines: 00432150 - 00432170
+Done (as ＢＥ ＡＷＡＲＥ．)(9)
+
+Step 5 --------
+
+Yes, it's shopping.
+はい、お買い物ですね。(11)
+Hex lines: 00432170 - 00432180
+Done (as ＳＯ， ＰＬＥＡＳＥ)(10)
+
+Please pick a copy and take a look.
+どうぞ、手にとって、ご覧になってください。(21)
+Hex lines: 00432190 - 004321B0
+Done (as ＴＡＫＥ Ａ ＬＯＯＫ．)(12)
+
+Step 6 --------
+
+that...
+あの・・・(5)
+Hex lines: 004321B0 - 004321B0
+Done (as ＵＭ...)(5)
+
+Somehow the atmosphere...
+何となく雰囲気で・・・(11)
+Hex lines: 004321C0 - 004321D0
+Done (as Ｉ ＷＯＮＤＥＲ...)(11)
+
+That's what I thought.
+そう思ったんですが(12)
+Hex lines: 004321E0 - 004321F0
+Done (as ＡＤＶＥＮＴＵＲＥＲ)(10)
+
+Step 7 --------
+
+Are you an adventurer?
+冒険者の方ですか?(10)
+Hex lines: 004321F0 - 00432200
+Done (as ＣＯＲＥＣＴ？)(9)
+
+Step 8 --------
+
+That's a dangerous thing to do, isn't it?
+危険なことをなさるのですよね?(15)
+Hex lines: 00432210 - 00432230
+Done (as ＤＡＮＧＥＲＯＵＳ ＬＩＦＥ？(15)
+
+Is that....exciting?
+それって・・・刺激的ですか?(14)
+Hex lines: 00432230 - 00432240
+Done (as ＥＸＣＩＴＩＮＧ？)(9)
+
+Step 9 --------
+
+I'm so jealous
+うらやましいですわ〜。(11)
+Hex lines: 00432250 - 00432260
+Done (as ＳＯ ＪＥＡＬＯＵＳ．)(11)
+
+I too started working here part-time in the hopes of having an
+わたくしも、刺激のある毎日を求めて、(19)
+Hex lines: 00432260 - 00432280
+Done (as Ｉ ＨＯＰＥ ＦＯＲ ＡＮ(13)
+
+exciting everyday life.
+ここのアルバイトを始めたんです。(17)
+Hex lines: 00432290 - 004322A0
+Done (as ＥＸＣＩＴＩＮＧ ＬＩＦＥ．)(29)
+
+Step 10 --------
+
+If your here,
+ここにいれば、(8)
+Hex lines: 004322B0 - 004322C0
+Done (as ＨＥＲＥ，)(5)
+
+Because you can meet a variety of people.
+様々な方々に出会えますから。(15)
+Hex lines: 004322C0 - 004322E0
+Done (as ＭＡＮＹ ＰＥＯＰＬＥ．)(12)
+
+Step 11 --------
+
+Oh, what a sour look.
+あら、渋い顔ですわね。(12)
+Hex lines: 004322E0 - 004322F0
+Done (as ＹＯＵ ＬＯＯＫ ＳＡＤ(12)
+
+
+Step 12 --------
+
+It's as if you were at last year's Halloween party, 
+まるで去年のハロウィンパーティーで、(19) 
+Hex lines: 00432300 - 00432320
+Done (as ＩＴＳ ＡＳ ＩＦ ＹＯＵ ＷＥＲＥ)(19)
+
+present as Earl Baldwin to last years Halloween
+ボールドウィン伯爵と同じプレゼントを (18)
+Hex lines: 00432320 - 00432340
+Done (as ＬＩＫＥ ＳＩＲ ＭＩＣＫ ＡＴ)(17)
+
+持ってきてしまったミック卿のようですわね。(22)
+Hex lines: 00432340 - 00432370
+Done (as ＬＡＳＴ ＹＥＡＲＳ ＰＡＲＴＹ．)(17)
+
+Step 13 --------
+
+Sir Mick looked very embarassed at the time.
+あのときのミック卿は、ばつが悪そうでしたわ。(22)
+Hex lines: 00432370 - 004323A0
+Done (as ＷＨＥＮ ＨＥ ＢＲＯＵＧＨＴ ＴＨＥ)(20)
+
+Step 14 --------
+
+Oh, sorry.
+あら、すいません。(10)
+Hex lines: 004323A0 - 004323B0
+Done (as ＳＡＭＥ ＧＩＦＴ)(9)
+
+I ended up laughing at a scandal involving my
+身内の不祥事を笑うようなことを (15)
+Hex lines: 004323B0 - 004323D0
+Done (as ＡＳ ＥＡＲＬ ＢＡＬＤＷＩＮ)(15)
+
+family, hehe.
+してしまいましたわ、んふふ。(14)
+Hex lines: 004323D0 - 004323F0
+Done (as ＳＯ ＦＵＮＮＹ．)(10)
+
+Step 15 --------
+
+--When going to leave store-----
+
+If you need anything, please come visit us again.
+(space)ご入り用があったら、またご来店くださいませ。(23)
+Hex lines: 004323F0 - 00432420
+Done (as ＣＯＭＥ ＶＩＳＩＴ ＵＳ ＡＧＡＩＮ．)(20)
+
+Step 16 --------
+
+When I left the store, a gentleman-like man was standing there.
+店を出ると、そこには紳士風の男性が立っていた。(23)
+Hex lines: 00432420 - 00432450
+Done (as ＹＯＵ ＮＯＴＩＣＥ ＡＮ ＯＬＤ ＭＡＮ，)(22)
+
+He looks at the salesgirl in the store with a worried look on his face.
+なにやら心配そうに店の売り子を見つめている。(22)
+Hex lines: 00432450 - 00432480
+Done (as ＷＡＴＣＨＩＮＧ ＴＨＥ ＳＴＯＲＥ．)(19)
+
+Step 17 --------
+
+Lady Claire...please do your best.
+クレアお嬢様・・・がんばってくださいませ。(21)
+Hex lines: 00432480 - 004324B0
+Done (as ＣＬＡＩＲＥ． ＤＯ ＹＯＵＲ ＢＥＳＴ．)(21)
+
+Grandpa is always watching over you.
+じいはいﾂでも見守っておりますぞい。(18)
+Hex lines: 004324B0 - 004324D0
+Done (as ＧＲＡＮＤＰＡ ＷＡＴＣＨＥＳ．)(16)
+
+*====================================================================================================================*
+
+Conversation 02:
+----------------
+
+Occurs after player returns from Ruins.
+
+Step 1 --------
+
+Oh?
+
+Welcome, adventurer.
+
+あら?(4)
+Hex lines: 004324E0
+Done (as ＯＨ？)(3)
+
+冒険者さん、いらっしゃいませ。(15)
+Hex lines: 004324E0 - 00432500
+Done (as ＷＥＬＣＯＭＥ．)(8)
+
+Step 2 --------
+
+Excuse me, but
+
+Have you moved recently?
+
+You're not from this town, are you?
+
+失礼ですが、(7)
+Hex lines: 00432500 - 00432510
+Done (as ＥＸＣＵＳＥ)(6) 
+
+最近、引っ越されてきたのですか？(16)
+Hex lines: 00432510 - 00432530
+Done (as ＭＥ， ＢＵＴ ＨＡＶＥ ＹＯＵ)(16) 
+
+この町の人ではないですよね・・・。(17)(40 total)
+Hex lines: 00432530 - 00432550
+Done (as ＭＯＶＥＤ ＲＥＣＥＮＴＬＹ？)(15)
+
+Step 3 --------
+
+Leave this one as is.
+
+Player: "..."
+
+Step 4 --------
+
+Did you come here for work?
+
+Thank you for your hard work.
+
+仕事で、こちらに来られたのですか？(18)
+Hex lines: 00432550 - 00432570
+Done (as ＤＩＤ ＹＯＵ ＣＯＭＥ ＨＥＲＥ，)(17) 
+
+それは、御苦労様です。(11)
+Hex lines: 00432580 - 00432590
+Done (as ＦＯＲ ＷＯＲＫ？)(9)
+
+Step 5 --------
+
+If you don't mind, 
+
+could you tell me 
+
+what kind of work you do?
+
+もし、宜しければ、(10)
+Hex lines: 00432590 - 004325A0
+Done (as ＩＦ ＹＯＵ，)(7) 
+
+いったい、どんなお仕事をされているのか(19)
+Hex lines: 004325A0 - 004325D0
+Done (as ＤＯＮＴ ＭＩＮＤ，ＷＨＡＴ ＫＩＮＤ)(19)
+
+教えていただけますか？(11)
+Hex lines: 004325D0 - 004325E0
+Done (as ＯＦ ＷＯＲＫ？)(8)
+
+If you don't mind, what kind of work?
+
+Step 6 --------
+
+Leave this one as is.
+
+Player: "..."
+
+Step 7 --------
+
+Hey. 
+
+Is archaeological research your job, brother?
+
+へぇ~。(5)
+Hex lines: 004325E0 - 004325F0
+Done (as ＩＳ．．(4))
+
+お兄さんって、遺跡調査がお仕事なんですか？(21)
+Hex lines: 004325F0 - 00432610
+Done (as ＲＥＳＥＡＲＣＨ ＹＯＵＲ ＪＯＢ？)(18)
+
+Step 8 --------
+
+So, the rumored new person 
+
+investigating the ruins 
+
+was your brother...?
+
+じゃあ噂に上がっていた、(13)
+Hex lines: 00432620 - 00432630
+Done (as ＴＨＥ ＰＥＲＳＯＮ)(10)
+
+新しく来た遺跡調査の方って、(14)
+Hex lines: 00432630 - 00432650
+Done (as ＳＴＵＤＹＩＮＧ ＲＵＩＮＳ)(14)
+
+お兄さんだったんですかね・・・？(16)(43)
+Hex lines: 00432650 - 00432670
+Done (as ＩＳ ＹＯＵＲ ＢＲＯＴＨＥＲ？)(16)
+
+Step 9 --------
+
+...It's quite thin.
+
+・・・ずいぶんと細いですわね。(16)
+Hex lines: 00432680 - 00432690
+Done (as ＹＯＵＲ ＱＵＩＴＥ ＴＨＩＮ．)(16)
+
+Step 10 --------
+
+Leave this one as is.
+
+Player: ...?
+
+Step 11 --------
+
+Ah, I'm sorry for insulting him in person.
+
+Rumor has it that he is a bear-man, so...
+
+ああ、本人を目の前に失礼しました。(17)
+Hex lines: 004326A0 - 004326C0
+Done (as ＳＯＲＲＹ． ＲＵＭＯＲ ＩＳ，)(16)
+
+噂では、熊のような人だということでしたので・・・。(25)(42 total)
+Hex lines: 004326C0 - 004326F0
+Done (as ＴＨＡＴ ＨＥ ＷＡＳ Ａ ＢＥＡＲ．)(19)
+
+Step 12 --------
+
+Leave this one as is.
+
+Player: "..."
+
+Step 13 --------
+
+This market also sells fresh vegetables, 
+
+so please feel free to stop by again in the future.
+
+この市場では、新鮮な野菜なども売ってますので、(24) 
+Hex lines: 004326F0 - 00432720
+Done (as ＡＮＹＷＡＹ． ＴＨＥ ＭＡＲＫＥＴ ＳＥＬＬＳ)(24) 
+
+もしよろしければ、今後もお立ちより下さい。(21)(45 total)
+Hex lines: 00432720 - 00432750
+Done (as ＦＲＥＳＨ ＶＥＧＥＴＡＢＬＥＳ．)(17)
+
+Step 14 --------
+
+Oh, and we buy almost anything, 
+
+from building materials to monster fangs, 
+
+so please feel free to bring us anything.
+
+あ、それと、建材から魔物の牙まで、(18) 
+Hex lines: 00432750 - 00432770
+Done (as ＡＮＤ ＷＥ ＢＵＹ ＡＬＭＯＳＴ)(17) 
+
+大抵の物の買取りをしていますから、(17)
+Hex lines: 00432770 - 00432790
+Done (as ＡＮＹＴＨＩＮＧ ＳＯ ＢＲＩＮＧ)(17)
+
+何でもお持ちになってくださいね。(16)(51 total)
+Hex lines: 004327A0 - 004327B0
+Done (as ＵＳ ＡＮＹＴＨＩＮＧ．)(12)
+
+Step 15 --------
+
+Please come again. 
+
+I'll see you off with a smile.
+
+This is free.
+
+またいらしてくださいね。(13)
+Hex lines: 04327C0 - 04327D0
+Done (as ＳＥＥ ＹＯＵ ＯＦＦ)(11) 
+
+私の笑顔でお見送りを。(11)
+Hex lines: 04327D0 - 04327F0
+Done (as ＡＮＤ Ａ ＳＭＩＬＥ)(11)
+
+これは無料ですわよ。(10)(34 total)
+Hex lines: 04327F0 - 0432800
+Done (as ＦＯＲ ＦＲＥＥ．)(9)
+
+Step 16 --------
+
+Umm...:
+
+The store manager told me to say this...
+
+Oh, are you embarrassed?
+
+えっとぉ・・・(8)
+Hex lines: 0432800 - 0432810
+Done (as ＳＴＯＲＥ，)(6) 
+
+店長がこう言えと・・・。(12)
+Hex lines: 0432810 - 0432830
+Done (as ＭＡＮＡＧＥＲ ＴＯＬＤ)(12) 
+
+あら、照れてらっしゃいますの？(15)(35 total)
+Hex lines: 0432830 - 0432850
+Done (as ＭＥ ＴＯ ＳＡＹ ＴＨＡＴ．)(15)
+
+*====================================================================================================================*
+
+Conversation 03:
+----------------
+
+Occurs after day 1, proceeding from conversation 2
+
+Step 1 --------
+
+Translated translated as "Welcome."
+
+Step 2 --------
+
+Mr. Investigator.
+
+How about some fresh vegetables?
+
+調査員さん。(7)
+Hex lines: 00431D30
+Done (as ＮＥＥＤ，)(5)
+
+新鮮な野菜はいかがですか？(13)
+Hex lines: 00431D30 - 00431D50
+Done (as ＶＥＧＥＴＡＢＬＥＳ？)(11)
+
+Step 3 --------
+
+Good luck with your archaeological investigation.
+
+遺跡調査がんばってくださいね。(16)
+Hex lines: 0044C490 - 0044C4B0
+Done (as ＧＯＯＤ ＬＵＣＫ。)(10)
+
+*====================================================================================================================*
+
+Conversation 04:
+----------------
+
+After day 1, in the evening.
+
+Step 1 --------
+
+Welcome.
+
+Are you buying something?
+
+いらっしゃいませ。(10)
+Hex lines: 00431F20 - 00431F30
+Done (as ＬＯＯＫＩＮＧ ＴＯ)(10)
+
+何か買取ですか？(8)
+Hex lines: 00431F30 - 00431F40
+Done (as ＢＵＹ？)(4)
+
+Step 2 --------
+
+Thank you for your hard work today.
+
+今日も、お疲れ様でした。(13)
+Hex lines: 0044C470 - 0044C480
+Done (as ＴＨＡＮＫ ＹＯＵ。)(10)
+
+
+*====================================================================================================================*
+
+Conversation 05:
+----------------
+
+Occurs from day 3, morning.
+
+Step 1 --------
+
+good morning.
+
+Are you buying something today?
+
+おはようございます。(11)
+Hex lines: 00431D50 - 00431D60
+Done (as ＭＯＲＮＩＮＧ。)(8)
+
+今日は、何かお買い上げかしら？(15)
+Hex lines: 00431D70 - 00431D80
+Done (as ＢＵＹＩＮＧ ＴＯＤＡＹ？)(13)
+
+Step 2 --------
+
+Mr. Investigator.
+
+These vegetables are cheap today...
+
+調査員さん。(7)
+Hex lines: 00431D90 - 00431DA0
+Done (as ＶＥＧＩＥＳ，)(7)
+
+今日は、この野菜がお安くてよ・・・。(18)
+Hex lines: 00431DA0 - 00431DC0
+Done (as ＡＲＥ ＣＨＥＡＰ ＴＯＤＡＹ。)(16)
+
+Step 3 --------
+
+Already translated as "Good luck."
+
+*====================================================================================================================*
+
+Conversation 06:
+----------------
+
+Occurs from day 3, evening. Must have got a ring/accessory.
+
+Step 1 --------
+
+Oh, welcome, investigator!
+
+Will you be investigating the ruins today?
+
+あら、調査員さん、いらっしゃいませ！(19)
+Hex lines: 00432850 - 00432870
+Done (as ＯＨ， ＷＥＬＣＯＭＥ。)(12)
+
+今日も遺跡調査ですか？(11)
+Hex lines: 00432870 - 00432890
+Done (as ＧＯＩＮＧ ＯＵＴ？)(10)
+
+Step 2 --------
+
+How about trying some of these vegetables once in a while?
+
+These fresh vegetables are 500,000 GIL.
+
+たまには、このお野菜とか、いかがですか。(21)
+Hex lines: 00432890 - 004328C0
+Done (as ＴＲＹ ＳＯＭＥ ＶＥＧＥＴＡＢＬＥＳ。)(20)
+
+この新鮮野菜なら、５０万ＧＩＬです。(18)
+Hex lines: 004328C0 - 004328E0
+Done (as ＯＮＬＹ ５００，０００ ＧＩＬ。)(17)
+
+Step 3 --------
+
+What, is it expensive?
+
+I think the pricing is reasonable though...
+
+え、高いって？(8)
+Hex lines: 004328E0 - 004328F0
+Done (as ＩＴＳ ＴＯＯ，)(8)
+
+リーズナブルな価格設定だと(13)
+Hex lines: 004328F0 - 00432910
+Done (as ＥＸＰＥＮＳＩＶＥ？)(10)
+
+思いますけど・・・。(10)
+Hex lines: 00432910 - 00432920
+Done (as ＲＥＡＬＬＹ？)(7)
+
+Step 4 --------
+
+yeah?
+
+Did I say 500,000 GIL?
+
+ん？(3)
+Hex lines: 00432920 - 00432930
+Done (as ＥＨ？)(3)
+
+私、５０万ＧＩＬって言いました？(16)
+Hex lines: 00432930 - 00432950
+Done (as Ｉ ＳＡＩＤ ５００，０００？)(15)
+
+Step 5 --------
+
+Oh no, shit, I was wrong.
+
+This is 50GIL
+
+That's right.
+
+あわわ、ち、違いましたわ。(14)
+Hex lines: 00432950 - 00432960
+Done (as ＷＯＯＰＳ。 Ｉ ＭＥＡＮＴ，)(14)
+
+こちらは５０ＧＩＬですわ。(13)
+Hex lines: 00432970 - 00432980
+Done (as ５０ ＧＩＬ。)(7)
+
+Step 6 --------
+
+It's embarrassing when someone looks at you with such 
+an anxious expression...
+
+そんな不安そうな顔で見られては、(17)
+Hex lines: 00432980 - 004329A0
+Done (as ＳＯＲＲＹ ＴＯ ＭＡＫＥ ＹＯＵ)(17)
+
+困ってしまいます・・・。(12)
+Hex lines: 004329A0 - 004329C0
+Done (as ＡＮＸＩＯＵＳ。。。)(10)
+
+Step 7 --------
+
+Normally I wouldn't make such a mistake.
+
+Because it’s true!!
+
+いつもは、こんな失敗いたしませんのよ。(20)
+Hex lines: 004329C0 - 004329E0
+Done (as ＮＯＲＭＡＬＬＹ Ｉ ＷＯＵＬＤＮＴ，)(20)
+
+本当ですから！！(8)
+Hex lines: 004329F0
+Done (as ＤＯ ＴＨＡＴ！)(8)
+
+Step 8 --------
+
+Oh, do you have any rings or bracelets?
+
+あら、指輪や腕輪をお持ちなんですか？(19)
+Hex lines: 00432A00 - 00432A20
+Done (as ＨＡＶＥ ＡＮＹ ＲＩＮＧＳ？)(15)
+
+Step 9 --------
+
+If you go to the ruins, you can get rings and bracelets. It's 
+
+great that you can get them without having to 
+
+go shopping.
+
+遺跡に行くと、指輪や腕輪が手に入るんですね。(23)
+Hex lines: 00432A20 - 00432A50
+Done (as ＡＴ ＴＨＥ ＲＵＩＮＳ ＹＯＵ ＣＡＮ，)(21)
+
+買いに行かなくても手に入るって(15)
+Hex lines: 00432A50 - 00432A70
+Done (as ＧＥＴ ＲＩＮＧＳ ＡＮＤ，)(14)
+
+すばらしいですわ。(9)(47 total)
+Hex lines: 00432A70 - 00432A80
+Done (as ＢＲＡＣＥＬＥＴＳ)(9)
+
+At the Ruins, you can get rings and bracelets.(47)
+
+Step 10 --------
+
+Ruins are really convenient places.
+
+とても、遺跡って便利なところなのですね。(21)
+Hex lines: 00432A90 - 00432AB0
+Done (as ＲＥＡＬＬＹ ＣＯＮＶＥＮＩＥＮＴ。)(18)
+
+Step 11 --------
+
+Player: ・・・。
+
+Step 12 --------
+
+There's something complicated looking 
+
+on your face.
+
+なにか、複雑そうなお顔を(13)
+Hex lines: 00432AB0 - 00432AD0
+Done (as ＹＯＵ ＨＡＶＥ Ａ，)(11)
+
+していらっしゃいますけど？(13)(26 total)
+Hex lines: 00432AD0 - 00432AE0
+Done (as ＣＯＮＦＵＳＥＤ ＬＯＯＫ)(13)
+
+Step 13 --------
+
+Ah, that's right.
+
+There are accessories available in the market too.
+
+ああ、そうですわ。(10)
+Hex lines: 00432AF0 - 00432B00
+Done (as ＷＥ ＮＯＷ，)(7)
+
+市場でもアクセサリーを取り扱っていますのよ。(22)
+Hex lines: 00432B00 - 00432B30
+Done (as ＳＥＬＬ ＡＣＣＥＳＳＯＲＩＥＳ ＨＥＲＥ。)(22)
+
+Step 14 --------
+
+If you see something you like,
+
+Please feel free to contact us.
+
+気に入った物があれば、(12)
+Hex lines: 00432B30 - 00432B40
+Done (as ＢＥ ＳＵＲＥ ＴＯ，)(11)
+
+お声をかけてくださいませませっ。(16)(28 total)
+Hex lines: 00432B50 - 00432B60
+Done (as ＴＡＫＥ Ａ ＬＯＯＫ。)(12)
+
+*====================================================================================================================*
+
+Conversation 07:
+----------------
+
+Occurs from day 3, evening.
+
+Step 1 --------
+
+The researcher's brother,
+
+How was your adventure today?
+
+調査員のお兄さん、(10)
+Hex lines: 00431F40 - 00431F50
+Done (as ＡＤＶＥＮＴＵＲＥ，)(10)
+
+今日の冒険はどうでしたか？(13)
+Hex lines: 00431F50 - 00431F70
+Done (as ＧＯ ＷＥＬＬ？)(8)
+
+Step 2 --------
+
+Already translated as "Thank you."
+
+*====================================================================================================================*
+
+Conversation 08:
+----------------
+
+Occurs from day 4, morning.
+
+Step 1 --------
+
+Welcome, researcher guy.
+
+Are you adventuring in the ruins today?
+
+調査員のお兄さん、いらっしゃいませ。(19)
+Hex lines: 00431DC0 - 00431DE0
+Done (as ＷＥＬＣＯＭＥ ＳＵＲＶＥＹＯＲ。)(17)
+
+今日も遺跡で冒険ですか？(12)
+Hex lines: 00431DE0 - 00431E00
+Done (as ＨＥＡＤＩＮＧ ＯＵＴ？)(12)
+
+Step 2 --------
+
+Already translated as "Good Luck."
+
+*====================================================================================================================*
+
+Conversation 09:
+----------------
+
+Occurs from day 6, morning.
+
+Step 1 --------
+
+Good morning.
+
+An early morning adventure in the ruins?
+
+おはようございます。(11)
+Hex lines: 00431E00 - 00431E10
+Done (as ＯＦＦ ＦＯＲ，)(8)
+
+朝早くから、遺跡で冒険ですか？(15)
+Hex lines: 00431E10 - 00431E30
+Done (as ＡＤＶＥＮＴＵＲＥ？)(10)
+
+Step 2 --------
+
+Already translated as "Good Luck."
+
+*====================================================================================================================*
+
+Conversation 10:
+----------------
+
+Occurs from day 6, evening.
+
+Step 1 --------
+
+Ah, the investigator.
+
+You seem to be quite tired though...
+
+あ、調査員さん。(9)
+Hex lines: 00431F70 - 00431F80
+Done (as ＨＥＬＬＯ。)(6)
+
+かなりお疲れのご様子ですけど・・・。(18)
+Hex lines: 00431F80 - 00431FB0
+Done (as ＹＯＵ ＬＯＯＫ ＴＩＲＥＤ。)(15)
+
+Step 2 --------
+
+Don't push yourself too hard.
+
+無理しては、いけませんわよ。(15)
+Hex lines: 00431FB0 - 00431FD0
+Done (as ＴＡＫＥ ＩＴ ＥＡＳＹ。)(13)
+
+Step 3 --------
+
+Already translated as "Thank you."
+
+*====================================================================================================================*
+
+Conversation 11:
+----------------
+
+Occurs from day 7, evening.
+
+Step 1 --------
+
+Welcome, legendary investigator.
+
+いらっしゃいませ、噂の調査員さん。(18)
+Hex lines: 00431FD0 - 00431FF0
+Done (as ＨＥＹ ＩＮＶＥＳＴＩＧＡＴＯＲ。)(17)
+
+Step 2 --------
+
+My brother also buys our vegetables.
+
+I hope it becomes popular...
+
+うちの野菜も、お兄さんに買っていただいて(21)
+Hex lines: 00431FF0 - 00432020
+Done (as ＭＹ ＢＲＯＴＨＥＲ ＡＬＳＯ ＢＵＹＳ，)(21)
+
+人気が出ればいいのですけど・・・。(17)
+Hex lines: 00432020 - 00432040
+Done (as ＯＵＲ ＶＥＧＥＴＡＢＬＥＳ。)(15)
+
+Step 3 --------
+
+Already translated as "Thank you".
+
+*====================================================================================================================*
+
+Conversation 12:
+----------------
+
+Occurs from day 8, morning.
+
+Step 1 --------
+
+Investigator, you look fine today.
+
+I'm also working hard, so I'm fine.
+
+調査員さん、今日もお元気そうで。(17)
+Hex lines: 00431E40 - 00431E60
+Done (as ＨＥＹ ＩＮＶＥＳＴＩＧＡＴＯＲ。)(17)
+
+私も、一生懸命働いてるので、元気ですよ。(20)
+Hex lines: 00431E60 - 00431E80
+Done (as ＩＭ ＷＯＲＫＩＮＧ ＨＡＲＤ。)(16)
+
+Step 2 --------
+
+Recently, I've been hearing a lot of rumors about our investigators. Thanks to them, our 
+
+conversations with customers have become more lively, and our sales have increased.
+
+最近は、調査員さんの噂ばかり聞いてます。(21)
+Hex lines: 00431E80 - 00431EB0
+Done (as ＯＵＲ ＳＡＬＥＳ ＨＡＶＥ，)(15)
+
+おかげで、お客様との話も盛り上がって、(19)
+Hex lines: 00431EB0 - 00431ED0
+Done (as ＩＮＣＲＥＡＳＥＤ ＷＨＩＣＨ ＩＳ，)(19)
+
+売上向上ですよ。(8)
+Hex lines: 00431ED0 - 00431EE0
+Done (as ＧＯＯＤ。)(5)
+
+
+Step 3 --------
+
+The price is still wrong though...
+
+相変わらず、値段は間違えちゃいますけど・・・。(24)
+Hex lines: 00431EF0 - 00431EF0
+Done (as ＰＲＩＣＥ ＩＳ ＳＴＩＬＬ ＷＲＯＮＧ。。。)(23)
+
+Step 4 --------
+
+Already translated as "Good luck."
+
+*====================================================================================================================*
+
+Conversation 13:
+----------------
+
+Occurs from day 9, evening.
+
+Step 1 --------
+
+Are you home now?
+
+thank you for your hard work.
+
+今、お帰りですか？(10)
+Hex lines: 00432040 - 00432050
+Done (as ＧＯＩＮＧ ＨＯＭＥ)(10)
+
+お疲れ様です。(7)
+Hex lines: 004320560
+Done (as ＮＯＷ？)(4)
+
+Step 2 --------
+
+I will also work hard.
+
+But I'll be closing soon today.
+
+私も頑張って働きますわ。(13)
+Hex lines: 004320570 - 004320580
+Done (as Ｉ ＷＩＬＬ ＢＥ，)(10)
+
+でも、今日は、もうじき店じまいですけどね。(21)
+Hex lines: 004320580 - 0043205B0
+Done (as ＣＬＯＳＩＮＧ ＳＯＯＮ ＴＯＤＡＹ。)(19)
+
+Step 3 --------
+
+Already translated as "Thank you."
+
+*====================================================================================================================*
+
+Conversation 14:
+----------------
+
+Occurs once Rose is in party.
+
+Step 1 --------
+
+Ah, the investigator.
+
+Are you up for an adventure today?
+
+あら、調査員さん。(10)
+Hex lines: 00432B70 - 00432B80
+Done (as ＨＥＬＬＯ。ＯＦＦ，)(10)
+
+今日も、冒険がんばってますの？(15)
+Hex lines: 00432B80 - 00432BA0
+Done (as ＦＯＲ ＡＤＶＥＮＴＵＲＥ？)(14)
+
+Step 2 --------
+
+Oh, who's that woman?
+
+あら、そちらの女性は・・・？(15)
+Hex lines: 00432BA0 - 00432BC0
+Done (as ＷＨＯ ＩＳ ＴＨＡＴ？)(12)
+
+Step 3 --------
+
+Hello, young lady.
+
+I'm Rose, but you can call me Miss Rose.
+
+こんにちは、お嬢さん。(12)
+Hex lines: 00432BC0 - 00432BD0
+Done (as ＹＯＵ ＣＡＮ ＣＡＬＬ)(12)
+
+私はローズよ、ローズ様とお呼びなさい。(19)
+Hex lines: 00432BE0 - 00432C00
+Done (as ＭＥ ＭＩＳＳ ＲＯＳＥ。)(13)
+
+Step 4 --------
+
+Ha, ha, it's Rose.
+
+Hello...
+
+は、はぁ、ローズ、様ですわね。(16)
+Hex lines: 00432C00 - 00432C20
+Done (as ＨＡ， ＨＡ。。。ＲＯＳＥ。)(14)
+
+こ、こんにちは・・・。(11)
+Hex lines: 00432C20 - 00432C30
+Done (as ＨＥＬＬＯ。。。)(8)
+
+Step 5 --------
+
+Sometimes things like this
+
+Innocent girls are nice too...
+
+How about tonight?
+
+たまには、こういった、(12)
+Hex lines: 00432C40 - 00432C50
+Done (as ＩＮＮＯＣＥＮＴ，)(9)
+
+無垢な女の子ってのもいいわよねぇ・・・。(20)
+Hex lines: 00432C50 - 00432C70
+Done (as ＧＩＲＬ。ＨＯＷ ＡＢＯＵＴ ＬＡＴＥＲ)(20)
+
+今晩あたりどうかしら？(11)
+Hex lines: 00432C80 - 00432C90
+Done (as ＴＯＮＩＧＨＴ？)(8)
+
+Step 6 --------
+
+Eh?
+Um... well...
+
+え？(3)
+Hex lines: 00432C90 - 00432CA0
+Done (as ＥＨ？)(3)
+
+えっと・・・あの、その・・・。(15)
+Hex lines: 00432CA0 - 00432CB0
+Done (as ＵＭ。。。ＷＥＬＬ。。。)(12)
+
+Step 7 --------
+
+I love that flustered look.
+
+I want to eat it, hehehe...
+
+その、おろおろしたところがいいわぁ～。(20)
+Hex lines: 00432CC0 - 00432CE0
+Done (as Ｉ ＬＯＶＥ ＹＯＵＲ ＳＨＹＮＥＳＳ。)(20)
+
+食べちゃいたいわ、んふふふ・・・。(17)
+Hex lines: 00432CE0 - 00432D00
+Done (as Ｉ ＷＡＮＴ ＴＯ ＥＡＴ ＩＴ。)(17)
+
+Step 8 --------
+
+Player: ・・・。
+
+Step 9 --------
+
+Ouch, ouch, ouch..."
+
+Now that's a joke, a joke.
+
+I'm not that shameless.
+
+いたたたた・・・！！(11)
+Hex lines: 00432D10 - 00432D20
+Done (as ＴＨＡＴ ＷＡＳ Ａ，)(11)
+
+もう、冗談よ、冗談。(10)
+Hex lines: 00432D20 - 00432D30
+Done (as ＪＯＫＥ。ＩＭ，)(8)
+
+そんな節操無しじゃないわよ。(14)
+Hex lines: 00432D30 - 00432D50
+Done (as ＮＯＴ ＴＨＡＴ ＢＯＬＤ。)(14)
+
+Step 10 --------
+
+A thin man like you,
+
+I prefer...
+
+お前のような線の細い男が、(14)
+Hex lines: 00432D50 - 00432D70
+Done (as ＴＨＩＮ ＭＡＮ ＬＩＫＥ，)(14)
+
+私の好みなんだから・・・。(13)
+Hex lines: 00432D70 - 00432D90
+Done (as ＹＯＵ Ｉ ＰＲＥＦＥＲ。)(13()
+
+Step 11 --------
+
+Um, you two seem to be very close.
+
+あの、お二方は大変仲がよろしいようですね。(22)
+Hex lines: 00432D90 - 00432DB0
+Done (as ＹＯＵ ＴＷＯ ＳＥＥＭ ＣＬＯＳＥ。)(19)
+
+Step 12 --------
+
+Hmm, that's right.
+
+んふふ、そうよ～。(10)
+Hex lines: 00432DC0 - 00432DD0
+Done (as ＹＥＳ。)(4)
+
+Step 13 --------
+
+The researcher's brother,
+
+Do you like women like Rose?
+
+調査員のお兄さんって、(12)
+Hex lines: 00432DD0 - 00432DF0
+Done (as ＤＯ ＹＯＵ ＬＩＫＥ，)(12)
+
+ローズ様みたいな女性が好みなんですか？(19)
+Hex lines: 00432DF0 - 00432E10
+Done (as ＷＯＭＥＮ ＬＩＫＥ ＲＯＳＥ？)(16)
+
+Step 14 --------
+
+Oh, miss, do you like this guy?
+
+You're not getting him.
+
+あら、お嬢さん、この男が好みなのかしら？(21)
+Hex lines: 00432E10 - 00432E40
+Done (as ＹＯＵ ＬＩＫＥ ＨＩＭ？ＹＯＵ ＣＡＮＴ)(21)
+
+この男は、渡さないわよ。(12)
+Hex lines: 00432E40 - 00432E50
+Done (as ＨＡＶＥ ＨＩＭ。)(9)
+
+Step 15 --------
+
+Oh, uh, that's not why...
+
+あ、あの、そういう訳では・・・。(17)
+Hex lines: 00432E60 - 00432E80
+Done (as ＴＨＡＴＳ ＮＯＴ ＷＨＹ。。。)(16)
+
+Step 16 --------
+
+Oh, really?
+
+あら、そうなの？(9)
+Hex lines: 00432E80 - 00432E90
+Done (as ＲＥＡＬＬＹ？)(7)
+
+Step 17 --------
+
+The two of you seemed to get along very well,
+
+I wonder if they are dating.
+
+お二人がとても仲がよさそうに見えましたので、(23)
+Hex lines: 00432E90 - 00432EC0
+Done (as ＡＲＥ ＴＨＥ ＴＷＯ ＯＦ ＹＯＵ，)(19)
+
+お付き合いでもしてらっしゃるのかと。(18)
+Hex lines: 00432EC0 - 00432EE0
+Done (as ＩＮ Ａ ＲＥＬＡＴＩＯＮＳＨＩＰ？)(18)
+Step 18 --------
+
+Ummm... .........
+
+Unfortunately, that's not how it's going to be between us.
+
+Yet.
+
+うふふふ・・・。(9)
+Hex lines: 00432EE0 - 00432EF0
+Done (as ＴＨＡＴＳ ＮＯＴ)(9)
+
+残念ながら、そう言う間柄じゃないわよ。(19)
+Hex lines: 00432EF0 - 00432F20
+Done (as ＨＯＷ ＩＴＳ ＴＯ ＢＥ ＷＩＴＨ，)(19)
+
+まだ、ね。(5)
+Hex lines: 00432F20
+Done (as ＵＳ。)(3)
+
+Step 19 --------
+
+Is that so?
+
+そ、そうなのですか。(11)
+Hex lines: 00432F30 - 00432F40
+Done (as ＩＳ ＴＨＡＴ ＳＯ？)(11)
+
+Step 20 --------
+
+See you then, young lady.
+
+Good luck.
+
+Hehehe.
+
+それじゃあね、お嬢さん。(13)
+Hex lines: 00432F40 - 00432F60
+Done (as ＳＥＥ ＹＯＵ ＳＯＯＮ，)(13)
+
+ご機嫌よう。(6)
+Hex lines: 00432F60 - 00432F70
+Done (as ＹＯＵＮＧ，)(6)
+
+んふふ。(4)
+Hex lines: 00432F70
+Done (as ＬＡＤＹ)(4)
+
+Step 21 --------
+
+Well, please come again...
+
+ま、またお越しください・・・。(16)
+Hex lines: 00432F80 - 00432F90
+Done (as ＣＯＭＥ ＢＡＣＫ ＳＯＯＮ。)(15)
+
+Step 22 --------
+
+Already translated as "Thank you."
+
+*====================================================================================================================*
+
+Conversation 15:
+----------------
+
+Step 1 --------
+
+Umm... the investigator...
+
+You often visit ruins, don't you?
+
+あのぉ・・・調査員さんは、(14)
+Hex lines: 00433B00 - 00433B10
+Done (as ＵＭ。ＹＯＵ ＶＩＳＩＴ，)(13)
+
+遺跡によく行かれているんですよね？(17)
+Hex lines: 00433B20 - 00433B40
+Done (as ＴＨＥ ＲＵＩＮＳ， ＲＩＧＨＴ？)(17)
+
+Step 2 --------
+
+Do monsters called goblins live in the ruins?
+
+遺跡に、ゴブリンという魔物は住んでいますか？(23)
+Hex lines: 00433B40 - 00433B70
+Done (as ＤＯ ＧＯＢＬＩＮＳ ＬＩＶＥ ＴＨＥＲＥ？)(22)
+
+Step 3 --------
+
+This is an embarrassing story, but
+
+My house was broken into by a burglar.
+
+お恥ずかしい話なんですけど、(15)
+Hex lines: 00433B70 - 00433B90
+Done (as ＭＹ ＨＯＵＳＥ ＷＡＳ，)(13)
+
+わたくしの家、泥棒に入られてしまいました。(21)
+Hex lines: 00433B90 - 00433BB0
+Done (as ＢＵＲＧＬＥＲＩＺＥＤ。)(12)
+
+Step 4 --------
+
+And then, the pocket watch that my father gave me was stolen...
+
+それで、お父様から頂いた懐中時計を(18)
+Hex lines: 00433BC0 - 00433BE0
+Done (as ＭＹ ＰＯＣＫＥＴ ＷＡＴＣＨ，)(16)
+
+盗まれてしまって・・・。(12)
+Hex lines: 00433BE0 - 00433BF0
+Done (as ＷＡＳ ＳＴＯＬＥＮ。。)(12)
+
+Step 5 --------
+
+My grandfather... ahem.
+
+The maid witnessed the culprit escape, and she determined that the 
+
+culprit was a monster.
+
+うちのじいが・・・コホン。(14)
+Hex lines: 00433C00 - 00433C10
+Done (as ＯＵＲ ＭＡＩＤ ＳＡＷ，)(13)
+
+お手伝いさんが逃げるところを目撃していたんですが、(25)
+Hex lines: 00433C10 - 00433C40
+Done (as ＴＨＥ ＣＵＬＰＲＩＴ ＥＳＣＡＰＥ。)(19)
+
+犯人は魔物だったと・・・。(13)
+Hex lines: 00433C50 - 00433C60
+Done (as Ａ ＭＯＮＳＴＥＲ。。。)(12)
+
+Step 6 --------
+
+It was wearing a hood and was apparently a monster called a goblin or a boblin.
+
+フードを被っていましたが、(14)
+Hex lines: 00433C60 - 00433C80
+Done (as ＩＴ ＷＡＳ ＷＥＡＲＩＮＧ)(14)
+
+ゴブリンだかボブリンだかいう魔物だった(19) 
+Hex lines: 00433C80 - 00433CA0
+Done (as Ａ ＨＯＯＤ ＡＮＤ ＷＡＳ Ａ，)(17)
+
+・・・と言うんです。(10)
+Hex lines: 00433CB0 - 00433CC0
+Done (as ＧＯＢＬＩＮ。)(7)
+
+Step 7 --------
+
+I beg you.
+
+It's an important pocket watch.
+
+Could you please bring it back?
+
+お願いです。(7)
+Hex lines: 00433CC0 - 00433CD0
+Done (as Ｉ ＢＥＧ，)(6)
+
+大事な懐中時計なんです。(12)
+Hex lines: 00433CD0 - 00433CE0
+Done (as ＹＯＵ。ＧＥＴ ＴＨＥ，)(12)
+
+取り返してきてくださいませんか？(16)
+Hex lines: 00433CF0 - 00433D00
+Done (as ＷＡＴＣＨ ＢＡＣＫ， ＯＫ？)(15)
+
+Step 8 --------
+
+I don't know anyone else who has been to the ruins...
+
+Thank you very much.
+
+遺跡に行ってらっしゃる知り合いが(17)
+Hex lines: 00433D10 - 00433D30
+Done (as ＹＯＵＲ ＴＨＥ ＯＮＬＹ ＯＮＥ)(17)
+
+他にいないもので・・・(11)
+Hex lines: 00433D30 - 00433D40
+Done (as ＷＨＯ ＣＯＵＬＤ，)(10)
+
+よろしくお願いしますっ。(12)
+Hex lines: 00433D40 - 00433D60
+Done (as ＧＥＴ ＩＴ ＢＡＣＫ。)(12)
+
+Step 9 --------
+
+...?
+
+Step 10 --------
+
+The gentleman I had seen before came out of the store.
+
+Staring at Claire.
+
+以前見かけた紳士風の男性が、店の外から(20)
+Hex lines: 00433D60 - 00433D80
+Done (as ＡＮ ＯＬＤ ＭＡＮ ＷＡＴＣＨＥＳ，)(19)
+
+クレアを見つめている。(11)
+Hex lines: 00433D90 - 00433DA0
+Done (as ＴＨＥ ＳＴＯＲＥ。)(10)
+
+Step 11 --------
+
+Lady~
+
+It's my grandpa's fault.
+
+お嬢様～。(6)
+Hex lines: 00433DA0 - 00433DB0
+Done (as ＩＴＳ，)(4)
+
+じいが、じいが悪いのでございます。(17)
+Hex lines: 00433DB0 - 00433DD0
+Done (as ＡＬＬ ＭＹ ＦＡＵＬＴ。。。)(15)
+
+Step 12 --------
+
+My apologies, Miss. I was in the house. What a blunder.
+
+お嬢様、申し訳ございません。(15)
+Hex lines: 00433DD0 - 00433DF0
+Done (as ＩＭ ＳＯ ＳＯＲＲＹ。Ｉ，)(14)
+
+わたくしが屋敷にいたというのに、(16)
+Hex lines: 00433DF0 - 00433E10
+Done (as ＷＡＳ ＩＮ ＴＨＥ，)(11)
+
+あ～、何たる失態。(9)
+Hex lines: 00433E10 - 00433E20
+Done (as ＨＯＵＳＥ。)(6)
+
+Step 13 --------
+
+Accepted the quest "Pocket Watch".
+
+クエスト『懐中時計』を引き受けた。(18)
+Hex lines: 00433E20 - 00433E40
+Done (as ＡＣＣＥＰＴＥＤ “ＰＫ。Ｗ”。)(16)
+
+*====================================================================================================================*
+
+
+Conversation 16:
+----------------
+
+Occurs once player has pocket watch.
+
+Step 1 --------
+
+Welcome, researcher.
+
+What are you looking for today?
+
+いらっしゃいませ、調査員さん。(16)
+Hex lines: 004433EC0 - 004433EE0
+Done (as ＨＥＬＬＯ。ＨＯＷ ＣＡＮ Ｉ，)(16)
+
+今日は何をお求めでしょうか？(14)
+Hex lines: 004433EE0 - 004433F00
+Done (as ＨＥＬＰ ＹＯＵ？)(9)
+
+Step 2 --------
+
+What?
+
+You got the pocket watch back!
+
+え？(3)
+Hex lines: 004433F00
+Done (as ＹＯＵ)(3)
+
+懐中時計を取り戻してくださったんですか！(20)
+Hex lines: 004433F00 - 004433F30
+Done (as ＧＯＴ ＴＨＥ ＷＡＴＣＨ ＢＡＣＫ？)(19)
+
+Step 3 --------
+
+He handed Claire the pocket watch.
+
+クレアに『懐中時計』を手渡した。(17)
+Hex lines: 004433F30 - 004433F50
+Done (as ＧＡＶＥ “ＰＫ。Ｗ”。)(12)
+
+Step 4 --------
+
+Ah, this is it, this is definitely it!
+
+ああ、これです、これに間違いありませんわ！(22)
+Hex lines: 004433F50 - 004433F80
+Done (as ＡＨ ＴＨＩＳ ＩＳ ＩＴ！)(14)
+
+Step 5 --------
+
+Thank you.
+
+ありがとうございます。(12)
+Hex lines: 0041B900 - 0041B910
+Done (as ＴＨＡＮＫ ＹＯＵ。)(10)
+
+Step 6 --------
+
+Ah, I have to thank you...I guess.
+
+This is kind of boring though...
+
+ああ、お礼をしなくちゃ・・・ですわね。(20)
+Hex lines: 00433F80 - 00433FB0
+Done (as ＡＨ， ＷＥＬＬ Ｉ ＨＡＶＥ ＴＯ，)(19)
+
+これ、つまらないものですけど・・・。(18)
+Hex lines: 00433FB0 - 00433FD0
+Done (as ＴＨＡＮＫ ＹＯＵ。。。)(12)
+
+Step 7 --------
+
+This is a bracelet that was in our house.
+
+There is a golden eagle carved into it.
+
+I have no idea what it's worth though...
+
+我が家にあった腕輪です。(13)
+Hex lines: 00433FD0 - 00433FF0
+Done (as ＴＨＩＳ ＢＲＡＣＥＬＥＴ)(13)
+
+イヌワシが彫られてますよね、(14)
+Hex lines: 00433FF0 - 00434010
+Done (as ＷＡＳ ＩＮ ＯＵＲ，)(11)
+
+価値はまったく分かりませんけど・・・。(19)
+Hex lines: 00434010 - 00434030
+Done (as ＨＯＵＳＥ。)(6)
+
+Step 8 --------
+
+Ahh, well,
+
+Please don't look sour.
+
+ああぁ～、えっと、(10)
+Hex lines: 00434030 - 00434040
+Done (as ＤＯＮＴ ＬＯＯＫ，)(10)
+
+渋い顔をなさらないでください。(15)
+Hex lines: 00434050 - 00434060
+Done (as ＳＯ ＳＯＵＲ。)(8)
+
+Step 9 --------
+
+I don't know if it's expensive or cheap, but I 
+
+can guarantee that it's something with a long and 
+
+distinguished history.
+
+高いか安いかは分かりませんが、(16)
+Hex lines: 00434070 - 00434080
+Done (as ＩＴ ＨＡＳ Ａ ＬＯＮＧ ＆，)(16)
+
+きっと由緒正しき物のはずですわ。(16)
+Hex lines: 00434090 - 004340A0
+Done (as ＤＩＳＴＩＮＧＵＩＳＨＥＤ，)(14)
+
+それは保証します。(9)
+Hex lines: 004340B0 - 004340C0
+Done (as ＨＩＳＴＯＲＹ。)(8)
+
+Step 10 --------
+
+Please accept it.
+
+どうぞ、受け取ってください。(15)
+Hex lines: 004340C0 - 004340E0
+Done (as ＰＬＥＡＳＥ ＴＡＫＥ ＩＴ。)(15)
+
+Step 11A --------
+
+Because I can't carry all the items,
+
+The Golden Eagle Bracelet is
+
+It will be delivered to our delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 00434100 - 00434120
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『イヌワシの腕輪』は、(11)
+Hex lines: 00434120 - 00434130
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 00434140 - 00434160
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 11B --------
+
+I received the "Golden Eagle Bracelet".
+
+『イヌワシの腕輪』を受け取った。(17)
+Hex lines: 004340E0 - 00434100
+Done (as ＧＯＴ “ＧＯＬ。ＢＲＣ”。)(14)
+
+*====================================================================================================================*
+
+
+Conversation 17:
+----------------
+
+Step 1 --------
+
+Claire:
+
+Welcome, researcher.
+
+Are you working hard on your archaeological research?
+
+I'm doing my best today too.
+
+いらっしゃいませ、調査員さん。(16)
+Hex lines: 00432FA0 - 00432FC0
+Done (as ＨＥＬＬＯ ＠ＰＬＹＥＲ。)(13)
+
+遺跡調査がんばってますか？(13)
+Hex lines: 00432FC0 - 00432FD0
+Done (as ＷＯＲＫＩＮＧ ＨＡＲＤ？)(13)
+
+私は、今日もがんばっていますわよ。(17)
+Hex lines: 00432FE0 - 00433000
+Done (as Ｉ ＨＡＶＥ ＢＥＥＮ。)(12)
+
+Step 2 --------
+
+Who is behind you?
+
+The investigator's companion?
+
+You're wearing some very unfamiliar clothes.
+
+そちらの後ろにいらっしゃるのは(16)
+Hex lines: 00433000 - 00433020
+Done (as ＷＨＯ ＩＳ ＴＨＡＴ，)(12)
+
+調査員さんのお連れの方？(12)
+Hex lines: 00433020 - 00433030
+Done (as ＢＥＨＩＮＤ ＹＯＵ？)(11)
+
+ずいぶん見慣れない服を着てらっしゃいますね。(22)
+Hex lines: 00433030 - 00433060
+Done (as Ａ ＣＯＭＰＡＮＩＯＮ？)(12)
+
+Step 3 --------
+
+Aoi:
+
+My name is Aoi.
+
+I came to this place from the eastern part of Japan.
+
+わたしは、アオイと申します。(15)
+Hex lines: 00433060 - 00433080
+Done (as ＭＹ ＮＡＭＥ ＩＳ ＡＯＩ。)(15)
+
+東国より、この地に立ち寄った者です。(18)
+Hex lines: 00433080 - 004330A0
+Done (as ＩＭ ＦＲＯＭ ＴＨＥ ＥＡＳＴ。)(17)
+
+Step 4 --------
+
+For some reason, I am currently receiving help from this person.
+
+今は訳あって、このお方に(13)
+Hex lines: 004330B0 - 004330C0
+Done (as Ｉ ＡＭ ＨＥＬＰＩＮＧ，)(13)
+
+お力添えして頂いております。(14)
+Hex lines: 004330C0 - 004330E0
+Done (as ＴＨＩＳ ＯＮＥ。)(9)
+
+Step 5 --------
+
+Claire:
+
+Oh my, well, very polite.
+
+My name is Claire.
+
+Please keep this in mind.
+
+これはこれは、ご丁寧に～。(14)
+Hex lines: 004330E0 - 00433100
+Done (as ＶＥＲＹ ＰＯＬＩＴＥ。ＭＹ)(14)
+
+私は、クレアと申します。(12)
+Hex lines: 00433100 - 00433110
+Done (as ＮＡＭＥ ＩＳ，)(8)
+
+お見知り置きを～。(9)
+Hex lines: 00433110 - 00433120
+Done (as ＣＬＡＩＲＥ。)(7)
+
+Step 6 --------
+
+Aoi:
+
+No no, thank you too.
+
+Dear Claire,
+
+Thank you for your continued support.
+
+いえいえ、こちらこそ。(12)
+Hex lines: 00433130 - 00433140
+Done (as ＴＨＡＮＫ ＹＯＵ，)(10)
+
+クレア殿、(5)
+Hex lines: 00433140 - 00433150
+Done (as ＶＥＲＹ)(4)
+
+今後ともよろしくお願いいたします。(17)
+Hex lines: 00433150 - 00433170
+Done (as ＭＵＣＨ ＣＬＡＩＲＥ。)(12)
+
+Step 7 --------
+
+Claire:
+
+Umm, Aoi-san, you have some unusual clothes,
+
+It looks like you're wearing it.
+
+Can I touch it?
+
+あの、アオイさんは、珍しい服を、(17)
+Hex lines: 00433170 - 00433190
+Done (as ＹＯＵ ＨＡＶＥ ＵＮＵＳＵＡＬ，)(17)
+
+着てるみたいですが。(10)
+Hex lines: 00433190 - 004331B0
+Done (as ＣＬＯＴＨＥＳ。)(8)
+
+触ってみてもよろしいかしら？(14)
+Hex lines: 004331B0 - 004331C0
+Done (as ＣＡＮ Ｉ ＴＯＵＣＨ？)(12)
+
+Step 8 --------
+
+Aoi:
+
+I don't mind, but...
+
+構いませんが・・・。(11)
+Hex lines: 004331D0 - 004331E0
+Done (as Ｉ ＤＯＮＴ ＭＩＮＤ)(11)
+Done (as ＯＫ。(3)
+
+Step 9 --------
+
+Claire:
+
+thank you.
+
+Not only the appearance but also the texture of the fabric is different.
+
+It's unlike any outfit I know.
+
+ありがとうございます。(12)
+Hex lines: 004331E0 - 00433200
+Done (as ＮＯＴ ＯＮＬＹ ＴＨＥ)(12)
+
+見た目だけでなく、生地の質感も違うのね。(20)
+Hex lines: 00433200 - 00433220
+Done (as ＡＰＰＥＡＲＡＮＣＥ， ＢＵＴ ＩＴＳ)(19)
+
+私の知ってる服のどれとも違うわ。(16)
+Hex lines: 00433220 - 00433240
+Done (as ＴＥＸＴＵＲＥ ＩＳ ＯＤＤ。)(15)
+
+Step 10 --------
+
+It was the first time I'd seen clothes like this.
+
+There are so many things in this world that we don't know.
+
+こういう服は、はじめて見ました。(17)
+Hex lines: 00433250 - 00433270
+Done (as ＦＩＲＳＴ ＴＩＭＥ ＩＶＥ，)(15)
+
+世の中は、知らないことだらけですわ。(18)
+Hex lines: 00433270 - 00433290
+Done (as ＳＥＥＮ ＳＵＣＨ ＣＬＯＴＨＥＳ。)(18)
+
+Step 11 --------
+
+Aoi's clothes are really lovely.
+
+アオイさんの服は本当に素敵ですね。(18)
+Hex lines: 00433290 - 004332B0
+Done (as ＶＥＲＹ ＬＯＶＥＬＹ。)(12)
+
+Step 12 --------
+
+Aoi:
+
+Oh, that's it.
+
+No, not at all.
+
+It's just a normal ninja uniform.
+
+そ、そんな、(7)
+Hex lines: 004332C0
+Done (as ＩＴＳ，)(4)
+
+と、とんでもない。(9)
+Hex lines: 004332C0 - 004332D0
+Done (as ＪＵＳＴ Ａ，)(7)
+
+ごくごく普通の忍服でございます。(16)
+Hex lines: 004332E0 - 00433300
+Done (as ＮＩＮＪＡ ＵＮＩＦＯＲＭ。)(14)
+
+Step 13 --------
+
+Claire:
+
+Do you mean ninja clothes?
+
+Please let me take a look at it again at my leisure.
+
+忍服というのですか。(11)
+Hex lines: 00433300 - 00433310
+Done (as ＩＤ ＬＩＫＥ ＴＯ，)(11)
+
+また、ゆっくり拝見させて下さいね。(17)
+Hex lines: 00433310 - 00433330
+Done (as ＬＯＯＫ ＭＯＲＥ ＡＴ ＩＴ。)(16)
+
+Step 14 --------
+
+Aoi:
+
+Anytime is fine, as long as Lord Arc allows it.
+
+＠ＰＬＹＥＲ殿が(9)
+Hex lines: 00433340 - 00433350
+Done (as ＩＦ ＠ＰＬＹＥＲ)(9)
+
+おゆるし頂ければ(8)
+Hex lines: 00433350 - 00433360
+Done (as ＡＬＬＯＷＳ，)(7)
+
+いつでも、構いませんよ。(12)
+Hex lines: 00433360 - 00433370
+Done (as ＩＴ ＴＨＡＴＳ ＯＫ。)(12)
+
+Step 15 --------
+
+Claire:
+
+Well, I'm looking forward to it.
+
+Hey, investigator!
+
+では、楽しみにしておきますわ。(16)
+Hex lines: 00433380 - 00433390
+Done (as Ｉ ＬＯＯＫ ＦＯＲＷＡＲＤ，)(15)
+
+ね、調査員さん！！(9)
+Hex lines: 004333A0 - 004333B0
+Done (as ＴＯ ＩＴ！)(6)
+
+*====================================================================================================================*
+
+Conversation 18:
+----------------
+
+Step 1 --------
+
+It seems you're as busy as ever.
+
+Is archaeological research difficult?
+
+相変わらず忙しそうですね。(14)
+Hex lines: 004333B0 - 004333C0
+Done (as ＹＯＵ ＳＥＥＭ ＱＵＩＴＥ)(14)
+
+遺跡調査は大変ですか？(11)
+Hex lines: 004333D0 - 004333E0
+Done (as ＢＵＳＹ。)(5)
+
+Step 2 --------
+
+When you see their faces, you know it's tough.
+
+その顔を見たら、大変なのがわかります。(20)
+Hex lines: 004333E0 - 00433400
+Done (as ＭＵＳＴ ＢＥ ＴＯＵＧＨ。)(14)
+
+Step 3 --------
+
+Is there something wrong?
+
+If you don't mind, I'd like to talk to you.
+
+何か、困りごとですか？(12)
+Hex lines: 0433410 - 0433420
+Done (as ＩＳ ＴＨＥＲＥ，)(9)
+
+私でよければ、お話伺いますけど。(16)
+Hex lines: 00433420 - 00433440
+Done (as ＳＯＭＥＴＨＩＮＧ ＷＲＯＮＧ？)(16)
+
+Step 4 --------
+
+Player: ・・・。
+
+Step 5 --------
+
+I see.
+
+Is it the Sealing Orb...?
+
+なるほど。(6)
+Hex lines: 00433450
+Done (as ＴＨＥ，)(4)
+
+封印のオーブですか・・・？(13)
+Hex lines: 00433450 - 00433470
+Done (as ＳＥＡＬＩＮＧ ＯＲＢ？)(12)
+
+Step 6 --------
+
+People get sucked into the orb...
+
+オーブに人が吸い込まれてしまう・・・。(20)
+Hex lines: 00433470 - 00433490
+Done (as ＢＥＩＮＧ ＳＥＡＬＥＤ ＩＮＳＩＤＥ？)(20)
+
+Step 7 --------
+
+Ah!
+
+I've heard of it.
+
+あっ！(4)
+Hex lines: 004334A0
+Done (as ＩＶＥ，)(4)
+
+聞いたことがありますわ。(12)
+Hex lines: 004334A0 - 004334C0
+Done (as ＨＥＡＲＤ ＯＦ ＩＴ。)(12)
+
+Step 8 --------
+
+A similar story...
+
+似たようなお話を・・・。(13)
+Hex lines: 004334C0 - 004334E0
+Done (as ＩＮ Ａ ＳＴＯＲＹ。。。)(13)
+
+Step 9 --------
+
+It's a story about a cursed orb...
+
+それは、呪いのオーブというお話なのですが・・・。(25)
+Hex lines: 004334E0 - 00433510
+Done (as ＡＢＯＵＴ Ａ ＣＵＲＳＥＤ ＯＲＢ。。。)(21)
+
+Step 10 --------
+
+A long time ago, a certain person
+
+acquired a very beautiful orb.
+
+昔、あるお方が、(9)
+Hex lines: 00433510 - 00433520
+Done (as Ａ ＧＩＲＬ，)(7)
+
+とても美しいオーブを手に入れたそうです。(20)
+Hex lines: 00433520 - 00433550
+Done (as ＦＯＵＮＤ Ａ ＰＲＥＴＴＹ ＯＲＢ。)(19)
+
+Step 11 --------
+
+However, the next day,
+
+except for one person,
+
+everyone in that house had disappeared.
+
+ですが、次の日になると、(13)
+Hex lines: 00433550 - 00433560
+Done (as ＴＨＥ ＮＥＸＴ ＤＡＹ，)(13)
+
+たった１人を除いて、(10)
+Hex lines: 00433560 - 00433580
+Done (as ＥＶＥＲＹＯＮＥ，)(9)
+
+その家の人は消えて、いなくなってしまいました。(23)
+Hex lines: 00433580 - 004335B0
+Done (as ＩＮ ＴＨＥ ＨＯＵＳＥ ＶＡＮＩＳＨＥＤ。)(22)
+
+Step 12 --------
+
+Apparently, the cursed orb sucked in
+
+one after another the people in that house...
+
+なんでも、呪いのオーブが次々と(16)
+Hex lines: 004335B0 - 004335D0
+Done (as ＡＬＬ ＥＸＣＥＰＴ ＴＨＥ，)(15)
+
+その家の人を吸い込んでしまったとかで・・・。(22)
+Hex lines: 004335D0 - 00433600
+Done (as ＧＩＲＬ ＷＨＯ ＦＯＵＮＤ ＩＴ。。。)(20)
+
+Step 13 --------
+
+Do you know why the only person who wasn't sucked into the cursed orb was saved?
+
+ただ１人、呪いのオーブに吸い込まれなかった人は、(25)
+Hex lines: 00433600 - 00433630
+Done (as ＤＯ ＹＯＵ ＫＮＯＷ ＷＨＹ ＳＨＥ ＷＡＳ、)(24)
+
+どうして助かったのか・・・(13)
+Hex lines: 00433630 - 00433640
+Done (as ＮＯＴ ＳＵＣＫＥＤ ＩＮ)(13) 
+
+分かりますか？(7)
+Hex lines: 00433650
+Done (as ＢＹ ＩＴ？)(6)
+
+Step 14 --------
+
+In that story, she was wearing a necklace made from the sacred beast's magatama...
+
+That's what it was supposed to be.
+
+そのお話では、聖獣の勾玉でできたネックレスを(23)
+Hex lines: 00433660 - 00433690
+Done (as ＳＨＥ ＨＡＤ Ａ ＮＥＣＫＬＡＣＥ ＭＡＤＥ)(23)
+
+していたからだ・・・(10)
+Hex lines: 00433690 - 004336A0
+Done (as ＦＲＯＭ ＴＨＥ，)(9)
+
+ということになっていましたわ。(15)
+Hex lines: 004336A0 - 004336C0
+Done (as ＢＥＡＳＴ ＭＡＧＡＴＡＭＡ。)(15)
+
+Step 15 --------
+
+Is this story really what happened?
+
+I don't know though.
+
+このお話が、本当にあったことなのかは(19)
+Hex lines: 004336C0 - 004336E0
+Done (as ＩＳ ＴＨＥ ＳＴＯＲＹ ＲＥＡＬ？)(18)
+
+分かりませんけどね。(10)
+Hex lines: 004336E0 - 00433700
+Done (as Ｉ ＤＵＮＮＯ。)(8)
+
+Step 16 --------
+
+Is this helpful?
+
+少しはお役に立ちそうですか？(15)
+Hex lines: 00433700 - 00433720
+Done (as ＩＳ ＴＨＡＴ ＵＳＥＦＵＬ？)(15)
+
+Step 17 --------
+
+I see. That's good to hear.
+
+そうですか、それならよかった。(16)
+Hex lines: 00433720 - 00433740
+Done (as ＧＯＯＤ ＴＯ ＨＥＡＲ。)(13)
+
+Step 18 --------
+
+Already translated as "Thank you."
+
+*====================================================================================================================*
+
+Conversation 19:
+----------------
+
+Step 1 --------
+
+Claire:
+
+That's great, Investigator!
+
+Are you going to investigate the ruins now?
+
+丁度よかった、調査員さん！！(15)
+Hex lines: 00434160 - 00434180
+Done (as ＡＲＥ ＹＯＵ ＧＯＩＮＧ，)(14)
+
+これから遺跡調査ですか？？(13)
+Hex lines: 00434180 - 004341A0
+Done (as ＴＯ ＴＨＥ ＲＵＩＮＳ？)(13)
+
+Step 2 --------
+
+To the investigator,
+
+There's something I'd like to ask you.
+
+Yes, it's a request...
+
+調査員さんに、(8)
+Hex lines: 004341A0 - 004341B0
+Done (as Ｉ ＨＡＶＥ，)(7)
+
+お願いしたい事がありまして。(14)
+Hex lines: 004341B0 - 004341D0
+Done (as Ａ ＲＥＱＵＥＳＴ ＩＤ，)(13)
+
+ええ、依頼のお願いですわ・・・。(16)
+Hex lines: 004341D0 - 004341F0
+Done (as ＬＩＫＥ ＴＯ ＡＳＫ。)(12)
+
+Step 3 --------
+
+Yesterday, a drunk goblin
+
+stole King Bison's horns...
+
+Yes... again.
+
+昨日、酔っ払ったゴブリンに(14)
+Hex lines: 004341F0 - 00434210
+Done (as Ａ ＤＲＵＮＫ ＧＯＢＬＩＮ)(14)
+
+キングバイソンの角を盗まれてしまいまして・・・。(24)
+Hex lines: 00434210 - 00434240
+Done (as ＳＴＯＬＥ ＭＹ ＫＩＮＧ ＢＩＳＯＮ，)(20)
+
+ええ・・・またです。(10)
+Hex lines: 00434240 - 00434250
+Done (as ＨＯＲＮ。)(5)
+
+Step 4 --------
+
+It was displayed in my house. Things have been getting 
+
+dangerous lately, so I've been keeping it under strict security.
+
+わたくしの家に飾ってあったモノです。(19)
+Hex lines: 00434250 - 00434280
+Done (as ＩＴ ＨＡＤ ＢＥＥＮ，)(12)
+
+最近、物騒になってきていますから、(17)
+Hex lines: 00434280 - 004342A0
+Done (as ＤＩＳＰＬＡＹＥＤ ＩＮ ＭＹ，)(16)
+
+警備も厳重にしていたんですが・・・。(18)
+Hex lines: 004342A0 - 004342C0
+Done (as ＨＯＵＳＥ。)(6)
+
+Step 5 --------
+
+Even though he's a monster, he's drunk...
+
+まさか、魔物とはいえ、(12)
+Hex lines: 004342C0 - 004342E0
+Done (as ＨＥ ＷＡＳ ＱＵＩＴＥ)(12) 
+
+よっぱらいに・・・。(10)
+Hex lines: 004342E0 - 004342F0
+Done (as ＤＲＵＮＫ。。。)(8)
+
+Step 6 --------
+
+Can you somehow get it back?
+
+thank you.
+
+なんとか取り戻しては頂けないでしょうか。(21)
+Hex lines: 004342F0 - 00434320
+Done (as ＣＡＮ ＹＯＵ ＰＬＥＡＳＥ ＧＥＴ ＩＴ)(21)
+
+よろしくお願いします。(11)
+Hex lines: 00434320 - 00434330
+Done (as ＢＡＣＫ？)(5)
+
+Step 7 --------
+
+Oh my!
+
+That was a surprise.
+
+Are you a friend of the investigator?
+
+きゃあっ！！(7)
+Hex lines: 00434340
+Done (as ＡＲＥ ＹＯＵ)(7)
+
+びっくりしたぁ。(8)
+Hex lines: 00434340 - 00434350
+Done (as Ａ ＦＲＩＥＮＤ)(8)
+
+調査員さんのお友達ですか？(13)
+Hex lines: 00434360 - 00434370
+Done (as ＯＦ ＠ＰＬＹＥＲ？)(10)
+
+Step 8 --------
+
+Leo:
+
+Yes, Tomo.
+
+そう、トモ。(7)
+Hex lines: 00434370 - 00434380
+Done (as ＹＥＳ。)(4)
+
+Step 9 --------
+
+I'll do something.
+
+The king bison was strong.
+
+Its horns were its pride...
+
+俺、なんとか、する。(11)
+Hex lines: 00434380 - 004343A0
+Done (as ＫＩＮＧ ＢＩＳＯＮ，)(11)
+
+キングバイソン、強かった。(13)
+Hex lines: 004343A0 - 004343B0
+Done (as ＡＲＥ ＳＴＲＯＮＧ，)(11)
+
+角は奴の誇り・・・。(10)
+Hex lines: 004343B0 - 004343D0
+Done (as ＢＥＡＳＴＳ。)(7)
+
+Step 10 --------
+
+Claire:
+
+Is that so? Thank you very much.
+
+そうなのですか、よろしくお願いします。(20)
+Hex lines: 004343D0 - 004343F0
+Done (as ＩＳ ＴＨＡＴ ＳＯ？ ＴＨＡＮＫＳ。)(19)
+
+Step 11 --------
+
+Leo:
+
+You hunted a king bison.
+
+Therefore, we will regain the proof of being strong.
+
+Of course.
+
+お前、キングバイソン狩った。(15)
+Hex lines: 00434400 - 00434410
+Done (as ＷＥ ＷＩＬＬ ＲＥＧＡＩＮ，)(15)
+
+だから、強い者の証取りかえす。(15)
+Hex lines: 00434410 - 00434430
+Done (as ＰＲＯＯＦ ＯＦ ＹＯＵＲ，)(14)
+
+あたりまえ。(6)
+Hex lines: 00434430 - 00434440
+Done (as ＨＵＮＴ。)(5)
+
+Step 12 --------
+
+So I'll help you.
+
+Protect your pride...
+
+だから、俺協力する。(11)
+Hex lines: 00434440 - 00434460
+Done (as ＳＯ ＩＬＬ ＨＥＬＰ)(11)
+
+誇り守る・・・。(8)
+Hex lines: 00434460 - 00434470
+Done (as ＹＯＵ。)(4)
+
+Step 13 --------
+
+Claire:
+
+I didn't hunt it, but...
+
+私が狩ったわけではないのですが・・・。(20)
+Hex lines: 00434470 - 00434490
+Done (as Ｉ ＤＩＤＮＴ ＨＵＮＴ ＩＴ。。。)(18)
+
+Step 14 --------
+
+But it seems like you're willing to help.
+
+I'm sorry, thank you very much.
+
+でも、協力していただけるみたいで。(18)
+Hex lines: 004344A0 - 004344C0
+Done (as ＢＵＴ Ｉ ＡＭ ＧＲＡＴＥＦＵＬ，)(18)
+
+すみません、よろしくお願いいたします。(19)
+Hex lines: 004344C0 - 004344E0
+Done (as ＦＯＲ ＹＯＵＲ ＨＥＬＰ。)(14)
+
+Step 15 --------
+
+Leo:
+
+Leave it to me.
+
+まかせておけ。(8)
+Hex lines: 004344E0 - 004344F0
+Done (as ＯＫ。)(3)
+
+Step 16 --------
+
+Claire:
+
+Accepted the quest "King Bison Horn."
+
+クエスト『キングバイソンの角』を引き受けた。(23)
+Hex lines: 00434500 - 00434520
+Done (as ＡＣＣＥＰＴＥＤ “ＢＩＳＯＮ。ＨＲＮ”。)(21)
+
+Step 17 --------
+
+Already translated as "Good luck."
+
+*====================================================================================================================*
+
+Conversation 20:
+----------------
+
+Step 1 --------
+
+Welcome, investigator.
+
+いらっしゃいませ、調査員さん。(16)
+Hex lines: 00434530 - 00434540
+Done (as ＷＥＬＣＯＭＥ ＠ＰＬＹＥＲ。)(15)
+
+Step 2 --------
+
+Oh, yes, I'm asking
+
+Did you find any king bison horns?
+
+あ、そうそう、お願いしている(15)
+Hex lines: 00434550 - 00434570
+Done (as ＤＩＤ ＹＯＵ ＦＩＮＤ，)(13)
+
+キングバイソンの角、見つかりましたでしょうか？(23)
+Hex lines: 00434570 - 00434590
+Done (as ＴＨＥ ＫＩＮＧ ＢＩＳＯＮ ＨＯＲＮ？)(20)
+
+Step 3 --------
+
+It seems to be a very valuable item, so 
+
+I would really appreciate it.
+
+非常に貴重なモノらしいので、(15)
+Hex lines: 004345A0 - 004345C0
+Done (as ＰＬＥＡＳＥ ＴＲＹ ＴＯ，)(14)
+
+是非ともお願いしますね。(12)
+Hex lines: 004345C0 - 004345D0
+Done (as ＧＥＴ ＩＴ ＢＡＣＫ。)(12)
+
+*====================================================================================================================*
+
+Conversation 21:
+----------------
+
+Occurs once player gets the king bison horn.
+
+Step 1 --------
+
+Welcome, investigator.
+
+Are you shopping today?
+
+いらっしゃいませ、調査員さん。(16)
+Hex lines: 004345D0 - 004345F0
+Done (as ＨＥＬＬＯ。ＨＯＷ，)(10)
+
+今日はお買い物ですか？(11)
+Hex lines: 004345F0 - 00434610
+Done (as ＡＲＥ ＹＯＵ？)(8)
+
+Step 2 --------
+
+Ah!
+
+That's a king bison horn!
+
+あっ！(4)
+Hex lines: 00434610
+Done (as ＴＨＥ，)(4)
+
+それは、キングバイソンの角ですね！(17)
+Hex lines: 00434610 - 00434630
+Done (as ＫＩＮＧ ＢＩＳＯＮ ＨＯＲＮ！)(16)
+
+Step 3 --------
+
+So you got it back. Thank you.
+
+取り返してくださったんですね。(16)
+Hex lines: 00434640 - 00434650
+Done (as ＹＯＵ ＧＯＴ ＩＴ ＢＡＣＫ。)(16)
+
+ありがとうございます。(11)
+Hex lines: 00434660 - 00434670
+Done (as ＴＨＡＮＫ ＹＯＵ。)(10)
+
+Step 4 --------
+
+He handed Claire the King Bison Horn.
+
+クレアに『キングバイソンの角』を手渡した。(22)
+Hex lines: 00434670 - 004346A0
+Done (as ＧＡＶＥ “ＢＩＳＯＮ。ＨＲＮ”。)(17)
+
+Step 5 --------
+
+I'll be more careful about drunk people in the future.
+
+今後は、酔っぱらいに気をつけます。(18)
+Hex lines: 004346A0 - 004346C0
+Done (as ＷＩＬＬ ＫＥＥＰ ＩＴ ＳＡＦＥ。)(18)
+
+Step 6 --------
+
+This is nothing special, but would you accept it?
+
+これ、つまらない物ですが、(14)
+Hex lines: 004346D0 - 004346E0
+Done (as ＰＬＥＡＳＥ ＡＣＣＥＰＴ，)(14)
+
+お受け取りいただけますか？(13)
+Hex lines: 004346E0 - 00434700
+Done (as ＴＨＩＳ。)(5)
+
+Step 7 --------
+
+I brought it from home,
+
+It's apparently called the Ring of All Things.
+
+家から持って参ったんですが、(15)
+Hex lines: 00434700 - 00434720
+Done (as ＩＴＳ ＣＡＬＬＥＤ ＴＨＥ，(15)
+
+森羅万象の指輪というモノらしいです。(18)
+Hex lines: 00434720 - 00434740
+Done (as ＵＮＩＶＥＲＳＡＬ ＲＩＮＧ。)(15)
+
+Step 8 --------
+
+It's a ring that controls everything in the universe...
+
+森羅万象、全てのものを司る指輪・・・(19)
+Hex lines: 00434740 - 00434770
+Done (as ＰＲＯＴＥＣＴＩＯＮ ＦＲＯＭ ＡＬＬ)(19)
+
+らしいのですが―――(10)
+Hex lines: 00434770 - 00434780
+Done (as ＥＬＥＭＥＮＴＳ。)(9)
+
+Step 9 --------
+
+I have no idea what on earth this is all about.
+
+It's refreshing.
+
+わたしには一体全体、何のことだか、(18)
+Hex lines: 00434780 - 004347A0
+Done (as ＮＯＴ ＳＵＲＥ ＨＯＷ ＴＨＡＴ，)(18)
+
+さっぱりです。(7)
+Hex lines: 004347A0 - 004347B0
+Done (as ＷＯＲＫＳ。)(6)
+
+Step 10 --------
+
+I just couldn't find anything like this,
+
+Please accept it.
+
+こんなものしか、見つからなかったんですけど、(23)
+Hex lines: 004347B0 - 004347E0
+Done (as ＩＴＳ ＲＡＲＥ。ＰＬＥＡＳＥ ＡＣＣＥＰＴ，)(23)
+
+どうぞお受け取りください。(13)
+Hex lines: 004347E0 - 00434800
+Done (as ＩＴ ＡＳ ＴＨＡＮＫＳ。)(13)
+
+Step 11A --------
+
+Received the "Ring of All Creations."
+
+『森羅万象の指輪』を受け取った。(17)
+Hex lines: 00434800 - 00434820
+Done (as ＧＯＴ “ＵＮＩＶＥ。Ｒ”。)(14)
+
+Step 11B --------
+
+Because I can't carry all the items,
+
+"The Ring of All Things" is
+
+It will be delivered to our delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 00434820 - 00434840
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『森羅万象の指輪』は、(11)
+Hex lines: 00434840 - 00434850
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 00434860 - 00434880
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+*====================================================================================================================*
+
+Conversation 22:
+----------------
+
+Step 1 --------
+
+Claire:
+
+Ah, investigator, are you okay?
+
+ああ、調査員さん、大丈夫でしたか？(18)
+Hex lines: 00433740 - 00433760
+Done (as ＡＲＥ ＹＯＵ ＯＫ？)(11)
+
+Step 2 --------
+
+I heard a huge noise coming from the ruins.
+
+遺跡の方から、ものすごい音が聞こえたので。(22)
+Hex lines: 00433770 - 00433790
+Done (as ＴＨＥＲＥ ＷＡＳ Ａ ＬＯＵＤ ＮＯＩＳＥ)(22)
+
+Step 3 --------
+
+I thought the investigators were visiting the ruins,
+
+I was very worried...
+
+調査員さんが遺跡に行っていると思って、(20)
+Hex lines: 004337A0 - 004337C0
+Done (as ＦＲＯＭ ＴＨＥ ＲＵＩＮＳ。Ｉ ＷＡＳ)(20)
+
+とても心配していたんですよ・・・。(17)
+Hex lines: 004337C0 - 004337E0
+Done (as ＶＥＲＹ ＷＯＲＲＩＥＤ。。。)(15)
+
+Step 4 --------
+
+I'm relieved that the investigator is safe...
+
+調査員さんが無事で、(11)
+Hex lines: 004337E0 - 00433800
+Done (as Ｉ ＡＭ ＧＬＡＤ，)(10)
+
+私もひと安心ですわ・・・。(13)
+Hex lines: 00433800 - 00433810
+Done (as ＹＯＵＲ ＳＡＦＥ。。。)(12)
+
+Step 5 --------
+
+Did something happen at the ruins?
+
+遺跡で何かあったのでしょうか？(16)
+Hex lines: 00433820 - 00433830
+Done (as ＷＨＡＴ ＨＡＰＰＥＮＥＤ？)(14)
+
+Step 6 --------
+
+Feel:
+
+The ruins suddenly collapsed.
+
+遺跡が、突然崩壊したの。(13)
+Hex lines: 00433840 - 00433850
+Done (as ＩＴ ＣＯＬＬＡＰＳＥＤ。)(13)
+
+Step 7 --------
+
+Claire:
+
+What!?
+
+The ruins collapsed!?
+
+ええ！？(5)
+Hex lines: 00433860
+Done (as ＲＵＩＮＳ)(5)
+
+遺跡が崩壊したのですか！？(13)
+Hex lines: 00433860 - 00433880
+Done (as ＣＯＬＬＡＰＳＥＤ？)(10)
+
+Step 8 --------
+
+I'm glad you're safe...
+
+よくご無事で・・・。(11)
+Hex lines: 00433880 - 00433890
+Done (as ＢＵＴ ＹＯＵＲ ＯＫ)(11)
+
+Step 9 --------
+
+Feel:
+
+Well, we are
+
+In a sense, we are protected by the orb.
+
+If Arc collapses, it will be all for nothing...
+
+まあ、私たちは、(9)
+Hex lines: 004338A0 - 004338B0
+Done (as ＩＦ ＠ＰＬＹＥＲ)(9)
+
+ある意味、オーブに守られているからね。(19)
+Hex lines: 004338B0 - 004338D0
+Done (as ＣＯＬＬＡＰＳＥＤ ＩＴ ＷＯＵＬＤ，)(19)
+
+＠ＰＬＹＥＲが倒れたら、元も子もないけれど・・・。(25)
+Hex lines: 004338D0 - 00433900
+Done (as ＡＬＬ ＢＥ ＦＯＲ ＮＯＴＨＩＮＧ。。。)(21)
+
+Step 10 --------
+
+Claire:
+
+Are your friends safe too?
+
+It was good.
+
+お仲間の方も無事でしたか。(14)
+Hex lines: 00433910 - 00433920
+Done (as ＡＲＥ ＴＨＥ ＯＴＨＥＲＳ)(14)
+
+良かったです。(7)
+Hex lines: 00433920 - 00433930
+Done (as ＳＡＦＥ？)(5)
+
+Step 11 --------
+
+Until now, nothing had ever happened, so I 
+
+felt safe, but deep underground, is the 
+
+ground really that soft?
+
+今まで、何も有りませんでしたから、(18)
+Hex lines: 00433930 - 00433950
+Done (as ＵＮＴＩＬ ＮＯＷ Ｉ ＦＥＬＴ，)(17)
+
+安心してたんですけど、地下深くだと、(18)
+Hex lines: 00433960 - 00433980
+Done (as ＳＡＦＥ， ＢＵＴ ＩＳ ＩＴ，)(16)
+
+さすがに地盤も柔らかいのでしょうか？(18)
+Hex lines: 00433980 - 004339A0
+Done (as ＳＯＦＴ ＵＮＤＥＲＧＲＯＵＮＤ？)(17)
+
+Step 12 --------
+
+You can't really live underground.
+
+地下にはとても住めませんわね。(16)
+Hex lines: 004339A0 - 004339C0
+Done (as ＣＡＮＴ ＬＩＶＥ ＴＨＥＲＥ。)(16)
+
+Step 13 --------
+
+Huh? So that's not the issue? I still have so much to learn...
+
+え？ そう言う問題ではないのですか？(19)
+Hex lines: 004339D0 - 004339F0
+Done (as Ｉ ＳＴＩＬＬ ＨＡＶＥ ＳＯ，)(16)
+
+まだまだ、勉強不足ですわ・・・。(16)
+Hex lines: 004339F0 - 00433A10
+Done (as ＭＵＣＨ ＴＯ ＬＥＡＲＮ。。。)(16)
+
+Step 14 --------
+
+Feel:
+
+Surprisingly, the bedroom might be quite comfortable...
+
+But the dungeon inside the ruins? That's a monster's nest.
+
+It's crawling with monsters.
+
+意外と寝室なんかは過ごしやすいかも・・・。(22)
+Hex lines: 00433A10 - 00433A40
+Done (as ＴＨＥ ＤＵＮＧＥＯＮ ＩＮ ＴＨＥ，)(19)
+
+でも、遺跡内の迷宮なんて、魔物の巣よ。(19)
+Hex lines: 00433A40 - 00433A60
+Done (as ＲＵＩＮＳ ＩＳ Ａ ＭＯＮＳＴＥＲＳ)(19)
+
+魔物だらけ。(6)
+Hex lines: 00433A60 - 00433A70
+Done (as ＮＥＳＴ。)(5)
+
+Step 15 --------
+
+Claire:
+
+That's exciting too!
+
+それは、また刺激的ですね！(14)
+Hex lines: 00433A70 - 00433A90
+Done (as ＴＨＡＴＳ ＡＭＡＺＩＮＧ！)(14)
+
+Step 16 --------
+
+Feel:
+
+...
+
+Yes, every day is exciting.
+
+・・・。(5)
+Hex lines: 00433A90 - 00433AA0
+Done (as ＥＶＥＲＹ)(5)
+
+そう、毎日刺激的よ～。(11)
+Hex lines: 00433AA0 - 00433AB0
+Done (as ＤＡＹ ＩＳ。)(7)
+
+Step 17 --------
+
+Claire:
+
+An adventure in the ruins sounds fun, Feel.
+
+I'm so jealous.
+
+遺跡で冒険、楽しそうですね、フィールさん。(22)
+Hex lines: 00433AC0 - 00433AE0
+Done (as ＤＵＮＧＥＯＮ ＡＤＶＥＮＴＵＲＥＳ，)(19)
+
+うらやましいです～。(10)
+Hex lines: 00433AE0 - 00433AF0
+Done (as ＳＯＵＮＤ ＦＵＮ。)(10)
+
+*====================================================================================================================*
+
+Conversation 23:
+----------------
+
+Step 1 --------
+
+Ah, investigator!
+
+あっ、調査員さん！(10)
+Hex lines: 00434880 - 00434890
+Done (as ＠ＰＬＹＥＲ！)(7)
+
+Step 2 --------
+
+You came at just the right time.
+
+There's something I'd like to ask you.
+
+ちょうどいいところに来てくださいました。(21)
+Hex lines: 004348A0 - 004348C0
+Done (as ＴＨＥＲＥＳ ＳＯＭＥＴＨＩＮＧ ＩＤ，)(20)
+
+お願いしたいことがあるんですっ。(16)
+Hex lines: 004348C0 - 004348E0
+Done (as ＬＩＫＥ ＴＯ ＡＳＫ ＹＯＵ。)(16)
+
+Step 3 --------
+
+Recently, a burglar broke into our house again...
+
+This is an embarrassing story, but
+
+Another valuable item was stolen.
+
+この間、また我が家に泥棒が入りまして・・・。(23)
+Hex lines: 004348F0 - 00434910
+Done (as ＲＥＣＥＮＴＬＹ Ａ ＢＵＲＧＬＡＲ ＧＯＴ，)(23)
+
+お恥ずかしい話なんですが、(13)
+Hex lines: 00434910 - 00434930
+Done (as ＩＮ ＯＵＲ ＨＯＵＳＥ，)(13)
+
+また大切なモノを盗まれてしまいました。(19)
+Hex lines: 00434930 - 00434950
+Done (as ＡＮＤ ＳＴＯＬＥ ＡＮ ＩＴＥＭ。)(18)
+
+Step 4 --------
+
+It's a gold collar made of pure gold,
+
+It was something that was very important to me.
+
+金の首輪という純金製の首輪なのですが、(20)
+Hex lines: 00434960 - 00434980
+Done (as ＩＴＳ Ａ ＣＯＬＬＡＲ ＭＡＤＥ，)(18)
+
+とても大事にしていたモノなのです。(17)
+Hex lines: 00434980 - 004349A0
+Done (as ＯＦ ＰＵＲＥ ＧＯＬＤ。)(13)
+
+Step 5 --------
+
+Please, absolutely, get it back to me! I'd be in trouble 
+
+without it.
+
+絶対、ぜったいに取り返してくださいっ！(20)
+Hex lines: 004349B0 - 004349D0
+Done (as ＰＬＥＡＳＥ， ＧＥＴ ＩＴ ＢＡＣＫ，)(20)
+
+アレがないと困るんですっ。(13)
+Hex lines: 004349D0 - 004349F0
+Done (as ＴＯ ＭＥ！)(6)
+
+Step 6 --------
+
+Grandpa...
+
+According to our housekeeper,
+
+it seems he was a mage wearing a robe.
+
+じいが・・・(7)
+Hex lines: 004349F0 - 00434A00
+Done (as ＳＥＥＭＳ，)(6)
+
+我が家のお手伝いさんが言うには、(16)
+Hex lines: 00434A00 - 00434A20
+Done (as ＩＴ ＷＡＳ Ａ ＷＩＺＡＲＤ，)(16)
+
+どうやらローブを着た魔導士だったそうです。(21)
+Hex lines: 00434A20 - 00434A40
+Done (as ＷＥＡＲＩＮＧ Ａ ＲＯＢＥ。)(15)
+
+Step 7 --------
+
+Because it's really important,
+
+Please take it back, please.
+
+本当に大事なモノなので、(13)
+Hex lines: 00434A50 - 00434A60
+Done (as ＩＴＳ ＲＥＡＬＬＹ，)(11)
+
+取り返してください、お願いします。(17)
+Hex lines: 00434A60 - 00434A80
+Done (as ＩＭＰＯＲＴＡＮＴ ＴＯ ＭＥ。)(16)
+
+Step 8 --------
+
+--Leave this line as is--
+
+Player: ・・・?
+
+Step 9 --------
+
+Already translated as "An old man watches,
+the store."
+
+Step 10 --------
+
+Ah~, young lady~, I'm terribly sorry.
+
+あ～、お嬢様～、(9)
+Hex lines: 00434A90 - 00434AA0
+Done (as ＡＨ。ＩＭ ＳＯ，)(9)
+
+申し訳ございません。(10)
+Hex lines: 00434AA0 - 00434AB0
+Done (as ＳＯＲＲＹ。)(6)
+
+Step 11 --------
+
+Grandpa, Grandpa,
+
+All because I lost my footing back then.
+
+じいが、じいが、(9)
+Hex lines: 00434AB0 - 00434AC0
+Done (as Ｉ ＷＡＳ ＳＯ，)(9)
+
+あの時、腰を抜かしてしまったばっかりに。(20)
+Hex lines: 00434AC0 - 00434AF0
+Done (as ＳＨＯＣＫＥＤ ＡＴ ＴＨＥ ＴＩＭＥ。)(20)
+
+Step 12 --------
+
+It's all Grandpa's fault, you see.
+
+じいが悪いのでございます～。(15)
+Hex lines: 00434AF0 - 00434B10
+Done (as ＩＴＳ ＭＹ ＦＡＵＬＴ。。。)(15)
+
+Step 13 --------
+
+Accepted the quest "Golden Collar."
+
+クエスト『金の首輪』を引き受けた。(18)
+Hex lines: 00434B10 - 00434B30
+Done (as ＡＣＣＥＰＴＥＤ “ＧＯ。Ｃ”。)(16)
+
+*====================================================================================================================*
+
+Conversation 24:
+----------------
+
+Step 1 --------
+
+Um... about that request I made,
+
+how's it going?
+
+あの・・・お頼みした依頼の件は、(17)
+Hex lines: 00434B30 - 00434B50
+Done (as ＤＩＤ ＹＯＵ ＦＩＮＤ ＴＨＥ，)(17)
+
+どうでしょうか？(8)
+Hex lines: 00434B50 - 00434B60
+Done (as ＣＯＬＬＡＲ？)(7)
+
+Step 2 --------
+
+Yes, a gold collar.
+
+Thank you very much.
+
+そうです、金の首輪です。(13)
+Hex lines: 00434B70 - 00434B80
+Done (as ＫＥＥＰ ＬＯＯＫＩＮＧ，)(13)
+
+よろしくお願いしますね。(12)
+Hex lines: 00434B80 - 00434B90
+Done (as ＰＬＥＡＳＥ。)(7)
+
+*====================================================================================================================*
+
+Conversation 25:
+----------------
+
+Occurs after playing gets the golden collar.
+
+Step 1 --------
+
+Ah... that's the stolen gold collar!
+
+This is definitely it!
+
+This was stolen!
+
+あぁ・・・それは、盗まれた金の首輪！(19)
+Hex lines: 00434BA0 - 00434BC0
+Done (as ＡＨ ＴＨＡＴＳ ＴＨＥ ＳＴＯＬＥＮ)(19)
+
+確かにこれです！(10)
+Hex lines: 00434BC0 - 00434BD0
+Done (as ＧＯＬＤＥＮ，)(7)
+
+これが盗まれたんです！(11)
+Hex lines: 00434BD0 - 00434BF0
+Done (as ＣＯＬＬＡＲ！)(7)
+
+Step 2 --------
+
+He handed Claire the "Golden Collar."
+
+クレアに『金の首輪』を手渡した。(17)
+Hex lines: 00434BF0 - 00434C10
+Done (as ＧＡＶＥ “ＧＯ。Ｃ”。)(12)
+
+Step 3 --------
+
+Huh?
+
+Too big?
+
+What kind of wild beast are you planning to keep in this thing?
+
+え？(3)
+Hex lines: 00434C10
+Done (as ＴＯＯ)(3)
+
+大きすぎる？(6)
+Hex lines: 00434C10 - 00434C20
+Done (as ＢＩＧ，)(4)
+
+これで、どんな猛獣を飼うんだって？(17)
+Hex lines: 00434C20 - 00434C40
+Done (as ＦＯＲ Ａ ＷＩＬＤ ＢＥＡＳＴ？)(17)
+
+Step 4 --------
+
+What are you talking about, investigator? 
+
+This belongs to Sebastian, who I keep 
+
+at the mansion.
+
+なに言ってるんですか調査員さん～。(18)
+Hex lines: 00434C50 - 00434C70
+Done (as ＩＴ ＢＥＬＯＮＧＳ ＴＯ，)(14)
+
+これはわたしが屋敷で飼っている(15)
+Hex lines: 00434C70 - 00434C90
+Done (as ＳＥＢＡＳＴＩＡＮ ＡＴ，)(13)
+
+セバスチャンのモノですよ。(13)
+Hex lines: 00434C90 - 00434CA0
+Done (as ＴＨＥ ＭＡＮＳＩＯＮ。)(12)
+
+Step 5 --------
+
+Sebastian is not a wild animal, he's just a cute dog.
+
+セバスチャンは猛獣なんかじゃありませんよ。(22)
+Hex lines: 00434CB0 - 00434CD0
+Done (as ＮＯＴ Ａ ＷＩＬＤ ＡＮＩＭＡＬ。ＨＥＳ，)(22)
+
+かわいいワンちゃんです。(12)
+Hex lines: 00434CD0 - 00434CF0
+Done (as Ａ ＣＵＴＥ ＤＯＧ。)(11)
+
+Step 6 --------
+
+This is for when Sebastian grows up.
+
+I asked my father to make it for me.
+
+これはセバスチャンが大きくなったときの為に、(23)
+Hex lines: 00434CF0 - 00434D20
+Done (as Ｉ ＡＳＫＥＤ ＭＹ ＦＡＴＨＥＲ ＴＯ，)(21)
+
+お父様に無理を言って作ってもらったモノなんです。(24)
+Hex lines: 00434D20 - 00434D50
+Done (as ＭＡＫＥ ＩＴ ＦＯＲ ＨＩＭ。)(16)
+
+Step 7 --------
+
+Because Sebastian,
+
+It grows at an incredible rate
+
+だってセバスチャンって、(13)
+Hex lines: 00434D50 - 00434D70
+Done (as ＨＥＳ ＧＲＯＷＩＮＧ，)(12)
+
+ものすごい速度で成長するんですよ(16)
+Hex lines: 00434D70 - 00434D90
+Done (as ＡＴ Ａ ＦＡＳＴ ＲＡＴＥ。)(15)
+
+Step 8 --------
+
+When my father got it from an acquaintance,
+
+it was still just a baby,
+
+but it grew big in just three months.
+
+お父様が知り合いからもらってきたときは、(21) 
+Hex lines: 00434D90 - 00434DB0
+Done (as ＷＨＥＮ ＭＹ ＦＡＴＨＥＲ ＧＯＴ，)(19)
+
+まだ赤ん坊でしたけど、(11)
+Hex lines: 00434DB0 - 00434DD0
+Done (as ＨＩＭ ＨＥ，)(7)
+
+三ヶ月ですぐ大きくなったんですよ。(17)
+Hex lines: 00434DD0 - 00434DF0
+Done (as ＷＡＳ ＪＵＳＴ Ａ ＰＵＰＰＹ。)(17)
+
+Step 9 --------
+
+If it continues growing at this rate, in a year or two it'll be bigger than me.
+
+このままの成長速度で一年、二年と経ったら、(22)
+Hex lines: 00434DF0 - 00434E20
+Done (as ＡＴ ＴＨＩＳ ＲＡＴＥ ＨＥ ＷＩＬＬ，)(21)
+
+わたしよりも大きくなっちゃうじゃないですか。(22)
+Hex lines: 00434E20 - 00434E50
+Done (as ＢＥ ＢＩＧＧＥＲ ＴＨＡＮ ＭＥ。)(18) 
+
+Step 10 --------
+
+The collar will get too tight eventually,
+
+so I had a larger one custom-made ahead of time.
+
+首輪もきつくなっちゃうだろうから、(18)
+Hex lines: 00434E50 - 00434E70
+Done (as Ｉ ＨＡＤ ＴＨＥ ＣＯＬＬＡＲ，)(17)
+
+今の内に大きな首輪をあつらえておいたんです。(22)
+Hex lines: 00434E70 - 00434EA0
+Done (as ＣＵＳＴＯＭ－ＭＡＤＥ ＦＯＲ ＨＩＭ。)(20)
+
+Step 11 --------
+
+Good.
+
+Now I can rest assured no matter how big Sebastian gets.
+
+よかったぁ～。(8)
+Hex lines: 00434EA0 - 00434EB0
+Done (as ＨＥ ＷＩＬＬ，)(8)
+
+これでセバスチャンがどんなに大きくなっても(21)
+Hex lines: 00434EB0 - 00434EE0
+Done (as ＢＥ ＦＩＮＥ ＮＯＷ。ＴＨＡＮＫ，)(18)
+
+安心です。(5)
+Hex lines: 00434EE0 - 00434EF0
+Done (as ＹＯＵ。)(4)
+
+Step 12 --------
+
+Oh, this is a gift.
+
+Please accept it.
+
+あ、これはお礼の品です。(13)
+Hex lines: 00434EF0 - 00434F00
+Done (as ＰＬＥＡＳＥ ＡＣＣＥＰＴ)(13)
+
+どうぞ受け取ってください。(13)
+Hex lines: 00434F00 - 00434F20
+Done (as ＴＨＩＳ ＷＥＡＰＯＮ。)(12)
+
+Step 13 --------
+
+It seems to be a weapon called Murasame.
+
+村雨という銘の武器らしいです。(16)
+Hex lines: 00434F20 - 00434F40
+Done (as ＣＡＬＬＥＤ ＭＵＲＡＳＡＭＥ。)(16)
+
+Step 14 --------
+
+I had it on display at home, but it's kind of thin and doesn't
+
+seem like it would be very useful as a sword... Sorry.
+
+家に飾ってあったモノですが、なんだか細くって、(24)
+Hex lines: 00434F50 - 00434F70
+Done (as Ｉ ＨＡＤ ＩＴ ＯＮ ＤＩＳＰＬＡＹ ＡＴ，)(23)
+
+剣としては役に立ちそうにないですね・・・(20)
+Hex lines: 00434F80 - 00434FA0
+Done (as ＨＯＭＥ。ＩＴ ＷＡＳＮＴ ＵＳＥＦＵＬ)(20)
+
+ごめんなさい。(7)
+Hex lines: 00434FA0 - 00434FB0
+Done (as ＦＯＲ ＵＳ。)(7)
+
+Step 15 --------
+
+I'm very sorry that it's like trash, but could you please accept it?
+
+ゴミみたいなモノで大変申し訳ないんですが、(22)
+Hex lines: 00434FB0 - 00434FE0
+Done (as ＩＭ ＳＯＲＲＹ ＴＨＡＴ ＩＴＳ ＮＯＴ，)(22)
+
+受け取ってもらえますか？(12)
+Hex lines: 00434FE0 - 00434FF0
+Done (as ＷＯＲＴＨ ＭＵＣＨ。)(11)
+
+Step 16A --------
+
+I received "Murasame."
+
+『村雨』を受け取った。(12)
+Hex lines: 00435000 - 00435010
+Done (as ＧＯＴ “ＭＵ”。)(9)
+
+Step 16B --------
+
+Because I can't carry all the items,
+
+"Murasame" will be delivered to our delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 00435020 - 00435030
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『村雨』は、(6)
+Hex lines: 00435030 - 00435040
+Done (as ＦＵＬＬ。)(5)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 00435040 - 00435070
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 17 --------
+
+Also, if anything comes up, I'd appreciate your help again.
+
+また、何かあったときは(12)
+Hex lines: 00435070 - 00435080
+Done (as Ｉ ＡＰＰＲＥＣＩＡＴＥ)(12)
+
+よろしくお願いいたしますねっ。(15)
+Hex lines: 00435090 - 004350A0
+Done (as ＹＯＵＲ ＨＥＬＰ。)(10)
+
+Step 18 --------
+
+The usual man was standing outside the store.
+
+店の外には、いつもの男性が立っている。(20)
+Hex lines: 004350B0 - 004350D0
+Done (as Ａ ＭＡＮ ＩＳ ＯＵＴＳＩＤＥ。)(17)
+
+Step 19 --------
+
+Ah, is that...!?
+
+The famed sword of the Eastern Provinces, the Murasame?
+
+あ、あれは！？(8)
+Hex lines: 004350D0 - 004350E0
+Done (as ＩＳ ＴＨＡＴ，)(8)
+
+東国の名刀、村雨では？(11)
+Hex lines: 004350E0 - 00435100
+Done (as ＭＵＲＡＳＡＭＥ？)(9)
+
+Step 20 --------
+
+The sword cherished by my master...
+
+Bu-but... that smile of the young lady's.
+
+ご主人様が大切になされている刀・・・。(20)
+Hex lines: 00435100 - 00435120
+Done (as ＴＨＥ ＳＷＯＲＤ ＣＨＥＲＩＳＨＥＤ，)(20)
+
+し、しかし・・・お嬢様のあの笑顔。(17)
+Hex lines: 00435120 - 00435140
+Done (as ＢＹ ＭＹ ＭＡＳＴＥＲ。。。)(15)
+
+Step 21 --------
+
+Grandpa didn't see anything. That's right.
+
+じいは何も見ておりませんぞ。(15) 
+Hex lines: 00435150 - 00435160
+Done (as ＧＲＡＮＤＰＡ ＤＩＤＮＴ，)(14)
+
+そうですとも。(7)
+Hex lines: 00435160 - 00435170
+Done (as ＮＯＴＩＣＥ。)(7)
+
+*====================================================================================================================*
+
+Conversation 26:
+----------------
+
+Step 1 --------
+
+Hey, investigator!
+
+This is bad!
+
+ちょ、調査員さん！(10)
+Hex lines: 00435180 - 00435190
+Done (as ＴＨＩＳ ＩＳ ＳＯ)(10)
+
+た、大変です～！(8)
+Hex lines: 00435190 - 004351A0
+Done (as ＢＡＤ！)(4)
+
+Step 2 --------
+
+Well, there's another thief in the mansion...
+
+ま、またまた屋敷に泥棒が・・・(16)
+Hex lines: 004351A0 - 004351C0
+Done (as ＷＥ ＧＯＴ ＢＵＲＧＬＥＤ。。)(16)
+
+Step 3 --------
+
+This time, it seems like a thief has broken into my room.
+
+今度は、私の部屋に泥棒が侵入したようなんです。(24)
+Hex lines: 004351C0 - 004351F0
+Done (as ＴＨＥＹ ＢＲＯＫＥ ＩＮＴＯ ＭＹ ＲＯＯＭ。)(24)
+
+Step 4 --------
+
+The stolen item is truly precious.
+
+A ring of noble lineage passed down through generations in my family.
+
+盗まれたモノは、本当に大事なモノなのです。(22)
+Hex lines: 00435200 - 00435220
+Done (as ＴＨＥＹ ＳＴＯＬＥ Ａ ＰＲＥＣＩＯＵＳ，)(22)
+
+わたくしの家に代々伝わる由緒正しき指輪(19)
+Hex lines: 00435220 - 00435250
+Done (as ＦＡＭＩＬＹ ＲＩＮＧ。)(12)
+
+Step 5 --------
+
+It's called a four-leaf ring.
+
+It was a gift from my mother to me on my birthday last year.
+
+四つ葉の指輪と言うモノなのです。(17)
+Hex lines: 00435250 - 00435270
+Done (as ＭＹ ＭＯＴＨＥＲ ＧＡＶＥ ＩＴ)(17)
+
+お母様から去年の誕生日に(12)
+Hex lines: 00435270 - 00435290
+Done (as ＴＯ ＭＥ。ＩＴＳ Ａ，)(12)
+
+譲り受けたモノなのですが・・・。(16)
+Hex lines: 00435290 - 004352B0
+Done (as ＦＯＵＲ ＬＥＡＦ ＲＩＮＧ。)(15)
+
+Step 6 --------
+
+W-what should I do?
+
+ど、どうしましょう～。(12)
+Hex lines: 004352B0 - 004352D0
+Done (as Ｉ ＮＥＥＤ ＩＴ。)(10)
+
+Step 7 --------
+
+Her mother said that it was a precious item that 
+
+she inherited from her grandmother long ago. She also 
+
+said that it brings happiness.
+
+お母様は、その昔にお婆さまから(16)
+Hex lines: 004352D0 - 004352F0
+Done (as ＭＹ ＭＯＴＨＥＲ ＳＡＩＤ，)(15)
+
+譲り受けた大事なモノだと言っていました。(20) 
+Hex lines: 004352F0 - 00435310
+Done (as ＴＨＡＴ ＩＴ ＢＲＩＮＧＳ，)(15)
+
+同時に、幸福を呼ぶモノだとも・・・。(18)
+Hex lines: 00435320 - 00435340
+Done (as ＨＡＰＰＩＮＥＳＳ。。。)(12)
+
+Step 8 --------
+
+Claire: ・・・。
+
+Step 9 --------
+
+I did catch a glimpse of the suspect's back.
+
+It was dark, so I couldn't make out much...
+
+犯人の姿ですが、一応、後ろ姿は見ました。(21)
+Hex lines: 00435340 - 00435370
+Done (as Ｉ ＯＮＬＹ ＳＡＷ ＴＨＥ ＢＡＣＫ，)(20)
+
+暗がりでよくは分からなかったのですが・・・。(22)
+Hex lines: 00435370 - 00435390
+Done (as ＯＦ ＴＨＥ ＴＨＩＥＦ。。。)(15)
+
+Step 10 --------
+
+That is what the maid wears.
+
+I think it was something called a maid outfit.
+
+あれは、お手伝いの女性の着る(15)
+Hex lines: 004353A0 - 004353B0
+Done (as ＩＴ ＬＯＯＫＥＤ ＬＩＫＥ，)(15)
+
+メイド服というモノだったように思います。(20)
+Hex lines: 004353B0 - 004353E0
+Done (as ＷＨＡＴ Ａ ＭＡＩＤ ＷＥＡＲＳ。)(18)
+
+Step 11 --------
+
+She was dressed just like the maid
+
+working at my friend Catherine's house.
+
+お友達のキャサリンの家で働いている(18)
+Hex lines: 004353E0 - 00435400
+Done (as ＭＹ ＦＲＩＥＮＤＳ ＭＡＩＤ，)(16)
+
+お手伝いさんと同じ格好でしたから。(17)
+Hex lines: 00435400 - 00435420
+Done (as ＷＥＡＲＳ ＴＨＥ ＳＡＭＥ。)(15)
+
+Step 12 --------
+
+Surveyor, Please help me~.
+
+調査員さん、(7) 
+Hex lines: 00435430
+Done (as ＰＬＥＡＳＥ，)(7)
+
+お願いしますぅ～。(9)
+Hex lines: 00435430 - 00435440
+Done (as ＨＥＬＰ ＭＥ。)(8)
+
+Step 13 --------
+
+It's important.
+
+Please definitely bring it back.
+
+大事なものなんです。(11)
+Hex lines: 00435450 - 00435460
+Done (as ＰＬＥＡＳＥ ＧＥＴ，)(11)
+
+絶対に取り戻してください。(13)
+Hex lines: 00435460 - 00435480
+Done (as ＩＴ ＢＡＣＫ。)(8)
+
+Step 14 --------
+
+Accepted the quest "Four-Leaf Ring."
+
+クエスト『四葉の指輪』を引き受けた。(19)
+Hex lines: 00435480 - 004354A0
+Done (as ＡＣＣＥＰＴＥＤ “ＦＲ。ＬＲ”。)(17)
+
+*====================================================================================================================*
+
+Conversation 27:
+----------------
+
+Step 1 --------
+
+Hey, investigator.
+
+The four-leaf clover ring...
+
+ちょ、調査員さ～ん。(11)
+Hex lines: 004354B0 - 004354C0
+Done (as ＴＨＥ ＦＯＵＲ，)(9)
+
+四つ葉の指輪は・・・。(11)
+Hex lines: 004354C0 - 004354D0
+Done (as ＬＥＡＦ ＲＩＮＧ。。)(11)
+
+Step 2 --------
+
+Is it no good?
+
+ダメですか～。(8)
+Hex lines: 004354E0
+Done (as ＮＯ ＬＵＣＫ？)(8)
+
+Step 3 --------
+
+But I believe in him.
+
+The investigator's brother.
+
+でも、信じてますから。(12)
+Hex lines: 004354F0 - 00435500
+Done (as Ｉ ＢＥＬＩＥＶＥ，)(10)
+
+調査員のお兄さんのこと。(12)
+Hex lines: 00435500 - 00435520
+Done (as ＩＮ ＹＯＵ。)(7)
+
+*====================================================================================================================*
+
+Conversation 28:
+----------------
+
+Occurs once player gets the Four Leaf Ring.
+
+Step 1 --------
+
+How was it!?
+
+ど、どうでしたっ！？(11)
+Hex lines: 00435520 - 00435530
+Done (as ＨＯＷ ＷＡＳ ＩＴ？)(11)
+
+Step 2 --------
+
+Wow, you found it!
+
+thank you.
+
+わぁ、見つけてくださったんですね！(18)
+Hex lines: 00435540 - 00435560
+Done (as ＷＯＷ， ＹＯＵ ＦＯＵＮＤ ＩＴ！)(18)
+
+ありがとうございます。(11)
+Hex lines: 00435560 - 00435570
+Done (as ＴＨＡＮＫ ＹＯＵ。)(10)
+
+Step 3 --------
+
+He handed Claire the Four-Leaf Ring.
+
+クレアに『四葉の指輪』を手渡した。(18)
+Hex lines: 00435570 - 00435590
+Done (as ＧＡＶＥ “ＦＲ。ＬＲ”。)(13)
+
+Step 4 --------
+
+Good.
+
+If I had not received this four-leaf ring, I would have been unhappy.
+
+よかった。(6)
+Hex lines: 004355A0
+Done (as ＧＯＯＤ。)(5)
+
+この四つ葉の指輪が戻ってこなかったら、(19)
+Hex lines: 004355B0 - 004355D0
+Done (as ＩＤ ＨＡＶＥ ＢＥＥＮ ＳＯ，)(16)
+
+わたしは不幸になってしまうところでした。(20)
+Hex lines: 004355D0 - 004355F0
+Done (as ＵＮＨＡＰＰＹ ＷＩＴＨＯＵＴ ＩＴ。)(19)
+
+Step 5 --------
+
+Anyway, I'm glad I got it back.
+
+とにかく、戻ってきてよかった。(16)
+Hex lines: 00435600 - 00435620
+Done (as ＧＬＡＤ ＴＯ ＨＡＶＥ ＩＴ。)(16)
+
+Step 6 --------
+
+This is just a small gift, but please accept it.
+
+これ、粗品ですがお受け取りください。(19)
+Hex lines: 00435620 - 00435640
+Done (as ＰＬＥＡＳＥ ＡＣＣＥＰＴ ＴＨＩＳ。)(19)
+
+Step 7 --------
+
+Alright.
+
+Here we go.
+
+よっと。(5)
+Hex lines: 00435650
+Done (as ＨＥＲＥ，)(5)
+
+よいしょ。(5)
+Hex lines: 00435650 - 00435660
+Done (as ＧＯＥＳ。)(5)
+
+Step 8 --------
+
+It's a shield with a grand name: Royal Shield.
+
+ロイヤルシールドという、たいそうな名前の盾です。(25)
+Hex lines: 00435660 - 00435690
+Done (as ＩＴＳ Ａ ＲＯＹＡＬ ＳＨＩＥＬＤ。)(19)
+
+Step 9 --------
+
+It was on display in the mansion, but it's 
+
+big and gets in the way, so I'll give it to the 
+
+investigator.
+
+屋敷に飾ってあったのですが、(15)
+Hex lines: 00435690 - 004356B0
+Done (as ＩＴ ＷＡＳ ＯＮ，)(10)
+
+とにかく、大きくて邪魔なので、(15)
+Hex lines: 004356B0 - 004356D0
+Done (as ＤＩＳＰＬＡＹ ＡＴ ＴＨＥ，)(15)
+
+調査員さんにあげますわ。(12)
+Hex lines: 004356D0 - 004356F0
+Done (as ＭＡＮＳＩＯＮ。)(8)
+
+Step 10 --------
+
+It has the royal crest on it, but its value is unknown.
+
+王家の紋章が施されているのですが、(18)
+Hex lines: 004356F0 - 00435710
+Done (as ＩＭ ＮＯＴ ＳＵＲＥ ＯＦ ＩＴＳ)(18)
+
+価値はわかりません。(10)
+Hex lines: 00435710 - 00435720
+Done (as ＶＡＬＵＥ。)(6)
+
+Step 11 --------
+
+It's incredibly heavy...
+
+It was a real struggle to bring it all the way here.
+
+すごい重くて・・・(10)
+Hex lines: 00435730 - 00435740
+Done (as ＩＴＳ ＨＥＡＶＹ。)(10)
+
+ここまで持ってくるのが大変だったんです。(20)
+Hex lines: 00435740 - 00435760
+Done (as ＷＡＳ ＨＡＲＤ ＭＯＶＩＮＧ ＩＴ。。)(20)
+
+Step 12 --------
+
+I thought about just throwing it away
+
+by the roadside halfway through.
+
+途中で道ばたに(8)
+Hex lines: 00435770
+Done (as Ｉ ＮＥＡＲＬＹ)(8)
+
+捨てちゃおうかと思いましたわ。(15)
+Hex lines: 00435780 - 00435790
+Done (as ＴＨＲＥＷ ＩＴ ＡＷＡＹ。)(14)
+
+Step 13 --------
+
+Here you go.
+
+はい、どうぞ。(8)
+Hex lines: 004357A0
+Done (as ＨＥＲＥ。)(5)
+
+Step 14A --------
+
+Received the Royal Shield.
+
+『ロイヤルシールド』を受け取った。(18)
+Hex lines: 004357B0 - 004357D0
+Done (as ＧＯＴ “ＲＯＹＬ。ＳＨＤ”。)(15)
+
+Step 14B --------
+
+Since I can't carry all the items,
+
+"Royal Shield"
+
+will be sent to my delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 004357D0 - 004357F0
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『ロイヤ泣シールド』は、(12)
+Hex lines: 004357F0 - 00435810
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 00435810 - 00435830
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 15 --------
+
+Outside the store, the usual man...
+
+店の外には、いつもの男性が・・・(17)
+Hex lines: 00435840 - 00435860
+Done (as ＯＵＴＳＩＤＥ ＩＳ Ａ ＭＡＮ。)(17)
+
+Step 16 --------
+
+Ah, that's...
+
+Apparently, the previous owner received it from the King...
+
+あ、あれは・・・。(10)
+Hex lines: 00435860 - 00435870
+Done (as ＭＹ ＭＡＳＴＥＲ，)(10)
+
+確か先代が国王様より頂いたと言う・・・。(20)
+Hex lines: 00435870 - 00435890
+Done (as ＧＯＴ ＴＨＡＴ ＬＯＮＧ ＡＧＯ。。。)(20)
+
+Step 17 --------
+
+No, no...
+
+It's just my imagination, just my imagination.
+
+いやいや・・・、(9)
+Hex lines: 004358A0 - 004358B0
+Done (as ＦＲＯＭ ＴＨＥ，)(9)
+
+気のせい、気のせい。(10)
+Hex lines: 004358B0 - 004358C0
+Done (as ＫＩＮＧ。。。)(7)
+
+Step 18 --------
+
+Besides, it was your decision.
+
+Surely, it's the shield that the young man should have.
+
+それに、お嬢様がお決めになったことです。(21)
+Hex lines: 004358C0 - 004358F0
+Done (as ＢＵＴ ＩＴＳ Ａ ＳＨＩＥＬＤ ＴＨＡＴ)(21)
+
+きっと、あの青年が持つべき盾なんでしょう。(21)
+Hex lines: 004358F0 - 00435910
+Done (as ＴＨＩＳ ＭＡＮ ＳＨＯＵＬＤ ＨＡＶＥ。)(21)

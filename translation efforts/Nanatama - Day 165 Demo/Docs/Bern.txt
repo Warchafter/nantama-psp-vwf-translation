@@ -1,0 +1,364 @@
+Conversations with Bern:
+------------------------
+
+First conversation:
+
+Step 1 --------
+
+Hmmm, ugh...
+
+Mwah!
+
+This place is...?
+
+ん、ううぅ・・・。(10)
+Hex lines: 003FB7C0 - 003FB7D0
+Done (as ＨＭＭ。。。)(6)
+
+むうっ！？(5)
+Hex lines: 003FB7D0 - 003FB7E0
+Done (as ＷＨＥＲＥ)(5)
+
+こ、ここは・・・？(9)
+Hex lines: 003FB7E0 - 003FB7F0
+Done (as ＡＭ Ｉ？)(5)
+
+Step 2 --------
+
+I remember I was fighting the Minotaur and then...
+
+確か、わしはミノタウロスと戦っていて・・・(22)
+Hex lines: 003FB7F0 - 003FB820
+Done (as ＦＩＧＨＴＩＮＧ Ａ ＭＩＮＯＴＡＵＲ ＆，)(22)
+
+それから・・・。(8)
+Hex lines: 003FB820 - 003FB830
+Done (as ＴＨＥＮ。。。)(7)
+
+Step 3 --------
+
+Player: ・・・。
+
+Step 4 --------
+
+I see...
+
+I was sealed inside the orb by him...
+
+そうか・・・(7)
+Hex lines: 003FB830 - 003FB840
+Done (as ＳＥＡＬＥＤ，)(7)
+
+わしは、ヤツによってオーブに封印されて・・・。(23)
+Hex lines: 003FB840 - 003FB870
+Done (as ＩＮ ＴＨＥ ＯＲＢ ＢＹ ＨＩＭ。。。)(20)
+
+Step 5 --------
+
+I'm Bernhard.
+
+As you can see, I'm a dwarf.
+
+わしはベルンハード。(11)
+Hex lines: 003FB870 - 003FB880
+Done (as ＩＭ ＢＥＲＮＨＡＲＤ)(11)
+
+見ての通り、ドワーフじゃよ。(14)
+Hex lines: 003FB880 - 003FB8A0
+Done (as Ａ ＤＷＡＲＦ。)(8)
+
+Step 6 --------
+
+This stone's right arm
+
+Searching for the demon that cursed this arm,
+
+I came to these ruins...
+
+この石の右腕・・・、(11)
+Hex lines: 003FB8A0 - 003FB8C0
+Done (as ＭＹ ＳＴＯＮＥ，)(9)
+
+この腕に呪いをかけた悪魔を探して、(17)
+Hex lines: 003FB8C0 - 003FB8E0
+Done (as ＲＩＧＨＴ ＡＲＭ。Ｉ ＳＥＥＫ，)(17)
+
+この遺跡にやって来たんじゃが・・・。(18)
+Hex lines: 003FB8E0 - 003FB8F0
+Done (as ＴＨＥ ＯＮＥ ＷＨＯ ＤＩＤ ＩＴ)(18)
+
+Step 7 --------
+
+You have freed me from the seal.
+
+I am sorry, and I am indebted to you.
+
+おぬしがわしを封印から解いてくれたのじゃな。(23)
+Hex lines: 003FB8F0 - 003FB930
+Done (as Ｉ ＯＷＥ ＹＯＵ ＦＯＲ ＲＥＬＥＡＳＩＮＧ)(23)
+
+かたじけない、恩に着る。(12)
+Hex lines: 003FB930 - 003FB950
+Done (as ＴＨＥ ＳＥＡＬ。)(9)
+
+Step 8 --------
+
+Player: ・・・。
+
+Step 9 --------
+
+Oh my god!
+
+With your power,
+
+Are you saying the seal can't be broken completely?
+
+なんと！(5)
+Hex lines: 003FB950
+Done (as ＹＯＵ，)(4)
+
+おぬしの力では、(8)
+Hex lines: 003FB950 - 003FB960
+Done (as ＣＡＮＴ，)(5)
+
+完全に封印を解けないと言うのか！？(17)
+Hex lines: 003FB970 - 003FB990
+Done (as ＲＥＭＯＶＥ ＴＨＥ ＳＥＡＬ？)(16)
+
+Step 10 --------
+
+Hmm...then,
+
+There is no other way than to kill the Minotaur.
+
+むぅ・・・ならば、(10)
+Hex lines: 003FB990 - 003FB9A0
+Done (as ＷＥ ＴＨＥＮ，)(8)
+
+やはりあのミノタウロスを仕留めるほかあるまい。(23)
+Hex lines: 003FB9A0 - 003FB9D0
+Done (as ＭＵＳＴ ＫＩＬＬ ＴＨＥ ＭＩＮＯＴＡＵＲ。)(23)
+
+Step 11 --------
+
+As far as I can see,
+
+The one wielding the magical power of the seal is,
+
+This is the Minotaur I last fought.
+
+わしの見る限り、(9)
+Hex lines: 003FB9D0 - 003FB9E0
+Done (as ＩＴ ＩＳ ＴＨＥ)(9)
+
+封印の魔力をふるっておるのは、(15)
+Hex lines: 003FB9E0 - 003FBA00
+Done (as ＯＮＥ ＷＩＥＬＤＩＮＧ，)(13)
+
+わしが最後に戦ったミノタウロスじゃ。(18)
+Hex lines: 003FBA00 - 003FBA20
+Done (as ＴＨＥ ＳＥＡＬＩＮＧ ＰＯＷＥＲ。)(18)
+
+Step 12 --------
+
+Minotaur...
+
+So that's what the sealed demon is...
+
+ミノタウロス・・・。(11)
+Hex lines: 003FBBA0 - 003FBBB0
+Done (as ＳＯ ＩＴ ＩＳ Ａ，)(11)
+
+それが封印の魔物の正体なのね・・・。(18)
+Hex lines: 003FBBB0 - 003FBBD0
+Done (as ＭＩＮＯＴＡＵＲ？)(9)
+
+Step 13 --------
+
+What the heck!!
+
+A little elven girl.
+
+Where did it come from?
+
+なんじゃ！！(7)
+Hex lines: 003FBBD0 - 003FBBE0
+Done (as ＨＵＨ？)(4)
+
+エルフの小娘。(7)
+Hex lines: 003FBBE0 - 003FBBF0
+Done (as ＡＮ ＥＬＦ，)(7)
+
+どこから現れた？(8)
+Hex lines: 003FBBF0 - 003FBC00
+Done (as ＧＩＲＬ？)(5)
+
+Step 14 --------
+
+Player: ・・・。
+
+Step 15 --------
+
+I see.
+
+Does that mean there are others besides me who have been sealed away by him?
+
+なるほどのう。(8)
+Hex lines: 003FBC00 - 003FBC10
+Done (as ＩＳ ＴＨＥＲＥ)(8)
+
+わしの他にも、ヤツに封印された者が(17)
+Hex lines: 003FBC10 - 003FBC30
+Done (as ＯＴＨＥＲＳ ＳＥＡＬＥＤ，)(14)
+
+いるということか。(9)
+Hex lines: 003FBC40 - 003FBC50
+Done (as ＬＩＫＥ ＭＥ？)(8)
+
+Step 16 --------
+
+I want to do something about the curse on my 
+
+right arm as soon as possible, but first I 
+
+need to do something about the Minotaur.
+
+この右腕の呪いも早く何とかしたいが、(19)
+Hex lines: 003FBC50 - 003FBC70
+Done (as ＩＤ ＬＩＫＥ ＴＯ ＣＵＲＥ ＭＹ，)(19)
+
+その前に、あのミノタウロスを(14)
+Hex lines: 003FBC70 - 003FBC90
+Done (as ＡＲＭ ＢＵＴ ＦＩＲＳＴ，)(14)
+
+どうにかしなくてはならんというわけじゃな。(21)
+Hex lines: 003FBC90 - 003FBCC0
+Done (as ＴＨＥ ＭＩＮＯＴＡＵＲ。。。)(15)
+
+Step 17 --------
+
+If you ever meet the Minotaur, call me! I won't be satisfied until I 
+
+give him a good one!
+
+ミノタウロスと出会ったらわしを呼んでくれよ？(23)
+Hex lines: 003FBCC0 - 003FBCF0
+Done (as ＩＦ ＹＯＵ ＥＶＥＲ ＭＥＥＴ ＴＨＥ，)(21)
+
+ヤツに一発キツイのをお見舞いしてやらんと、(21)
+Hex lines: 003FBCF0 - 003FBD10
+Done (as ＭＩＮＯＴＡＵＲ。ＢＥ ＳＵＲＥ ＴＯ，)(20)
+
+わしの気が済まんのでな！(12)
+Hex lines: 003FBD10 - 003FBD30
+Done (as ＣＡＬＬ ＭＥ！)(8)
+
+Step 18 --------
+
+Minotaur...。
+
+I wonder if that monster is lurking in the depths of these ruins?
+
+ミノタウロス・・・。(11)
+Hex lines: 003FBD30 - 003FBD40
+Done (as ＭＩＮＯＴＡＵＲ。。。)(11)
+
+この遺跡の奥地に、その魔物が潜んでいるのかしら？(24)
+Hex lines: 003FBD40 - 003FBD70
+Done (as ＩＳ ＩＴ ＴＨＥ ＯＮＥ ＷＥ ＳＥＥＫ？)(22)
+
+Step 19 --------
+
+(Minotaur???
+
+...That's weird)
+
+（ミノタウロス？？？(11)
+Hex lines: 003FBD80 - 003FBD90
+Done (as （ＭＩＮＯＴＡＵＲ？)(10)
+
+・・・おかしいわね）(10)
+Hex lines: 003FBD90 - 003FBDA0
+Done (as ＴＨＡＴＳ ＯＤＤ）)(10)
+
+Step 20 --------
+
+I got the Dwarven Orb.
+
+『ドワーフのオーブ』を手に入れた。(18)
+Hex lines: 003FBDA0 - 003FBDC0
+Done (as ＧＯＴ “ＤＷＲＦ。ＯＲＢ”。)(15)
+
+*============================================================================================================*
+
+Conversation 02:
+
+Step 1 --------
+
+Wow, this is quite a masterpiece.
+
+ほお、これはなかなかの業物じゃな。(18)
+Hex lines: 003FBDD0 - 003FBDF0
+Done (as ＮＩＣＥ ＣＲＡＦＴＭＡＮＳＨＩＰ。)(18)
+
+Step 2 --------
+
+Silver of this purity,
+
+Not only can they make such a small chain,
+
+What's more, the chains are woven so finely.
+
+これほどの純度の銀を、(12)
+Hex lines: 003FBDF0 - 003FBE10
+Done (as ＴＨＥ ＳＩＬＶＥＲ，)(11)
+
+ここまで小さな鎖に仕立てるだけでなく、(19)
+Hex lines: 003FBE10 - 003FBE30
+Done (as ＣＨＡＩＮＳ ＡＲＥ ＷＯＶＥＮ，)(17)
+
+その上、こんなに細かく鎖を編み込むとは。(20)
+Hex lines: 003FBE30 - 003FBE60
+Done (as ＳＯ ＦＩＮＥＬＹ ＴＯＧＥＴＨＥＲ。)(19)
+
+Step 3 --------
+
+This armor is something you don't see very often.
+
+この鎧、なかなかお目にかかれるものではないな。(24)
+Hex lines: 003FBE60 - 003FBE90
+Done (as ＡＲＭＯＲ ＮＯＴ ＳＥＥＮ ＯＦＴＥＮ。)(21)
+
+Step 4 --------
+
+yeah?
+
+It fits my body perfectly...
+
+Ok, I'll take this armor and go.
+
+ん？(3)
+Hex lines: 003FBE90 - 003FBEA0
+Done (as ＩＴ，)(3)
+
+わしの体にぴったりじゃないか・・・。(18)
+Hex lines: 003FBEA0 - 003FBEC0
+Done (as ＦＩＴＳ ＭＹ ＢＯＤＹ，)(13)
+
+よし、この鎧はもらって行くとしよう。(18)
+Hex lines: 003FBEC0 - 003FBEE0
+Done (as ＰＥＲＦＥＣＴＬＹ。。。)(12)
+
+Step 5 --------
+
+Bernhard special form
+
+I got the Silver Chain Dwarven Armor.
+
+ベルンハード専用フォーム(13)
+Hex lines: 003FBEF0 - 003FBF00
+Done (as ＧＯＴ ＢＥＲＮ，)(9)
+
+『銀鎖のドワーフ鎧』を手に入れた。(17)
+Hex lines: 003FBF00 - 003FBF20
+Done (as ＦＯＲＭ “ＤＷＦ。ＳＩＬ”。)(15)

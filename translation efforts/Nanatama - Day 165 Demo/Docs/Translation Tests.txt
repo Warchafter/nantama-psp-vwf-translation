@@ -1,0 +1,2447 @@
+Translation Tests
+-----------------
+
+Test 1 - 
+PSP_Game\SYSDIR\Eboot.bin decrypted.
+On the player name entry screen - 
+Changed "player name entry" to "Player Name Entry" to be more inline with earlier games in the series.
+Changed "password entry" to "Password Entry"
+
+Test 2 - 9/12/24
+
+After weeks of research and attempts to change game data, was finally successful in changing Japanese to English text,
+however the space of words is limited and only certain characters work for now.
+Translated:
+* Town Menu
+* Magic Sub Menu
+* Data Sub Menu
+
+Test 3 - 10/12/24
+
+Character name entry screen translated. Added more of the lower case versions of the English letters to the screen for it
+though not all letters could be added, since their not in the letter font section which has a fixed length, so can't add
+the missing letters in for now.
+
+Test 4 - 11/12/24
+Changes:
+* Item sub-menu translated
+* Item screen translated, add the default items with their item details
+* Equipment screen translated, add the default equipment with their item details
+* Magic screen spell details translated
+* X - button for the screens so far translated, translated with the tool tip
+
+Test 5 - 13/12/24
+Changes:
+* Translated the first 7 screens of the first conversation the player has (of 36 steps).
+
+Test 6 - 16/12/24
+Changes:
+* Translated screens 8-36 screens of the first conversation the player has.
+
+Test 7 - 17/12/24
+Changes:
+* First pop-up at town screen translated.
+* All Town locations you can travel to translated.
+* All direction and button screen prompts translated for town and main menu
+
+Test 8 - 18/12/24
+Changes:
+* Menu screen prompts translated for the screens previously translated.
+* Ingredients (IG) changed to Food (FD) to match how it was named in previous games.
+* Tip screen for items and equipment screens translated.
+
+Test 9 - 19/12/24 (Dev Blog 1 video done here)
+Changes:
+* Item screen translated (Items themselves with their descriptions, and the screen button prompts).
+* Tool tips for the main menu all translated.
+* Tool tips for all of the item-submenu translated.
+* Tool tips for town buildings updated to better lineup on screen more nicely.
+* Rules for food ingredients screen translated as well as the button prompts.
+
+Test 10 - 21/12/24
+Changes:
+* Password entry screen translated + the cancellation popup. Button prompts also translated.
+* Tool tips for Data menu translated.
+* Spell section of stats page translated.
+* Stats screen + rulebook entry translated.
+
+Test 11 - 22/12/24
+Changes:
+* Some of the File menu section now translated.
+* Gear/Equipment list page translated.
+* 1F permit changed to I-C permit after further investigations of game code. Turns out the game goes by
+a grade system from I,H,G,F,E,D,C,B,A,S in that order. So it's important to get the language right.
+* Records screen translated.
+* Journal page translated.
+* Translated the remaining bits (not including the images) in the equipment screen.
+
+Test 12 - 24/12/24 
+Changes:
+* Started translation of the rulebook sections
+	* Basic Knowledge section translated, as well as first half of the Basic Operations of the Town section.
+* Changed some mentions of "Dungeon" to "Maze" as the actual word used in Japanese was in regards to a "Labrinth"
+  which more accurately translated to Maze, and is what was used in DM1 and DM2.
+
+Test 13 - 28/12/24 (Dev Blog 2 video done after the first dot point)
+Changes:
+* Second and Third conversations with Elena (at R.Lab) translated. 
+* Rulebook - Home/HUT page translated
+* Rulebook - Town Facilities menu translated
+* Claire first conversation translated
+* Market buying/selling interface translated.
+
+Test 14 - 29/12/24 (Dev blog video 3 done after completion of this one)
+Changes:
+* Rulebook - Building Supplies (BM) page translated.
+* Rulebook - Market (MK) page translated.
+* Rulebook - Psychic (PS) - page translated.
+* Rulebook - Chemist (CM) - page translated.
+* Rulebook - Town Exit (EXIT) - page translated.
+* Sophia first conversation translated
+* Psychic buying interface translated.
+* First psychic reading translated.
+
+Test 15 - 30-12-24
+Changes:
+* Guido first conversation translated.
+* Blacksmith store translated
+* Selling of checked items translated
+* The additional weapons/armor in blacksmith shop translated (Spear, Dagger and Buckler Shield)
+* Vivi first conversation translated
+* Pharmacy store screen translated
+* Antidote herb changed to Detox herb, due to discovering another item called Antidote
+* Antitode potion translated
+
+Test 16 - 31-12-24
+Changes:
+* Frederick first conversation translated.
+* Tool tip for building materials (Item menu) translated.
+* All primary corridor types translated, as well as Guest Rooms and Wood Corridors. With their descriptions
+  also translated.
+* Rulebook entry for building materials menu translated.
+
+Test 17 - 1-01-25 (Dev blog 4 done here)
+Changes:
+* Frederick second conversation translated.
+* Town exit menu translated, as well as the popup confirmation for going to the ruins.
+* Goal reached of getting everything up to the first visit to the ruins :).
+
+Test 18 - 5-01-25 (Dev blog 5 done here)
+Changes:
+* First Ruins popup translated.
+* Ruins popup for if you try to leave early the first time, translated.
+* Length for "FILE" entry restored back to it's 6 letter length. I had changed it to 4 on first
+translating the menu.
+* "MENU" changed to "CMD" to be more in line with the actual translation + how it is named on screen in the
+previous games.
+* Monster File menu option (which becomes available after 1st battle) translated + it's tool tip. Just needs
+* Monster File page translated, as well as the more indepth details section of it.
+* Item pickup notification translated.
+* Alraune leaf (drop from 1st enemies encountered) translated.
+* Player button prompts on screen when in Ruins/Dungeon translated.
+* Magic tool tip when in dungeons, translated.
+* Magic screen when in dungeons translated.
+* Options menu option translated.
+* Options screen translated.
+* Shortcut settings page translated.
+* Rotation key prompts translated.
+* New journal entry when 1st entering Ruins translated.
+* Magic casting screen translated.
+* Item using screen translated.
+* Rulebook - Item using screen translated.
+
+Test 19 - 9-01-25 (Dev blog 6 done here)
+Changes:
+* Players conversation with themself after moving into Ruins, translated.
+* Elevator display (top left) when standing over it, translated.
+* Players 2nd convo with themself on encountering Orb, translated.
+* Target info for Blue/Elf Orb translated.
+* Button prompt for checking Orb translated.
+* First conversation with Elf Orb translated.
+* Popup after Feel joins party translated.
+* Key Items Item Menu entry translated.
+* Key Item screen translated.
+* Key Item: Elf Orb, translated.
+* Key Item: Elf Clothing, translated.
+* Dungeon version of Item screen translated.
+* A.I Strategy screen translated.
+* Dungeon version of stats screen translated.
+* Feel's Skills for stats screen translated.
+* Rulebook entry for Feel's skills translated.
+* Feel's Equipment screen translated.
+* Spell: Heal, translated.
+* Spell: Whirlwind, translated.
+* Journal entries after getting Feel, translated.
+* Popup after heading to elevator after getting Feel, translated.
+* Elevator interface translated. Milestone
+* Milestone 2 reached :).
+
+Test 20 - 15-01-25 (Dev blog 7 done here)
+Changes:
+* First popup on entering 1F, translated.
+* Strategy notes R.FILE menu option translated.
+* Strategy notes screen translated.
+* Architecture Menu option (Command Menu), translated.
+* All Architecute Menu options translated.
+* Architecture menu info popup translated.
+* Architecture: Basic Corridor, translated.
+* Architecture: Wood Grain Corridor, translated.
+* Rulebook: Renovate, translated.
+* Dungeon menu option for Rulebook main menu, translated (as DUNGN).
+* Modify corridor and room screen's translated.
+* Architecture: Basic Room, translated.
+* Architecture: Guest Room, translated.
+* Target: Dungeon Wall, translated.
+* Target: Dungeon Door, translated.
+* Dungeon Info popup 3, translated.
+* Open door button prompt, translated.
+* Make dungeon button prompt, translated.
+* Dungeon Info popup 2, translated.
+* Check floor screen, translated.
+* Records screen entries for corridors and rooms, changed to "C.ARE" and "R.ARE" as they are actually
+about the corridor and room total space present.
+* Initialise corridors screen, translated.
+* Delete block screen, translated.
+* Rulebook: Deleting, translated.
+* Remove range screen, translated.
+* Delete Floor screen, translated.
+* Build dungeon screen, translated.
+* Build dungeon screen info popup translated.
+* Build dungeon rulebook entry, translated.
+* First Feel conversation in dungeon, translated.
+
+Test 21 - 18-01-25 (Dev blog 8 done here)
+Changes: 
+* Feel conversation 2 (Dungeon), translated.
+* Targetting: Ruins door, translated.
+* Targetting: Stone box, translated.
+* Dungeon info popup 5, translated.
+* Feel conversation 3 (Dungeon), translated.
+* "USE" changed to "CHK" for when investigating strange objects. Makes more sense from a gameplay perspective.
+* Feel conversation 4 (Ruins), translated.
+* Fur Hat, translated.
+* Targetting: Ruin Gate, translated.
+* Angel conversation, translated.
+* Key Item: Angel Orb, translated.
+* Journal entry on getting the Angel Orb, translated.
+* Ruins info popup 10, translated (on getting Angel Orb).
+* Feel conversation 6, translated.
+* Spell: Angel, translated.
+* Leave Ruins screen, translated.
+* Popup when trying to use mark spell at the Ruins, translated.
+* Set warp point (in dungeon) prompt, translated.
+* Warp spell screen, translated.
+* Return spell screen, translated.
+* Milestone 3 reached :).
+
+Test 22 - 22-01-25
+Changes:
+* Town info popup 02, translated.
+* Night version of Town exit/Ruin entry menu, translated.
+* Build Shop info popup, translated.
+* Frederick conversation 3, translated.
+* "FD" for amount of items done previously for the food ingredient shop, changed to "NO" as it turns out
+  it used in all of the shops for selling amounts of stuff. Unfortunately the hash symbol is not supported
+  by the game, so can't use that. Which is what the previous 2 games used.
+* "SELL" used for sale of items at the market, changed to "GO" as that field is used for buying and selling of items
+  in other shops. So having it as "SELL" was not correct.
+* Build.Shop store screens, translated.
+* Guido conversation 2, translated.
+* Updated version of market store screen, translated.
+* Claire conversation 2, translated.
+* Vivi conversation 2, translated.
+* Sophia conversation 2, translated.
+
+Test 23 - 28-01-25 - Dev Blog video 9 done here.
+Changes:
+* Elena conversation 4, translated.
+* Item Menu: Root, translated as well as the tool tip.
+* Root strengthening menu, translated.
+* Root category in Gear File, translated.
+* Blade Root, translated.
+* Root menu info popup, translated.
+* Rulebook: Root menu, translated.
+* Research Lab store screen, translated.
+* Monster report 1, translated.
+* Monster report 2, translated.
+* Journal entry "KILL" changed to "BET" due to size limitations, and not be good to have no spaces between that
+  and the monster name next to it.
+* Rulebook: Habitat Level, translated.
+* Elena conversation 5, translated.
+* Elena conversation 6, translated.
+* Journal Entry: For learning new recipees, translated.
+* Journal Entry: For learning Alraeune Bread, translated.
+* Item: Alraune, renamed to ALR.LVS, since the monster that drops the item is called a Alraune.
+* Monster: Alraune, translated.
+* Player Home: Mail Box, info popup translated.
+* Player Home: Mail Box screen, translated.
+* Player Home: Storage info popup translated.
+* Player Home: Storage, Put Item into Storage screen, translated.
+* Player Home: Storage, Take Item from Storage screen, translated.
+* Player Home: Daily Meal screen, translated.
+* Player Home: Daily Meal screen info popup, translated.
+* Meal: Alraeune Bread, translated.
+* Meal: Herbal Tea, translated.
+* Meal: Vegie Sandwich, translated.
+* Meal: Vegie Soup, translated.
+* Player Home: Sleep screen, translated.
+* Player Home: Main screen, translated.
+* Player Home: Main screen, info popup 1 (Evening), translated.
+* Player Home: Main screen, info popup 2 (Morning), translated.
+* Player Home: Day Over screen, translated.
+* Milestone 4 reached :).
+* Elena: Translated a difference in dialog based on whether it was in the day or night for conversation 6.
+* Town Exit: Go to Dungeon menu option, translated as well as the popup confirmation when choosing it.
+
+Test 24 - 2-02-25
+Changes:
+* Sophia: Conversation 3, translated.
+* Vivi: Conversation 3, translated.
+* Claire: Conversation 3, translated.
+* Fredrick: Conversation 4, translated.
+* New building materials unlocked from Fredrick convo 4, translated.
+* Guido: Conversation 3, translated.
+* Sophia: Dungeon Advice screen, translated.
+* Starting 2 lines used in the 1st fortune telling reading by Sophia changed, due to being re-used in later conversations
+  where what was there did not make sense.
+* Sophia: Dungeon Hints 1 (Dungeons and Monsters), translated.
+* Town info popup 4 (Dungeon Hints), translated.
+* Strategy Notes: Dungeon and Monsters, translated.
+* Sophia: Dungeon Hints 2 (Rating and Depth), translated.
+* Strategy Notes: Rating and Depth, translated.
+* Sophia: Dungeon Hints 3 (Monsters Favorite Dungeons), translated.
+* Strategy Notes: Monsters Favorite Dungeons, translated.
+* Sophia: Dungeon Hints 4 (Compatibility Between Monsters and Dungeons), translated.
+* Strategy Notes: Compatibility Between Monsters and Dungeons, translated.
+* Sophia: Fortune Reading 2, translated.
+* Elena: Conversation 7, translated.
+* Town info popup 5 (Quests), translated.
+* Quest: Pond Harry Gob, translated.
+* Quest Menu option (R.FILE), translated.
+* Journal entry for Gob quest, translated.
+* Switched many uses of "『』" to "“”" after checking what the past games did.
+* Quest Hints menu (Sophia), translated.
+* Sophia: Quest Hints 1 (Pond Harry Gob), translated.
+* Updates to Quest notes for Pond Harry Gob after Quest Hints 1 acquired, translated.
+* Frederick: Conversation 5, translated.
+
+Test 25 - 05-02-25 - Dev Blog video 10 done here.
+Changes:
+* Ruins info popup 11, translated.
+* Ruins info popup 12, translated.
+* Ruins/Dungeon: Key prompt for defending, translated.
+* Feel: Conversation 7, translated.
+* Grey Slime Monster: Money drop, translated.
+* Fang Menu option (Item Menu), translated.
+* Root Material: Black Bat Fang, translated.
+* Root Material: Goblin's Needle, translated.
+* Root Material: Wildcat Claw, translated.
+* Food: Black Bat Thigh, translated.
+* Food: Wildcat Tail, translated.
+* Food: Wild Dog Liver, translated.
+* Applying Material to root screen, translated.
+* Ring: Lead Ring translated as well as the Ring entry for Gear File. Unable to test if translation was successful
+  due to very low drop rate, but should be translated.
+* M.FILE: Beast category, translated.
+* M.FILE: Humanoid category, translated.
+* M.FILE: Insect category, translated.
+* M.FILE: Slime category, translated.
+* All instances of "Harigob" changed to Needle Goblin, as the game itself calls them that in the code.
+* Monster: Needle Goblin, translated.
+* Claire: Conversation 4, translated.
+* Elena: Conversation 8, translated.
+* Frederick: Conversation 6, translated.
+* Guido: Conversation 4, translated.
+* Sophia: Conversation 4, translated.
+* Vivi: Conversation 4, translated.
+* Return spell use confirmation screen, for when in Dungeon, translated.
+* R.LAB Monster Info: Black Bat, translated.
+* R.LAB Monster Info: Ghoul, translated.
+* R.LAB Monster Info: Needle Goblin, translated.
+* R.LAB Monster Info: Poison Bug, translated.
+* R.LAB Monster Info: Slime, translated.
+* R.LAB Monster Info: Stray Dog, translated.
+* R.LAB Monster Info: Wonder Sword, translated.
+* R.LAB Monster Info: Wild Cat, translated.
+* Armor Reinforcement Screen, translated.
+* Armor Reinforcement Screen info popup, translated.
+* Rulebook: Armor Reinforcement Materials, translated.
+* Armor Reinforcement: Wild Dog Fur, translated.
+* Milestone 4, reached :).
+
+Test 26 - 11-02-25 - Dev Blog video 11 done here.
+Changes:
+* Claire: Conversation 5, translated.
+* Elena: Conversation 9, translated.
+* Guido: Conversation 5, translated.
+* Sophia: Conversation 5, translated.
+* Vivi: Conversation 5, translated.
+* Frederick: Conversation 7, translated.
+* Building Material: Water Pond, translated.
+* Renovate Room: Water Pond entry, translated.
+* Claire: Buy Accessory menu option, translated.
+* Claire: Buy Accessory screen, translated.
+* Ring: Red Stone ring, translated.
+* Ring: Blue Stone ring, translated.
+* Ring: Green Stone ring, translated.
+* Ring: Yellow Stone ring, translated.
+* Claire: Sell Root Material menu option, translated.
+* Claire: Sell Root Material screen, translated.
+* Professor: Conversation 1, translated.
+* Guido: Conversation 6, translated.
+* Game introduction sequence, translated.
+* Sophia: Conversation 6, translated.
+* Vivi: Conversation 6, translated.
+* Meal: Dog Grill, translated.
+* Frederick: Conversation 8, translated.
+* Frederick: Conversation 9, translated.
+* Frederick: Conversation 10, translated.
+* Frederick: Conversation 11, translated.
+* Claire: Converstion 6, translated.
+* Claire: Converstion 7, translated.
+* Building Material: 4D Small Room, translated.
+* Building Material: Staircase Kit, translated.
+* Journal and Records screens entries for H-Class, translated.
+* Elena: H-Class permit conversation, translated.
+* Elena: Monster Report 03, translated.
+* Sophia: Fortune Reading 03, translated.
+* Item Menu: Armor Reinforcement Materials menu option, translated.
+* Meal: Black Bat Sausage, translated.
+* Claire: Sell Armor Strengthening Material screen, translated.
+* Root Strengthening Screen: Popup for when trying to apply an incompatible material, translated.
+* Elena: Conversation 10, translated.
+* Milestone 6, reached :).
+
+Test 27 - 28-02-25 - Devblog 13 done here.
+Changes: 
+* Daily Meal message for half star meals, translated.
+* Claire: Conversation 8, translated.
+* Guido: Conversation 7, translated.
+* Guido: Conversation 8, translated.
+* Guido: Conversation 9, translated.
+* Sophia: Conversation 7, translated.
+* Sophia: Conversation 8, translated.
+* Vivi: Conversation 7, translated.
+* Vivi: Conversation 8, translated.
+* Frederick: Conversation 12, translated.
+* Frederick: Conversation 13, translated.
+* Elena: Conversation 11, translated.
+* Elena: Conversation 12, translated.
+* Monster: Maneater, translated.
+* Monster: Spirit, translated.
+* Dungeon: Info popup 07, translated.
+* Feel: Conversation 08, translated.
+* Feel: Conversation 09, translated.
+* Feel: Conversation 10, translated.
+* Feel: Conversation 11, translated.
+* Feel: Conversation 12, translated.
+* Feel: Conversation 13, translated.
+* Feel: Conversation 14, translated.
+* Ring: Fighter Ring, translated.
+* Title Menu option (R.FILE), translated.
+* Title: Fighter, translated.
+* Got new title journal entry, translated.
+* Renovate Room: Staircase, translated.
+* Dungeon: info popup 08, translated.
+* Target info: Stairway to lower or higher level, translated.
+* Dungeon: Up/down prompts for use of staircases, translated.
+* Key Item: Stone Lock, translated.
+* Item Bag: Key prompts when Root or Shield selected, translated.
+* Equipment Screen: Key prompts when Root or Shield selected, translated.
+* Root: Silver Root, translated.
+* Root: Vibration Root, translated.
+* Item Menu: Smithing Materials menu option tool tip, translated.
+* Smithing Materials screen: Info popup, translated.
+* Smithing Material: Tanned Leather, translated.
+* Rulebook: Smithing Materials, translated.
+* Tablet (South Ruins section), translated along with the verse and password that go with it.
+* Guardian Jewel Door, translated.
+* Prompt for leaving Guardian Door Region, translated.
+* Guardian Jewel Device interface, translated.
+* Red Chest, translated, as well as the use of it.
+* Red Statue, translated, as well as the use of it.
+* Dimension Door, translated.
+* Dimension Door interface, translated.
+* Fairy conversation, translated.
+* Journal: Entry about 2F working beginning, translated.
+* Journal: Entry for getting Fairy Orb, translated.
+* Spell: Fairy, translated.
+* Spell: Angel Arrow, stat screen description, translated.
+* Key Item: Fairy Orb, translated.
+* Root Material: Soul Stone, translated.
+* Dungeon: Info popup 10, translated.
+* Dungeon: Info popup 11, translated.
+* Blacksmithing Store: Sell Smithing Materials menu option and screen, translated.
+* Blacksmithing Store: Get Requested Item menu option, translated.
+* Blacksmithing Store: Blacksmithing Request menu option and screens, translated.
+* Armor: Leather Helm, renamed to Leather Head Guard, to more properly match its translation + there is an
+actual Leather Helm in the game.
+* Armor: Leather Armor, changed to Light Armor, to better match actual translation.
+* Armor: Leather Helm, translated.
+* Armor: Leather Armor, translated.
+* Leather Fauld renamed to Light Fauld, to better match actual translation.
+* Leather Fauld, Leather Greaves and Leather Gauntlets, translated.
+* Milestone 7 reached :).
+
+Test 28 - 3-3-25 - Devblog 14 done here.
+Changes: 
+* Feel: Conversation 15, translated.
+* Root: Ironclad Root, translated.
+* Guido: Conversation 10, translated.
+* Blacksmithing Store: Take Forged Item screen, translated, as well as the prompt if going to do a new request
+when forged item has yet to be collected.
+* Build Material: Stone Treasure Room, translated.
+* Frederick: Conversation 15, translated.
+* Town Exit: Dimension Door tool tip, translated.
+* Ruins: Info popup 13, translated.
+* Mystery Dungeon prompt for sending in an Orb character, translated.
+* Renovate Room: Stone Treasure Room entry, translated.
+* Key Item: Demon Orb, translated.
+* Key Item: King Arm, translated.
+* Leo: Conversation 1, translated
+* Stat screen skills for Leo, translated.
+* Journal: Demon orb entry, translated.
+* Vivi: Conversation 9, translated.
+* Quest: Iron Ore, translated.
+* Rulebook: Mystery Dungeon, translated.
+* Elena: Conversation 13, translated.
+* Elena: Conversation 14, translated.
+* Ring: Copper Ring, translated.
+* Milestone 8 reached.
+
+Test 29 - 9-03-25 - Devblog 15 done here.
+Changes:
+* Claire: Conversation 9, translated.
+* Claire: Conversation 10, translated.
+* Elena: Monster report 4, translated.
+* Frederick: Conversation 16, translated.
+* Frederick: Conversation 17, translated.
+* Professor: Conversation 2, translated.
+* Professor: Conversation 3, translated.
+* Sophia: Conversation 9, translated.
+* Sophia: Conversation 10, translated.
+* Vivi: Conversation 10, translated.
+* Building Material: Fruit Tree Room Kit, translated.
+* Building Material: Sun Room Kit, translated.
+* Gear File: Arm category, translated.
+* Monster: Goblin, translated.
+* M.File: Demi-Humans category, translated.
+* Sophia: Monster Hints screen, translated.
+* Sophia: Monster Hints: Poisonous Fruit Tree, translated.
+* Monster: Poisonous Fruit Tree, translated.
+* Monster: Vampire Bat, translated.
+* Check Floor: 1D Small Room, translated.
+* Check Floor: 2D Small Room, translated.
+* Check Floor: Corner Room, translated.
+* Check Floor: Staircase Room, translated.
+* Check Floor: Ruin Corridor, translated.
+* Check Floor: Ruin Elevator, translated.
+* Check Floor: Ruin Small Room, translated.
+* Renovate Room: Fruit Tree Room, translated.
+* Dungeon: Info popup 12, translated.
+* Dungeon: Info popup 13, translated.
+* Dungeon: Open locked door prompt with stone key, translated.
+* Stone Treasure Chest, translated.
+* Renovate Room: Sun Room, translated.
+* Rulebook: Communication, translated.
+* Dimension Door: Tool tip for entering dungeon, translated.
+* Dungeon: Info popup 14, translated.
+* Monster: Black Alraune, translated.
+* Monster: Chimera Bee, translated.
+* Monster: Vampire Bat, translated.
+* Food: Black Alraune Leaves, translated.
+* Root Material: Vampire Fangs, translated.
+* Dungeon: Wooden Fence, translated.
+* Journal: Quest completion text, translated.
+* Milestone 8 reached :)
+
+Test 30 - 17-03-25 - Sneak Peak preview 6 done here.
+Changes:
+* Claire: Conversation 11, translated.
+* Claire: Conversation 12, translated.
+* Claire: Conversation 13, translated.
+* Elena: Conversation 15, translated.
+* Elena: Conversation 16, translated.
+* Elena: Conversation 17, translated.
+* Elena: Conversation 18, translated.
+* Elena: Conversation 19, translated.
+* Elena: Monster Report 05, translated.
+* Feel: Conversation 16, translated.
+* Frederick: Conversation 18, translated.
+* Frederick: Conversation 19, translated.
+* Frederick: Conversation 20, translated.
+* Frederick: Conversation 21, translated.
+* Frederick: Conversation 22, translated.
+* Frederick: Conversation 23, translated.
+* Frederick: Conversation 24, translated.
+* Frederick: Conversation 25, translated.
+* Guido: Conversation 13, translated.
+* Guido: Conversation 14, translated.
+* Guido: Conversation 15, translated.
+* Guido: Conversation 16, translated.
+* Guido: Conversation 17, translated.
+* Guido: Conversation 18, translated.
+* Professor: Conversation 4, translated.
+* Sophia: Conversation 11, translated.
+* Sophia: Conversation 12, translated.
+* Sophia: Dungeon Hints topic 5, Protective Influences, translated.
+* Sophia: Quest Hints: Marble Slime, translated.
+* Vivi: Conversation 11, translated.
+* Vivi: Conversation 12, translated.
+* Vivi: Conversation 13, translated.
+* Strategy Notes: Protective Influences, translated.
+* Dungeon: Stone Door, translated.
+* Dungeon: Guest Room Box, translated.
+* Dungeon: "Got nothing" screen notification, translated.
+* Dungeon: Info popup 15, translated.
+* Dungeon: Info popup 16, translated.
+* Player: Bow: Rapid Attack, translated.
+* Player: Long Sword: Flash, translated.
+* Player: Long Sword: Jump Slash, translated.
+* Armor Reinforcement Material: Boar Fur, translated.
+* Monster: Boar, translated.
+* Monster: Goblin, R.LAB info, translated.
+* Building Material: Long Room, translated.
+* Building Material: Prayer Room, translated.
+* Building Material: Storage Room, translated.
+* Building Material: Trash Dump Kit, translated.
+* Weapon: Battle Axe, translated.
+* Gear File: Axe category, translated.
+* Gear File: Bracelet category, translated.
+* Quest: Marble Slime, translated.
+* Quest: Marble Slime: Sophia extra hints, translated.
+* Ring: Prominent, translated.
+* Title: Prominent, translated.
+* Food Ingredient: Maneater Leaf, translated.
+* Food Ingredient: Pork, translated.
+* Renovate Room: Basic 2D Small Room, translated.
+* Renovate Room: Basic Corner Room, translated.
+* Renovate Room: Basic Long Room, translated.
+* Renovate Room: Prayer Room, translated.
+* Renovate Room: Storage Room, translated.
+* Renovate Room: Trash Dump Kit, translated.
+* Check Floor: Bedrock, translated.
+* Check Floor: Ruin Hall, translated.
+* Check Floor: Upper Stairway, translated.
+* Meal: Boar Hamburger, translated.
+* Meal: Nourishing Leaf Soup, translated.
+* Daily Meal: Message for leaf soup, translated.
+* Armor: Lead Bangle, translated.
+* Milestone 9 reached :).
+
+Test 31 - 19-03-25
+Changes:
+* Elena: Conversation 21, translated.
+* Elena: Conversation 22, translated.
+* Elena: Conversation 23, translated.
+* Frederick: Conversation 26, translated.
+* Frederick: Conversation 27, translated.
+* Guido: Conversation 19, translated.
+* Leo: Conversation 2, translated.
+* Professor: Conversation 5, translated.
+* Armor Reinforcement Material: Bee Wings, translated.
+* Weapon: Club, translated.
+* Gear File: Club category, translated.
+* Milestone 10 reached :).
+
+Test 32 - 27-03-25
+Changes: 
+* Elena: Conversation 24, translated.
+* Elena: Conversation 25, translated.
+* Elena: Conversation 26, translated.
+* Feel: Conversation 17, translated.
+* Feel: Conversation 18, translated.
+* Frederick: Conversation 28, translated.
+* Guido: Conversation 20, translated.
+* Professor: Conversation 6, translated.
+* Professor: Conversation 7, translated.
+* Sophia: Conversation 13, translated.
+* Sophia: Fortune Reading 4, translated.
+* Monster: Bandit, translated.
+* Player: Club: Discard Attack, translated.
+* Armor: Cone, translated.
+* Ruins: Return spell prompt, translated.
+* Rulebook: Dungeon: Basic Operations, translated.
+* Rulebook: Dungeon: Return to Town, translated.
+* Rulebook: Dungeon: Ruins, translated.
+* Rulebook: Build Dungeon: Area Characteristics, translated.
+* Rulebook: Build Dungeon: Area Impacts, translated.
+* Rulebook: Build Dungeon: Treasure Room, translated.
+* Rulebook: Battle Action: Battle Operation, translated.
+* Rulebook: Battle Action: Orb Character, translated.
+* Rulebook: Item: Item Bag, translated.
+* Rulebook: Item: Key Items, translated.
+* Rulebook: Item: Equipment: Weapons, translated.
+* Rulebook: Item: Equipment: Armor & Accessories, translated.
+* Rulebook: Item: Equipment: Special Effects, translated.
+* Rulebook: Item: Equipment: Orb Character Equipment, translated.
+* Rulebook: Stats: Basic Attributes, translated.
+* Rulebook: Stats: Weapon Abilities, translated.
+* Rulebook: Stats: Armor Abilities, translated.
+* Rulebook: Stats: AP Attacks, translated.
+* Rulebook: Stats: Condition, translated.
+* Rulebook: Stats: Orb Gauge, translated.
+* Rulebook: Stats: Status Change, translated.
+* Rulebook: R.FILE, translated.
+* Milestone 11 reached :).
+
+Test 33 - 2-04-25 - Dev blog 18 done at this point
+Changes: 
+* Building Material: 2D Medium Room, translated.
+* Building Material: Attribute Balance Kit, translated.
+* Building Material: Garden, translated.
+* Building Material: Weathervane Kit, translated.
+* Building Material: Wind Corridor Kit, translated.
+* Elena: Conversation 27, translated.
+* Elena: Conversation 28, translated.
+* Elena: Conversation 29, translated.
+* Frederick: Conversation 31, translated.
+* Frederick: Conversation 32, translated.
+* Frederick: Conversation 33, translated.
+* Frederick: Conversation 34, translated.
+* Professor: Conversation 8, translated.
+* Professor: Conversation 9, translated.
+* Professor: Conversation 10, translated.
+* Professor: Conversation 11, translated.
+* Professor: Conversation 12, translated.
+* Sophia: Quest Hints 4, translated.
+* Sophia: Monster Hints 2, translated.
+* Sophia: Conversation 14, translated.
+* Sophia: Conversation 15, translated.
+* Sophia: Dungeon Hints - Topic 6 - Weathervane, translated.
+* Sophia: Dungeon Hints - Topic 7 - Habitat Level, translated.
+* Vivi: Conversation 14, translated.
+* Vivi: Conversation 15, translated.
+* Quest: Weasel's Scythe, translated.
+* Quest: Weasel's Scythe, additional Sophia quest reading info, translated.
+* Weapon: Rapier, translated.
+* Armor: Bandit Fold, translated.
+* Armor: Bronze Shield, translated.
+* Armor: Jade Bangle, translated.
+* Renovate Corridor: Button promps for certain floor types, translated.
+* Renovate Room: Attribute Balance Kit, translated.
+* Renovate Room: Basic 4D Small Room, translated.
+* Renovate Room: Basic 2D Medium Room, translated. 
+* Renovate Room: Garden, translated.
+* Renovate Room: Weathervane, translated (for all 4 directions).
+* Renovate Corridor: Wind Corridor, translated.
+* Dungeon: Not having stone key, to open treasure room prompt, translated.
+* Dungeon: Info popup 17, translated.
+* Dungeon: Weathervane Unlocked screen prompt, translated.
+* Dungeon: Wind Door, translated.
+* Monster: Cave Snake, translated.
+* Monster: Grass Bug, translated.
+* Monster: Grass Slime, translated.
+* Monster: Green Alraune, translated.
+* Monster: Hold Plant, translated.
+* Monster: Kobold, translated.
+* Monster: Rafflesia, translated.
+* Check floor: Ruin Ascending Room (Wind), translated.
+* Player: Club: Repel, translated.
+* Feel: Magic: Water, translated.
+* Leo: Leo's Equipment, translated.
+* Strategy Notes: Habitat Level, translated.
+* Strategy Notes: Weathervane, translated.
+* Root Material: Wind Insect Wings, translated.
+* Food: Green Alraune Leaves, translated.
+* Food: Snake Oil, translated.
+* Meal: Fried Tail, translated.
+* Meal: Leaf Biscuit, translated.
+* Milestone 12 reached :).
+
+Test 34 - 12-04-25 - Devblog 19 done here
+Changes: 
+* Quest: Cave Snake Skin, translated.
+* Quest: Cave Snake Skin: Additional Info, translated.
+* Elena: Conversation 30, translated.
+* Elena: Conversation 31, translated.
+* Elena: Made changes to H-Class permit conversation, and conversations after, due to an inaccuracy discovered
+(that it wasn't 15+ class A monsters needed for G-Class, but was 15 standard and 1 class A monster).
+* Elena: G-Class Permit convo, translated.
+* Professor: Conversation 13, translated.
+* Professor: Conversation 14, translated.
+* Professor: Conversation 15, translated.
+* Feel: Conversation 19, translated.
+* Frederick: Conversation 35, translated.
+* Frederick: Conversation 36, translated.
+* Frederick: Conversation 37, translated.
+* Sophia: Monster Hints: Jellyman, translated.
+* Sophia: Quest Hints: Cave Snake Skin, translated.
+* Vivi: Conversation 16, translated.
+* Vivi: Conversation 17, translated.
+* Ring: Emerald Ring, translated.
+* Root Material: Snake Fang, translated.
+* Root Material: Wildcat Claw: Description changed, as that same one is used by other materials as well.
+* Journal: Entry for learning a new magic spell, translated.
+* Journal: Entry for getting G-Class permit, translated.
+* Player: Bow: Triple Shot, translated.
+* Player: Magic: Cyclone, translated.
+* Player: Magic: Speed, translated.
+* Player Home: Letter 02, translated.
+* Feel: Magic: Water, translated (on magic screen).
+* Monster: Bronze Armor, translated.
+* Monster: Jellyman: Sopphia details, translated.
+* Monster: Kamaitachi: Research info, translated.
+* Monster: Rafflesia: Research info, translated.
+* Item: Magic Juice, translated.
+* Dungeon: Holy Door, translated.
+* Dungeon: Kobold Flag, translated.
+* Weapon: Long Sword, translated.
+* Armor: Bandit Mail, translated.
+* Armor: Leather Buckler, translated.
+* Food Ingredient: Rafflesia Nectar, translated.
+* Record Screen: G-Class permit entry, translated.
+* Title: Dungeon Maker, translated.
+* Building Material: Fountain Kit, translated.
+* Building Material: Moon Room, translated.
+* Renovate Room: Fountain, translated.
+* Renovate Room: Moon Room, translated.
+
+Test 35 - 20-04-25 - Devblog 20 done here
+Changes:
+* Frederick: Conversation 38, translated.
+* Sophia: Dungeon Hints: Topic 8: High Habitat level, translated.
+* Strategy Notes: High Habitat Level, translated.
+* Dimension Door: Weathervane prompt when attempting to open from locked side, translated.
+* Butterfly conversation, translated.
+* Player: Club: Jump Hit, translated.
+* Claire: Conversation 14, translated.
+* Elena: Conversation 32, translated.
+* Elena: Conversation 33, translated.
+* Elena: Conversation 34, translated.
+* Feel: Conversation 20, translated.
+* Feel: Skill: Wave Motion, translated
+* Fire Root Spirit: Conversation 1, translated.
+* Frederick: Conversation 39, translated.
+* Leo: Skill: Elephant Swing, translated.
+* Player: Magic: Shield, translated.
+* Rose: Conversation 01, translated.
+* Rose: Conversation 02, translated.
+* Rose: Skill: Whip, translated.
+* Rose: Skill: Cross Hit, translated.
+* Rose: Skill: Blow Kiss, translated.
+* Rose: Magic: Shadow Bomb, translated.
+* Sophia: Quest Hints - Medicinal Plant, translated.
+* Vivi: Conversation 18, translated.
+* Armor Reinforcement Material: Mountain Snake Skin, translated.
+* Root Material: Mountain Snake Fang, translated.
+* Armor Reinforcement Material: Small Spider Silk, translated.
+* Ring: Snake Ring, translated.
+* Monster: Hold Plant, R.LAB info translated.
+* Monster: Mountain Snake, translated.
+* Monster: Poisonous Fruit Tree, R.LAB info translated.
+* Monster: Small Spider, translated.
+* Dungeon: Prompt of not being able to use magic, when silenced, translated.
+* Armor: Robe, translated.
+* Weapon: Longbow, translated.
+* Weapon: Poison Dagger, translated.
+* Food Ingredient: Hold Plant Seeds, translated.
+* Smithing Material: Poisonous Amber, translated.
+* Key Item: Dreamer Orb, translated.
+* Key Item: Shield Orb, translated.
+* Key Item: Thorn Whip, translated.
+* Ruins: Dark Door, translated.
+* Ruins: Fire Door, translated.
+* Ruins: Fire Root Spirit, translated.
+* Ruins: Moon Door, translated.
+* Ruins: Sun Door, translated.
+* Ruins: Screen prompts for the 4 closed element doors, translated.
+* Journal: Entry on getting Dream Orb, translated.
+* Journal: Entry on getting Shield Orb, translated.
+* Quest: Medicinal Herbs, translated.
+* Quest: Medicinal Herbs, additional info translated.
+
+Test 36 - 4-05-25 - Devblog 21 done here
+Changes:
+* Ruins: Magic Wind Hole, translated.
+* Ruins: Magic Wind Hole entry prompt, translated.
+* Ruins: Prompt to send in Rose to Mystery Dungeon, translated.
+* Ruins: Wind Door prompt (lower left section), translated.
+* Ruins: Wind Root Spirit, translated.
+* Player: Bow: Pursuit, translated.
+* Player: Club: Dragonfly Hit, translated.
+* Player: Magic: Sylph, translated.
+* Elena: Conversation 35, translated.
+* Elena: Conversation 36, translated.
+* Elena: Conversation 37, translated.
+* Elena: Conversation 38, translated.
+* Elena: Conversation 39, translated.
+* Elena: Conversation 40, translated.
+* Feel: Conversation 21, translated.
+* Feel: Conversation 22, translated.
+* Feel: Conversation 23, translated.
+* Feel: Skill: Clear, translated.
+* Feel: Magic: Rock, translated.
+* Frederick: Conversation 40, translated.
+* Frederick: Conversation 41, translated.
+* Frederick: Conversation 42, translated.
+* Frederick: Conversation 43, translated.
+* Frederick: Conversation 44, translated.
+* Frederick: Conversation 45, translated.
+* Frederick: Conversation 46, translated.
+* Player: Bow: Double Shot, translated.
+* Player: Bow: Demon Shot, translated.
+* Rose: Skill: Turnwhip, translated.
+* Sophia: Conversation 16, translated.
+* Sophia: Conversation 17, translated.
+* Sophia: Dungeon Hints - Topic 9: Attribute Influence, translated.
+* Sophia: Quest Hints - Black Wolf, translated.
+* Sophia: Quest Hints - Black Boar Meat, translated.
+* Sophia: Quest Hints - Cruel Soul Stone, translated.
+* Vivi: Conversation 19, translated.
+* Wind Ruin: Ancient Ruins Transfer Point, translated.
+* Wind Ruin: Prompt to return back to Ruins, translated.
+* Wind Ruin: Sylph, translated.
+* Key Item: Wind Spirit Orb, translated.
+* Sylph conversation, translated.
+* Root: Wind Root, translated.
+* Wind Root Spirit: Conversation 1, translated.
+* Wind Root Spirit: Conversation 2, translated.
+* Wind Root Spirit: Conversation 3, translated.
+* Ring: Hi-Master Ring, translated.
+* Ring: Versatile Ring, translated.
+* Title: Hi-Master, translated.
+* Letter 03, translated.
+* Journal: Entry about getting Sylph orb, translated.
+* Armor: Bandit Mask, translated.
+* Quest: Black Wolf, translated.
+* Quest: Black Boat Meat, translated.
+* Quest: Black Boat Meat, Sophia Info translated.
+* Quest: Cruel Soul Gem, translated.
+* Quest: Cruel Soul Gem, Sophia Info translated.
+* Monster: Black Boar, translated.
+* Monster: Cold Heart, translated.
+* Monster: Material category, translated.
+* Monster: Lava Gargoyle, translated.
+* Monster: Lizard Man, translated.
+* Monster: Orc, translated.
+* Monster: Snowman, translated.
+* Monster: Spark Bug, translated.
+* Monster: Wild Goblin, translated.
+* Monster: Wolf, translated.
+* Monster: Wolf, R.LAB Info translated.
+* Monster: Wood Gargoyle, translated.
+* Building Material: Cold Room, translated.
+* Building Material: Forest Road, translated.
+* Building Material: Ice Cave, translated.
+* Smithing Material: Fire Core, translated.
+* Smithing Material: Wind Core, translated.
+* Armor Reinforcement Material: Poisonous Tree Bark, translated.
+* Renovate Corridor: Ice Cave, translated.
+* Renovate Corridor: Forest Road, translated.
+* Removate Room: Cold Room, translated.
+* Weapon: Sabre, translated.
+* Weapon: Fire Bow, translated.
+* Check Floor: 4 Door Small Room, translated.
+* Armor: Copper Bangle, translated.
+* Armor: Lava Shield, translated.
+* Armor: Round Shield, translated.
+* Root Material: Wolf Fang, translated.
+* Food Ingredient: Wolf Fillet, translated.
+* Strategy Notes: Attribute Influence, translated.
+
+Test 37 - 19-05-25 - Devblog 22 done here
+Changes:
+* Building Material: Ice House, translated.
+* Building Material: Recovery Room, translated.
+* Elena: Conversation 41, translated.
+* Elena: F-Class permit conversation, translated.
+* Elena: Monster Report 08, translated.
+* Feel: Conversation 24, translated.
+* Feel: Conversation 25, translated.
+* Feel: Conversation 26, translated.
+* Feel: Conversation 27, translated.
+* Feel: Magic: Fireball, translated.
+* Feel: Magic: Rock, translated (Magic screen).
+* Feel: Skill: Blade Dance, translated.
+* Fire Root Spirit: Conversation 3, translated.
+* Frederick: Conversation 47, translated.
+* Frederick: Conversation 48, translated.
+* Frederick: Conversation 49, translated.
+* Guido: Conversation 21, translated.
+* Leo: Skill: Dragon Uppercut, translated.
+* Player: Magic: Ice, translated.
+* Player: Magic: Undine, translated.
+* Orb Character: Equipment Screen: Root button prompts, translated.
+* Rose: Magic: Dark Ray, translated.
+* Sophia: Dungeon Hints - Topic 10: Floor Attributes & Magic Holes, translated.
+* Sophia: Dungeon Hints - Topic 11: Multiple Compatibility Conditions, translated.
+* Sophia: Fortune Reading 05, translated.
+* Vivi: Conversation 20, translated.
+* Undine: Conversation, translated.
+* Water Root Spirit conversation 1, translated.
+* Water Root Spirit conversation 2, translated.
+* Water Root Spirit conversation 3, translated.
+* Guardian Door: Barrier blocked prompt, translated.
+* Guardian Door: Target info: Barrer, translated.
+* Food Ingredient: Blue Bat Thigh, translated.
+* Food Ingredient: Toad Meat, translated.
+* Food Ingredient: Wolf Fillet, translated.
+* Meal: Wolf Steak, translated.
+* Renovate Room: Ice House, translated.
+* Renovate Room: Recovery Room, translated.
+* Dungeon: Target Info: Ice Gargoyle Statue, translated.
+* Dungeon: Target Info: Recovery Point, translated.
+* Dungeon: Recover button prompt, when in a recovery room, translated.
+* Root Material: Blue Bat Fang, translated.
+* Root Material: Cold Heart Stone, translated.
+* Root Material: Fire Bug Wing, translated.
+* Root Material: Ice Bug Wing, translated.
+* Root Material: Water Devil Stone, translated.
+* Root: Fire Root, translated.
+* Root: Ice Root, translated.
+* Armor: Bronze Glove, translated.
+* Armor: Bronze Greaves, translated.
+* Armor: Bronze Helmet, translated.
+* Armor: Orc Loincloth, translated.
+* Armor: Lizard Armor, translated.
+* Armor: Lizardman Feather Ornament, translated.
+* Armor: Lizard Fold, translated.
+* Armor: Scale Fold, translated.
+* Armor: Scale Mail, translated.
+* Ruins: Water Door, translated.
+* Ruins: Water Ruins entry prompt, translated.
+* Ruins: Target Info: Magic Water Hole, translated.
+* Ruins: Target Info: Water Root Spirit, translated.
+* Ruins: Magic screen button prompts translated.
+* Ruins: Magic screen via shortcut menu, button prompts translated.
+* Water Ruin: Target Info: Undine, translated.
+* Key Item: Water Spirit Orb, translated.
+* Key Item: Witch Robe, translated.
+* Journal: Entry about getting the water orb, translated.
+* Journal: Entry for getting F-Class, translated.
+* Monster: Blue Bat, translated.
+* Monster: Black Bat renamed from "BLBAT" to "BLKBT" due to align better with the other colored types.
+* Monster: Black Boar: R.LAB Info, translated.
+* Monster: Blizzard Bug, translated.
+* Monster: Bronze Armor: R.LAB Info, translated.
+* Monster: Cold Heart: R.LA Info, translated.
+* Monster: Ice Gargoyle, translated.
+* Monster: Jellyman: R.LAB Info, translated.
+* Monster: Leader Kobold, translated.
+* Monster: Snowman: R.LAB Info, translated.
+* Monster: Toad, translated.
+* Weapon: Bone Spear, translated.
+* Weapon: Frozen Meat, translated.
+* Weapon: Hand Axe, translated.
+* Weapon: Long Axe, translated.
+* Strategy Notes: Floor Attributes & Magic Holes, translated.
+* Strategy Notes: Multioe Compatibility Condiitons, translated.
+* Record Screen: F-Class permit entry, translated.
+
+Test 38 - 02-06-25 - Devblog 23 done here
+Changes:
+* Bern: Conversation 1, translated.
+* Bern: Skill: Axe Boomerang, translated.
+* Bern: Skill: Axe Swing, translated.
+* Bern: Skill: Backhand, translated.
+* Bern: Skill: Stone Fist, translated.
+* Elena: Conversation 42, translated.
+* Elena: Conversation 43, translated.
+* Elena: Conversation 44, translated.
+* Elena: Conversation 45, translated.
+* Elena: Conversation 46, translated.
+* Elena: Conversation 47, translated.
+* Elena: Conversation 48, translated.
+* Elena: Monster Report 09, translated.
+* Feel: Sky Shot, translated.
+* Feel: Conversation 28, translated.
+* Frederic: Conversation 51, translated.
+* Frederic: Conversation 52, translated.
+* Frederic: Conversation 53, translated.
+* Frederic: Conversation 54, translated.
+* Frederic: Conversation 55, translated.
+* Frederic: Conversation 56, translated.
+* Frederic: Conversation 57, translated.
+* Frederic: Conversation 58, translated.
+* Frederic: Conversation 59, translated.
+* Player: Skill: Extreme Aim Shot, translated.
+* Professor: Conversation 16, translated.
+* Sophia: Conversation 18, translated.
+* Sophia: Conversation 19, translated.
+* Sophia: Conversation 20, translated.
+* Sophia: Dungeon Hints: Topic 12: The Influence of Holiness & Death, translated.
+* Sophia: Fortune Reading 06, translated.
+* Sophia: Monster Hint 4: Skull Dragon, translated.
+* Sophia: Quest Hints - Quest 10: Bad Monk, translated.
+* Monster: Black Orc, translated.
+* Monster: Fallen Priest, translated.
+* Monster: Skeleton, translated.
+* Monster: Skull Dragon, translated.
+* Monster: Skull Dragon: R.LAB Info, translated.
+* Monster: Wild Dog, translated.
+* Building Material: Bedroom Kit, translated.
+* Building Material: Bone Dump, translated.
+* Building Material: Crypt, translated.
+* Building Material: Dark Room, translated.
+* Building Material: Guardian Gem Room, translated.
+* Building Material: Stone Corridor, translated.
+* Building Mterial: Stone Figure Gate Kit, translated.
+* Building Material: Swamp Road Kit, translated.
+* Renovate Room: Bedroom Kit, translated.
+* Renovate Room: Bone Dump, translated.
+* Renovate Room: Crypt, translated.
+* Renovate Room: Dark Room, translated.
+* Renovate Room: Guardian Gem Room, translated.
+* Renovate Room: Sun Room and Moon Room's description updated to better reflect what the rooms do.
+* Weapon: Blizzard Bow, translated.
+* Weapon: Blunt Mace, translated.
+* Weapon: Broadsword, translated.
+* Weapon: Lava Sword, translated.
+* Weapon: Light Axe, translated.
+* Weapon: Vorpal Blade, translated.
+* Key Item: Dwarf Leather Armor, translated.
+* Key Item: Dwarf Orb, translated.
+* Key Item: Guardian Orb, translated.
+* Equipment Screen: Bernhard's equipment title, translated.
+* Journal: Entry about getting Dwarf Orb, translated.
+* Dimension Door: Prompt asking to send in Bern, translated.
+* Ring: Aura Ring, translated.
+* Ring: Bone Ring, translated.
+* Ring: Cursed Ring, translated.
+* Ring: Iron Ring, translated.
+* Ring: Monk's Ring, translated.
+* Armor Reinforcement Material: Black Boar Fur, translated.
+* Armor Reinforcement Material: Wild Dog Fur, translated.
+* Root Material: Snow Devil Stone, translated.
+* Smithing Material: Water Core, translated.
+* Armor: Old Boots, translated.
+* Armor: Priests Robe, translated.
+* Armor: Round Shield, changed to Round Shield due to a mistranslation.
+* Armor: Round Shield (the actual round shield), translated.
+* Quest: Bad Monk, translated.
+* Quest: Bad Monk: Sophia additional info, translated.
+* Quest: Yellow Alraune Leaves, translated.
+* Wild Dog Liver changed to Dog Liver and Wild Dog Fur changed to Dog Fur, as there is another dog breed called
+Wild Dog, where as those entries were for the Stray Dog.
+* Meal: Sauteed Black Boar Meat With Cigars, translated.
+* Strategy Notes: The Influence of Holiness & Death, translated.
+* Player Home: Letter 04, translated.
+* Root: Mushroom Root, translated.
+* Food Ingredient: Wild Dog Belly, translated.
+
+Test 39 - 14-06-25 - Devblog 24 done here
+Changes:
+* Bern: Skill: Headbutt, translated.
+* Bern: Skill: Split, translated.
+* Earth Root Spirit Conversation 1, translated.
+* Earth Root Spirit Conversation 2, translated.
+* Earth Root Spirit Conversation 3, translated.
+* Elena: Conversation 49, translated.
+* Elena: Conversation 50, translated.
+* Elena: E-Class permit conversation, translated.
+* Elena: Monster report 10, translated.
+* Feel: Conversation 29, translated.
+* Feel: Conversation 30, translated.
+* Feel: Conversation 31, translated.
+* Feel: Skill: Blessings of Nature, translated.
+* Feel: Skill: Torrent of Power, translated.
+* Frederick: Conversation 60, translated.
+* Frederick: Conversation 61, translated.
+* Frederick: Conversation 62, translated.
+* Frederick: Conversation 63, translated.
+* Gnome conversation, translated.
+* Leo: Conversation 03, translated.
+* Leo: Skill: Kong Hammer, translated.
+* Player: Extreme Rapid Fire, translated.
+* Player: Magic: Gnome, translated.
+* Player: Magic: Hard Rock, translated.
+* Rose: Magic: Aroma Refresh, translated.
+* Rose: Skill: Rose Dance, translated.
+* Sophia: Conversation 21, translated.
+* Sophia: Conversation 22, translated.
+* Sophia: Fortune Reading 07, translated.
+* Sophia: Quest Hints: Citrine Bracelet, translated.
+* Vivi: Conversation 21, translated.
+* Vivi: Conversation 22, translated.
+* Vivi: Conversation 23, translated.
+* Armor: Ancient Gauntlet, translated.
+* Armor: Citrine Bracelet, translated.
+* Armor: Priests Hat, translated.
+* Weapon: Bronze Spear, translated.
+* Key Item: Earth Spirit Orb, translated.
+* Key Item: King Arm renamed to Sea Arm, as after discovering more Leo gear, this wouldn't work.
+* Renovate Corridor: Swamp Road, translated.
+* Renovate Room: Stone Figure Gate, translated.
+* Renovate Room: Stone Figure Hall, translated.
+* Check Floor: Ruins Ascending Room (Earth), translated.
+* Monster: Bandit Head, translated.
+* Monster: Cave Cat, translated.
+* Monster: Earth Element, translated.
+* Monster: Giant Worm, translated.
+* Monster: Giant Worm: R.LAB Info, translated.
+* Monster: Muscle Goblin, translated.
+* Monster: Rock Bug, translated.
+* Monster: Sand Slime, translated.
+* Monster: Sand Slime: R.LAB info, translated.
+* Monster: Sand Worm, translated.
+* Monster: Skeleton, R.LAB info, translated.
+* Monster: Stone Gargoyle, translated.
+* Monster: Yellow Alraune, translated.
+* Monster: Yellow Alraune: R.LAB Info, translated.
+* Monster: Water Element, translated.
+* Quest: Citrine Bracelet, translated.
+* Quest: Citrine Bracelet, Sophia additional info, translated.
+* Building Material: Stone Figure Hall Kit, translated.
+* Root: Earth Root, translated.
+* Root Material: Cave Cat Claw, translated.
+* Root Material: Rock Bug Wing, translated.
+* Root Material: Sand Worm Fang, translated.
+* Root Material: Skull Dragon Fang, translated.
+* Ruins: Earth door prompt, translated.
+* Ruins: Magic Earth Hole entry prompt, translated.
+* Ruins: Magic Earth Hole closed prompt, translated.
+* Ruins: Tablet 2 convo, translated.
+* Ruins: Targetting: Earth Door, translated.
+* Ruins: Targetting: Earth Root Spirit, translated.
+* Ruins: Targetting: Magic Earth Hole, translated.
+* Dungeon: Inventory full notification, translated.
+* Dungeon: Inventory full prompt when attempting to open a chest (that has an item), translated.
+* Dungeon: Targetting: Bedroom Box, translated.
+* Dungeon: Targetting: Gargoyle Statue, translated.
+* Earth Ruins: Targetting: Gnome, translated.
+* Journal: Entry about getting Earth Orb, translated.
+* Journal: Entry for getting E-Class permit, translated.
+* Food Ingredient: Black Boar Meat, translated.
+* Food Ingredient: Cave Cat Liver, translated.
+* Food Ingredient: Yellow Alraune Leaves, translated.
+* Meal: Yellow Cookie, translated.
+* Monster File: Category: Spirit, translated.
+* Player Home: Prompt for when choosing to eat yellow cookie, translated.
+* Item: Magic Nectar, translated.
+* Ring: Topaz Ring, translated.
+* Record Screen: E-Class, translated.
+
+Test 40 - 26-06-25 - Devblog 25 done here
+Changes:
+* Armor: Chain Fold, translated.
+* Armor: Crest Shield, translated.
+* Armor: Golden Eagle Bracelet, translated.
+* Armor: Pumpkin Head, translated.
+* Armor: White Hood, translated.
+* Weapon: Bastard Sword, translated.
+* Weapon: Ice Sword, translated.
+* Weapon: Rock Buster, translated.
+* Weapon: Spiked Club, translated.
+* Ring: Angel Ring, translated.
+* Ring: Mighty Arm Ring, translated.
+* Ruins: Targetting: Red Orb, translated.
+* Ruins: Targetting: Blue Orb and Green Orb renamed from G.Orb to G。Orb and from B.Orb to B。Orb
+for consistency.
+* Key Item: Pocket Watch, translated.
+* Key Item: Winged Beast Orb, translated.
+* Smithing Material: Broken Iron Armor, translated.
+* Smithing Material: Earth Crystal, translated.
+* Smithing Material: Wind Crystal, translated.
+* Gryphin: conversation 01, translated.
+* Gryphin: conversation 02, translated.
+* Quest: Pocket Watch, translated.
+* Quest: Pocket Watch: Additional Info, translated.
+* Quest: Pumpkin Leader, translated.
+* Quest: Pumpkin Leader: Additional Info, translated.
+* Building Material: 1 door medium room, translated.
+* Building Material: Bar Kit, translated.
+* Building Material: Field Kit, translated.
+* Renovate Room: Bar, translated.
+* Renovate Room: Basic 1D Medium Room, translated.
+* Renovate Room: Field, translated.
+* Bern: Skill: Hurricane, translated.
+* Claire: Conversation 15, translated.
+* Elena: Conversation 51, translated.
+* Elena: Conversation 52, translated.
+* Elena: Conversation 53, translated.
+* Elena: Conversation 54, translated.
+* Grif: Skill: Eagle Claw, Beak and Holy Breath, translated.
+* Feel: Conversation 32, translated.
+* Frederick: Conversation 64, translated.
+* Frederick: Conversation 65, translated.
+* Frederick: Conversation 66, translated.
+* Frederick: Conversation 67, translated.
+* Frederick: Conversation 68, translated.
+* Leo: Skill: Perfect Guard, translated.
+* Leo: Skill: Sea Quake, translated.
+* Player: Skill: Ascend, translated.
+* Player: Skill: Extreme Triple Shot, translated.
+* Player: Skill: Meteor Thrust, translated.
+* Player: Skill: Spiral Slash, translated.
+* Professor: Conversation 17, translated.
+* Rose: Magic: Demon Blow, translated.
+* Rose: Skill: Devil's Fork, translated.
+* Sophia: Monster Hints: Giant Moth, translated.
+* Sophia: Quest Hints - Pocket Watch, translated.
+* Sophia: Quest Hints - Pumpkin Leader, translated.
+* Monster: Giant Moth, translated.
+* Monster: Giant Moth: R.LAB Info, translated.
+* Monster: Goblin Shaman, translated.
+* Monster: Goblin Shaman: R.LAB Info, translated.
+* Monster: Kentauros, translated.
+* Monster: Poison Alraune, translated.
+* Monster: Pumpkin Kobold, translated.
+* Monster: Pumpkin Kobold: R.LAB info, translated.
+* Monster: Wind Element, translated.
+* Journal: Entry about getting Winged Beast Orb, translated.
+* Root Material: Giant Worm Fang, translated.
+* Dimension Door: Option to Save Dungeon Data and strategy info, translated.
+* Food Ingredient: Poisonous Alraune Leaves, translated.
+* Meal: Steamed Liver Leaves, translated.
+* Letter 05, translated.
+* Title: Family Chef, translated.
+
+Test 40 - 11-07-25 - Devblog 26 done here
+Changes:
+* Bern: Skill: Dynamite, translated.
+* Bern: Skill: Earthquake, translated.
+* Blue Fairy conversation, translated.
+* Elena: Converstion 55, translated.
+* Elena: Converstion 56, translated.
+* Elena: Converstion 57, translated.
+* Elena: Converstion 58, translated.
+* Elena: Converstion 59, translated.
+* Elena: Converstion 60, translated.
+* Elena: Converstion 61, translated.
+* Elena: Converstion 62, translated.
+* Elena: Converstion 63, translated.
+* Elena: D-Class permit conversation, translated.
+* Elena: Monster Report 11, translated.
+* Feel: Conversation 33, translated.
+* Feel: Conversation 34, translated.
+* Feel: Conversation 35, translated.
+* Feel: Magic: Star Call, translated.
+* Frederick: Conversation 69, translated.
+* Frederick: Conversation 70, translated.
+* Frederick: Conversation 71, translated.
+* Frederick: Conversation 72, translated.
+* Frederick: Conversation 73, translated.
+* Frederick: Conversation 74, translated.
+* Frederick: Conversation 75, translated.
+* Frederick: Conversation 76, translated.
+* Frederick: Conversation 77, translated.
+* Guido: Conversation 22, translated.
+* Guido: Conversation 23, translated.
+* Player: Magic: Barrier, translated.
+* Player: Magic: Flame, translated.
+* Player: Magic: Salamander, translated.
+* Professor: Conversation 18, translated.
+* Rose: Magic: Death Wish, translated.
+* Salamander conversation, translated.
+* Sophia: Conversation 23, translated.
+* Sophia: Conversation 24, translated.
+* Sophia: Monster Hints - Dusty Slime, translated.
+* Sophia: Quest Hints - Fire Hare's Teeth, translated.
+* Sophia: Quest Hints - Ravenous Orc, translated.
+* Vivi: Conversation 24, translated.
+* Vivi: Conversation 25, translated.
+* Armor: Bandit Head Mask, translated.
+* Armor: Centaur's Shield, translated.
+* Armor: Chain Helm, translated.
+* Armor: Chain Mail, translated.
+* Armor: Gifted Armor, translated.
+* Armor: Gifted Fold, translated.
+* Armor: Gifted Gloves, translated.
+* Armor: Gifted Helm, translated.
+* Armor: Gifted Shoes, translated.
+* Armor: Iron Fold, translated.
+* Armor: Iron Gloves, translated.
+* Armor: Iron Greaves, translated.
+* Armor: Iron Helmet, translated.
+* Armor: Iron Plate, translated.
+* Weapon: Aquamarine Mace, translated.
+* Weapon: Crescent Bow, translated.
+* Weapon: Diamond Bow, translated.
+* Weapon: Earth Dagger, translated.
+* Weapon: Grave Spear, translated.
+* Weapon: Holy Flail, translated.
+* Weapon: Hunters Knife, translated.
+* Weapon: Jade Spear, translated.
+* Weapon: Lance, translated.
+* Weapon: Obsidian Knife, translated.
+* Weapon: Ruby Axe, translated.
+* Weapon: Thief's Bow, translated.
+* Ring: Strong Ring, translated.
+* Blacksmith Store: Prompt advising player that inventory is full, when attempting to take a 
+forged item, translated.
+* Monster: Cobra, translated.
+* Monster: Dusty Slime, translated.
+* Monster: Fire Element, translated.
+* Monster: Fire Hare, translated.
+* Monster: Fire Hare: R.LAB Info, translated.
+* Monster: Flame Giant, translated.
+* Monster: Flame Giant: R.LAB info, translated.
+* Monster: Hot Orc, translated.
+* Monster: Hot Orc: R.LAB Info translated.
+* Monster: Human Alliance, translated.
+* Monster: Iron Armor, translated.
+* Monster: Rage Spirit, translated.
+* Monster: Red Alraune, translated.
+* Monster: Red Bat, translated.
+* Monster: Wild Needle Goblin, translated.
+* Monster: Wonder Bastard, translated.
+* Building Material: Attribute Crystal Kit, translated.
+* Building Material: Blacksmith Kit, translated.
+* Building Material: Blast Furnace, translated.
+* Building Material: Kitchen Kit, translated.
+* Building Material: Libray Kit, translated.
+* Building Material: Marble Corridor Kit, translated.
+* Building Material: Study Room Kit, translated.
+* Building Material: Volcano Trail Kit, translated.
+* Renovate Corridor: Marble Corridor Kit, translated.
+* Renovate Corridor: Volcano Trail Kit, translated.
+* Renovate Room: Attribute Crystal Kit, translated.
+* Renovate Room: Blacksmith Kit, translated.
+* Renovate Room: Blast Furnace, translated.
+* Renovate Room: Kitchen Kit, translated.
+* Renovate Room: Libray Kit, translated.
+* Renovate Room: Study Room, translated.
+* Quest: Fire Hare's Teeth, translated.
+* Quest: Fire Hare's Teeth: Additional info from Sophia, translated.
+* Quest: Ravenous Orc, translated.
+* Quest: Ravenous Orc: Additional info from Sophia, translated.
+* Guardian Door: Promp for removal of gem barrier, translated.
+* Ruins: Fire Ruins entry prompt, translated.
+* Food Ingredient: Red Alraune Leaves, translated.
+* Food Ingredient: Red Bat Thigh, translated.
+* Key Item: Attribute Crystal, translated.
+* Key Item: Barrier Orb, translated.
+* Key Item: Fire Spirit Orb, translated.
+* Journal: Entry about getting Fire Orb, translated.
+* Journal: Entry about getting D-Class permit, translated.
+* Journal: Entry about getting barrier orb, translated.
+* Record Screen: D-Class entry, translated.
+* Player Home: Mailbox: Screen prompt to advise inventory is full, when attempting to take an item when item
+bag is full, translated.
+* Root Material: Cobra Fang, translated.
+* Root Material: Rage Stone, translated.
+* Root Material: Red Bat Fang, translated.
+* Root Material: Wild Needle Harpoon translated, and updated description for Goblin needed since it's applied for
+multiple root materials.
+* Letter 06, translated.
+* Title: Monster Register, translated.
+
+Test 41 - 22-07-25 - Devblog 27 done here.
+Changes:
+* Armor: Breast Plate, translated.
+* Armor: Carnelian Bracelet, translated.
+* Armor: Centaur Hat, translated.
+* Armor: Magic Bracelet, translated.
+* Armor: Water God Armor, translated.
+* Armor: Water God Fold, translated.
+* Armor: Water God Gloves, translated.
+* Armor: Water God Greaves, translated.
+* Armor: White Robe, translated.
+* Ring: Lord Ring, translated.
+* Ring: Ruby Ring, translated.
+* Ring: Saphire Ring, translated.
+* Ring: Wisdom Ring, translated.
+* Root: Saint Root, translated.
+* Weapon: Apple Staff, translated.
+* Weapon: Cane, translated.
+* Weapon: Knife, translated.
+* Weapon: Marble Sword, translated.
+* Key Item: Chain Whip, translated.
+* Key Item: Kuno Clothes, translated.
+* Key Item: Shinobi Orb, translated.
+* Item: Small Potion renamed from "SPTN" to "S.PT" to be more in line with naming in past games.
+* Item: Medium Health Potion, translated.
+* Dungeon: Targetting: Cooler Box, translated.
+* Dungeon: Targetting: Some Kind of Egg, translated.
+* Dungeon: Targetting: Study Box, translated.
+* Food Ingredient: Blue Alraune Leaves, translated.
+* Food Ingredient: Fire Hare Meat, translated.
+* Food Ingredient: Silver Wolf Throat Meat, translated.
+* Meal: Bright Red Meat Pie, translated.
+* Meal: Refreshing Stew, translated.
+* Grif: Skill: Leap On, translated.
+* Monster: Blue Alraune, translated.
+* Monster: Blue Dragon Puppy, translated.
+* Monster: Flame Slime, translated.
+* Monster: Giant Skull, translated.
+* Monster: Human Alliance: R.FILE Info, translated.
+* Monster: Ice Armor, translated.
+* Monster: Ice Slime, translated.
+* Monster: Lizard, translated.
+* Monster: Silver Wolf, translated.
+* Monster: Silver Wolf: R.LAB Info, translated.
+* Monster: Spider, translated.
+* Monster: Wolvan Skeleton, translated.
+* Aoi: Conversation 1, translated.
+* Aoi: Magic: Toad, translated.
+* Aoi: Skill: Aerial Slash, translated.
+* Aoi: Skill: Cross-Cut, translated.
+* Aoi: Skill: Kunai, translated.
+* Aoi: Skill: Slash, translated.
+* Claire: Conversation 17, translated.
+* Elena: Conversation 64, translated.
+* Elena: Conversation 65, translated.
+* Elena: Conversation 66, translated.
+* Elena: Conversation 67, translated.
+* Elena: Monster Report 12, translated.
+* Frederick: Conversation 78, translated.
+* Frederick: Conversation 79, translated.
+* Frederick: Conversation 80, translated.
+* Frederick: Conversation 81, translated.
+* Frederick: Conversation 82, translated.
+* Guido: Conversation 24, translated.
+* Letter 7, translated.
+* Player: Skill: Long Sword Return Extreme, translated.
+* Professor: Conversation 19, translated.
+* Rose: Conversation 3, translated.
+* Sophia: Conversation 26, translated.
+* Sophia: Monster Hints - Blue Dragon Puppy, translated.
+* Sophia: Quest Hints - Nourishing Herbs, translated.
+* Sophia: Quest Hints - Wolf Head, translated.
+* Vivi: Conversation 26, translated.
+* Vivi: Conversation 27, translated.
+* Vivi: Conversation 28, translated.
+* Armor Reinforcement Material: Fire Hare Fur, translated.
+* Armor Reinforcement Material: Giant Moth Wings, translated.
+* Armor Reinforcement Material: Lizard Skin, translated.
+* Armor Reinforcement Material: Silver Wolf Fur, translated.
+* Armor Reinforcement Material: Spider Silk, translated.
+* Root Material: Silver Wolf Fang, translated.
+* Smithing Material: Broken Ice Armor, translated.
+* Quest: Nourishing Herbs, translated.
+* Quest: Nourishing Herbs: Additional info unlocked by Sophia, translated.
+* Quest: Wolf Head, translated.
+* Quest: Wolf Head: Additional info unlocked by Sophia, translated.
+* Gear File: Staff Category, translated.
+* Gear File: Sword Category, translated.
+* Building Material: Beast Lair, translated.
+* Renovate Room: Beast Lair, translated.
+* Title: Lord, translated.
+* Blacksmith Store Screen: Prompt for when attempting to buy and item when inventory is full, translated.
+* Chemist Store Screen: Prompt for when attempting to buy and item when inventory is full, translated.
+* Equipment Screen: Aio's Equipment (the title), translated.
+* Journal: Entry about getting shinobi orb, translated.
+
+Test 42 - 7-08-25 - Devblog 28 done here
+Changes:
+* Building Material: Evil Spirit Room, translated.
+* Building Material: Ghost Garden, translated.
+* Building Material: Parlor, translated.
+* Building Material: Tea Room, translated.
+* Renovate Room: Evil Spirit Room, translated.
+* Renovate Room: Ghost Garden, translated.
+* Renovate Room: Parlor, translated.
+* Renovate Room: Tea Room, translated.
+* Quest: Dryad Sap, translated.
+* Quest: Granite, translated.
+* Quest: Granite: Additional info unlocked by Sophia, translated.
+* Quest: Patchy Dog Fur, translated.
+* Quest: Patchy Dog Fur: Additional info unlocked by Sophia, translated.
+* Aoi: Conversation 2, translated.
+* Aoi: Conversation 3, translated.
+* Aoi: Magic: "TOAD" renamed to "WATR", a it turns out that she uses toads for several spells.
+* Aoi: Magic: Fire, translated.
+* Aoi: Skill: Giant Shurikan, translated.
+* Aoi: Skill: Purple Lightining, translated.
+* Aoi: Skill: Rotating Slash, translated.
+* Elena: Conversation 68, translated.
+* Elena: Conversation 69, translated.
+* Elena: Conversation 70, translated.
+* Elena: Conversation 71, translated.
+* Elena: Conversation 72, translated.
+* Elena: Conversation 73, translated.
+* Elena: Conversation 74, translated.
+* Elena: C-Class Permit conversation, translated.
+* Frederick: Conversation 83, translated.
+* Frederick: Conversation 84, translated.
+* Frederick: Conversation 85, translated.
+* Frederick: Conversation 86, translated.
+* Grif: Skill: Flapping Wings, translated.
+* Guido: Conversation 25, translated.
+* Guido: Conversation 26, translated.
+* Player: Skill: Extreme Charge Slash, translated.
+* Player: Skill: Extreme Double Shot, translated.
+* Player: Skill: Extreme Flying Slash, translated.
+* Professor: Conversation 20, translated.
+* Professor: Conversation 21, translated.
+* Professor: Conversation 22, translated.
+* Professor: Conversation 23, translated.
+* Professor: Conversation 24, translated.
+* Sophia: Conversation 27, translated.
+* Sophia: Conversation 28, translated.
+* Sophia: Fortune Reading 9, translated.
+* Sophia: Monster Hints - Lance Spider, translated.
+* Sophia: Monster Hints - Nekomata, translated.
+* Sophia: Quest Hints - Granite, translated.
+* Sophia: Quest Hints - Patchy Dog Fur, translated.
+* Vivi: Conversation 29, translated.
+* Vivi: Conversation 30, translated.
+* Wyvern convo 1, translated.
+* Wyvern convo 2, translated.
+* Wyvn: Skill: Breath, translated. 
+* Wyvn: Skill: Dragon Claw, translated.
+* Wyvn: Skill: Tail, translated.
+* Letter 8, translated.
+* Letter 9, translated.
+* Letter 10, translated.
+* Monster: Blue Dragon Puppy: R.LAB Info, translated.
+* Monster: Bourei Musha, translated.
+* Monster: Demon Doll, translated.
+* Monster: Devil Book, translated.
+* Monster: Devil Chair, translated.
+* Monster: Drunk Chair, translated.
+* Monster: Dryad, translated.
+* Monster: Dryad: R.LAB Info, translated.
+* Monster: Dusty Slime: R.LAB Info, translated.
+* Monster: Goblin Soldier, translated.
+* Monster: Ice Gorem, translated.
+* Monster: Kurobi, translated.
+* Monster: Lance Spider, translated.
+* Monster: Nekomata, translated.
+* Monster: Nekomata: R.LAB Info, translated.
+* Monster: Onibi, translated.
+* Monster: Otimusha, translated.
+* Monster: Patchy Dog, translated.
+* Monster: Red Toad, translated.
+* Monster: Skeleton Soldier, translated.
+* Monster: Sorcerer, translated.
+* Monster: Stripe Spider, translated.
+* Monster: Tengu, translated.
+* Monster: Tengu: R.LAB Info, translated.
+* Monster: Wind Armor, translated.
+* Monster: Wonder Broad, translated.
+* Dungeon: Targetting - Evil Spirit Box, translated.
+* Dungeon: Targetting - Haunted House Door, translated.
+* Dungeon: Targetting - Parlor Room Box, translated.
+* Dungeon: Targetting - Tea Room Box, translated.
+* Guardian Door: Blocked barrier prompt, translated.
+* Ruins: Guardian Door entry prompt for Aoi, translated.
+* Ruins: Guardian Door entry name for Bern changed from "BERN" to "BERNHD", as that is one of the few
+instances in the game where his name needs to be letter amount the same as the original name, otherwise
+there is some text formatting issues in the Guardian Door parts, if he is used.
+* Ruins: Screen prompt for when player has water key, and is at the water door, translated.
+* Ruins: Tablet 3 convo, translated.
+* Ruins: Tablet 4 convo, translated.
+* Ruins: Tablet 5 convo, translated.
+* Ruins: Tablet 6 convo, translated.
+* Ruins: Targetting: Broken Stone Slab, translated.
+* Item: Large Health Potion, translated.
+* Item: Medicinal Herbs, translated.
+* Item: Nourising Herbs, translated.
+* Armor: Flame Cone, translated.
+* Armor: Gale Armor, translated.
+* Armor: Gale Fold, translated.
+* Armor: Gale Gloves, translated.
+* Armor: Gale Greaves, translated.
+* Armor: Gale Helmet, translated.
+* Armor: Ice Shield, translated.
+* Armor: Kite Shield, translated.
+* Armor: Light Gauntlets, translated.
+* Armor: Light Harness, translated.
+* Armor: Warrior Armor, translated.
+* Armor: Water God Helmet, translated.
+* Armor: Water God Shield, translated.
+* Weapon: Blizzard Sword, translated.
+* Weapon: Dryad's Staff, translated.
+* Weapon: Halberd, translated.
+* Weapon: Jewel Bow, translated.
+* Weapon: Tengu Sword, translated.
+* Ring: Health Ring, translated.
+* Ring: Nekomata Ring, translated.
+* Root: Soul Rip Root, translated.
+* Key Item: Black Wyvern Orb, translated.
+* Key Item: Water Key, translated.
+* Armor Reinforcement Material: Stripe Spider Thread, translated.
+* Root Material: Black Flint, translated.
+* Root Material: Ghost Light Stone, translated.
+* Root Material: Lizard Fangs, translated.
+* Smithing Material: Broken Wind Armor, translated.
+* Smithing Material: Water Crystal, translated.
+* Smithing Material: Water Magic Stone, translated.
+* Food Ingredient: Dryad Sap, translated.
+* Food Ingredient: Lizard Thigh Meat, translated.
+* Food Ingredient: Red Toad Meat, translated.
+* Meal: Dryad Honey Pancakes, translated.
+* Meal: Lizard Thigh Meatballs, translated.
+* Record Screen: C-Class entry, translated.
+* Journal: Entry about getting C-Class permit, translated.
+* Journal: Button prompts when there is a full screen worth of notifications, translated.
+* Journal: Entry about getting Black Wyvern orb, translated.
+* Player Home: Resting Screen: Button prompts when there is a full screen worth of notifications, translated.
+* Title: Item Mania, translated.
+* Title: Low-Quester, translated.
+* Title: Monster Mania, translated.
+
+Test 43 - 15-08-25 - Devblog 29 done here
+Changes:
+* Key Item: Granite Stone Slab, translated.
+* Key Item: Iron Lock, translated.
+* Key Item: Unicorn Magatama, translated.
+* Armor: Buffalo Skull Shield, translated.
+* Armor: Earth Dragon Gloves, translated.
+* Armor: Earth Dragon Greaves, translated.
+* Armor: Earth Dragon Helmet, translated.
+* Armor: Flame Armor, translated.
+* Armor: Flame Fold, translated.
+* Armor: Flame Gloves, translated.
+* Armor: Flame Greaves, translated.
+* Armor: Flame Helmet, translated.
+* Armor: Silver Chain Fold, translated.
+* Armor: Silver Chain Mail, translated.
+* Armor: Silver Chain Gloves, translated.
+* Armor: Silver Chain Greaves, translated.
+* Armor: Silver Helm, translated.
+* Ring: Storm Ring, translated.
+* Weapon: Flame Wand, translated.
+* Weapon: Granite Club, translated.
+* Weapon: Iron Spike Club, translated. 
+* Ruins: Tablet 7 convo, translated.
+* Claire: Conversation 18, translated.
+* Claire: Conversation 19, translated.
+* Elena: Conversation 75, translated.
+* Elena: Conversation 76, translated.
+* Elena: Monster Report 14, translated.
+* Feel: Conversation 36, translated.
+* Frederick: Conversation 87, translated.
+* Guido: Conversation 27, translated.
+* Guido: Conversation 28, translated.
+* Guido: Conversation 29, translated.
+* Guido: Conversation 30, translated.
+* Guido: Conversation 31, translated.
+* Player: Skill: Extreme Rapid Hit, translated.
+* Rose: Conversation 4, translated.
+* Sophia: Fortune Reading 10, translated.
+* Sophia: Quest Hints - King Bison Horn, translated.
+* Sophia: Quest Hints - Opal Ring, translated.
+* Wyvn: Skill: Dragon Wing, translated.
+* Wyvn: Skill: Shock Wave, translated.
+* Vivi: Conversation 31, translated.
+* Vivi: Conversation 32, translated.
+* Letter 11, translated.
+* Monster: Demon Doll (Moon): R.LAB Info, translated.
+* Monster: Drunk Goblin, translated.
+* Smithing Material: Broken Earth Armor, translated.
+* Smithing Material: Broken Fire Armor, translated.
+* Smithing Material: Broken Silver Armor, translated.
+* Smithing Material: Flame Crystal, translated.
+* Monster: Earth Armor, translated.
+* Monster: Flame Armor, translated.
+* Monster: Kobold Striker, translated.
+* Monster: Silver Armor, translated.
+* Monster: White Orc, translated.
+* Title: Dungeon Writer, translated
+* Dungeon: Sealed Door, translated.
+* Quest: King Bison Horn, translated.
+* Quest: King Bison Horn: Additional info unlocked by Sophia, translated.
+* Quest: Opal Ring, translated.
+* Quest: Opal Ring: Additional info unlocked by Sophia, translated.
+* Building: Material: Iron Treasure Room, translated.
+* Renovate Room: Iron Treasure Room, translated.
+
+Test 44 - 07-09-25 - Devblog 30 done here.
+Changes:
+* Key Item: Black Armor, translated.
+* Key Item: Devil Orb, translated.
+* Key Item: Dwarf Leather Armor: Description updated to better match for when more than one
+form is available for Bern.
+* Key Item: King Bison Horn, translated.
+* Key Item: Sealed Orb, translated.
+* Key Item: Silver Dwarf Armor translated.
+* Armor: Aquamarine Bangle, translated.
+* Armor: Earth Dragon Armor, translated.
+* Armor: Earth Dragon Fold, translated.
+* Armor: Evil Armor, translated.
+* Armor: Evil Boots, translated.
+* Armor: Evil Gauntlet, translated.
+* Armor: Mole Shell Shield, translated.
+* Armor: Shock Bangle, translated.
+* Armor: Silver Shield, translated.
+* Armor: Stone Shield, translated.
+* Item: Magic Jam, translated.
+* Item: Iron Key, translated.
+* Ring: Slasher Ring, translated.
+* Ring: Wisdom Ring, renamed to "Excellent Ring" as was a mistranslation plus there is another
+ring actually called Wisdom Ring.
+* Ring: Wisdom Ring, translated.
+* Weapon: Black Spear, translated.
+* Weapon: Damascus Sword, translated.
+* Weapon: Dark Slayer, translated.
+* Weapon: Minotaur's Axe, translated.
+* Weapon: Silver Spear, translated.
+* Weapon: Thief's Dagger, translated.
+* Monster: Drunk Goblin: R.LAB Info, translated.
+* Monster: Evil Pupil, translated.
+* Monster: Lance Spider: R.LAB Info translated.
+* Monster: Mole, translated.
+* Monster: Succubus, translated.
+* Monster: Thief Witch, translated.
+* Monster: White Boar, translated.
+* Monster: White Orc: R.LAB Info, translated.
+* Bern: Conversation 2, translated.
+* Claire: Conversation 20, translated.
+* Claire: Conversation 21, translated.
+* Elena: Conversation 77, translated.
+* Elena: Conversation 78, translated.
+* Elena: Conversation 79, translated.
+* Elena: Conversation 80, translated.
+* Elena: Conversation 81, translated.
+* Elena: Conversation 82, translated.
+* Elena: Conversation 83, translated.
+* Elena: B-Class permit Conversation, translated.
+* Elena: Monster Report 15, translated.
+* Feel: Conversation 37, translated.
+* Feel: Conversation 38, translated.
+* Frederick: Conversation 89, translated.
+* Frederick: Conversation 90, translated.
+* Frederick: Conversation 91, translated.
+* Frederick: Conversation 92, translated.
+* Frederick: Conversation 93, translated.
+* Frederick: Conversation 94, translated.
+* Grif: Skill: Gust, translated.
+* Guido: Conversation 32, translated.
+* Letter 12, translated.
+* Player: Skill: Extreme Discard, translated.
+* Player: Skill: Extreme Dragon Hit, translated.
+* Player: Skill: Extreme Flash, translated.
+* Professor: Conversation 25, translated.
+* Ruki: Conversation 1, translated.
+* Ruki: Conversation 2, translated.
+* Ruki: Skill: Dark Impact, translated.
+* Ruki: Skill: Devil Ball, translated.
+* Ruki: Skill: Fast Thrust, translated.
+* Ruki: Skill: Spear Spin, translated.
+* Ruki: Skill: Swing Down, translated.
+* Ruki: Skill: Swing Up, translated.
+* Ruki: Skill: Vertical Swing, translated.
+* Sophia: Conversation 29, translated.
+* Sophia: Monster Hints - Wyvern Skull, translated.
+* Sophia: Quest Hints - Curse Cat's Tail, translated.
+* Sophia: Quest Hints - Thief King's Disciple, translated.
+* Sophia: Reading 11, translated.
+* Vivi: Conversation 33, translated.
+* Vivi: Conversation 34, translated.
+* Wyvn: Skill: Dragon Wave, translated.
+* Armor Material: Mole Fur, translated.
+* Building Material: Armory, translated.
+* Building Material: Magic Corridor, translated.
+* Building Material: Magic Room, translated.
+* Root Material: Mole Claw, translated.
+* Smithing Material: Earth Core, translated.
+* Smithing Material: Fine Leather, translated.
+* Smithing Material: Mole Shell, translated.
+* Equipment Screen: Riku's Equipment (the title), translated.
+* Record Screen: B-Class permit, translated.
+* Renovate Room: Armory, translated.
+* Renovate Room: Magic Room, translated.
+* Journal: Entry about getting B-Class permit, translated.
+* Journal: Entry about getting Devil Orb, translated.
+* Dungeon: Targetting: Iron Door, translated.
+* Dungeon: Targetting: Iron Treasure Chest, translated.
+* Dungeon: Targetting: Magic Room Box, translated.
+* Dungeon: Screen prompt of not having iron key when trying to open iron treasure room, translated.
+* Renovate Corridor: Magic Corridor, translated.
+* Renovate Room: Elevator, translated.
+* Quest: Curse Cat's Tail, translated.
+* Quest: Curse Cat's Tail: Additional info unlocked by Sophia, translated.
+* Quest: Thief King's Disciple, translated.
+* Quest: Thief King's Disciple: Additional info unlocked by Sophia, translated.
+* Title: Mage, translated.
+
+Test 45:  - 20-09-25 - Devblog 31 done here.
+Changes:
+* Elena: Conversation 84, translated.
+* Frederick: Conversation 95, translated.
+* Frederick: Conversation 96, translated.
+* Guido: Conversation 33, translated.
+* Guido: Conversation 34, translated.
+* Guido: Conversation 35, translated.
+* Letter 13, translated.
+* Player: Skill: Extreme Ascend, translated.
+* Player: Skill: Extreme Pursuit, translated.
+* Professor: Conversation 26, translated.
+* Ruki: Skill: Dark Dragon Slayer, translated.
+* Ruki: Skill: Death Scythe, translated.
+* Ruki: Skill: Devil Shock, translated.
+* Ruki: Skill: Throw Spear, translated.
+* Guardian Door: Prompt when interacting with Blue Statue, translated.
+* Guardian Door: Targetting: Blue Statue, translated.
+* Guardian Door: Targetting: Blue Treasure Chest, translated.
+* Guardian Door: Prompt when attempting to open a locked blue chest, translated.
+* Ruins: Prompt to send Ruki into Mystery Dungeon, translated.
+* Ruins: Prompt once player has the Flame Key, when interacting with Fire Door, translated.
+* Ruins: Prompt once player has the Moon Key, when interacting with Moon Door, translated.
+* Check Floor: Monster's Chamber, translated.
+* Armor: Fiery Shield, translated.
+* Armor: Giant Plate, translated.
+* Armor: Gold Bangle, translated.
+* Armor: Gold Boots, translated.
+* Armor: Gold Fold, translated.
+* Armor: Gold Gloves, translated.
+* Armor: Gold Helm, translated.
+* Armor: Gold Mail, translated.
+* Armor: Magic Power Bracelet, translated.
+* Armor: Moon Fold, translated.
+* Armor: Moon Gloves, translated.
+* Armor: Moon Greaves, translated.
+* Armor: Moon Helm, translated.
+* Armor: Moon Mail, translated.
+* Key Item: Flame Key, translated.
+* Key Item: Moon Key, translated.
+* Key Item: Moon Stone, translated.
+* Ring: Wizard Ring, translated.
+* Weapon: Fire Sword, translated.
+* Weapon: Water Wand, translated.
+* Title: Wizard, translated.
+* Food Ingredient: Curse Cat Tail, translated.
+* Food Ingredient: Poison Toad Meat, translated.
+* Food Ingredient: White Pork Meat, translated.
+* Meal: Platinum Pot, translated.
+* Root Material: Curse Cat Claws, translated.
+* Root Material: Succubus Horn, translated.
+* Root Material: Wyvern Skull Fang, translated.
+* Smithing Material: Broken Gold Armor, translated.
+* Smithing Material: Fire Magic Stone, translated.
+* Monster: Curse Cat: R.LAB Info, translated.
+* Monster: Chicken Kobold, translated.
+* Monster: Necromancer, translated.
+* Monster: Poison Toad, translated.
+* Monster: Succubus: R.LAB Info, translated.
+* Monster: Volcano Gorem, translated.
+* Monster: War Tiger, translated.
+* Monster: Wyvern Skull: R.LAB Info, translated.
+
+Test 46: - 8-10-25 - Devblog 32 done here.
+Changes:
+* Elena: Conversation 85, translated.
+* Elena: Conversation 86, translated.
+* Elena: Conversation 87, translated.
+* Elena: Conversation 88, translated.
+* Elena: Conversation 89, translated.
+* Elena: Conversation 90, translated.
+* Elena: Conversation 91, translated.
+* Feel: Conversation 39, translated.
+* Frederick: Conversation 97, translated.
+* Frederick: Conversation 98, translated.
+* Frederick: Conversation 99, translated.
+* Guido: Conversation 36, translated.
+* Letter 14, translated.
+* Player: Magic: Holy Ray, translated.
+* Player: Skill: Extreme Spiral Slash, translated.
+* Sophia: Conversation 30, translated.
+* Sophia: Quest Hints - Fast Healing Herb, translated.
+* Sophia: Quest Hints - Prison Ghost, translated.
+* Vivi: Conversation 35, translated.
+* Armor: Earth Hat, translated.
+* Armor: Earth Robe, translated.
+* Armor: Gale Shield, translated.
+* Armor: Ice Hat, translated.
+* Armor: Ice Robe, translated.
+* Armor: Tiger Mask, translated.
+* Key Item: Holy Ray Orb, translated.
+* Key Item: Wind Key, translated.
+* Ring: Gold Ring, translated.
+* Ring: Magma Ring, translated.
+* Ring: Warrior Ring, translated.
+* Weapon: Centaur's Spear, translated.
+* Weapon: Earth Wand, translated.
+* Weapon: Morning Star, translated.
+* Weapon: Ninja Sword, translated.
+* Weapon: Wind Sword, translated.
+* Armor Material: White Boar Fur, translated.
+* Building Material: Forest Kit, translated.
+* Building Material: Jail Kit, translated.
+* Smithing Material: Wind Magic Stone, translated.
+* Monster: Gold Armor, translated.
+* Monster: Ghost, translated.
+* Monster: Ghost: R.LAB Info, translated.
+* Monster: Iron Goblin, translated.
+* Monster: Kobold Mage, translated.
+* Monster: Mage, translated.
+* Monster: Valkyrie, translated.
+* Monster: Wood Gorem, translated.
+* Ruins: Prompt once player has the Wind Key, when interacting with Wind Door, translated.
+* Ruins: Tablet convo 8, translated.
+* Quest: Dried Fruit, translated.
+* Quest: Fast Healing Herb, translated.
+* Quest: Fast Healing Herb: Additional info unlocked by Sophia, translated.
+* Quest: Prison Ghost, translated.
+* Quest: Prison Ghost: Additional info unlocked by Sophia, translated.
+* Journal: Entry about getting the holy ray orb, translated.
+* Title: Warrior, translated.
+* Renovate Room: Forest Kit, translated.
+* Renovate Room: Jail, translated.
+
+Test 47: - 29-10-25 - Dev Blog 33 done here.
+Changes:
+* Aoi: Conversation 4, translated.
+* Elena: Conversation 92, translted.
+* Elena: Conversation 93, translted.
+* Elena: Conversation 94, translted.
+* Elena: A-Class Permit Conversation, translated.
+* Feel: Conversation 40, translated.
+* Frederick: Conversation 100, translated.
+* Frederick: Conversation 101, translated.
+* Frederick: Conversation 102, translated.
+* Frederick: Conversation 103, translated.
+* Player: Magic: Unicorn, translated.
+* Player: Skill: Extreme Meteor Thrust, translated.
+* Professor: Conversation 27, translated.
+* Professor: Conversation 28, translated.
+* Sophia: Conversation 31, translated.
+* Sophia: Fortune Reading 12, translated.
+* Sophia: Monster Hints - Heal Tree, translated.
+* Sophia: Monster Hints - Manticore, translated.
+* Unicorn Conversation, translated.
+* Vivi: Conversation 36, translated.
+* Vivi: Conversation 37, translated.
+* Monster: Devil Tree, translated.
+* Monster: Devil Tree: R.LAB Info, translated.
+* Monster: Heal Tree, translated.
+* Monster: Kobold Knight, translated.
+* Monster: Manticore, translated.
+* Monster: Valkyrie: R.LAB info, translated.
+* Armor: Knight Shield, translated.
+* Armor: Kobold Helmet, translated.
+* Key Item: Nekomata Costume, translated.
+* Key Item: Unicorn Orb, translated.
+* Item: Fast Healing Herb, translated.
+* Item: Full Recovery Potion, translated.
+* Ring: Armor Ring, translated.
+* Ring: Life Stone Ring, translated.
+* Ring: Silver Ring, translated.
+* Food Ingredient: Dried Fruit, translated.
+* Meal: Dried Fruit Tart, translated.
+* Weapon: Gradis Dagger, translated.
+* Journal: Entry about getting A-Grade permit, translated.
+* Journal: Entry about getting Unicorn Orb, translated.
+* Record Screen: A-Class, translated.
+* Building Material: Chapel Kit, translated.
+* Building Material: Large Room, translated.
+* Renovate Room: Chapel Kit, translated.
+* Renovate Room: Large Room, translated.
+
+Test 47: - 16-11-25 - Dev Blog 34 done here.
+Changes:
+* Monster: Big Eye, translated.
+* Monster: Burning Hare, translated.
+* Monster: Druid, translated.
+* Monster: Holy Element, translated.
+* Monster: Mandragora, translated.
+* Monster: Mandragora: R.LAB info, translated.
+* Monster: Manticore: R.LAB info translated.
+* Monster: Stone Gorem, translated.
+* Monster: Water Snake, translated.
+* Armor Reinforcement Material: Burning Hare Fur, translated.
+* Armor Reinforcement Material: Manticore Fur, translated.
+* Armor Reinforcement Material: Spider Web, translated.
+* Food Ingredient: Devil's Sap, translated.
+* Food Ingredient: Mandragora Leaf, translated.
+* Food Ingredient: Manticore Meat, translated.
+* Smithing Material: Earth Magic Stone, translated.
+* Smithing Material: Holy Crystal, translated.
+* Quest: Mandragora Leaf, translated.
+* Quest: Mandragora Leaf: Additional info unlocked by Sophia, translated.
+* Quest: Water Snake Skin, translated.
+* Quest: Water Snake Skin: Additional info unlocked by Sophia, translated.
+* Elena: Monster Report 17, translated.
+* Frederick: Conversation 104, translated.
+* Frederick: Conversation 105, translated.
+* Frederick: Conversation 106, translated.
+* Professor: Conversation 29, translated.
+* Sophia: Quest Hints - Mandragora Leaf, translated.
+* Sophia: Quest Hints - Water Snake Skin, translated.
+* Vivi: Conversation 38, translated.
+* Armor: Earth Dragon Shield, translated.
+* Armor: Kobold Robe, translated.
+* Armor: Silver Bracelet, translated.
+* Armor: Wave Bracelet, translated.
+* Armor: Wind Hat, translated.
+* Armor: Wind Robe, translated.
+* Key Item: Earth Key, translated.
+* Meal: Magical Cake, translated.
+* Meal: Manticore Stew, translated.
+* Weapon: Claymore, translated.
+* Weapon: Composite Bow, translated.
+* Weapon: Crescent Axe, translated.
+* Weapon: Gaia Buster, translated.
+* Weapon: Holy Rod, translated.
+* Weapon: Sylph Bow, translated.
+* Weapon: Tiger Axe, translated.
+* Weapon: Valkyrie's Spear, translated.
+* Weapon: Wind Wand, translated.
+* Home Screen: Eating prompt for lavish food, translated.
+* Ruins: Earth Door prompt once player has the key, translated.
+
+Test 47: - 24-11-25 - Dev Blog 35 done here.
+Changes:
+* Armor: Fan Shield, translated.
+* Item: Rebirth Potion, translated.
+* Food Ingredient: King Toad Meat, translated.
+* Meal: Luxurious Toad Stew, translated.
+* Key Item: Black Dragon Armor, translated.
+* Weapon: Wind Dagger, translated.
+* Claire: Conversation 22, translated.
+* Elena: Conversation 95, translated.
+* Feel: Conversation 41, translated.
+* Feel: Conversation 42, translated.
+* Feel: Conversation 43, translated.
+* Feel: Conversation 44, translated.
+* Frederick: Conversation 107, translated.
+* Guido: Conversation 37, translated.
+* Professor: Conversation 30, translated.
+* Rose: Conversation 5, translated.
+* Ruki: Conversation 3, translated.
+* Sophia: Conversation 32, translated.
+* Sophia: Fortune Reading 13, translated.
+* Vivi: Conversation 39, translated.
+* Vivi: Conversation 40, translated.
+* Vivi: Conversation 41, translated.
+* Monster: Heal Tree: R.LAB info translated.
+* Monster: King Toad, translated.
+* Monster: Poison Beetle, translated.
+* Monster: Quetzalcoatl, translated.
+* Monster: Shine Kobold, translated.
+* Monster: Water Snake: R.LAB info translated.
+* Armor Reinforcement Material: Flying Snake Skin, translated.
+* Armor Reinforcement Material: Poison Beetle Wings, translated.
+* Building Material: Trick Kit, translated.
+* Root Material: Flying Snake Fang, translated.
+* Root Material: Water Snake Fang, translated.
+* Renovate Room Screen: Tool tip for when attempting to place staircase, when it is blocked by blocks on
+the floor below, translated.
+* Renovate Room Screen: Tool tip for when attempting to place staircase, when one was already present on
+floor, translated.
+
+Test 48: - 27-12-25 - Dev Blog 36 done here.
+Changes:
+* Claire: Conversation 23, translated.
+* Claire: Conversation 24, translated.
+* Claire: Conversation 25, translated.
+* Claire: Conversation 26, translated.
+* Claire: Conversation 27, translated.
+* Claire: Conversation 28, translated.
+* Elena: S-Class permit conversation, translated.
+* Elena: Conversation 96, translated.
+* Elena: Conversation 97, translated.
+* Elena: Conversation 98, translated.
+* Elena: Conversation 99, translated.
+* Elena: Conversation 100, translated.
+* Elena: Conversation 101, translated.
+* Elena: Conversation 102, translated.
+* Elena: Conversation 103, translated.
+* Feel: Conversation 45, translated.
+* Frederick: Conversation 108, translated.
+* Frederick: Conversation 109, translated.
+* Frederick: Conversation 110, translated.
+* Frederick: Conversation 111, translated.
+* Frederick: Conversation 112, translated.
+* Frederick: Conversation 113, translated.
+* Frederick: Conversation 114, translated.
+* Frederick: Conversation 115, translated.
+* Frederick: Conversation 116, translated.
+* Frederick: Conversation 117, translated.
+* Guido: Conversation 38, translated.
+* Guido: Conversation 39, translated.
+* Guido: Conversation 40, translated.
+* Guido: Conversation 41, translated.
+* Guido: Conversation 42, translated.
+* Guido: Conversation 43, translated.
+* Guido: Conversation 44, translated.
+* Letter 15, translated.
+* Letter 16, translated.
+* Player: Skill: Back Lash, translated.
+* Player: Skill: Dance Frenzy, translated.
+* Player: Skill: Extreme, translated.
+* Player: Skill: Extreme Demon Shot, translated.
+* Player: Skill: Final Impact, translated.
+* Player: Skill: Snake Fury, translated.
+* Phantom Beast Conversation, translated.
+* Phantom: Skill: Bee Memory, translated.
+* Phantom: Skill: Female Warrior memory, translated.
+* Phantom: Skill: Lizard Memory, translated.
+* Phantom: Skill: Plant Memory, translated.
+* Phantom: Skill: Quetzalcoatl Memory, translated.
+* Phantom: Skill: Tiger Memory, translated.
+* Phantom: Skill: Transform, translated.
+* Phantom: Skill: Wizard Memory, translated.
+* Phantom: Skill: Young Dragon Memory, translated.
+* Professor: Conversation 31, translated.
+* Professor: Conversation 32, translated.
+* Professor: Conversation 33, translated.
+* Sophia: Conversation 33, translated.
+* Sophia: Monster Hints - Chestrap Beast, translated.
+* Sophia: Monster Hints - Lich Lord, translated.
+* Sophia: Quest Hints - Devil Plant Fangs, translated.
+* Sophia: Quest Hints - Four Leaf Ring, translated.
+* Sophia: Quest Hints - Gold Collar, translated.
+* Sophia: Quest Hints - Komodo Thigh Meat, translated.
+* Sophia: Quest Hints - Lava Stone, translated.
+* Sophia: Quest Hints - Mirror Stone, translated.
+* Sophia: Quest Hints - Under Giant, translated.
+* Sophia: Quest Hints - Vodka Gang Leader, translated.
+* Renovate Room: Altar Room, translated.
+* Renovate Room: Silver Treasure Room, translated.
+* Renovate Room: Trick Room, translated.
+* Armor: Black Robe, translated.
+* Armor: Horn Orc Loincloth, translated.
+* Armor: Hoplon Shield, translated.
+* Armor: Mirror Shield, translated.
+* Armor: Platinum Fold, translated.
+* Armor: Platinum Gloves, translated.
+* Armor: Platinum Greaves, translated.
+* Armor: Platinum Helm, translated.
+* Armor: Platinum Plate, translated.
+* Armor: Royal Shield, translated.
+* Armor: Wizard Hat, translated.
+* Armor: Wizard Robe, translated.
+* Armor: Wizardry Bracelet, translated.
+* Armor Reinforcement Material: Hellhound Fur, translated.
+* Armor Reinforcement Material: Komodo Skin, translated.
+* Armor Reinforcement Material: Tusk Boar Fur, translated.
+* Building Material: Altar Kit, translated.
+* Building Material: Silver Treasure Room Kit, translated.
+* Food Ingredient: Komodo Thigh Meat, translated.
+* Food Ingredient: Sliced Flying Snake, translated.
+* Food Ingredient: Tusk Boar Meat, translated.
+* Key Item: Four Leaf Ring, translated.
+* Key Item: Gold Collar, translated.
+* Key Item: Mirrorstone, translated.
+* Key Item: Phantom Beast Orb, translated.
+* Key Item: Silver Lock, translated.
+* Meal: Boiled Flying Snake, translated.
+* Meal: Komodo Meat Barbeque, translated.
+* Meal: Tusk Boar Pie, translated.
+* Ring: Death Ring, translated.
+* Ring: Maid Ring, translated.
+* Ring: Poison Ring, translated.
+* Root: Fighting Wolf Root, translated.
+* Root: Wave Root, translated.
+* Root Material: Cave Needle's Needle, translated.
+* Root Material: Choutinbi Flint, translated.
+* Root Material: Fire Snake Fang, translated.
+* Smithing Material: Broken Platinum Armor, translated.
+* Smithing Material: Dark Crystal, translated.
+* Smithing Material: Komodo Fang, translated.
+* Title: Treasure Hunter, translated.
+* Weapon: Cherry Staff, translated.
+* Weapon: Dark Lance, translated.
+* Weapon: Damascus Spear, translated.
+* Weapon: Flamberge, translated.
+* Weapon: Fork Pike, translated.
+* Weapon: Moonlight Axe, translated.
+* Weapon: Murasame, translated.
+* Weapon: Poison Bow, translated.
+* Weapon: Shiny Sword, translated.
+* Weapon: Thunder Staff, translated.
+* Weapon: Wizard Staff, translated.
+* Quest: Devil Plant Fangs, translated.
+* Quest: Devil Plant Fangs: Additional info unlocked by Sophia, translated.
+* Quest: Four Leaf Ring, translated.
+* Quest: Four Leaf Ring: Additional info unlocked by Sophia, translated.
+* Quest: Gold Collar, translated.
+* Quest: Gold Collar: Additional info unlocked by Sophia, translated.
+* Quest: Hyriza Feather Ornament, translated.
+* Quest: Komodo Thigh Meat, translated.
+* Quest: Komodo Thigh Meat: Additional info unlocked by Sophia, translated.
+* Quest: Mirror Stone, translated.
+* Quest: Mirror Stone: Additional info unlocked by Sophia, translated.
+* Quest: Scorching Lava Stone, translated.
+* Quest: Scorching Lava Stone: Additional info unlocked by Sophia, translated.
+* Quest: Under Giant, translated.
+* Quest: Vodka Leader, translated.
+* Monster: Black Goblin, translated.
+* Monster: Cave Needle, translated.
+* Monster: Chain Skeleton, translated.
+* Monster: Chestrap Beast, translated.
+* Monster: Chimera Bee Queen, translated.
+* Monster: Choutinbi, translated.
+* Monster: Craft Goblin, translated.
+* Monster: Dark Element, translated.
+* Monster: Dark Slime, translated.
+* Monster: Devil Plant, translated.
+* Monster: Fire Snake, translated.
+* Monster: Goblin Shadow, translated.
+* Monster: Goblin Shadow: R.LAB info translated.
+* Monster: Hades Wolvan Skull, translated.
+* Monster: Hellhound, translated.
+* Monster: Horn Orc, translated.
+* Monster: Komodo Dragon, translated.
+* Monster: Lich Lord, translated.
+* Monster: Lizard Leader, translated.
+* Monster: Maid, translated.
+* Monster: Platinum Armor, translated.
+* Monster: Plume Orc, translated.
+* Monster: Skeleton Knight, translated.
+* Monster: Tusk Boar, translated.
+* Monster: Under Giant, translated.
+* Monster: Wizard, translated.
+* Monster: Wizard: R.LAB Info, translated.
+* Monster: Wonder Claymore, translated.
+* Equipment Screen: Button prompt for page number when changing shield, translated.
+* Journal Screen: Entry about getting S-Class permit, translated.
+* Journal Screen: Entry about getting Phantom Orb, translated.
+* Record Screen: S-Class, translated.
+* Dungeon: Screen prompt when attempting to open silver treasure room door, when not having
+the key, translated.
+* Dungeon: Targetting: Silver Door, translated.
+
+Test 49: - 31-01-26 - Dev Blog 37 done here.
+Changes:
+* Dungeon: Screen prompt when attempting to open silver treasure room door, when having the
+key, translated.
+* Dungeon: Screen prompt when attempting to place a building material, when there is no
+matching material for the location, translated.
+* Dungeon: Targetting: Orc Flag, translated.
+* Dungeon: Targetting: Silver Treasure Chest, translated.
+* Monster: Black Kentauros, translated.
+* Monster: Chestrap Beast: R.LAB info, translated.
+* Monster: Craft Goblin: R.LAB info, translated.
+* Monster: Dark Ash Witch, translated.
+* Monster: Dark Spirit, translated.
+* Monster: Dark Wolvan Skull, translated.
+* Monster: Ghoul (Darkness), translated.
+* Monster: Harvest Machine, translated.
+* Monster: Karakuri, translated.
+* Monster: Lizard Leader: R.LAB info translated.
+* Monster: Night Witch, translated.
+* Monster: Ookamaitati, translated.
+* Monster: Under Giant: R.LAb info translated.
+* Monster: White Kentauros, translated.
+* Monster: Wonder Damascus, translated.
+* Elena: Conversation 104, translated.
+* Elena: Conversation 105, translated.
+* Elena: Conversation 106, translated.
+* Elena: Conversation 107, translated.
+* Elena: Conversation 108, translated.
+* Elena: Conversation 109, translated.
+* Elena: Conversation 110, translated.
+* Elena: Conversation 111, translated.
+* Guido: Conversation 45, translated.
+* Guido: Conversation 46, translated.
+* Guido: Conversation 47, translated.
+* Letter 17, translated.
+* Phantom: Skill: Giant Moth Memory, translated.
+* Phantom: Skill: Night Witch Memory, translated.
+* Player: Skill: Absolute Slice, translated.
+* Player: Skill: Cleave, translated.
+* Player: Skill: Divide, translated.
+* Player: Skill: Extreme Back Lash, translated.
+* Player: Skill: Extreme Continuous Thrust, translated.
+* Player: Skill: Extreme Dance Frenzy, translated.
+* Player: Skill: Extreme Final Impact, translated.
+* Player: Skill: Extreme Snake Fury, translated.
+* Player: Skill: Extreme Wide Thrust, translated.
+* Player: Skill: Spin, translated.
+* Player: Skill: Ultra Extreme, translated.
+* Professor: Conversation 34, translated.
+* Professor: Conversation 35, translated.
+* Sophia: Conversation 34, translated.
+* Sophia: Quest Hints - Dragon's Scale, translated.
+* Sophia: Quest Hints - Night Witch Hat, translated.
+* Sophia: Quest Hints - Red Flying Snake, translated.
+* Armor: Black Hood, translated.
+* Armor: Black Horse Hat, translated.
+* Armor: Composite Shield, translated.
+* Armor: Dark Gray Hat, translated.
+* Armor: Devil's Bracelet, translated.
+* Armor: Hyriza Armor, translated.
+* Armor: Hyriza Feather Ornament, translated.
+* Armor: Hyriza Fold, translated.
+* Armor: Neo Tower Shield, translated.
+* Armor: Night Witch Hat, translated.
+* Armor: Platinum Bangle, translated.
+* Armor: Platinum Shield, translated.
+* Armor: Tower Shield, translated.
+* Armor: Twisted Headband, translated.
+* Armor: Under Giant, translated.
+* Armor: White Horse Hat, translated.
+* Armor Reinforcement Material: Queen Bee Wings, translated.
+* Food Ingredient: Blue Dragon Meat, translated.
+* Item: Silver Key, translated.
+* Meal: Blue Dragon Steak, translated.
+* Ring: Black Opal, translated.
+* Ring: Centaur Ring, translated.
+* Ring: Lizard Ring, translated.
+* Ring: Magic Power Ring, translated.
+* Ring: Maiden Ring, translated.
+* Ring: Moonlight Ring, translated.
+* Ring: Platinum Ring, translated.
+* Ring: Wind & Earth Ring, translated.
+* Root Material: Blue Dragon Horn, translated.
+* Root Material: Burning Hare Front Teeth, translated.
+* Root Material: Devil Plant Fangs, translated.
+* Quest: Disaster Snake, translated.
+* Quest: Dragon's Scale, translated.
+* Quest: Night Witch Hat, translated.
+* Title: Hi-Quester, translated.
+* Weapon: Black Horse Spear, translated.
+* Weapon: Blacksmith Hammer, translated.
+* Weapon: Buster Knife, translated.
+* Weapon: Flaming Spear, translated.
+* Weapon: Great Axe, translated.
+* Weapon: Hunters Bow, translated.
+* Weapon: Lizard Sword, translated.
+* Weapon: Moon Hammer, translated.
+* Weapon: Wakizashi, translated.
+
+Test 50: - 09-03-26 - Dev Blog 38 done here.
+Changes:
+* Elena: Conversation 112, translated.
+* Elena: Conversation 113, translated.
+* Elena: Conversation 114, translated.
+* Elena: Conversation 115, translated.
+* Elena: Conversation 116, translated.
+* Elena: Conversation 117, translated.
+* Elena: Conversation 118, translated.
+* Guido: Conversation 49, translated.
+* Guido: Conversation 50, translated.
+* Player: Skill: Arc Dance, translated.
+* Player: Skill: Chase, translated.
+* Player: Skill: Extreme Absolute Slice, translated.
+* Player: Skill: Extreme Cleave, translated.
+* Player: Skill: Extreme Divide, translated.
+* Player: Skill: Extreme Heaven Splinter, translated.
+* Player: Skill: Extreme Spin, translated.
+* Player: Skill: Jump, translated.
+* Player: Skill: Needle Thrust, translated.
+* Player: Skill: Spin Dance, translated.
+* Player: Skill: Spinning Top, translated.
+* Professor: Conversation 36, translated.
+* Sophia: Conversation 35, translated.
+* Sophia: Monster Hints - Red Dragon Puppy, translated.
+* Sophia: Quest Hints - Dancing Scythe, translated.
+* Sophia: Quest Hints - Queen Toad, translated.
+* Armor: Blue Dragon Fold, translated.
+* Armor: Blue Dragon Gloves, translated.
+* Armor: Blue Dragon Greaves, translated.
+* Armor: Blue Dragon Helm, translated.
+* Armor: Blue Dragon Mail, translated.
+* Armor: Dark Gauntlets, translated.
+* Armor: Dark Greaves, translated.
+* Armor: Dark Mail, translated.
+* Armor: Jet-Black Shield, translated.
+* Armor: Red Dragon Fold, translated.
+* Armor: Red Dragon Gloves, translated.
+* Armor: Red Dragon Greaves, translated.
+* Armor: Red Dragon Helm, translated.
+* Armor: Red Dragon Mail, translated.
+* Armor Reinforcement Material: Blue Dragon Scales, translated.
+* Armor Reinforcement Material: Golden Fur, translated.
+* Key Item: Ruby Wyvern Scales, translated.
+* Key Item: Saphire Wyvern Scales, translated.
+* Monster: Dark Knight, translated.
+* Monster: Evil Wolf, translated.
+* Monster: Golden Horn, translated.
+* Monster: Kyuubi, translated.
+* Monster: Red Dragon Puppy, translated.
+* Monster: Royal Skeleton, translated.
+* Monster: Ruby Wyvern, translated.
+* Monster: Saphire Wyvern, translated.
+* Ring: Black Steel Ring, translated.
+* Ring: Diamond Ring, translated.
+* Ring: Mystery Ring, translated.
+* Root Material: Evil Wolf Fang, translated.
+* Root Material: Ookamaitati Sickle, translated.
+* Root Material: Ruby Wyvern Claw, translated.
+* Root Material: Saphire Wyvern Claw, translated.
+* Weapon: Chaos Bringer, translated.
+* Weapon: Dragon Slayer, translated.
+* Weapon: Underworld Dagger, translated.
+* Weapon: Wine Flask, translated.
+* Quest: Glowing Scythe, translated.
+* Quest: Glowing Scythe: Additional info, translated.
+* Quest: Golden Horn Fur, translated.
+* Quest: Queen Toad, translated.
+* Quest: Queen Toad: Additional info, translated.
+* Record Screen: Monster "A" category renamed to "D" as it's for Demi-Human's

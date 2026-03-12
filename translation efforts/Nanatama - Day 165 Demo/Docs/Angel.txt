@@ -1,0 +1,146 @@
+Conversations with Angel:
+-------------------------
+
+First conversation:
+
+Step 1 --------
+
+fault?
+
+This orb is....
+
+あら？(3)
+Hex lines: 0044C030
+Done (as ＥＨ？)(3)
+
+このオーブは・・・。(10)
+Hex lines: 0044C040 - 0044C050
+Done (as ＡＮ ＯＲＢ．．．)(10)
+
+Step 2 --------
+
+This orb...
+
+Maybe someone else has been sealed 
+
+away, like me...
+
+このオーブ・・・。(9)
+Hex lines: 0044C050 - 0044C060
+Done (as ＭＡＹＢＥ．．．)(9)
+
+ひょっとしたら、私のように、(14) 
+Hex lines: 0044C060 - 0044C070
+Done (as ＳＯＭＥＯＮＥ ＥＬＳＥ，)(13) 
+
+誰か封印されているのかも・・・。(16)(39 total)
+Hex lines: 0044C070 - 0044C090
+Done (as ＨＡＳ ＢＥＥＮ ＳＥＡＬＥＤ．)(16)
+
+Step 3 --------
+
+Hmm...
+
+My head is feeling fuzzy...
+
+うーん・・・:(7)
+Hex lines: 003FFFD0 - 003FFFE0
+Done (as ＭＹ ＨＥＡＤ)(7)
+
+頭がボーッとする・・・。(12)
+Hex lines: 003FFFE0 - 003FFFF0
+Done (as ＦＥＥＬＳ ＦＵＺＺＹ．)(12)
+
+Step 4 --------
+
+But I feel good somehow.
+
+でも、何だか気分がいいぞ。(13)
+Hex lines: 0400000 - 0400010
+Done (as ＢＵＴ ＧＯＯＤ．)(9)
+
+Step 5 --------
+
+I see!
+
+Your brother helped you!
+
+そうか！(4)
+Hex lines: 004000020
+Done (as ＡＨ！)(3)
+
+お兄ちゃんが助けてくれたんだね！(16)
+Hex lines: 004000020 - 004000030
+Done (as ＨＥ ＨＥＬＰＥＤ ＹＯＵ！)(15)
+
+Step 6 --------
+
+I have to give something back...
+
+何か恩返しをしなくちゃ・・・。(16)
+Hex lines: 004000030 - 004000060
+Done (as ＭＵＳＴ ＧＩＶＥ ＢＡＣＫ．)(15)
+
+Step 7 --------
+
+Leave this one as is.
+
+Player: ・・・。
+
+Step 8 --------
+
+Yes, my brother,
+
+It seems like he has summoning powers...
+
+そうだ、お兄ちゃんは、(12)
+Hex lines: 004000070 - 004000080
+Done (as ＳＥＥＭＳ ＨＥ ＨＡＳ)(12)
+
+召喚能力を持ってるみたいだし・・・。(18)
+Hex lines: 004000080 - 0040000A0
+Done (as ＳＵＭＭＯＮＩＮＧ ＰＯＷＥＲＳ．)(18)
+
+Step 9 --------
+
+Unclean demons, undead monsters
+
+I'll take them down with my sacred bow and arrow.
+
+不浄な魔物、アンデットモンスターを(17)
+Hex lines: 0040000B0 - 0040000D0
+Done (as ＴＡＫＥ ＤＯＷＮ ＵＮＤＥＡＤ，)(17)
+
+僕の聖なる弓矢で、やっつけてあげるよ。(19)(36 total)
+Hex lines: 0040000D0 - 0040000F0
+Done (as ＷＩＴＨ ＭＹ ＳＡＣＲＥＤ ＢＯＷ．)(19)
+
+Step 10 --------
+
+For my brother who helped me,
+
+I'll lend you as much power as I can!
+
+僕を助けてくれたお兄ちゃんのためなら、(19)
+Hex lines: 0040000F0 - 004000120
+Done (as Ｉ ＷＩＬＬ ＬＥＮＤ ＹＯＵ ＴＨＥ)(19)
+
+いくらでも力を貸すからね！(13)(32 total)
+Hex lines: 004000120 - 004000130
+Done (as ＰＯＷＥＲ Ｉ ＣＡＮ！)(12)
+
+Step 11 --------
+
+I got the Angel Orb.
+
+『エンジェルのオーブ』を手に入れた。(18)
+Hex lines: 00400140 - 00400160
+Done (as ＧＯＴ 『ＡＮＧＥＬ ＯＲＢ』．)(16)
+
+Step 12 --------
+
+You can now summon an Angel.
+
+『エンジェル』を召喚できるようになった。(21)
+Hex lines: 00400160 - 00400190
+Done (as ＣＡＮ ＮＯＷ ＳＵＭＭＯＮ『ＡＮＧＥＬ』)(21)

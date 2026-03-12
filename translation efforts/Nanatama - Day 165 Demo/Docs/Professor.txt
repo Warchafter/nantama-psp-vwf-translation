@@ -1,0 +1,4225 @@
+Conversations with Professor (R.LAB):
+-------------------------------------
+
+First conversation:
+
+Occurs from day 3. Evening.
+
+Step 1 --------
+
+Hey Dungeon Makers!
+
+Did you find anything interesting?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00402A20 - 00402A40
+Done (as ＤＵＮＧＥＯＮ ＭＡＫＥＲ！)(14)
+
+何か面白い物でも見つけてきたかね？(17)
+Hex lines: 00402A40 - 00402A60
+Done (as ＦＩＮＤ ＡＮＹＴＨＩＮＧ？)(14)
+
+*=========================================================================================================*
+
+Conversation 02:
+
+Occurs from day 6, morning.
+
+Step 1 --------
+
+Hey Dungeon Makers!
+
+Are you going to investigate again today?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00402860 - 00402880
+Done (as ＤＵＮＧＥＯＮ ＭＡＫＥＲ！)(14)
+
+今日も調査に行くのかね。(12)
+Hex lines: 00402880 - 00402890
+Done (as ＳＵＲＶＥＹ ＳＯＯＮ？(12)
+
+
+*=========================================================================================================*
+
+Conversation 03:
+
+Occurs once Fruit Tree Rooms are unlocked.
+
+Step 1 --------
+
+Hey Dungeon Maker!
+
+Did you find anything interesting?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00403750 - 00403770
+Done (as ＨＥＹ ＠ＰＬＹＥＲ！，)(12)
+
+何か面白いものでも見つかったかね？(17)
+Hex lines: 00403770 - 00403790
+Done (as ＦＩＮＤ ＡＮＹＴＨＩＮＧ？)(14)
+
+Step 2 --------
+
+Oh my god!
+
+You're going to create a room in the Dungeon where fruit trees grow lushly？！
+
+なんと！(5)
+Hex lines: 00403790 - 004037A0
+Done (as ＷＯＷ！)(4)
+
+迷宮の中に果樹が生い茂る部屋を作るだって！？(22)
+Hex lines: 004037A0 - 004037D0
+Done (as Ｉ ＨＥＡＲ ＯＦ ＦＲＵＩＴ ＴＲＥＥＳ。)(22)
+
+Step 3 --------
+
+Wow, that's a very interesting story...
+
+The building materials store in this town,
+
+I guess it's gradually becoming more and more Labyrinth Master-style.
+
+ほう、それはなかなか興味深い話だねぇ・・・。(23)
+Hex lines: 004037D0 - 00403800
+Done (as ＡＮ ＩＮＴＥＲＥＳＴＩＮＧ ＳＴＯＲＹ，)(21)
+
+この町の建材店も、(9)
+Hex lines: 00403800 - 00403810
+Done (as ＦＲＯＭ ＴＨＥ，)(9)
+
+だんだん迷宮師仕様に染まってきたということかな。(24)
+Hex lines: 00403810 - 00403840
+Done (as ＢＵＩＬＤ ＳＨＯＰ ＩＮ ＴＨＩＳ ＴＯＷＮ。)(24)
+
+Step 4 --------
+
+Speaking of fruit trees...
+
+Have you ever heard a story like this?
+
+果樹といえば・・・(10)
+Hex lines: 00403840 - 00403850
+Done (as ＥＶＥＲ ＨＥＡＲ，)(10)
+
+こんな話を聞いたことがあるかね？(16)
+Hex lines: 00403850 - 00403870
+Done (as ＯＦ ＴＨＩＳ ＳＴＯＲＹ？)(14)
+
+Step 5 --------
+
+In this world, there are creatures that disguise themselves as fruit trees to lure prey.
+
+There is said to be a plant-type monster called the Poisonous Fruit Tree.
+
+この世界には、果樹に化けて獲物を誘う、(20)
+Hex lines: 00403880 - 004038A0
+Done (as ＯＦ Ａ ＰＯＩＳＯＮＯＵＳ ＦＲＵＩＴ)(20)
+
+毒果の木という植物系モンスターがいるという。(22)
+Hex lines: 004038A0 - 004038D0
+Done (as ＴＲＥＥ。 Ａ ＰＬＡＮＴ－ＴＹＰＥ。)(19) 
+
+Step 6 --------
+
+Because it is a very rare monster,
+
+It's rare to encounter one, but
+
+ごく希なモンスターのため、(14)
+Hex lines: 004038D0 - 004038F0
+Done (as ＤＩＳＧＵＩＳＥＳ ＡＳ Ａ)(14)
+
+出会うこと自ﾌ、滅多にないだろうが―――(20)
+Hex lines: 004038F0 - 00403910
+Done (as ＦＲＵＩＴ ＴＲＥＥ。ＲＡＲＥ。)(16)
+
+Step 7 --------
+
+It is said that the sweet smell of the ripe fruit 
+
+from the tree attracts and 
+
+captivates all who approach.
+
+その木が実らせる果実の熟れた匂いは、(19)
+Hex lines: 00403920 - 00403940
+Done (as ＩＴＳ ＳＷＥＥＴ ＳＭＥＬＬ ＯＦ，)(19)
+
+甘美なる香りで、近づく者を魅了してやまず、(21) 
+Hex lines: 00403940 - 00403960
+Done (as ＲＩＰＥ ＦＲＵＩＴ ＬＵＲＥＳ ＩＮ，)(20)
+
+とりこにしてしまうといわれておる。(17)
+Hex lines: 00403970 - 00403990
+Done (as ＡＮＤ ＣＡＰＴＩＶＡＴＥＳ。)(15)
+
+Step 8 --------
+
+That sweet scent is
+
+The monster's poison...
+
+その甘い香りこそ、(10)
+Hex lines: 00403990 - 004039A0
+Done (as ＩＴＳ ＳＣＥＮＴ，)(10)
+
+そのモンスターの毒なのだが・・・。(17)
+Hex lines: 004039A0 - 004039C0
+Done (as ＩＳ ＩＴＳ ＰＯＩＳＯＮ。)(14)
+
+Step 9 --------
+
+The fruit is
+
+Out of this world, so sweet
+
+その果実は、(7)
+Hex lines: 004039D0
+Done (as ＯＵＴ ＯＦ，)(7)
+
+こﾌ世のものとは思えないほど甘く―――(19)
+Hex lines: 004039D0 - 00403A00
+Done (as ＴＨＩＳ ＷＯＲＬＤ ＳＷＥＥＴ。)(17)
+
+Step 10 --------
+
+Once you taste it,
+
+It's so delicious that you'll never forget it...
+
+一度口にすれば、(9)
+Hex lines: 00403A00 - 00403A10
+Done (as ＯＮＥ ＴＡＳＴＥ)(9)
+
+生涯忘れられないほど美味だとか・・・。(19)
+Hex lines: 00403A10 - 00403A30
+Done (as ＹＯＵ ＷＯＮＴ ＦＯＲＧＥＴ。)(19)
+
+Step 11 --------
+
+Really interesting!!
+
+Even though I know it's poisonous, 
+
+I still want to taste it!
+
+実に興味深い！！(9)
+Hex lines: 00403A40 - 00403A50
+Done (as Ｉ ＳＯ ＷＡＮＴ)(9)
+
+毒だと分かっていても、(11) 
+Hex lines: 00403A50 - 00403A60
+Done (as ＴＯ ＴＡＳＴＥ ＩＴ)(11)
+
+味わってみたいものだ！(11)(31 total)
+Hex lines: 00403A60 - 00403A80
+Done (as ＲＥＧＡＲＤＬＥＳＳ！)(11)
+
+Step 12 --------
+
+Of course, I'll have you eat it first 
+
+to find out how poisonous it is. 
+
+Ah~ hahaha~!
+
+もちろん、どのくらいの毒なのかは、(17)
+Hex lines: 00403A80 - 00403AA0
+Done (as ＦＩＲＳＴ ＩＬＬ ＨＡＶＥ，)(15)
+
+先に君に食べてもらい、確認するがな。(18)
+Hex lines: 00403AA0 - 00403AC0
+Done (as ＹＯＵ ＴＲＹ ＩＴ，ＴＯ ＳＥＥ。)(18)
+
+あっ～はっはっは～！(10)
+Hex lines: 00403AD0 - 00403AE0
+Done (as ＡＨ ＨＡＨＡ！)(8)
+
+*=========================================================================================================*
+
+Conversation 04:
+
+Occurs from day 10, morning.
+
+Step 1 --------
+
+Good morning, Dungeon Maker.
+
+Is there something you need for me?
+
+おはよう、ダンジョンメーカー君。(17)
+Hex lines: 00402890 - 004028B0
+Done (as ＨＩ。ＳＯＭＥＴＨＩＮＧ ＹＯＵ，)(17)
+
+私に何か用かな？(8)
+Hex lines: 004028B0 - 004028C0
+Done (as ＮＥＥＤ？)(5)
+
+*=========================================================================================================*
+
+Conversation 05:
+
+Occurs from day 12, morning.
+
+Step 1 --------
+
+Oh, it's you.
+
+You've got something to tell me that will make me happy?
+
+なんだ、君か。(8)
+Hex lines: 004028D0
+Done (as ＨＥＹ ＹＯＵ。)(8)
+
+私が喜ぶような話題でも持ってきてくれたのかい？(23)
+Hex lines: 004028E0 - 00402900
+Done (as ＦＩＮＤ ＳＯＭＥＴＨＩＮＧ ＮＥＷ？)(19)
+
+*=========================================================================================================*
+
+Conversation 06:
+
+Occurs from day 13, evening.
+
+Step 1 --------
+
+Isn't that you, Mr. Dungeon Maker?
+
+You look like you've found a valuable item.
+
+ダンジョンメーカー君ではないか。(17)
+Hex lines: 00402A60 - 00402A80
+Done (as ＨＥＬＬＯ。ＩＳ ＴＨＡＴ Ａ，)(16)
+
+貴重なアイテムを見つけたって顔をしているな。(22)
+Hex lines: 00402A80 - 00402AB0
+Done (as ＶＡＬＵＡＢＬＥ ＩＴＥＭ ＴＨＥＲＥ？)(20)
+
+Step 2 --------
+
+What...? You haven't found it?
+
+I see... but don't forget that there are people here who want that.
+
+何・・・？ 見つけてないって？(16)
+Hex lines: 00402AB0 - 00402AC0
+Done (as ＷＨＡＴ？ ＹＯＵ ＨＡＶＥ，)(15)
+
+そうか・・・しかし、ここにそれを望む人間がいると(24)
+Hex lines: 00402AC0 - 00402B00
+Done (as ＮＯＴＨＩＮＧ？ ＡＬＷＡＹＳ ＢＥ ＯＮ，)(22)
+
+いうことを忘れないでくれたまえ。(16)
+Hex lines: 00402B00 - 00402B20
+Done (as ＴＨＥ ＬＯＯＫＯＵＴ。)(12)
+
+*=========================================================================================================*
+
+Conversation 07:
+
+Occurs from day 14, morning.
+
+Step 1 --------
+
+Oh, it's you.
+
+The fact that you're here today means 
+
+you're interested in my research, right?
+
+おお、君か。(7)
+Hex lines: 00402910
+Done (as ＨＥＬＬＯ。)(6)
+
+今日もここに来るという事は、(14)
+Hex lines: 00402910 - 00402930
+Done (as ＩＮＴＥＲＥＳＴＥＤ ＩＮ，)(14)
+
+私の研究に興味があるのかな？(14)
+Hex lines: 00402930 - 00402950
+Done (as ＭＹ ＲＥＳＥＡＲＣＨ？)(12)
+
+Step 2 --------
+
+What, you don't?
+
+Don't you see the romance in it?
+
+なに、そうではない？(11)
+Hex lines: 00402950 - 00402970
+Done (as ＹＯＵＲ ＮＯＴ？)(9)
+
+ロマンが分からんのかね。(12)
+Hex lines: 00402970 - 00402980
+Done (as ＯＨ。)(3)
+
+*=========================================================================================================*
+
+Conversation 08:
+
+Occurs from day 16, morning.
+
+Step 1 --------
+
+Good morning, Dungeon Maker.
+
+Did you come to see my collection today?
+
+おはよう、ダンジョンメーカー君。(17)
+Hex lines: 00402980 - 004029A0
+Done (as ＭＯＲＮＩＮＧ。ＤＩＤ ＹＯＵ，)(16)
+
+今日は、私のコレクションを見に来たのかい？(21)
+Hex lines: 004029A0 - 004029D0
+Done (as ＳＥＥ ＭＹ ＣＯＬＬＥＣＴＩＯＮ？)(18)
+
+Step 2 --------
+
+I can understand that feeling,
+
+For my sake, please go investigate the ruins.
+
+その気持ちは分からなくはないが、(17)
+Hex lines: 004029D0 - 004029F0
+Done (as Ｉ ＵＮＤＥＲＳＴＡＮＤ。)(13)
+
+私の為にも、遺跡調査に行ってきたまえ。(19)
+Hex lines: 004029F0 - 00402A20
+Done (as ＥＮＪＯＹ ＴＨＥ ＲＵＩＮＳ。)(16)
+
+*=========================================================================================================*
+
+Conversation 09:
+
+Occurs from day 16, evening.
+
+Step 1 --------
+
+Hey Dungeon Makers!
+
+How is the dungeon doing?
+
+やあ、ダンジョンメーカー君！(15)
+Hex lines: 00403AE0 - 00403B00
+Done (as ＨＥＹ ＤＵＮＧＥＯＮ，)(12)
+
+迷宮の出来はどうだい？(11)
+Hex lines: 00403B00 - 00403B10
+Done (as ＭＡＫＥＲ。)(6)
+
+Step 2 --------
+
+What, just about?
+
+なに、ぼちぼちだと？(11)
+Hex lines: 00403B20 - 00403B30
+Done (as ＷＨＡＴ ＡＢＯＵＴ？)(11)
+
+Step 3 --------
+
+Sorry!
+
+Don't show up without creating a fun dungeon!
+
+おのれ！(5)
+Hex lines: 00403B30 - 00403B40
+Done (as ＭＡＫＥ，)(5)
+
+愉快な迷宮も作れぬまま顔を出すではない！(20)
+Hex lines: 00403B40 - 00403B60
+Done (as Ａ ＦＵＮ ＤＵＮＧＥＯＮ！)(14)
+
+Step 4 --------
+
+Quickly create an interesting room,
+
+Make plans to make
+
+You can fantasize about making it, but hurry up and get moving!
+
+とっとと面白い部屋を作ったり、(16)
+Hex lines: 00403B60 - 00403B80
+Done (as ＷＩＴＨ ＩＮＴＥＲＥＳＴＩＮＧ)(16)
+
+作る予定を立てたり、(10)
+Hex lines: 00403B80 - 00403B90
+Done (as ＲＯＯＭＳ。)(6)
+
+作る妄想をしたりと、さっさと動きたまえ！(20)
+Hex lines: 00403BA0 - 00403BC0
+Done (as ＨＵＲＲＹ ＆ ＧＥＴ ＭＯＶＩＮＧ！)(19)
+
+Step 5 --------
+
+By the way, I have some information.
+
+そういえば情報を仕入れたぞ。(15)
+Hex lines: 00403BC0 - 00403BE0
+Done (as Ｉ ＨＡＶＥ ＩＮＴＥＬ。)(13)
+
+Step 6 --------
+
+I had eaten too much spicy borsch for lunch, so I was walking around to 
+
+work off my hunger when I heard this.
+
+昼食の激辛ボルシチを食べ過ぎてね、腹ごなしに(23)
+Hex lines: 00403BE0 - 00403C10
+Done (as Ｉ ＷＡＳ ＷＡＬＫＩＮＧ ＡＮＤ ＨＥＡＲＤ)(23)
+
+散歩していて聞いたのだが(12)
+Hex lines: 00403C10 - 00403C30
+Done (as ＴＨＩＳ。)(5)
+
+Step 7 --------
+
+The timid guy from the building materials store
+
+Apparently he built something like a weathervane room.
+
+建材店の意気地なし君が(12)
+Hex lines: 00403C30 - 00403C50
+Done (as ＢＵＩＬＤ ＳＨＯＰ，)(11)
+
+風見鶏の部屋なんてのを作ったそうだね。(19)
+Hex lines: 00403C50 - 00403C70
+Done (as ＭＡＤＥ Ａ ＷＥＡＴＨＥＲＶＡＮＥ。)(19)
+
+Step 8 --------
+
+There's no windows, no vents... just a dungeon.
+
+It's like a room with a breeze.
+
+なにやら窓も通気孔もない迷宮の中に(18)
+Hex lines: 00403C70 - 00403C90
+Done (as ＩＴＳ ＬＩＫＥ Ａ ＷＩＮＤＹ，(17)
+
+風が吹く部屋らしく―――(12)
+Hex lines: 00403CA0 - 00403CB0
+Done (as ＲＯＯＭ。)(5)
+
+Step 9 --------
+
+There is a weather vane
+
+They say it sways in the wind...
+
+そこでは風見鶏が(9)
+Hex lines: 00403CB0 - 00403CC0
+Done (as ＴＨＥＹ ＳＡＹ，)(9)
+
+風にユラユラ揺らぐと言うが・・・(16)
+Hex lines: 00403CC0 - 00403CE0
+Done (as ＩＴ ＳＷＡＹＳ。)(9)
+
+Step 10 --------
+
+Boring!!
+
+So boring!!!
+
+つまらん！！(7)
+Hex lines: 00403CF0
+Done (as ＢＯＲＩＮＧ！)(7)
+
+実にツマラン！！！！(10)
+Hex lines: 00403CF0 - 00403CD10
+Done (as ＳＯ ＢＯＲＩＮＧ！)(10)
+
+Step 11 --------
+
+A weather vane swaying in the wind is like a bucket of water 
+
+being wet.
+
+風見鶏が風に揺れてるなんて、水桶が濡れている(23)
+Hex lines: 00403CD10 - 00403CD40
+Done (as ＷＥＡＴＨＥＲＶＡＮＥ ＳＷＡＹＩＮＧ ＩＳ，)(23)
+
+みたいな話じゃないか。(11)
+Hex lines: 00403CD40 - 00403CD50
+Done (as ＳＯ ＢＯＲＩＮＧ。)(10)
+
+Step 12 --------
+
+If you're going to talk about wind, you've got to talk about something as interesting as this.
+
+I'm not interested.
+
+風と言うならだね、これぐらい面白い話を(20)
+Hex lines: 00403CD50 - 00403CD80
+Done (as ＴＡＬＫ ＡＢＯＵＴ ＳＯＭＥＴＨＩＮＧ)(20)
+
+してくれなくちゃね、タマランよ。(16)
+Hex lines: 00403CD80 - 00403CDA0
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ。)(12)
+
+Step 13 --------
+
+Do you know the story of the man-eating plant?
+
+人食い植物の話を知っておるかね！？(18)
+Hex lines: 00403CDA0 - 00403CDC0
+Done (as ＬＩＫＥ ＴＨＥ ＭＡＮＥＡＴＩＮＧ)(18)
+
+Step 14 --------
+
+What does that have to do with wind?
+
+風と何の関係があるかって？(14)
+Hex lines: 00403DD0 - 00403DE0
+Done (as ＨＯＬＤ ＰＬＡＮＴ。)(6)
+
+Step 15 --------
+
+Hahaha!
+
+I'm not trying to talk about the relationship of things,
+
+I'm just trying to tell a funny story.
+
+はっはっは！(7)
+Hex lines: 00403DF0
+Done (as ＩＴＳ Ａ，)(6)
+
+私は事物の関係を語ろうとしてるんじゃないよ、(22)
+Hex lines: 00403DF0 - 00403E20
+Done (as ＦＵＮＮＹ ＳＴＯＲＹ。ＴＨＥ ＬＩＮＫＳ，)(22)
+
+面白い話をしようとしているだけだ。(17)
+Hex lines: 00403E20 - 00403E40
+Done (as ＢＥＴＷＥＥＮ ＴＨＩＮＧＳ。)(15)
+
+Step 16 --------
+
+Actually, the man-eating plant Hold Plant grows in 
+
+well-ventilated rooms.
+
+実は人食い植物ホールドプラントはだね、(20)
+Hex lines: 00403E50 - 00403E70
+Done (as ＴＨＥ ＰＬＡＮＴ ＧＲＯＷＳ ＩＮ，)(19)
+
+風通しの良い部屋に生えるのだ―――(17)
+Hex lines: 00403E70 - 00403E90
+Done (as ＶＥＮＴＩＬＡＴＥＤ ＲＯＯＭＳ。)(17)
+
+Step 17 --------
+
+Hehehe:
+
+Is it a relief to have something to do with the wind?
+
+ふふふ・・・(7)
+Hex lines: 00403E90 - 00403EA0
+Done (as ＧＯＯＤ ＴＯ)(7)
+
+風と関係が出てきてほっとしているのだろう？(21)
+Hex lines: 00403EA0 - 00403ED0
+Done (as ＤＯ Ａ ＷＩＮＤ ＴＡＳＫ？)(15)
+
+Step 18 --------
+
+The man-eating plant
+
+Attacking animals that passed nearby,
+
+They turn it into food for themselves!
+
+その人食い植物は、(10)
+Hex lines: 00403ED0 - 00403EE0
+Done (as ＩＴ ＡＴＴＡＣＫＳ)(10)
+
+近くを通りかかった獣を襲い、(14)
+Hex lines: 00403EE0 - 00403F00
+Done (as ＡＮＩＭＡＬＳ ＴＨＡＴ，)(13)
+
+自らの養分にしてしまうというのだ！(17)
+Hex lines: 00403F00 - 00403F20
+Done (as ＰＡＳＳ ＢＹ ＦＯＲ ＦＯＯＤ。)(17)
+
+Step 19 --------
+
+That's an interesting story.
+
+面白い話だよねえ。(10)
+Hex lines: 00403F30 - 00403F40
+Done (as ＯＤＤ ＳＴＯＲＹ。)(10)
+
+Step 20 --------
+
+...Stories about man-eating plants eating animals,
+
+It's like a horse eating its hay.
+
+・・・人食い植物が獣を喰うなんて話、(19)
+Hex lines: 00403F40 - 00403F60
+Done (as ＩＴＳ ＬＩＫＥ Ａ ＨＯＲＳＥ，)(17)
+
+馬がカイバを食っているみたいな話だな。(19)
+Hex lines: 00403F60 - 00403F90
+Done (as ＥＡＴＩＮＧ ＩＴＳ ＨＡＹ。)(15)
+
+Step 21 --------
+
+Player: ・・・。
+
+Step 22 --------
+
+Sorry!
+
+Ah, so boring!
+
+Is there anything more interesting to tell?
+
+おのれ！(5)
+Hex lines: 00403F90 - 00403FA0
+Done (as ＡＨ！)(3)
+
+ああ、つまらん！(8)
+Hex lines: 00403FA0 - 00403FB0
+Done (as ＢＯＲＩＮＧ！)(7)
+
+何かもっと面白い話はないかねえ！？(17)
+Hex lines: 00403FB0 - 00403FD0
+Done (as ＡＮＹＴＨＩＮＧ ＥＬＳＥ？)(14)
+
+*=========================================================================================================*
+
+Conversation 10:
+
+Occurs from day 17, evening.
+
+Step 1 --------
+
+Dungeon Maker!!
+
+Investigating monsters is great, but I hope you'll 
+
+put in more effort in your treasure hunt as well.
+
+ダンジョンメーカー君！！(13)
+Hex lines: 00402B30 - 00402B40
+Done (as ＨＥＹ ＠ＰＬＹＥＲ！！)(12)
+
+魔物調査もいいが、お宝調査の方も、(17)
+Hex lines: 00402B40 - 00402B60
+Done (as ＭＯＮＳＴＥＲ ＲＥＳＥＡＲＣＨ，)(17)
+
+もっともっと、がんばってくれたまえ。(18)
+Hex lines: 00402B60 - 00402B90
+Done (as ＩＳ ＧＯＯＤ， ＢＵＴ。)(13)
+
+Step 2 --------
+
+I can't go to the temple. You're the only one I can count on in this town.
+
+君ぐらいしか、この町では期待できんからな。(21)
+Hex lines: 00402B90 - 00402BB0
+Done (as ＢＲＩＮＧ ＭＯＲＥ ＴＲＥＡＳＵＲＥ。)(20)
+
+*=========================================================================================================*
+
+Conversation 11:
+
+Occurs from day 19, evening.
+
+Step 1 --------
+
+Dungeon Maker.
+
+Is the investigation of the ruins going well?
+
+ダンジョンメーカー君。(12)
+Hex lines: 00402BC0 - 00402BD0
+Done (as ＲＵＩＮ ＳＵＲＶＥＹ，)(12)
+
+遺跡の調査は順調かな？(11)
+Hex lines: 00402BD0 - 00402BF0
+Done (as ＧＯＩＮＧ ＷＥＬＬ？)(11)
+
+*=========================================================================================================*
+
+Conversation 12:
+
+Occurs from day 21, evening.
+
+Step 1 --------
+
+Do you understand, Dungeon Maker?
+
+It's what the demons wear!
+
+That's where the real treasure lies.
+
+ダンジョンメーカー君、分かっているかね？(21)
+Hex lines: 00402BF0 - 00402C10
+Done (as ＷＨＡＴ ＭＯＮＳＴＥＲＳ ＷＥＡＲ，)(19)
+
+魔物が身に付けているものだよ！(15)
+Hex lines: 00402C10 - 00402C30
+Done (as ＩＳ ＴＨＥ ＲＥＡＬ，)(12)
+
+そこに真のお宝が眠っているのだ。(16)
+Hex lines: 00402C30 - 00402C50
+Done (as ＴＲＥＡＳＵＲＥ。ＧＥＴ ＩＴ？)(16)
+
+*=========================================================================================================*
+
+Conversation 13:
+
+Occurs from day 23, morning.
+
+Step 1 --------
+
+Hey Dungeon Maker!
+
+Did you find anything interesting?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00406580 - 00406590
+Done (as ＦＩＮＤ ＡＮＹＴＨＩＮＧ，)(14)
+
+何か面白いものでも見つかったか？(16)
+Hex lines: 00406590 - 004065B0
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(12)
+
+Step 2 --------
+
+Wow!
+
+Well, well...
+
+Looks like you found a rare monster.
+
+ほう！(4)
+Hex lines: 004068B0
+Done (as ＷＯＷ！)(4)
+
+これはこれは・・・(9)
+Hex lines: 004068B0 - 004068C0
+Done (as ＹＯＵ ＦＯＵＮＤ)(9)
+
+珍しいモンスターを見つけたようだな。(18)
+Hex lines: 004068C0 - 004068E0
+Done (as Ａ ＲＡＲＥ ＭＯＮＳＴＥＲ。)(15)
+
+Step 3 --------
+
+This cave snake that Dungeon Maker found is
+
+It's a special snake that only exists in this region.
+
+ダンジョンメーカー君が見つけたこの穴蛇は、(21)
+Hex lines: 004068F0 - 00406910
+Done (as ＴＨＡＴ ＳＮＡＫＥ ＯＮＬＹ，)(16)
+
+この地方にしかいない、特別な蛇なのだよ。(20)
+Hex lines: 00406920 - 00406940
+Done (as ＥＸＩＳＴＳ ＩＮ ＴＨＩＳ ＡＲＥＡ。)(20)
+
+Step 4 --------
+
+Hmm, I want this snake skin...
+
+ううむ、この蛇の皮が欲しい・・・。(17)
+Hex lines: 00406940 - 00406960
+Done (as Ｉ ＷＡＮＴ ＩＴＳ ＳＫＩＮ。)(16)
+
+Step 5 --------
+
+If only I had this snakeskin back then, 
+
+I and Mary...
+
+この蛇の皮があの時あれば、(14)
+Hex lines: 00406970 - 00406980
+Done (as ＭＡＲＹ ＬＩＫＥＤ。。。)(13)
+
+私はメアリーと・・・。(11)
+Hex lines: 00406990 - 004069A0
+Done (as ＳＮＡＫＥ ＳＫＩＮ。)(11)
+
+Step 6 --------
+
+Oops, I'm talking nonsense.
+
+おっと、私としたことが、余計な話を。(19)
+Hex lines: 004069A0 - 004069C0
+Done (as ＯＯＰＳ， ＮＥＶＥＲＭＩＮＤ。)(16)
+
+Step 7 --------
+
+Dungeon Maker,
+
+It doesn't matter if it's just for fun.
+
+Could you please get me the skin of this cave snake?
+
+ダンジョンメーカー君、(12)
+Hex lines: 004069D0 - 004069E0
+Done (as ＣＯＵＬＤ ＹＯＵ，)(10)
+
+何かのついでで構わない、(12)
+Hex lines: 004069E0 - 004069F0
+Done (as ＰＬＥＡＳＥ ＧＥＴ，)(11)
+
+この穴蛇の皮をとってきてはくれないだろうか？(22)
+Hex lines: 00406A00 - 00406A20
+Done (as ＭＥ ＴＨＥ ＳＮＡＫＥＳ ＳＫＩＮ？)(19)
+
+Step 8 --------
+
+Accepted the quest "Cave Snake Skin."
+
+クエスト『穴蛇の皮』を引き受けた。(18)
+Hex lines: 00406A30 - 00406A50
+Done (as ＡＣＣＥＰＴＥＤ “ＣＳ。Ｓ”。)(16)
+
+*=========================================================================================================*
+
+Conversation 14:
+
+Occurs once player returns with Cave Snake Skin.
+
+Step 1 --------
+
+Hey there, Mr. Dungeon Maker.
+
+Something interesting...
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00406B60 - 00406B80
+Done (as ＤＯ ＹＯＵ ＨＡＶＥ，)(12)
+
+何か面白いものでも・・・。(13)
+Hex lines: 00406B80 - 00406B90
+Done (as ＳＯＭＥＴＨＩＮＧ？)(10)
+
+Step 2 --------
+
+Oh! That’s it!!
+
+It's a snake's skin!!
+
+おおっ！ それは！！(11)
+Hex lines: 00406BA0 - 00406BB0
+Done (as ＴＨＡＴＳ ＩＴ！！)(10)
+
+穴蛇の皮ではないかっ！！(12)
+Hex lines: 00406BB0 - 00406BC0
+Done (as ＳＮＡＫＥ ＳＫＩＮ！！)(12)
+
+Step 3 --------
+
+I handed "The Snake's Skin" to the director.
+
+『穴蛇の皮』を館長に渡した。(15)
+Hex lines: 00406BD0 - 00406BE0
+Done (as ＧＡＶＥ “ＣＳ。Ｓ”。)(12)
+
+Step 4 --------
+
+Ah, at last I have the snake skin!
+
+ああ、とうとう手に入れたぞ、穴蛇の皮を！(21)
+Hex lines: 00406BF0 - 00406C10
+Done (as ＦＩＮＡＬＬＹ Ｉ ＨＡＶＥ ＩＴ！)(18)
+
+Step 5 --------
+
+At that time...at that time,
+
+If I had gotten this;
+
+I could have given her a snake skin wallet as a gift...
+
+あの時・・・あの時、(11)
+Hex lines: 00406C10 - 00406C30
+Done (as ＢＡＣＫ ＴＨＥＮ。。)(11)
+
+私がこれを手に入れていれば、(14)
+Hex lines: 00406C30 - 00406C40
+Done (as ＩＦ Ｉ ＨＡＤ ＴＨＩＳ，)(14)
+
+彼女に穴蛇の皮の財布をプレゼントできたのに・・・。(25)
+Hex lines: 00406C50 - 00406C80
+Done (as ＩＤ ＨＡＶＥ ＧＩＶＥＮ ＩＴ ＴＯ ＨＥＲ。。)(25)
+
+Step 6 --------
+
+Huh?
+
+"Is that why you wanted it?"
+
+Because?
+
+えっ？(4)
+Hex lines: 00406C80
+Done (as “ＩＳ，)(4)
+
+『そんな理由で欲しがってたのか？』(17)
+Hex lines: 00406C80 - 00406CA0
+Done (as ＴＨＡＴ ＷＨＹ Ｉ ＷＡＮＴＥＤ)(17)
+
+だって？(4)
+Hex lines: 00406CB0
+Done (as ＩＴ？”)(4)
+
+Step 7 --------
+
+What is the reason for that?!
+
+What is the reason for that?
+
+そんな理由とは何だ！？(11)
+Hex lines: 00406CB0 - 00406CD0
+Done (as ＩＴＳ ＦＯＲ Ａ，)(10)
+
+そんな理由とは！！(9)
+Hex lines: 00406CD0 - 00406CE0
+Done (as ＲＥＡＳＯＮ。)(7)
+
+Step 8 --------
+
+As an adult, you can get things that you couldn't get 
+
+when you were younger, using adult means...
+
+若かりし頃に手に入れられなかった物を、(20) 
+Hex lines: 00406CE0 - 00406D00
+Done (as ＡＳ ＡＮ ＡＤＵＬＴ ＹＯＵ ＣＡＮ，)(20)
+
+大人になってから大人な手段で手に入れる・・・。(23)
+Hex lines: 00406D10 - 00406D30
+Done (as ＧＥＴ ＣＥＲＴＡＩＮ ＴＨＩＮＧＳ。)(19)
+
+Step 9 --------
+
+It was only allowed for adults,
+
+only adults are allowed to do.
+
+それは、大人にだけ許された、(15)
+Hex lines: 00406D40 - 00406D50
+Done (as ＯＮＬＹ ＡＬＬＯＷＥＤ，)(13)
+
+物欲を満たす手段だよ。(11)
+Hex lines: 00406D50 - 00406D70
+Done (as ＦＯＲ ＡＤＵＬＴＳ。)(11)
+
+Step 10 --------
+
+Don't you have one of those moments?
+
+You have that moment when you want a toy you didn't get when you were a child, and now you want it so badly!
+
+君にもあるだろう？(10)
+Hex lines: 00406D70 - 00406D80
+Done (as ＨＡＶＥＮＴ ＹＯＵ)(10)
+
+子どもの頃に買ってもらえなかったおもちゃを、(22)
+Hex lines: 00406D80 - 00406DB0
+Done (as ＨＡＤ ＯＮＥ ＯＦ ＴＨＯＳＥ，)(17)
+
+今になってモウレツに欲しくなる瞬間が！(19)
+Hex lines: 00406DB0 - 00406DD0
+Done (as ＭＯＭＥＮＴＳ？)(8)
+
+Step 11 --------
+
+Hmm...
+
+・・・コホン。(8)
+Hex lines: 00406DE0 - 00406DF0
+Done (as ＨＭＭ。。。)(6)
+
+Step 12 --------
+
+Anyway,
+
+The trauma of unfulfilled greed is a wound in the heart that will never heal.
+
+とっ、とにかく、(9)
+Hex lines: 00406DF0 - 00406E00
+Done (as ＧＲＥＥＤ，)(6)
+
+満たせなかった物欲というトラウマは、(18)
+Hex lines: 00406E00 - 00406E20
+Done (as ＵＮＦＵＬＦＩＬＬＥＤ ＩＳ Ａ，)(17)
+
+いつまでも癒えない心のキズなのだよ。(18)
+Hex lines: 00406E30 - 00406E50
+Done (as ＵＮＥＮＤＩＮＧ ＷＯＵＮＤ。)(15)
+
+Step 13 --------
+
+Well, anyway, I'll give you a reward.
+
+まあいい、とにかく、報酬をあげよう。(19)
+Hex lines: 00406E50 - 00406E70
+Done (as ＡＮＹＷＡＹ，ＹＯＵＲ ＲＥＷＡＲＤ。)(19)
+
+Step 14 --------
+
+Don't be surprised to hear...
+
+The reward is...
+
+聞いて驚くなよ・・・(11)
+Hex lines: 00409440 - 00409450
+Done (as ＴＨＥ ＲＥＷＡＲＤ，)(11)
+
+報酬は・・・。(7)
+Hex lines: 00409450 - 00409460
+Done (as ＩＳ。。。)(5)
+
+Step 15 --------
+
+You can put up to 30 items in it.
+
+It’s an item bag!!
+
+なんと、アイテムを３０コまで入れられる、(21)
+Hex lines: 00409460 - 00409490
+Done (as Ａ ３０ ＳＬＯＴ ＩＴＥＭ，)(15)
+
+アイテム袋だ！！(8)
+Hex lines: 00409490 - 004094A0
+Done (as ＢＡＧ！！)(5)
+
+Step 16 --------
+
+The bag you have is small.
+
+It's like, it's not going to happen at all.
+
+君の持っている袋は小さい。(14)
+Hex lines: 004094A0 - 004094B0
+Done (as ＴＨＥ ＢＡＧ ＹＯＵ，)(12)
+
+まるで、なっちゃあいないよ。(14)
+Hex lines: 004094C0 - 004094D0
+Done (as ＨＡＶＥ ＩＳ ＳＭＡＬＬ。)(14)
+
+Step 17 --------
+
+If you end up not being able to take items home,
+
+It would be a waste, wouldn't it?
+
+アイテムを持ち帰れないことになったら、(20)
+Hex lines: 004094E0 - 00409500
+Done (as ＭＯＲＥ ＩＴＥＭＳ ＴＨＡＴ ＹＯＵ，)(20)
+
+勿体ないじゃあないか。(11)
+Hex lines: 00409500 - 00409510
+Done (as ＣＡＮ ＴＡＫＥ。)(9)
+
+Step 18 --------
+
+A spacious bag suitable for adventurers
+
+Please accept it.
+
+冒険者にふさわしい、少し余裕のある袋を(20)
+Hex lines: 00409520 - 00409540
+Done (as ＰＬＥＡＳＥ ＡＣＣＥＰＴ，)(14)
+
+受け取りたまえ。(8)
+Hex lines: 00409540 - 00409550
+Done (as ＩＴ。)(3)
+
+Step 19 --------
+
+I received a 『Slightly Large Item Bag』.
+
+『ちょっと大きなアイテム袋』を受け取った。(22)
+Hex lines: 00409550 - 00409580
+Done (as ＧＯＴ “ＳＩＺＥＡＢＬＥ ＢＡＧ”。)(19)
+
+Step 20 --------
+
+...What, what?
+
+That's a dissatisfied face.
+
+・・・なんだ、なんだ。(12)
+Hex lines: 00409580 - 004095A0
+Done (as ＹＯＵ ＬＯＯＫ，)(9)
+
+不満そうな顔だなぁ。(10)
+Hex lines: 004095A0 - 004095B0
+Done (as ＵＮＨＡＰＰＹ。)(8)
+
+Step 21 --------
+
+In that case, let's add this too.
+
+A must-have book for adventurers who want to use their time effectively. Its name is Gale Spellbook!
+
+それなら、これもつけようじゃないか。(19)
+Hex lines: 004095B0 - 004095E0
+Done (as ＯＫ Ｉ ＷＩＬＬ ＡＤＤ ＴＨＩＳ。)(19)
+
+時間を有効に使いたい冒険者には必携の書(19)
+Hex lines: 004095E0 - 00409600
+Done (as Ａ ＭＵＳＴ－ＨＡＶＥ ＳＰＥＬＬ，)(18)
+
+その名も、疾風の魔法書！(12)
+Hex lines: 00409600 - 00409620
+Done (as “ＳＰＥＥＤ”。)(8)
+
+Step 22 --------
+
+Oh well, there's no need to look so surprised.
+
+You can always buy it at the magic shop in the capital.
+
+This is just an ordinary spellbook.
+
+いやぁ、そんな驚いた顔をしなくても大丈夫。(22)
+Hex lines: 00409620 - 00409640
+Done (as ＮＯＴ ＳＵＲＰＲＩＳＥＤ？ ＩＴＳ，)(19)
+
+都の魔法屋に行けば、いつでも買える(17)
+Hex lines: 00409650 - 00409670
+Done (as ＪＵＳＴ ＡＮ ＯＲＤＩＮＡＲＹ，)(17)
+
+ありふれた魔法書だね、これは。(15)
+Hex lines: 00409670 - 00409690
+Done (as ＳＰＥＬＬ。)(6)
+
+Step 23 --------
+
+Well, in that sense,
+
+It's a boring thing, but...
+
+まあ、そういった意味では、(14)
+Hex lines: 00409690 - 004096A0
+Done (as ＩＮ ＴＨＡＴ ＣＡＳＥ，)(13)
+
+つまらない物なんだが・・・、。(15)
+Hex lines: 004096B0 - 004096C0
+Done (as ＩＴＳ ＢＯＲＩＮＧ。。。)(13)
+
+Step 24 --------
+
+Dungeon Maker.
+
+It's valuable to you now.
+
+ダンジョンメーカー君。(12)
+Hex lines: 004096D0 - 004096E0
+Done (as ＢＵＴ ＩＴＳ，)(8)
+
+今の君にとっては、価値あるものだよねぇ。(20)
+Hex lines: 004096E0 - 00409700
+Done (as ＶＡＬＵＡＢＬＥ ＴＯ ＹＯＵ ＮＯＷ。)(20)
+
+Step 25 --------
+
+So, please don't hesitate to accept it.
+
+さぁ、遠慮せずに受け取りたまえ。(16)
+Hex lines: 00409710 - 00409730
+Done (as ＳＯ ＤＯ ＡＣＣＥＰＴ ＩＴ。)(16)
+
+Step 26 --------
+
+Obtain the "Book of Gale Spells"
+
+I learned the magic of "First."
+
+『疾風の魔法書』を手に入れ、(15)
+Hex lines: 00409730 - 00409750
+Done (as ＬＥＡＲＮＥＤ ＳＰＥＬＬ，)(14)
+
+『ファースト』の魔法を覚えた。(15)
+Hex lines: 00409750 - 00409770
+Done (as “ＳＰＥＥＤ”。)(8)
+
+Step 27 --------
+
+I look forward to working with you again.
+
+Dungeon Maker.
+
+また、よろしく頼むよ。(12)
+Hex lines: 00409770 - 00409780
+Done (as ＴＨＡＮＫＳ ＡＧＡＩＮ)(12)
+
+ダンジョンメーカー君。(11)
+Hex lines: 00409790 - 004097A0
+Done (as ＠ＰＬＹＥＲ。)(7)
+
+*=========================================================================================================*
+
+Conversation 15:
+
+Occurs once player has access to Fountains.
+
+Step 1 --------
+
+Hey Dungeon Makers!
+
+Did anything interesting happen?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00403FD0 - 00403FF0
+Done (as ＨＥＬＬＯ。ＡＮＹＴＨＩＮＧ，)(15)
+
+何か面白いことでもあったかね？(15)
+Hex lines: 00403FF0 - 00404010
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(12)
+
+Step 2 --------
+
+what?
+
+Making a fountain in a labyrinth?
+
+Hmm, that is
+
+・・・Really interesting.
+
+なに？(4)
+Hex lines: 00404010
+Done (as ＨＵＨ？)(4)
+
+迷宮の中に噴水を作る！？(12)
+Hex lines: 00404020 - 00404030
+Done (as ＦＯＵＮＴＡＩＮＳ，)(10)
+
+ふむ、それは・・・実に興味深い。(16)
+Hex lines: 00404030 - 00404050
+Done (as ＩＮ Ａ ＤＵＮＧＥＯＮ？)(13)
+
+Step 3 --------
+
+Oh yeah, speaking of fountains... 
+
+Did you know?
+
+そうそう、噴水といえば・・・(14)
+Hex lines: 00404050 - 00404070
+Done (as ＲＥＭＩＮＤＳ ＭＥ ＯＦ，)(14)
+
+知っているかな？(8)
+Hex lines: 00404070 - 00404080
+Done (as Ａ ＳＴＯＲＹ。)(8)
+
+Step 4 --------
+
+Once upon a time, there was a monster called Jellyman.
+
+They lived in lands rich in water.
+
+かつて、ジェリーマンというモンスターが、(21)
+Hex lines: 00404080 - 004040B0
+Done (as ＪＥＬＬＹＭＥＮ ＬＩＶＥＤ ＩＮ，)(18)
+
+水の豊かな土地に棲んでいたのだ。(16)
+Hex lines: 004040B0 - 004040D0
+Done (as ＷＡＴＥＲ ＬＡＮＤＳ。)(12)
+
+Step 5 --------
+
+However, as humans expanded their territories,
+
+They have been driven from their homes.
+
+しかし、人がその領土を広げたことで、(19)
+Hex lines: 004040D0 - 004040F0
+Done (as ＨＵＭＡＮＳ ＤＲＯＶＥ ＴＨＥＭ，)(18)
+
+彼らはそのすみかを追われてしまったのだ。(20)
+Hex lines: 004040F0 - 00404120
+Done (as ＦＲＯＭ ＴＨＥＩＲ ＨＯＭＥＳ。)(17)
+
+Step 6 --------
+
+After that, they were spotted several 
+
+times in the city's fountains and other 
+
+places, but each time they were exterminated.
+
+その後、街の噴水などで、(13)
+Hex lines: 00404120 - 00404140
+Done (as ＴＨＥＹ ＷＥＲＥ，)(10)
+
+何度か目撃されはしたが、(12) 
+Hex lines: 00404140 - 00404150
+Done (as ＳＥＥＮ ＡＴ ＣＩＴＹ)(12)
+
+その度に彼らは駆逐されたのだ。(15)
+Hex lines: 00404150 - 00404170
+Done (as ＦＯＵＮＴＡＩＮＳ。)(10)
+
+Step 7 --------
+
+Thus, it was thought to have become extinct
+
+Jellyman, but...
+
+In fact, there are still survivors.
+
+そうして絶滅したと思われていた(16)
+Hex lines: 00404170 - 00404190
+Done (as ＩＮ ＦＡＣＴ ＴＨＥＲＥ，)(14)
+
+ジェリーマンだが・・・(11)
+Hex lines: 00404190 - 004041B0
+Done (as ＡＲＥ ＳＴＩＬＬ，)(10)
+
+実は、まだ生き残りがいるとか。(15)
+Hex lines: 004041B0 - 004041D0
+Done (as ＳＯＭＥ ＳＵＲＶＩＶＯＲＳ。)(15)
+
+Step 8 --------
+
+You might come across a surviving 
+
+Jellyman by the fountain deep in the deserted 
+
+dungeon.
+
+人気のないダンジョンの奥の、(15)
+Hex lines: 004041D0 - 004041F0
+Done (as ＹＯＵ ＭＡＹ ＣＯＭＥ ＢＹ)(15) 
+
+噴水がある場所では、ジェリーマンの(17)
+Hex lines: 004041F0 - 00404210
+Done (as Ａ ＪＥＬＬＹＭＡＮ ＡＴ Ａ，)(16)
+
+生き残りと出会えるかもしれんな。(16)
+Hex lines: 00404210 - 00404230
+Done (as ＦＯＵＮＴＡＩＮ。)(9)
+
+Step 9 --------
+
+Hmmm, I'd love to meet one!
+
+ん～む、是非会ってみたいものだ！！(18)
+Hex lines: 00404230 - 00404250
+Done (as ＬＯＶＥ ＴＯ ＭＥＥＴ ＯＮＥ！)(17)
+
+*=========================================================================================================*
+
+Conversation 16:
+
+Step 1 --------
+
+Hey there, dungeon-maker.
+
+Got any interesting topics for us?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00404260 - 00404270
+Done (as ＨＩ。ＡＮＹＴＨＩＮＧ，)(12)
+
+何か面白い話題はないかね？(13)
+Hex lines: 00404270 - 00404290
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(12)
+
+Step 2 --------
+
+what?
+
+Making a room for bones to gather?
+
+なに？(4)
+Hex lines: 00404290 - 004042A0
+Done (as ＲＯＯＭ)(4)
+
+骨が集まる部屋を作るだって？(14)
+Hex lines: 004042A0 - 004042B0
+Done (as ＦＯＲ ＢＯＮＥＳ？)(10)
+
+Step 3 --------
+
+Haha.
+
+A bone dump?
+
+ほほう・・・。(8)
+Hex lines: 004042C0 - 004042D0
+Done (as ＨＡＨＡ。Ａ，)(7)
+
+骨捨て場というのか。(10)
+Hex lines: 004042D0 - 004042E0
+Done (as ＢＯＮＥ ＤＵＭＰ？)(10)
+
+Step 4 --------
+
+In other words, the bone dump is where the 
+
+bones of beasts and monsters that have run out of 
+
+strength in the dungeon are collected.
+
+つまり骨捨て場というのは、(14)
+Hex lines: 004042E0 - 00404300
+Done (as ＷＨＥＲＥ ＭＯＮＳＴＥＲ，)(14)
+
+迷宮で力尽きた獣や魔物の骨が(14)
+Hex lines: 00404300 - 00404320
+Done (as ＆ ＢＥＡＳＴ ＢＯＮＥＳ，)(14)
+
+集められているのだな。(11)
+Hex lines: 00404320 - 00404330
+Done (as ＡＲＥ ＳＴＯＲＥＤ？)(11)
+
+Step 5 --------
+
+I see...
+
+なるほど・・・。(9)
+Hex lines: 00404340 - 00404350
+Done (as Ｉ ＳＥＥ。。。)(8)
+
+Step 6 --------
+
+Such places are rife with the grudges of those who have died.
+
+そういった場所は、(10)
+Hex lines: 00404350 - 00404360
+Done (as ＴＨＥ ＡＮＧＥＲ，)(10)
+
+死んでいった者たちの怨念が(13)
+Hex lines: 00404360 - 00404380
+Done (as ＯＦ ＴＨＥ ＤＥＡＤ，)(12)
+
+渦巻いているものだよ。(11)
+Hex lines: 00404380 - 00404390
+Done (as ＩＳ ＴＨＥＲＥ。。。)(11)
+
+Step 7 --------
+
+Occasionally, that grudge will come together as one mass,
+
+Rumor has it that it takes the shape of a dragon...
+
+希に、その怨念は一つの塊となって、(18)
+Hex lines: 00404390 - 004043B0
+Done (as ＳＯＭＥＴＩＭＥＳ ＴＨＡＴ，)(15)
+
+竜の形をなすという噂だ･･･。(15)
+Hex lines: 004043C0 - 004043D0
+Done (as ＴＡＫＥＳ ＳＨＡＰＥ。)(12)
+
+Step 8 --------
+
+That monster is
+
+It is called Skull Dragon.
+
+そのモンスターこそ、(11)
+Hex lines: 004043E0 - 004043F0
+Done (as ＩＮＴＯ Ａ，)(7)
+
+スカルドラゴンと呼ばれている。(15)
+Hex lines: 004043F0 - 00404410
+Done (as ＳＫＵＬＬ ＤＲＡＧＯＮ。)(13)
+
+Step 9 --------
+
+skull dragon is
+
+He is filled with hatred towards the living.
+
+スカルドラゴンは、(10)
+Hex lines: 00404410 - 00404420
+Done (as ＩＴ ＨＡＴＥＳ，)(9)
+
+生者への怨みに満ちているぞ。(14)
+Hex lines: 00404420 - 00404440
+Done (as ＡＬＬ ＬＩＶＩＮＧ。)(11)
+
+Step 10 --------
+
+Even if you encounter them,
+
+Do not think of defeating them.
+
+遭遇しても、(7)
+Hex lines: 00404440 - 00404450
+Done (as ＤＯＮＴ，)(5)
+
+ゆめゆめ倒そうなどと思わぬことだ。(17)
+Hex lines: 00404450 - 00404470
+Done (as ＴＲＹ ＴＯ ＤＥＦＥＡＴ ＩＴ。)(17)
+
+Step 11 --------
+
+You'll be eaten!
+
+Hahaha!
+
+とって食われてしまうぞ！(13)
+Hex lines: 00404480 - 00404490
+Done (as ＩＴ ＷＯＵＬＤ ＥＡＴ，)(13)
+
+はっはっは！(6)
+Hex lines: 00404490 - 004044A0
+Done (as ＹＯＵ！)(4)
+
+*=========================================================================================================*
+
+Conversation 17:
+
+Step 1 --------
+
+Hey there, Mr. Dungeon Maker.
+
+I hope you are well.
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 004044A0 - 004044C0
+Done (as ＨＥＬＬＯ。ＨＯＰＥ ＹＯＵ，)(15)
+
+ご機嫌麗しゅう～。(9)
+Hex lines: 004044C0 - 004044D0
+Done (as ＡＲＥ ＷＥＬＬ。)(9)
+
+Step 2 --------
+
+I asked a young man at a building materials store.
+
+I heard you made a pumpkin patch.
+
+That's really interesting.
+
+建材店の青年に聞いたぞ。(13)
+Hex lines: 004044D0 - 004044F0
+Done (as Ｉ ＨＥＡＲＤ ＹＯＵ，)(12)
+
+かぼちゃ畑を作ったそうじゃないか。(17)
+Hex lines: 004044F0 - 00404510
+Done (as ＭＡＤＥ Ａ ＰＵＭＰＫＩＮ，)(15)
+
+それは、実に興味深いぞ。(12)
+Hex lines: 00404510 - 00404530
+Done (as ＦＩＥＬＤ。)(6)
+
+Step 3 --------
+
+what?
+
+"Are pumpkins really that rare?"
+
+So?
+
+なに？(4)
+Hex lines: 00404530
+Done (as ＡＲＥ，)(4)
+
+『かぼちゃがそんなに珍しいか？』(16)
+Hex lines: 00404530 - 00404550
+Done (as ＰＵＭＰＫＩＮＳ ＲＡＲＥ？)(14)
+
+だと？(3)
+Hex lines: 00404550 - 00404560
+Done (as ＨＭ？)(3)
+
+Step 4 --------
+
+No, it's not the pumpkin that's unusual!
+
+いやいや、珍しいのは、(12)
+Hex lines: 00404560 - 00404570
+Done (as ＩＴＳ ＮＯＴ ＴＨＡＴ)(12)
+
+かぼちゃではない！(9)
+Hex lines: 00404580 - 00404590
+Done (as ＵＮＵＳＵＡＬ。)(8)
+
+Step 5 --------
+
+There will usually be a warehouse near such a field.
+
+そういった畑の近くには、(13)
+Hex lines: 00404590 - 004045A0
+Done (as ＳＴＯＲＡＧＥ ＩＳ，(11)
+
+たいてい倉庫があるだろう。(13)
+Hex lines: 004045A0 - 004045C0
+Done (as ＵＳＵＡＬＬＹ ＮＥＡＲ。)(13)
+
+Step 6 --------
+
+It's a warehouse for storing harvested crops.
+
+収穫された作物をおさめておく倉庫だよ。(20)
+Hex lines: 004045C0 - 004045F0
+Done (as ＦＯＲ ＳＴＯＲＩＮＧ ＣＲＯＰＳ。)(18)
+
+Step 7 --------
+
+Giant moths are said to appear in such warehouses....
+
+そういった倉庫には、希に飢えた巨大な蛾・・・(23)
+Hex lines: 004045F0 - 00404620
+Done (as ＧＩＡＮＴ ＭＯＴＨＳ ＡＲＥ ＳＡＩＤ ＴＯ)(23)
+
+ジャイアントモースが現われるそうだ・・・。(21)
+Hex lines: 00404620 - 00404640
+Done (as ＯＦＴＥＮ ＡＰＰＥＡＲ ＩＮ ＴＨＥＭ。)(21)
+
+Step 8 --------
+
+Those who saw the shadow,
+
+It is said that people will faint from the sheer size of it.
+
+その影を見た者は、(10)
+Hex lines: 00404650 - 00404660
+Done (as ＩＴＳ ＳＨＡＤＯＷ)(10)
+
+あまりの大きさに卒倒するといわれておる。(20)
+Hex lines: 00404660 - 00404680 
+Done (as ＩＳ ＯＶＥＲＷＨＥＬＭＩＮＧ。)(16)
+
+Step 9 --------
+
+Really, I don't want to meet such a huge moth...
+
+いやはや、そんな巨大な蛾には、(16)
+Hex lines: 00404690 - 004046B0
+Done (as ＩＤ ＮＯＴ ＷＡＮＴ ＴＯ，)(15)
+
+会いたくないものだねぇ・・・。(15)
+Hex lines: 004046B0 - 004046D0
+Done (as ＭＥＥＴ ＯＮＥ。。。)(11)
+
+Step 10 --------
+
+...Eh?
+
+"Unusual for a director," you say?
+
+・・・えっ？(7)
+Hex lines: 004046D0 - 004046E0
+Done (as ＯＤＤ ＦＯＲ)(7)
+
+『館長にしては珍しい』(11)
+Hex lines: 004046E0 - 004046F0
+Done (as Ａ ＰＲＯＦＥＳＳＯＲ)(11)
+
+だって？(4)
+Hex lines: 004046F0 - 00404700
+Done (as ＨＵＨ？)(4)
+
+Step 11 --------
+
+I'm sorry.
+
+Even I,
+
+I have one or two things I'm not good at!
+
+失敬な。(5)
+Hex lines: 00404700
+Done (as ＥＶＥＮ，)(5)
+
+私にだって、(6)
+Hex lines: 00404700 - 00404710
+Done (as ＩＭ ＮＯＴ)(6)
+
+苦手なものの一つや二つはある！(15)
+Hex lines: 00404710 - 00404730
+Done (as ＧＯＯＤ ＡＴ ＴＨＩＮＧＳ！)(15)
+
+*=========================================================================================================*
+
+Conversation 18:
+
+Step 1 --------
+
+Hey Dungeon Makers!
+
+I heard it, I heard it.
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00404730 - 00404750
+Done (as ＨＥＬＬＯ。Ｉ ＨＥＡＲ，)(14)
+
+聞いたよ聞いたよ～。(10)
+Hex lines: 00404750 - 00404760
+Done (as ＹＯＵ ＨＡＶＥ)(8)
+
+Step 2 --------
+
+Apparently a cooking enthusiast at a building materials store has made it possible 
+
+to build a kitchen in the labyrinth!
+
+建材店の料理好きが、迷宮に厨房を作れるように(23)
+Hex lines: 00404770 - 00404790
+Done (as ＫＩＴＣＨＥＮＳ ＩＮ ＹＯＵＲ，)(17)
+
+したそうじゃないかっ！(11)
+Hex lines: 00404790 - 004047B0
+Done (as ＤＵＮＧＥＯＮ！)(8)
+
+Step 3 --------
+
+A kitchen in a labyrinth...
+
+That's really interesting.
+
+迷宮の中に厨房・・・。(12)
+Hex lines: 004047B0 - 004047C0
+Done (as ＴＨＡＴＳ ＶＥＲＹ，)(11)
+
+それは、実に興味深い。(11)
+Hex lines: 004047D0 - 004047E0
+Done (as ＩＮＴＲＩＧＵＩＮＧ。)(11)
+
+Step 4 --------
+
+Speaking of the kitchen...
+
+I heard this story somewhere before...
+
+厨房といえば・・・(10)
+Hex lines: 004047E0 - 004047F0
+Done (as Ｉ ＨＥＡＲＤ Ａ，)(10)
+
+以前、どこかで聞いた話だが・・・。(17)
+Hex lines: 004047F0 - 00404810
+Done (as ＲＥＬＡＴＥＤ ＳＴＯＲＹ。。。)(16)
+
+Step 5 --------
+
+From the trash area next to the kitchen,
+
+Apparently Dusty Slime has appeared.
+
+厨房のそばのゴミ置き場から、(15)
+Hex lines: 00404820 - 00404830
+Done (as ＦＲＯＭ ＴＨＥ ＴＲＡＳＨ，)(15)
+
+ダスティスライムが発生したとか。(16)
+Hex lines: 00404830 - 00404850
+Done (as ＮＥＡＲ Ａ ＫＩＴＣＨＥＮ。)(15)
+
+Step 6 --------
+
+The occurrence of slime in itself is quite rare, though.
+
+スライムが発生すること自体、(15)
+Hex lines: 00404860 - 00404870
+Done (as Ａ ＤＵＳＴＹ ＳＬＩＭＥ，)(14)
+
+珍しいことではあるが・・・。(14)
+Hex lines: 00404870 - 00404890
+Done (as ＡＰＰＥＡＲＥＤ。(9)
+
+Step 7 --------
+
+When it comes to Dusty Slime,
+
+It's something I don't want to remember.
+
+それがダスティスライムとなると、(17)
+Hex lines: 00404890 - 004048B0
+Done (as ＮＯＴ ＳＯＭＥＴＨＩＮＧ Ｉ，)(16)
+
+思い出したくもないものだな。(14)
+Hex lines: 004048B0 - 004048D0
+Done (as ＣＯＵＬＤ ＦＯＲＧＥＴ。。)(14)
+
+Step 8 --------
+
+It covers the whole room.
+
+Because it's a giant slime...
+
+あれは部屋全体を覆い隠すほど(15)
+Hex lines: 004048D0 - 004048F0
+Done (as ＩＴ ＣＯＶＥＲＥＤ ＴＨＥ，)(15)
+
+巨大なスライムだからなぁ・・・。(16)
+Hex lines: 004048F0 - 00404910
+Done (as ＥＮＴＩＲＥ ＡＲＥＡ。。。)(14)
+
+Step 9 --------
+
+What?
+
+“It sounds like a true story.” What?
+
+・・・なに？(7)
+Hex lines: 00404910 - 00404920
+Done (as ＳＯＵＮＤＳ，)(7)
+
+『まるで、実体験にもとづく話みたいだ』(19)
+Hex lines: 00404920 - 00404940
+Done (as ＬＩＫＥ Ａ ＴＲＵＥ ＳＴＯＲＹ？)(18)
+
+だって？(4)
+Hex lines: 00404950
+Done (as ＨＵＨ？)(4)
+
+Step 10 --------
+
+...Okay, I get it.
+
+・・・よく、わかったな。(13)
+Hex lines: 00404950 - 00404970
+Done (as ＯＫ， Ｉ ＧＥＴ ＩＴ。)(13)
+
+Step 11 --------
+
+What is it that caused the dusty slime?
+
+It was in the dump next to our kitchen....
+
+何を隠そう、ダスティスライムが発生したのは、(23)
+Hex lines: 00404970 - 004049A0
+Done (as ＷＨＡＴ ＩＳ ＩＴ ＴＨＡＴ ＣＡＵＳＥＤ，)(23)
+
+我が家の厨房の隣にあったゴミ捨て場だ・・・。(22)
+Hex lines: 004049A0 - 004049D0
+Done (as ＴＨＥ ＤＵＳＴＹ ＳＬＩＭＥ？ ＩＴ)(19)
+
+Step 12 --------
+
+I don't want to admit it.
+
+Mistakes made in one's youth...
+
+・・・認めたくないものだねぇ。(16)
+Hex lines: 004049D0 - 004049F0
+Done (as ＷＡＳ ＩＮ ＴＨＥ ＴＲＡＳＨ)(16)
+
+若さゆえの過ちというのは・・・。(16)
+Hex lines: 004049F0 - 00404A10
+Done (as ＢＹ ＭＹ ＫＩＴＣＨＥＮ。。。)(16)
+
+*=========================================================================================================*
+
+Conversation 19:
+
+Step 1 --------
+
+Already translated as "Hello.Anything,
+interesting?"
+
+Step 2 --------
+
+what?
+
+A beast's nest inside the labyrinth?
+
+なに？(4)
+Hex lines: 00404A10
+Done (as Ａ，)(2)
+
+迷宮内に、獣の巣だって？(12)
+Hex lines: 00404A20 - 00404A30
+Done (as ＢＥＡＳＴ ＬＡＩＲ？)(11)
+
+Step 3 --------
+
+Isn't the labyrinth itself something of a beast's nest?
+
+迷宮自体が獣の巣のようなものでは(17)
+Hex lines: 00404A30 - 00404A50
+Done (as ＩＳＮＴ ＴＨＥ ＤＵＮＧＥＯＮ，)(17)
+
+ないのかね・・・。(9)
+Hex lines: 00404A50 - 00404A60
+Done (as ＴＨＡＴ？)(5)
+
+Step 4 --------
+
+A cave of a suitable size for wild animals to live in.
+
+野生の獣が住み着ける(11)
+Hex lines: 00404A70 - 00404A80
+Done (as ＩＴＳ Ａ ＣＡＶＥ，)(11)
+
+適度な大きさの洞穴か・・・。(14)
+Hex lines: 00404A80 - 00404AA0
+Done (as ＦＯＲ ＢＥＡＳＴＳ？)(11)
+
+Step 5 --------
+
+Come to think of it, I once brought home an egg from a place like that.
+
+そういえば、以前、そんな感じの場所から、(21)
+Hex lines: 00404AA0 - 00404AD0
+Done (as Ｉ ＯＮＣＥ ＧＯＴ ＡＮ ＥＧＧ，)(18)
+
+１つの卵を持ち帰ったことがあってねぇ。(19)
+Hex lines: 00404AD0 - 00404AF0
+Done (as ＦＲＯＭ ＳＵＣＨ Ａ ＰＬＡＣＥ。)(18)
+
+Step 6 --------
+
+The egg has a rainbow-colored shell,
+
+That was a beautiful egg.
+
+その卵は、殻が虹色に輝いていて、(17)
+Hex lines: 00404AF0 - 00404B10
+Done (as ＨＡＤ Ａ ＲＡＩＮＢＯＷ，)(14)
+
+それはそれは綺麗な卵だったな。(15)
+Hex lines: 00404B10 - 00404B30
+Done (as ＣＯＬＯＵＲ ＴＯ ＩＴ。)(13)
+
+Step 7 --------
+
+I didn't know what kind of egg it was, 
+
+but I was fascinated by the beauty of the shell, 
+
+so I took it home.
+
+何の卵かは分からんかったが、(15)
+Hex lines: 00404B40 - 00404B50
+Done (as ＳＵＣＨ ＢＥＡＵＴＹ ＯＦ，)(15)
+
+その殻の美しさに魅入られた私は、(16)
+Hex lines: 00404B50 - 00404B70
+Done (as ＩＴＳ ＳＨＥＬＬ。ＳＯ Ｉ，)(15)
+
+その卵を持ち帰ったんだがねぇ。(15)
+Hex lines: 00404B80 - 00404B90
+Done (as ＴＯＯＫ ＩＴ ＨＯＭＥ。)(13)
+
+Step 8 --------
+
+A while after I brought it home...oh my goodness!
+
+The egg has hatched.
+
+持ち帰ってからしばらく・・・なんと！(19)
+Hex lines: 00404BA0 - 00404BC00
+Done (as ＡＦＴＥＲ Ｉ ＢＲＯＵＧＨＴ ＩＴ，)(19)
+
+その卵がかえってしまったのだよ。(16)
+Hex lines: 00404BC00 - 00404BE0
+Done (as ＨＯＭＥ ＩＴ ＨＡＴＣＨＥＤ！)(16)
+
+Step 9 --------
+
+What came out from inside was
+
+It was a little baby blue dragon!
+
+中から出てきたのは、(11)
+Hex lines: 00404BE0 - 00404BF0
+Done (as ＆ ＯＵＴ ＣＡＭＥ，)(11)
+
+小さな青いドラゴンの赤ちゃんだったのだ！(20)
+Hex lines: 00404BF0 - 00404C20
+Done (as Ａ ＢＡＢＹ ＢＬＵＥ ＤＲＡＧＯＮ！)(19)
+
+Step 10 --------
+
+Oh no, no.
+
+Even I was surprised by that...
+
+いやはや、(6)
+Hex lines: 00404C20 - 00404C30
+Done (as ＥＶＥＮ Ｉ)(6)
+
+あれにはさすがの私もびっくりで・・・。(19)
+Hex lines: 00404C30 - 00404C50
+Done (as ＷＡＳ ＳＵＲＰＲＩＳＥＤ。。。)(16)
+
+Step 11 --------
+
+···what?
+
+"That's what happens when you take eggs home without checking what kind they 
+
+are," you say?
+
+・・・なに？(7)
+Hex lines: 00404C50 - 00404C60
+Done (as “ＴＨＡＴＳ，)(7)
+
+『何の卵かも確かめずに持って帰るからそうなる』(23)
+Hex lines: 00404C60 - 00404C90
+Done (as ＷＨＡＴ ＨＡＰＰＥＮＳ ＷＩＴＨ ＥＧＧＳ”)(23)
+
+だって？(4)
+Hex lines: 00404C90 - 00404CA0
+Done (as ＨＵＨ？)(4)
+
+Step 12 --------
+
+...That's absolutely true.
+
+・・・まったく、そのとおりだ。(16)
+Hex lines: 00404CA0 - 00404CC0
+Done (as ＴＨＡＴＳ ＴＲＵＥ。。。)(13)
+
+Step 13 --------
+
+But that's what research is all about!
+
+だがそれが研究心というものだよ！(17)
+Hex lines: 00404CC0 - 00404CE0
+Done (as Ａ ＬＥＳＳＯＮ ＬＥＡＲＮＥＤ。)(17)
+
+*=========================================================================================================*
+
+Conversation 20:
+
+Step 1 --------
+
+Hey Dungeon Makers!
+
+Did anything interesting happen?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00404CE0 - 00404D10
+Done (as ＨＥＬＬＯ。ＡＮＹＴＨＩＮＧ，)(15)
+
+何か面白いことでもあったかい？(15)
+Hex lines: 00404D10 - 00404D20
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(12)
+
+Step 2 --------
+
+Oh my god!
+
+Are you trying to create a quaint teahouse inside a labyrinth?
+
+なんと！(5)
+Hex lines: 00404D20 - 00404D30
+Done (as ＹＯＵ，)(4)
+
+迷宮の中に趣のある茶室を作るというのか！？(21)
+Hex lines: 00404D30 - 00404D60
+Done (as ＨＡＶＥ Ａ ＴＥＡ ＲＯＯＭ？)(16)
+
+Step 3 --------
+
+The people of the East,
+
+The people of the East are said to enjoy tea in such tea rooms....
+
+東国の民は、(7)
+Hex lines: 00404D60 - 00404D70
+Done (as ＰＥＯＰＬＥ，)(7)
+
+そんな茶室でお茶をたしなむというが･･･。(21)
+Hex lines: 00404D70 - 00404D90
+Done (as ＦＲＯＭ ＥＡＳＴ ＬＩＫＥ ＴＨＥＭ。)(20)
+
+Step 4 --------
+
+In this country,
+
+Speaking of tea rooms, they are famous for being the places where cat demons appear.
+
+こちらの国では、(9)
+Hex lines: 00404DA0 - 00404DB0
+Done (as ＴＨＥＹ ＴＥＮＤ)(9)
+
+茶室といえば、猫又がやってくると有名でね。(21)
+Hex lines: 00404DB0 - 00404DD0
+Done (as ＴＯ ＡＴＴＲＡＣＴ ＮＥＫＯＭＡＴＡ。)(20)
+
+Step 5 --------
+
+Nekomata?
+
+The story goes that it is a monster cat with a forked tail...
+
+You have to see for yourself what it looks like.
+
+猫又かね？(6)
+Hex lines: 00404DE0
+Done (as ＴＨＥＩＲ，)(6)
+
+二股の尻尾を持つ化け猫という話だが･･･。(21)
+Hex lines: 00404DE0 - 00404E10
+Done (as Ａ ＣＡＴ ＭＯＮＳＴＥＲ ＷＩＴＨ Ａ，)(21)
+
+どんな姿かは、自分の目で確認するんだね。(20)
+Hex lines: 00404E10 - 00404E30
+Done (as ＦＯＲＫＥＤ ＴＡＩＬ。。。)(14)
+
+Step 6 --------
+
+If you meet a nekomata in the tea room,
+
+Make sure you show your hospitality.
+
+茶室で、猫又に出会えたら、(14)
+Hex lines: 00404E40 - 00404E50
+Done (as ＢＥ ＷＥＬＣＯＭＩＮＧ，)(13)
+
+しっかりとおもてなしをするんだぞ。(17)
+Hex lines: 00404E60 - 00404E80
+Done (as ＩＦ ＹＯＵ ＭＥＥＴ ＯＮＥ。)(16)
+
+*=========================================================================================================*
+
+Conversation 21:
+
+Occurs once player encounters a patchy dog.
+
+Step 1 --------
+
+Already translated as "Find anthing,
+interesting?"
+
+Step 2 --------
+
+Oh, this is...
+
+Isn't this a patchy dog?
+
+おおっ、これは・・・(11)
+Hex lines: 00407270 - 00407280
+Done (as ＹＯＵ ＦＯＵＮＤ Ａ)(11)
+
+強化犬じゃないかね！？(11)
+Hex lines: 00407290 - 004072A0
+Done (as ＰＡＴＣＨＹ ＤＯＧ？)(11)
+
+Step 3 --------
+
+A reinforced dog...it's a patchwork after all, isn't it?
+
+強化犬か・・・やっぱり、つぎはぎなんだよね？(23)
+Hex lines: 004072A0 - 004072D0
+Done (as ＩＴ ＨＡＳ ＰＡＴＣＨＷＯＲＫ ＯＮ ＩＴ？)(23)
+
+Step 4 --------
+
+Ah...
+
+I wonder what's going on with the patched dog's fur?
+
+ああ・・・(6)
+Hex lines: 004072D0 - 004072E0
+Done (as ＴＨＡＴＳ，)(6)
+
+つぎはぎの犬の毛皮はどうなっているのだろう？(22)
+Hex lines: 004072E0 - 00407310
+Done (as ＳＯＭＥ ＳＴＲＡＮＧＥ ＦＵＲ。。。)(19)
+
+Step 5 --------
+
+Ahhh!
+
+I'm so worried I can't sleep at night!!
+
+ああ～っ！(6)
+Hex lines: 00407310 - 00407320
+Done (as Ｉ ＷＯＮＴ)(6)
+
+気になって夜も眠れなくなりそうだ！！(18)
+Hex lines: 00407320 - 00407340
+Done (as ＢＥ ＡＢＬＥ ＴＯ ＳＬＥＥＰ！！)(18)
+
+Step 6 --------
+
+What do you think?
+
+Dungeon Maker,
+
+Could you please bring me some patchy dog fur?
+
+どうだろう？(7)
+Hex lines: 00407340 - 00407350
+Done (as ＣＯＵＬＤ，)(6)
+
+ダンジョンメーカー君、(11)
+Hex lines: 00407350 - 00407360
+Done (as ＹＯＵ ＧＥＴ ＭＥ，)(11)
+
+強化犬の毛皮をとってきてはくれないか？(19)
+Hex lines: 00407370 - 00407390
+Done (as ＳＯＭＥ ＯＦ ＩＴＳ ＦＵＲ？)(16)
+
+Step 7 --------
+
+Accepted the quest "Reinforced Dog Fur."
+
+クエスト『強化犬の毛皮』を引き受けた。(20)
+Hex lines: 00407390 - 004073C0
+Done (as ＡＣＣＥＰＴＥＤ “ＤＧ。ＦＵＲ”。)(18)
+
+*=========================================================================================================*
+
+Conversation 22:
+
+Step 1 --------
+
+Hey, Dungeon Maker.
+
+How have you been lately?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00404E80 - 00404E90
+Done (as ＨＩ。ＨＯＷ ＨＡＶＥ ＹＯＵ)(15)
+
+最近はどうかね、ん？(10)
+Hex lines: 00404EA0 - 00404EB0
+Done (as ＢＥＥＮ？)(5)
+
+Step 2 --------
+
+what?
+
+An old room inhabited by evil spirits?
+
+なに？(4)
+Hex lines: 00404EB0
+Done (as ＥＶＩＬ)(4)
+
+悪霊が住む古びた部屋？(11)
+Hex lines: 00404EC0 - 00404ED0
+Done (as ＧＨＯＳＴＳ？)(7)
+
+Step 3 --------
+
+Hmm, that's very interesting...
+
+ふむ、実に興味深い・・・。(14)
+Hex lines: 00404ED0 - 00404EF0
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ。。。)(14)
+
+Step 4 --------
+
+In such rooms,
+
+It is said that occasionally a giant spider called a lance spider lives there.
+
+そういった部屋には、(11)
+Hex lines: 00404EF0 - 00404F00
+Done (as ＩＮ ＳＵＣＨ，)(8)
+
+希にランススパイダーという巨大な蜘蛛が(19)
+Hex lines: 00404F00 - 00404F30
+Done (as ＰＬＡＣＥＳ， Ａ ＭＯＮＳＴＥＲ)(17)
+
+住み着くといわれていてな。(13)
+Hex lines: 00404F30 - 00404F40
+Done (as ＣＡＬＬＥＤ ＬＡＮＣＥ)(12)
+
+Step 5 --------
+
+If you encounter a Lance Spider, it's best to run away.
+
+もし、ランススパイダーに遭遇したら、(19)
+Hex lines: 00404F50 - 00404F70
+Done (as ＳＰＩＤＥＲ ＩＳ ＯＦＴＥＮ，)(16)
+
+逃げ出した方がいい。(10)
+Hex lines: 00404F70 - 00404F80
+Done (as ＦＯＵＮＤ。)(6)
+
+Step 6 --------
+
+They have sharp, poisonous spines on their bellies,
+
+Waiting for prey to appear.
+
+ヤツらは腹に猛毒をもった鋭いトゲをもち、(21)
+Hex lines: 00404F90 - 00404FB0
+Done (as ＴＨＥＹ ＨＡＶＥ ＳＨＡＲＰ，)(16)
+
+獲物が現われるのを待っているんだとか。(19)
+Hex lines: 00404FB0 - 00404FD0
+Done (as ＰＯＩＳＯＮＯＵＳ ＳＰＩＮＥＳ。)(17)
+
+Step 7 --------
+
+The tips of its long legs are sharply pointed,
+
+If you get stung by it, you're dead.
+
+長い脚の先も鋭くとがっていて、(16)
+Hex lines: 00404FE0 - 00405000
+Done (as ＩＦ ＹＯＵＲ ＳＴＵＮＧ ＢＹ)(16)
+
+それに刺されればひとたまりもないぞ。(18)
+Hex lines: 00405000 - 00405020
+Done (as ＩＴ， ＹＯＵＲ ＤＥＡＤ。)(14)
+
+Step 8 --------
+
+Don't even think about trying to defeat it.
+
+ゆめゆめ、(6)
+Hex lines: 00405020 - 00405030
+Done (as ＤＯＮＴ，)(5)
+
+倒そうなどとは思わないことだね。(16)
+Hex lines: 00405030 - 00405050
+Done (as ＴＲＹ ＴＯ ＦＩＧＨＴ ＩＴ。)(16)
+
+*=========================================================================================================*
+
+Conversation 23:
+
+Step 1 --------
+
+Hey Dungeon Maker...
+
+When will the reinforced dog fur be available...?
+
+やあ、ダンジョンメーカー君・・・。(18)
+Hex lines: 004073C0 - 004073E0
+Done (as ＤＩＤ ＹＯＵ ＦＩＮＤ ＳＯＭＥ)(17)
+
+強化犬の毛皮はまだかね・・・？(15)
+Hex lines: 004073E0 - 00407400
+Done (as ＰＡＴＣＨＹ ＤＯＧ ＦＵＲ？)(15)
+
+Step 2 --------
+
+···what?
+
+"You seem a bit down, don't you?"
+
+Because?
+
+・・・なに？(7)
+Hex lines: 00407400 - 00407410
+Done (as “ＹＯＵ，)(5)
+
+『何か元気がないですね？』(13)
+Hex lines: 00407410 - 00407430
+Done (as ＳＥＥＭ ＳＡＤ”。)(10)
+
+だって？(4)
+Hex lines: 00407430
+Done (as ＨＵＨ？)(4)
+
+Step 3 --------
+
+ah···.
+
+I can't sleep at night worrying about what's happening to 
+
+the reinforced dog's fur...
+
+ああ・・・。(7)
+Hex lines: 00407440
+Done (as Ｉ ＣＡＮＴ，)(7)
+
+強化犬の毛皮がどうなってるか気になって、(20) 
+Hex lines: 00407440 - 00407470
+Done (as ＳＬＥＥＰ ＷＯＲＲＹＩＮＧ ＡＢＯＵＴ)(20)
+
+夜も眠れないんだ・・・。(12)
+Hex lines: 00407470 - 00407480
+Done (as ＴＨＥ ＦＵＲ。。。)(10)
+
+Step 4 --------
+
+Please bring it quickly so I can make up for the lack of sleep.
+
+私の寝不足を解消するためにも、(16) 
+Hex lines: 00407490 - 004074B0
+Done (as ＰＬＥＡＳＥ ＴＲＹ ＴＯ，)(14)
+
+早くとってきてくれ。(10)
+Hex lines: 004074B0 - 004074C0
+Done (as ＧＥＴ ＳＯＭＥ。)(9)
+
+*=========================================================================================================*
+
+Conversation 24:
+
+Occurs once player gets some patchy dog fur.
+
+Step 1 --------
+
+Hey Dungeon Maker...
+
+Was there anything interesting?
+
+やあ、ダンジョンメーカー君・・・。(18)
+Hex lines: 00407530 - 00407550
+Done (as ＨＥＬＬＯ。ＡＮＹＴＨＩＮＧ，)(15)
+
+何か面白いものでもあったか？(14)
+Hex lines: 00407550 - 00407560
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(12)
+
+Step 2 --------
+
+Oh!
+
+This patched fur!
+
+Could it be reinforced dog fur?
+
+おおっ！(5)
+Hex lines: 00407570
+Done (as ＹＯＵ，)(4)
+
+この、つぎはぎだらけの毛皮は！(15)
+Hex lines: 00407570 - 00407590
+Done (as ＧＯＴ ＴＨＥ ＰＡＴＣＨＹ，)(15)
+
+もしや強化犬の毛皮かねっ！？(14)
+Hex lines: 00407590 - 004075B0
+Done (as ＤＯＧ ＦＵＲ？)(8)
+
+Step 3 --------
+
+I gave the professor the "Reinforced Dog Fur."
+
+館長に『強化犬の毛皮』を渡した。(17)
+Hex lines: 004075B0 - 004075D0
+Done (as ＧＡＶＥ “ＰＴＤ。ＦＲ”。)(14)
+
+Step 4 --------
+
+Oh, I see, so that's how it works...
+
+おおっ、なるほど、こうなっているのか・・・。(23)
+Hex lines: 004075E0 - 00407600
+Done (as Ｉ ＳＥＥ ＮＯＷ ＨＯＷ ＩＴ ＷＯＲＫＳ。)(23)
+
+Step 5 --------
+
+...But it's worse than I expected.
+
+・・・しかし、予想以上にボロいな。(18)
+Hex lines: 00407610 - 00407630
+Done (as ＩＴＳ ＶＥＲＹ ＷＯＲＮ ＯＵＴ。)(18)
+
+Step 6 --------
+
+...Oh, excuse me!
+
+You went to all that trouble to get it for me, but it wasn't very good.
+
+・・・ああ、失礼！(10)
+Hex lines: 00407630 - 00407640
+Done (as ＴＨＡＮＫ ＹＯＵ，)(10)
+
+せっかくとってきてくれたのに、(15)
+Hex lines: 00407640 - 00407660
+Done (as ＦＯＲ ＧＥＴＴＩＮＧ ＩＴ，)(15)
+
+ボロいはなかったな。(10)
+Hex lines: 00407660 - 00407670
+Done (as ＦＯＲ ＭＥ。)(7)
+
+Step 7 --------
+
+I'll give you a proper reward, so please forgive me.
+
+ちゃんと報酬は出すから、それで許してくれ。(22)
+Hex lines: 00407680 - 004076A0
+Done (as ＩＬＬ ＧＩＶＥ ＹＯＵ Ａ ＲＥＷＡＲＤ。)(22)
+
+Step 8 --------
+
+Don't be surprised to hear...
+
+The reward this time is...
+
+聞いて驚くなよ・・・(11)
+Hex lines: 004097A0 - 004097B0
+Done (as ＴＨＥ ＲＥＷＡＲＤ，)(11)
+
+今度の報酬は・・・。(10)
+Hex lines: 004097B0 - 004097D0
+Done (as ＩＳ。。。)(5)
+
+Step 9 --------
+
+You can put up to 40 items in it.
+
+It’s an item bag!!
+
+なんと、アイテムを４０コまで入れられる、(21)
+Hex lines: 004097D0 - 004097F0
+Done (as Ａ ４０ ＳＬＯＴ ＩＴＥＭ，)(15)
+
+アイテム袋だ！！(8)
+Hex lines: 004097F0 - 00409800
+Done (as ＢＡＧ！！)(5)
+
+Step 10 --------
+
+what?
+
+Isn't this the same as last time?
+
+なに？(4)
+Hex lines: 00409810
+Done (as ＴＨＩＳ)(4)
+
+この前と同じじゃないか、だって？(16)
+Hex lines: 00409810 - 00409830
+Done (as ＩＳ Ａ ＢＩＧＧＥＲ ＢＡＧ。)(16)
+
+Step 11 --------
+
+What are you listening to?
+
+It can hold 40.
+
+The next bag is!!
+
+何を聞いているんだ、君は？(14)
+Hex lines: 00409830 - 00409850
+Done (as ＩＴ ＣＡＮ ＨＯＬＤ ＵＰ)(14)
+
+４０コ入るんだよ。(9)
+Hex lines: 00409850 - 00409860
+Done (as ＴＯ ４０，)(6)
+
+今度の袋は！！(7)
+Hex lines: 00409860 - 00409870
+Done (as ＩＴＥＭＳ！)(6)
+
+Step 12 --------
+
+It's a dramatic difference. Just looking at 
+
+the way you're holding it, it looks a bit more like a 
+
+burden...
+
+それは、もう劇的に違うぞ。(14)
+Hex lines: 00409870 - 00409890
+Done (as ＩＴＳ ＱＵＩＴＥ Ａ，)(12) 
+
+持っている姿からして、多少お荷物感が(18)
+Hex lines: 00409890 - 004098B0
+Done (as ＢＩＧ ＤＩＦＦＥＲＥＮＣＥ。)(15)
+
+増しているじゃあないか・・・。(15)
+Hex lines: 004098B0 - 004098D0
+Done (as ＴＡＫＥ Ａ ＬＯＯＫ。。。)(14)
+
+Step 13 --------
+
+Player: ・・・。
+
+Step 14 --------
+
+That's not all.
+
+I'll give you a magic lock too.
+
+それだけじゃないぞ。(11)
+Hex lines: 004098E0 - 004098F0
+Done (as ＡＮＤ Ｉ ＨＡＶＥ，)(11)
+
+魔法の錠前もあげようじゃないか。(16)
+Hex lines: 004098F0 - 00409910
+Done (as Ａ ＳＴＯＮＥ ＬＯＣＫ。)(13)
+
+Step 15 --------
+
+It's called a stone lock,
+
+This lock can only be opened with this stone key.
+
+石の錠前といって、(10)
+Hex lines: 00409910 - 00409920
+Done (as ＩＴ ＣＡＮ ＢＥ，)(10)
+
+この石の鍵でしか、ぜ～～～ったいに(17)
+Hex lines: 00409920 - 00409940
+Done (as ＯＰＥＮＥＤ ＯＮＬＹ ＷＩＴＨ，)(17)
+
+開けることの出来ない錠前だよ。(15)
+Hex lines: 00409950 - 00409960
+Done (as Ａ ＳＴＯＮＥ ＫＥＹ。)(12)
+
+Step 16 --------
+
+I think it's just right for the lock on the treasure room.
+
+宝部屋の錠前に、(9)
+Hex lines: 00409970 - 00409980
+Done (as ＩＴ ＨＯＬＤＳ，)(9)
+
+ちょうどいいと思うんだがね。(14)
+Hex lines: 00409980 - 00409990
+Done (as ＴＲＥＡＳＵＲＥ。)(9)
+
+Step 17 --------
+
+I received a "fairly large bag of items" and a "Stone Lock."
+
+『かなり大きなアイテム袋』と、(16)
+Hex lines:  004099A0 - 004099B0
+Done (as “ＭＡＳＳＩＶＥ ＢＡＧ” ＆，)(16)
+
+『石の錠前』を受け取った。(13)
+Hex lines: 004099C0 - 004099D0
+Done (as “Ｓ。ＬＫ” ＧＩＶＥＮ。)(13)
+
+Step 18 --------
+
+Create a treasure room
+
+Bring back more rare treasures,
+
+Dungeon Maker.
+
+宝部屋を作って、(9)
+Hex lines: 004099D0 - 004099E0
+Done (as ＢＲＩＮＧ ＭＥ，)(9)
+
+レアなお宝を、もっと手に入れて来るんだ、(20)
+Hex lines: 004099E0 - 00409A10
+Done (as ＢＡＣＫ ＳＯＭＥ ＲＡＲＥ，)(15)
+
+ダンジョンメーカー君。(11)
+Hex lines: 00409A10 - 00409A20
+Done (as ＴＲＥＡＳＵＲＥ！)(9)
+
+*=========================================================================================================*
+
+Conversation 25:
+
+Step 1 --------
+
+Hey, Dungeon Maker.
+
+Give me something interesting to talk about!!
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00405050 - 00405070
+Done (as ＨＥＬＬＯ。ＡＮＹＴＨＩＮＧ，)(15)
+
+何か面白い話題をくれたまえ！！(15)
+Hex lines: 00405070 - 00405090
+Done (as ＯＦ ＩＮＴＥＲＥＳＴ？)(12)
+
+Step 2 --------
+
+what?
+
+"The mage's room, decorated with a flying dragon skull."
+
+So?
+
+なに？(4)
+Hex lines: 00405090 - 004050A0
+Done (as ＭＡＧＥ)(4)
+
+『飛竜の髑髏が飾ってある、魔道士の部屋』(20)
+Hex lines: 004050A0 - 004050C0
+Done (as ＲＯＯＭ ＷＩＴＨ Ａ ＦＬＹＩＮＧ，)(19)
+
+だと？(3)
+Hex lines: 004050C0 - 004050D0
+Done (as 。。。)(3)
+
+Step 3 --------
+
+Hmm... that's really interesting.
+
+ふむ・・・実に興味深い。(13)
+Hex lines: 004050D0 - 004050F0
+Done (as ＤＲＡＧＯＮ ＳＫＵＬＬ？)(13)
+
+Step 4 --------
+
+Probably, that flying dragon skull is also one of the mage's experimental subjects.
+
+恐らく、その飛竜の髑髏も、(14)
+Hex lines: 004050F0 - 00405100
+Done (as ＳＯＭＥ ＭＡＧＥＳ ＡＲＥ)(14)
+
+魔道士の実験体の一つだろう。(14)
+Hex lines: 00405110 - 00405120
+Done (as ＳＫＩＬＬＥＤ ＩＮ)(10)
+
+Step 5 --------
+
+Some mages are skilled 
+
+in the art of summoning the souls of 
+
+the dead.
+
+魔道士の中には、(9)
+Hex lines: 00405130 - 00405140
+Done (as ＳＵＭＭＯＮＩＮＧ)(9)
+
+死者の魂を呼びもどす術に(12)
+Hex lines: 00405140 - 00405150
+Done (as ＴＨＥ ＳＯＵＬＳ ＯＦ)(12)
+
+長けた者がおってな。(10)
+Hex lines: 00405150 - 00405160
+Done (as ＴＨＥ ＤＥＡＤ。)(9)
+
+Step 6 --------
+
+Such individuals are said to have summoned the soul of a 
+
+flying dragon, calling it a Wyvern Skull, and have it guard 
+
+their own laboratories...
+
+そういった者が、飛竜の魂を呼び戻し、(19)
+Hex lines: 00405170 - 00405190
+Done (as ＴＨＥＹ ＳＵＭＭＯＮＥＤ Ａ，)(16)
+
+ワイバーンスカルと呼んで、(13) 
+Hex lines: 00405190 - 004051B0
+Done (as ＤＲＡＧＯＮ ＳＯＵＬ，)(12)
+
+自らの研究室の守護にあたらせているとか・・・。(23)
+Hex lines: 004051B0 - 004051E0
+Done (as ＣＡＬＬＥＤ ＷＹＶＥＲＮ ＳＫＵＬＬ。)(20)
+
+Step 7 --------
+
+He's the guardian of the mage's laboratory.
+
+He's quite a formidable opponent.
+
+魔道士の研究室の守護役だよ。(15)
+Hex lines: 004051E0 - 00405200
+Done (as ＴＯ ＧＵＡＲＤ ＴＨＥＩＲ，)(15)
+
+なかなかの強敵だぞ。(10)
+Hex lines: 00405200 - 00405210
+Done (as ＬＡＢＳ。)(5)
+
+Step 8 --------
+
+It's best not to think about using your charm to 
+
+defeat them...
+
+色気を出して、(8)
+Hex lines: 00405210 - 00405220
+Done (as ＩＴ ＭＡＫＥＳ)(8)
+
+倒そうなどとは思わない方が身のためだが・・・。(23)
+Hex lines: 00405220 - 00405250
+Done (as ＦＯＲ Ａ ＴＯＵＧＨ ＯＰＰＯＮＥＮＴ。。。)(23)
+
+Step 9 --------
+
+Well, I guess you would do it.
+
+Hehehe...
+
+まあ、君ならやってしまうんだろうな。(19)
+Hex lines: 00405250 - 00405280
+Done (as ＮＯ ＭＡＴＣＨ ＦＯＲ ＹＯＵ，)(17)
+
+ふふふ・・・。(7)
+Hex lines: 00405280 -  00405290
+Done (as ＨＥＨＥ。)(5)
+
+*=========================================================================================================*
+
+Conversation 26:
+
+Occurs once player has some white pork meat.
+
+Step 1 --------
+
+Already translated as "Hey -player name-,
+Find anything?"
+
+Step 2 --------
+
+Oh, this is it!
+
+White boar meat and silver wolf throat meat,
+
+And it's an Alraune leaf!
+
+おおっ、これは！(9)
+Hex lines: 00405EE0 - 00405EF0
+Done (as ＷＨＩＴＥ，)(6)
+
+白猪肉と銀Tのノド肉、(11)
+Hex lines: 00405EF0 - 00405F00
+Done (as ＢＯＡＲ ＭＥＡＴ ＆)(11)
+
+そして、アルラウネの葉じゃないか！(17)
+Hex lines: 00405F00 - 00405F20
+Done (as ＳＩＬＶＥＲ ＷＯＬＦ ＭＥＡＴ？)(17)
+
+Step 3 --------
+
+If this is all you have,
+
+You can make that legendary platinum pot.
+
+これだけあれば、(9)
+Hex lines: 00405F30 - 00405F40
+Done (as ＭＡＫＥＳ ＦＯＲ)(9)
+
+あの伝説のプラチナ鍋が作れるぞ。(16)
+Hex lines: 00405F40 - 00405F60
+Done (as Ａ ＰＬＡＴＩＮＵＭ ＰＯＴ。)(15)
+
+Step 4 --------
+
+What?
+
+Don't you know that platinum pot?
+
+何だと？(5)
+Hex lines: 00405F60 - 00405F70
+Done (as ＤＯＮＴ，)(5)
+
+あのプラチナ鍋を知らない！？(14)
+Hex lines: 00405F70 - 00405F80
+Done (as ＫＮＯＷ ＯＦ ＩＴ？)(11)
+
+Step 5 --------
+
+You're missing out on half your life!
+
+それは、人生の半分は損しているぞ！(18)
+Hex lines: 00405F90 - 00405FB0
+Done (as ＹＯＵＶＥ ＭＩＳＳＥＤ ＯＵＴ！)(17)
+
+Step 6 --------
+
+Juicy, tender, melt-in-your-mouth white boar meat.
+
+ジューシーで柔らかい、(12) 
+Hex lines: 00405FB0 - 00405FC0
+Done (as ＪＵＩＣＹ， ＷＨＩＴＥ)(12)
+
+とろけるような白猪肉の味わい。(15)
+Hex lines: 00405FD0 - 00405FE0
+Done (as ＢＯＡＲ ＭＥＡＴ。)(10)
+
+Step 7 --------
+
+The chewy, wild flavor of the silver wolf's throat meat.
+
+歯ごたえのある、野趣あふれる(15)
+Hex lines: 00405FF0 - 00406000
+Done (as ＣＨＥＷＹ ＳＩＬＶＥＲ，)(13)
+
+銀狼のノド肉のうまみ。(11)
+Hex lines: 00406000 - 00406020
+Done (as ＷＯＬＦ ＭＥＡＴ。)(10)
+
+Step 8 --------
+
+And the scent of Alraune leaves fills your nose, harmonizing these odors...
+
+そして、それらの臭みを調和する、(17)
+Hex lines: 00406020 - 00406040
+Done (as ＷＩＴＨ ＴＨＥ ＳＣＥＮＴ ＯＦ)(17)
+
+アルラウネの葉の香りが鼻を抜け・・・。(19)
+Hex lines: 00406040 - 00406060
+Done (as ＡＬＲＡＵＮＥ ＬＥＡＶＥＳ。。。)(17)
+
+Step 9 --------
+
+Truly a trinity!
+
+まさに、三位一体！(10)
+Hex lines: 00406070 - 00406080
+Done (as Ａ ＴＲＩＮＩＴＹ！)(10)
+
+Step 10 --------
+
+Gorgeous!
+
+Delicious!
+
+ゴージャス！(7)
+Hex lines: 00406080 - 00406090
+Done (as ＰＲＥＴＴＹ！)(7)
+
+デリシャス！(6)
+Hex lines: 00406090 - 004060A0
+Done (as ＹＵＭＭＹ！)(6)
+
+Step 11 --------
+
+...Oops, what have I done?
+
+I got so excited that I blurted out some strange things.
+
+・・・おっと、私としたことが、(16)
+Hex lines: 004060A0 - 004060C0
+Done (as Ｉ ＧＯＴ ＳＯ ＥＸＣＩＴＥＤ)(16)
+
+興奮しすぎて妙なことを口走ってしまった。(20)
+Hex lines: 004060C0 - 004060E0
+Done (as Ｉ ＢＬＵＲＴＥＤ ＴＨＡＴ ＯＵＴ。)(19)
+
+Step 12 --------
+
+Ahem.
+
+In any case, the platinum hot pot is
+the ultimate hot pot dish.
+
+コホン。(5)
+Hex lines: 004060F0
+Done (as ＩＴＳ，)(4)
+
+とにかくプラチナ鍋は、(11)
+Hex lines:  004060F0 - 00406110
+Done (as ＢＹ ＦＡＲ ＴＨＥ，)(11)
+
+至高の鍋といえる鍋料理だ。(13)
+Hex lines: 00406110 - 00406120
+Done (as ＢＥＳＴ ＤＩＳＨ。)(10)
+
+Step 13 --------
+
+I don't know what it is, but it's gorgeous and delicious.
+
+I was taught the recipe for "Platinum Pot."
+
+何だかよくわからないが、(13) 
+Hex lines: 00406130 - 00406140
+Done (as ＩＴ ＳＯＵＮＤＳ，)(10)
+
+ゴージャスでデリシャスな、(13)
+Hex lines: 00406140 - 00406160
+Done (as ＤＥＬＩＣＩＯＵＳ。)(10)
+
+『プラチナ鍋』のレシピを教わった。(17)
+Hex lines: 00406160 - 00406180
+Done (as ＬＥＡＲＮＥＤ “ＰＬ。ＰＴ”。)(16)
+
+*=========================================================================================================*
+
+Conversation 27:
+
+Step 1 --------
+
+Hey there, Dungeon Maker.
+
+Got anything new to show?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00405290 - 004052B0
+Done (as ＨＥＬＬＯ。ＡＮＹＴＨＩＮＧ，)(15)
+
+何か新しいものでも出来たかな？(15)
+Hex lines: 004052B0 - 004052C0
+Done (as ＮＥＷ ＴＯ ＳＨＯＷ？)(12)
+
+Step 2 --------
+
+Oh, a forest inside a labyrinth...
+
+That's really interesting...
+
+ほう、迷宮の中に森を・・・。(15)
+Hex lines: 004052D0 - 004052F0
+Done (as Ａ ＦＯＲＥＳＴ ＩＮＳＩＤＥ)(15)
+
+それは、実に興味深い・・・。(14)
+Hex lines: 004052F0 - 00405300
+Done (as ＴＨＥ ＤＵＮＧＥＯＮ？)(12)
+
+Step 3 --------
+
+Speaking of forest...
+
+A while ago, a manticore 
+
+appeared in the forest near town.
+
+森といえば・・・(9)
+Hex lines: 00405310 - 00405320
+Done (as ＡＧＥＳ ＡＧＯ，)(9)
+
+以前、町の近くの森林に、(12)
+Hex lines: 00405320 - 00405330
+Done (as Ａ ＭＡＮＴＩＣＯＲＥ，)(12)
+
+マンティコアが現われてな。(13)
+Hex lines: 00405330 - 00405350
+Done (as ＷＡＳ ＳＥＥＮ。。。)(11)
+
+Step 4 --------
+
+Manticore is
+
+They have a habit of storing food in preparation for winter...
+
+マンティコアは、(9)
+Hex lines: 00405350 - 00405360
+Done (as ＮＥＡＲ ＴＯＷＮ)(9)
+
+冬に備えて餌を貯めこむ習性があるんだが―――(22)
+Hex lines: 00405360 - 00405390
+Done (as ＩＮ ＴＨＥ ＦＯＲＥＳＴ。)(14)
+
+Step 5 --------
+
+Build wooden cages,
+
+and store live prey inside them.
+
+木の檻を作って、(9)
+Hex lines: 00405390 - 004053A0
+Done (as ＴＨＥＹ ＰＡＣＫ)(9)
+
+そこに生きたままの獲物を貯めこむのだ。(19)
+Hex lines: 004053A0 - 004053C0
+Done (as ＦＯＯＤ ＦＯＲ ＷＩＮＴＥＲ。。。)(18)
+
+Step 6 --------
+
+The cage was quite small and cramped...
+
+その檻はなかなか狭くて窮屈だったな・・・。(22)
+Hex lines: 004053D0 - 004053F0
+Done (as ＩＮ ＳＭＡＬＬ ＣＡＧＥＳ。)(15)
+
+Step 7 --------
+
+Ah, I too was captured—
+
+as food for the manticore!
+
+・・・ああ、私も捕まったのだよ、(17)
+Hex lines: 00405400 - 00405420
+Done (as Ｉ ＷＡＳ ＣＡＰＴＵＲＥＤ，)(15)
+
+マンティコアの餌としてな！(13)
+Hex lines: 00405420 - 00405430
+Done (as ＢＹ ＯＮＥ ＯＮＣＥ！)(12)
+
+Step 8 --------
+
+I honestly thought I was going to die at that point.
+
+まったく、あのときは死ぬかと思ったぞ。(20)
+Hex lines: 00405440 - 00405460
+Done (as ＢＡＲＥＬＹ ＥＳＣＡＰＥＤ。)(15)
+
+*=========================================================================================================*
+
+Conversation 28:
+
+Step 1 --------
+
+Hey there, Dungeon Maker.
+
+What are you building this time?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00405470 - 00405480
+Done (as ＨＩ。ＷＨＡＴ ＡＲＥ ＹＯＵ)(15)
+
+今度は何を作るんだね？(11)
+Hex lines: 00405480 - 004054A0
+Done (as ＢＵＩＬＤＩＮＧ？)(9)
+
+Step 2 --------
+
+Oh, a chapel inside the labyrinth.
+
+That's really interesting...
+
+ほう、迷宮内に礼拝堂か。(13)
+Hex lines: 004054A0 - 004054C0
+Done (as Ａ ＣＨＡＰＥＬ ＩＮ，)(12)
+
+それは、実に興味深い・・・。(14)
+Hex lines: 004054C0 - 004054D0
+Done (as ＴＨＥ ＤＵＮＧＥＯＮ？)(12)
+
+Step 3 --------
+
+Speaking of chapels... Do you know any?
+
+礼拝堂といえば・・・(11)
+Hex lines: 004054E0 - 004054F0
+Done (as ＤＯ ＹＯＵ ＫＮＯＷ)(11)
+
+知っているかな？(8)
+Hex lines: 004054F0 - 00405500
+Done (as ＯＦ ＡＮＹ？)(7)
+
+Step 4 --------
+
+In the chapel in the southern capital
+
+Apparently there is a tree called the healing tree growing there...
+
+南の都にある礼拝堂には(12)
+Hex lines: 00405500 - 00405510
+Done (as ＯＮＥ ＨＡＳ Ａ，)(10)
+
+癒しの木と呼ばれる木が生えているそうで・・・。(23)
+Hex lines: 00405520 - 00405540
+Done (as ＨＥＡＬＩＮＧ ＴＲＥＥ ＴＨＥＲＥ。。。)(21)
+
+Step 5 --------
+
+That tree is
+
+Apparently, just being close to it has the effect of healing living creatures.
+
+その木は、(6)
+Hex lines: 00405550
+Done (as ＩＴ ＣＡＮ)(6)
+
+近づくだけで生き物を癒す効果があるのだとか。(22)
+Hex lines: 00405550 - 00405580
+Done (as ＨＥＡＬ ＬＩＶＩＮＧ ＣＲＥＡＴＵＲＥＳ。)(22)
+
+Step 6 --------
+
+Apparently, the tree is enshrined in the chapel as a tree blessed by God.
+
+その礼拝堂では、(9)
+Hex lines: 00405580 - 00405590
+Done (as ＩＴ ＩＳ，)(6)
+
+神の祝福を受けた木として(12)
+Hex lines: 00405590 - 004055B0
+Done (as ＳＡＩＤ ＴＯ ＢＥ Ａ)(12)
+
+祀られているそうだが・・・。(14)
+Hex lines: 004055B0 - 004055D0
+Done (as ＢＬＥＳＳＥＤ ＴＲＥＥ。)(13)
+
+Step 7 --------
+
+If there was such a tree in the chapel inside the labyrinth,
+
+I'm sure those exploring the labyrinth will also find it soothing.
+
+迷宮内の礼拝堂にも、そんな木があれば、(20)
+Hex lines: 004055D0 - 004055F0
+Done (as ＷＯＵＬＤ ＢＥ ＳＯＯＴＨＩＮＧ ＴＯ)(20)
+
+迷宮を探索する者たちも癒されるだろうにねぇ。(22)
+Hex lines: 00405600 - 00405620
+Done (as ＨＡＶＥ ＩＮ ＴＨＥ ＤＵＮＧＥＯＮ。)(20)
+
+Step 8 --------
+
+Well, I guess you're the only one 
+
+crazy enough to build a dungeon in 
+
+ruins and explore it...
+
+いや、遺跡に迷宮を作って探索するような物好きは(24)
+Hex lines: 00405630 - 00405650
+Done (as ＭＡＫＥ ＤＵＮＧＥＯＮ ＥＸＰＬＯＲＩＮＧ，)(23)
+
+君ぐらいしかいないか・・・。(14)
+Hex lines: 00405660 - 00405670
+Done (as ＭＯＲＥ ＦＵＮ。。。)(11)
+
+*=========================================================================================================*
+
+Conversation 29:
+
+Occurs once player has some Manticore Meat.
+
+Step 1 --------
+
+Hey Dungeon Maker!
+
+Did you find anything interesting?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 004063B0 - 004063D0
+Done (as ＦＩＮＤ ＡＮＹＴＨＩＮＧ，)(14)
+
+何か面白いものでも見つかったかな？(17)
+Hex lines: 004063D0 - 004063F0
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(14)
+
+Step 2 --------
+
+Oh, is this manticore meat?
+
+ほう、これはマンティコアの肉かね？(18)
+Hex lines: 00406400 - 00406420
+Done (as ＭＡＮＴＩＣＯＲＥ ＭＥＡＴ？)(15)
+
+Step 3 --------
+
+Manticore meat is delicious when made into a stew.
+
+マンティコアの肉は、(11)
+Hex lines: 00406420 - 00406430
+Done (as ＭＡＫＥＳ ＦＯＲ Ａ)(11)
+
+シチューにすると美味なんだよ。(15)
+Hex lines: 00406430 - 00406450
+Done (as ＮＩＣＥ ＳＴＥＷ。)(10)
+
+Step 4 --------
+
+stewed with dried vegetables
+
+Manticore meat is
+
+Although it is an omnivore, it has little odor and is healthy.
+
+干し野菜といっしょに煮込んだ(15)
+Hex lines: 00406460 - 00406470
+Done (as ＳＴＥＷ ＩＴ ＷＩＴＨ，)(13)
+
+マンティコアの肉は、(10)
+Hex lines: 00406470 - 00406490
+Done (as ＶＥＧＩＥＳ。ＩＴＳ)(10)
+
+雑食のわりには臭みも少なく、ヘルシー。(19)
+Hex lines: 00406490 - 004064B0
+Done (as Ａ ＨＥＡＬＴＨＹ ＭＥＡＬ。)(15)
+
+Step 5 --------
+
+Manticore meat itself is valuable and of high quality.
+
+Simple is best, Dungeon Maker.
+
+マンティコアの肉、それ自体が貴重で上質だからね。(25)
+Hex lines: 004064B0 - 004064E0
+Done (as ＭＡＮＴＩＣＯＲＥ ＭＥＡＴ ＩＳ ＯＦ)(25)
+
+シンプルイズベストだよ、ダンジョンメーカー君。(23)
+Hex lines: 004064E0 - 00406510
+Done (as ＨＩＧＨ ＶＡＬＵＥ ＡＮＤ ＱＵＡＬＩＴＹ。(23)
+
+Step 6 --------
+
+I was taught the recipe for Manticore Stew.
+
+Considering it was recommended by the director, it looked rather ordinary and unappetizing.
+
+『マンティコアシチュー』のレシピを教わった。(23)
+Hex lines: 00406520 - 00406540
+Done (as ＬＥＡＲＮＥＤ “ＭＡＮＴＩＣ。ＳＴＷ”。)(21)
+
+館長のオススメのわりには、平凡でおいしそうだ。(23)
+Hex lines: 00406540 - 00406570
+Done (as ＬＯＯＫＳ ＲＡＴＨＥＲ ＯＲＤＩＮＡＲＹ。)(22)
+
+*=========================================================================================================*
+
+Conversation 30:
+
+Occurs once player has some King Toad Meat, Poison Toad Meat and Toad Meat.
+
+Step 1 --------
+
+Already translated as "Hey -player name-!,
+Find anything?"
+
+Step 2 --------
+
+Well, isn't this
+
+the meat of the poisonous frog, the noble frog,
+
+and the green frog?
+
+ほう、これは、(8)
+Hex lines: 00406190
+Done (as ＰＯＩＳＯＮ，)(7)
+
+毒蛙の肉と殿蛙の肉、(10)
+Hex lines: 004061A0 - 004061B0
+Done (as ＴＯＡＤ，ＫＩＮＧ，)(10)
+
+そして青蛙の肉じゃないか？(13)
+Hex lines: 004061B0 - 004061C0
+Done (as ＆ ＴＯＡＤ ＭＥＡＴ？)(12)
+
+Step 3 --------
+
+With this much toad meat, you can make a delicious frog stew.
+
+これだけの蛙の肉がそろえば、(15)
+Hex lines: 004061D0 - 004061F0
+Done (as Ｉ ＫＮＯＷ Ａ ＳＴＥＷ，)(14)
+
+豪華な蛙煮込みが作れるぞ。(13)
+Hex lines: 004061F0 - 00406200
+Done (as ＹＯＵ ＣＡＮ ＭＡＫＥ。)(13)
+
+Step 4 --------
+
+what?
+
+Don't you know such a dish?
+
+なに？(4)
+Hex lines: 00406210
+Done (as ＶＥＲＹ)(4)
+
+そんな料理知らない？(10)
+Hex lines: 00406210 - 00406220
+Done (as ＮＩＣＥ ＭＥＡＬ。)(10)
+
+Step 5 --------
+
+...I guess that's true.
+
+After all, it's my original dish.
+
+・・・それはそうだろうな。(13)
+Hex lines: 00406230 - 00406240
+Done (as ＩＴ ＵＳＥＳ ＡＬＬ，)(12)
+
+何せ、私の創作料理だからな。(14)
+Hex lines: 00406240 - 00406260
+Done (as ＴＨＯＳＥ ＭＥＡＴＳ。)(12)
+
+Step 6 --------
+
+That was when I was still an active adventurer.
+
+あれは、私がまだ、現役の冒険者だった頃の話だ。(24)
+Hex lines: 00406260 - 00406290
+Done (as Ｉ ＭＡＤＥ ＩＴ ＬＯＮＧ ＡＧＯ。。。)(21)
+
+Step 7 --------
+
+During my adventure, I got lost in a 
+
+dungeon, ran out of food, suffered from hunger and 
+
+thirst, and experienced hell on earth...
+
+冒険の道すがら、迷宮で迷い、(15)
+Hex lines: 004062A0 - 004062B0
+Done (as Ｉ ＧＯＴ ＬＯＳＴ ＩＮ Ａ)(15)
+
+食料も尽きた私は、飢えと渇きに苦しみ、(19)
+Hex lines: 004062B0 - 004062E0
+Done (as ＤＵＮＧＥＯＮ ＆ ＨＡＤ ＮＯ，)(17)
+
+この世の地獄を味わったのだ・・・。(17)
+Hex lines: 004062E0 - 00406300
+Done (as ＦＯＯＤ。ＩＴ ＷＡＳ ＨＥＬＬ。)(17)
+
+Step 8 --------
+
+The professors's speech continued at length...
+
+館長の話は、長々と続いた―――(16)
+Hex lines: 00406300 - 00406320
+Done (as ＳＯＭＥ ＴＩＭＥ ＬＡＴＥＲ。)(16)
+
+Step 9 --------
+
+...And so, what was created was,
+
+It's a luxurious frog stew.
+
+・・・と、いうわけで、できたのが、(18)
+Hex lines: 00406330 - 00406350
+Done (as Ｉ ＴＨＥＮ ＣＲＥＡＴＥＤ ＴＨＥ)(18)
+
+豪華な蛙煮込みというわけだ。(14)
+Hex lines: 00406350 - 00406360
+Done (as ＴＯＡＤ ＳＴＥＷ。)(10)
+
+Step 10 --------
+
+I'm a bit worried about the professors's creation,
+
+I was taught the recipe for "Luxurious Frog Stew."
+
+館長の創作というのが不安だが、(16)
+Hex lines: 00406370 - 00406390
+Done (as ＬＯＯＫＳ ＷＯＲＲＹＩＮＧ。)(15)
+
+『豪華な蛙煮込み』のレシピを教わった。(19)
+Hex lines: 00406390 - 004063B0
+Done (as ＬＥＡＲＮＥＤ “ＴＯＡ。ＳＴＷ”。)(18)
+
+*=========================================================================================================*
+
+Conversation 31:
+
+Step 1 --------
+
+Hey there, Dungeon Maker.
+
+What's up?
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 004058E0 - 00405900
+Done (as ＨＥＬＬＯ。ＡＮＹＴＨＩＮＧ，)(15)
+
+何かあったかね？(8)
+Hex lines: 00405900 - 00405910
+Done (as ＮＥＷ？)(4)
+
+Step 2 --------
+
+what?
+
+The room with the altar...
+
+なに？(4)
+Hex lines: 00405910 - 00405920
+Done (as ＡＮ，)(3)
+
+祭壇のある部屋・・・？(11)
+Hex lines: 00405920 - 00405930
+Done (as ＡＬＴＡＲ ＲＯＯＭ？)(11)
+
+Step 3 --------
+
+I see, that's interesting.
+
+なるほど、それは興味深い。(14)
+Hex lines: 00405930 - 00405950
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ。)(12)
+
+Step 4 --------
+
+But you have to be careful about that.
+
+だが、それは気をつけなければな。(17)
+Hex lines: 00405950 - 00405970
+Done (as ＢＥ ＣＡＲＥＦＵＬ。)(11)
+
+Step 5 --------
+
+Since ancient times, such places have belonged to the darkness,
+
+where the vengeful spirits of those who perished in the dungeon gather.
+
+古来、そういった場所は闇に属し、(17)
+Hex lines: 00405980 - 004059A0
+Done (as ＡＬＴＡＲＳ ＢＥＬＯＮＧ ＴＯ，)(17)
+
+迷宮で息絶えた者たちの怨念が集まるという。(21)
+Hex lines: 004059A0 - 004059C0
+Done (as ＶＥＮＧＥＦＵＬ ＳＰＩＲＩＴＳ。)(17)
+
+Step 6 --------
+
+Where resentment swirls,
+
+it summons the immortal king, the Lich Lord.
+
+怨念渦巻く場所は、(10)
+Hex lines: 004059D0 - 004059E0
+Done (as ＯＮＥ ＳＵＣＨ，)(9)
+
+不死の王、リッチロードを呼ぶのだ。(17)
+Hex lines: 004059E0 - 00405A00
+Done (as ＩＳ ＴＨＥ ＬＩＣＨ ＬＯＲＤ。)(17)
+
+Step 7 --------
+
+A Lich Lord is said to be 
+
+the form of a mage who has gained 
+
+immortality through magical means...
+
+リッチロードは、(9)
+Hex lines: 00405A00 - 00405A10
+Done (as Ａ ＭＡＧＥ，)(7)
+
+魔道士が魔術によって(10)
+Hex lines: 00405A10 - 00405A20
+Done (as ＷＨＯ ＧＡＩＮＥＤ)(10)
+
+不死を得た姿というが・・・。(14)
+Hex lines: 00405A30 - 00405A40
+Done (as ＩＭＭＯＲＴＡＬＩＴＹ。)(12)
+
+Step 8 --------
+
+Having already lost their human heart,
+
+they live solely on resentment toward the living.
+
+人としての心をすでに失い、(14)
+Hex lines: 00405A50 - 00405A60
+Done (as ＷＩＴＨ ＭＵＣＨ ＨＡＴＥ)(14)
+
+生者への怨念のみに生きているという。(18)
+Hex lines: 00405A60 - 00405A80
+Done (as ＦＯＲ ＴＨＥ ＬＩＶＩＮＧ。)(15)
+
+Step 9 --------
+
+Moreover, he is a magician who has achieved immortality through magic.
+
+Its magical power can be said to be as powerful as that of a demon king.
+
+しかも、魔術によって不死を得たほどの術者。(22)
+Hex lines: 00405A90 - 00405AB0
+Done (as ＩＴＳ ＭＡＧＩＣ ＰＯＷＥＲＳ ＡＲＥ，)(21)
+
+その魔力は、魔王のごとく強力といえる。(19)
+Hex lines: 00405AC0 - 00405AE0
+Done (as ＡＳ ＧＲＥＡＴ ＡＳ ＳＡＴＡＮ。)(18)
+
+Step 10 --------
+
+Even though they are 
+
+extremely rare, I still don't 
+
+want to encounter such a monster...
+
+ごく希な存在とはいえ、(12)
+Hex lines: 00405AE0 - 00405AF0
+Done (as Ｉ ＮＥＶＥＲ ＷＡＮＴ)(12)
+
+そんな化け物とは(8)
+Hex lines: 00405B00
+Done (as ＴＯ ＭＥＥＴ，)(8)
+
+出会いたくないものだな・・・。(15)
+Hex lines: 00405B10 - 00405B20
+Done (as ＳＵＣＨ Ａ ＭＯＮＳＴＥＲ。)(15)
+
+*=========================================================================================================*
+
+Conversation 32:
+
+Step 1 --------
+
+Hey, Dungeon Maker.
+
+What did you make this time?
+
+Please tell me this!!
+
+やあ、ダンジョンメーカー君。(15)
+Hex lines: 00405680 - 00405690
+Done (as ＨＩ。ＷＨＡＴ ＨＡＶＥ，)(13)
+
+今度は何を作ったんだ？(11)
+Hex lines: 00405690 - 004056B0
+Done (as ＹＯＵ ＭＡＤＥ，)(9)
+
+この私に教えてくれたまえ！！(14)
+Hex lines: 004056B0 - 004056D0
+Done (as ＴＨＩＳ ＴＩＭＥ？)(10)
+
+Step 2 --------
+
+Ah, a treasure room sealed with a silver lock.
+
+That's really interesting...
+
+ほう、銀の錠前で封じられた宝の間か。(19)
+Hex lines: 004056D0 - 004056F0
+Done (as Ａ ＳＩＬＶＥＲ ＴＲＥＡＳＵＲＥ，)(18)
+
+それは、実に興味深い・・・。(14)
+Hex lines: 004056F0 - 00405710
+Done (as ＲＯＯＭ？ ＨＭＭ。。。)(12)
+
+Step 3 --------
+
+Come to think of it...
+
+The last time I encountered that monster was in the room with the 
+
+silver treasure chest.
+
+そういえば・・・(9)
+Hex lines: 00405710 - 00405720
+Done (as Ｉ ＭＥＴ Ａ，)(8)
+
+以前、あのモンスターに遭ったのは、(17)
+Hex lines: 00405720 - 00405740
+Done (as ＭＯＮＳＴＥＲ ＩＮ ＯＮＥ，)(15)
+
+銀の宝箱のある部屋だったな。(14)
+Hex lines: 00405740 - 00405760
+Done (as ＳＵＣＨ ＲＯＯＭ。)(10)
+
+Step 4 --------
+
+It's called the Chest Wrap Beast.
+
+It looks like a cute lemur
+
+チェストラップビーストといってな。(18)
+Hex lines: 00405760 - 00405780
+Done (as ＩＴ ＷＡＳ Ａ ＣＨＥＳＴＲＡＰ，)(18)
+
+見た目は可愛いキツネザルなのだが(16)
+Hex lines: 00405790 - 004057B0
+Done (as ＢＥＡＳＴ。ＮＯＴ ＣＵＴＥ。)(15)
+
+Step 5 --------
+
+Once you open that sleeping treasure chest,
+
+it'll relentlessly attack you—
+
+a ferocious beast, I tell you...
+
+一度それが眠っている宝箱を開けてしまうと、(22)
+Hex lines: 004057B0 - 004057E0
+Done (as ＯＮＣＥ ＹＯＵ ＯＰＥＮ ＩＴＳ，)(18)
+
+しつこく襲いかかってくる、(13)
+Hex lines: 004057E0 - 004057F0
+Done (as ＣＨＥＳＴ。ＩＴ，)(9)
+
+獰猛なヤツでなぁ・・・。(12)
+Hex lines: 00405800 - 00405810
+Done (as ＡＴＴＡＣＫＳ。。。)(10)
+
+Step 6 --------
+
+Many people say that they are just messing around...
+
+ただ、じゃれついているだけだ、(16)
+Hex lines: 00405810 - 00405830
+Done (as ＭＡＮＹ ＳＡＹ ＩＴＳ，)(13)
+
+なんていう者も多いのだが・・・。(16)
+Hex lines: 00405830 - 00405850
+Done (as ＪＵＳＴ ＰＬＡＹＩＮＧ。。。)(15)
+
+Step 7 --------
+
+That was clearly an attack on whoever disturbed its sleep.
+
+あれはどう見たって、(11)
+Hex lines: 00405860 - 00405870
+Done (as ＩＴ ＡＴＴＡＣＫＳ，)(11)
+
+眠りをさまたげた者を攻撃している動きだった。(22)
+Hex lines: 00405870 - 004058A0
+Done (as ＴＨＯＳＥ ＴＨＡＴ ＤＩＳＴＵＲＢ ＩＴ。)(22)
+
+Step 8 --------
+
+Ah, just remembering it is scary...
+
+ああ、思い出しただけでも恐ろしい・・・。(21)
+Hex lines: 004058A0 - 004058C0
+Done (as Ｉ ＦＯＵＮＤ ＩＴ ＳＣＡＲＹ。。。)(19)
+
+Step 9 --------
+
+Old wounds ache...
+
+古傷がうずくわい・・・。(13)
+Hex lines: 004058D0 - 004058E0
+Done (as ＯＬＤ ＷＯＵＮＤＳ。。。)(13)
+
+*=========================================================================================================*
+
+Conversation 33:
+
+Step 1 --------
+
+Already translated as "Find anything,
+Interesting?"
+
+Step 2 --------
+
+Oh!
+
+This is a devil plant!
+
+おおっ！(5)
+Hex lines: 00406E80
+Done (as ＯＨ！)(3)
+
+これはデビルプラントじゃないか！(16)
+Hex lines: 00406E80 - 00406EA0
+Done (as Ａ ＤＥＶＩＬ ＰＬＡＮＴ？)(14)
+
+Step 3 --------
+
+do you know?
+
+Devil plants have fangs.
+
+君は知っているか？(10)
+Hex lines: 00406EA0 - 00406EB0
+Done (as ＴＨＥＹ ＨＡＶＥ，)(10)
+
+デビルプラントには、牙があるのだ。(17)
+Hex lines: 00406EC0 - 00406EE0
+Done (as ＦＡＮＧＳ。)(6)
+
+Step 4 --------
+
+Yes, it's a plant, but it has fangs!
+
+そう、植物のくせに、牙が！！(15)
+Hex lines: 00406EE0 - 00406F00
+Done (as ＤＥＡＤＬＹ ＦＡＮＧＳ！！)(14)
+
+Step 5 --------
+
+I want it... I really want it...
+
+欲しい・・・とてつもなく欲しい・・・。(20)
+Hex lines: 00406F00 - 00406F20
+Done (as Ｉ ＲＥＡＬＬＹ ＷＡＮＴ ＳＯＭＥ。。)(20)
+
+Step 6 --------
+
+I mean, they're plant fangs!
+
+Is it possible!?
+
+だって、植物の牙だぞ！？(13)
+Hex lines: 00406F30 - 00406F40
+Done (as ＴＨＥＩＲ ＰＬＡＮＴ，)(12)
+
+ありえんだろう！？(9)
+Hex lines: 00406F40 - 00406F50
+Done (as ＦＡＮＧＳ。)(6)
+
+Step 7 --------
+
+...Ahem.
+
+Sorry, I guess I got a little excited.
+
+・・・コホン。(8)
+Hex lines: 00406F60
+Done (as ＳＯＲＲＹ。)(6)
+
+スマン、少し興奮したようだ。(14)
+Hex lines: 00406F70 - 00406F80
+Done (as Ｉ ＧＯＴ ＥＸＣＩＴＥＤ。)(14)
+
+Step 8 --------
+
+Well, anyway,
+
+Could you please get me some Devilgrass Fangs from the Devil Plant?
+
+とっ、とにかく、(9)
+Hex lines: 00406F90 - 00406FA0
+Done (as ＣＯＵＬＤ ＹＯＵ)(9)
+
+デビルプラントから悪魔草の牙をとってきては(21)
+Hex lines: 00406FA0 - 00406FC0
+Done (as ＧＥＴ ＭＥ ＳＯＭＥ ＯＦ ＴＨＥＩＲ，)(21)
+
+くれないだろうか？(9)
+Hex lines: 00406FC0 - 00406FD0
+Done (as ＦＡＮＧＳ？)(6)
+
+Step 9 --------
+
+Accepted the quest "Devilgrass Fangs."
+
+クエスト『悪魔草の牙』を引き受けた。(19)
+Hex lines: 00406FE0 - 00407000
+Done (as ＡＣＣＥＰＴＥＤ “ＤＶＰ。Ｆ”。)(17)
+
+*=========================================================================================================*
+
+Conversation 34:
+
+Step 1 --------
+
+Already translated as "Do you have,
+something?"
+
+Step 2 --------
+
+Th-that can't be!
+
+Isn't that the fang of the devil grass?
+
+そっ、それはまさかっ！(12)
+Hex lines: 004070F0 - 00407100
+Done (as ＩＳ ＴＨＡＴ ＴＨＥ，)(12)
+
+悪魔草の牙じゃないかっ！？(13)
+Hex lines: 00407110 - 00407120
+Done (as ＰＬＡＮＴ ＦＡＮＧ？)(11)
+
+Step 3 --------
+
+I gave the "Devil Grass Fang" to the director.
+
+館長に『悪魔草の牙』を渡した。(16)
+Hex lines: 00407120 - 00407140
+Done (as ＧＡＶＥ “ＤＶＰ。Ｆ”。)(13)
+
+Step 4 --------
+
+Ah, I finally got it! Devilgrass Fang!!
+
+ああっ、ついに手に入れたぞ！(15) 
+Hex lines: 00407150 - 00407160
+Done (as Ｉ ＦＩＮＡＬＬＹ ＧＯＴ，)(14)
+
+悪魔草の牙っ！！(8)
+Hex lines: 00407160 - 00407170
+Done (as ＩＴ！！)(4)
+
+Step 5 --------
+
+You squeeze this and put it in your mouth...
+
+これをこ～して、口にはめて、と・・・。(20)
+Hex lines: 00407180 - 004071A0
+Done (as ＰＵＴ ＩＴ ＩＮ ＭＹ ＭＯＵＴＨ。。)(20)
+
+Step 6 --------
+
+Vampire~
+
+just kidding.
+
+ヴァンパイア～。(9)
+Hex lines: 004071A0 - 004071B0
+Done (as ＶＡＭＰＩＲＥ！)(8)
+
+なんちゃって。(7)
+Hex lines: 004071B0 - 004071C0
+Done (as ＨＥＨＥ。)(5)
+
+Step 7 --------
+
+...That's right, 
+
+"Is that what you wanted it for?"
+
+Don't make that face!
+
+・・・そんな、(8)
+Hex lines: 004071D0
+Done (as “ＩＳ ＴＨＡＴ)(8)
+
+『そんなことのために欲しかったのか？』(19)
+Hex lines: 004071E0 - 00407200
+Done (as ＷＨＡＴ Ｉ ＷＡＮＴＥＤ ＩＴ，)(17)
+
+みたいな顔をするな！(10)
+Hex lines: 00407200 - 00407210
+Done (as ＦＯＲ？”。ＮＯ。)(9)
+
+Step 8 --------
+
+Honestly, Dungeon Maker, you're such a killjoy.
+
+まったく、ダンジョンメーカー君もノリが悪いな。(24)
+Hex lines: 00407220 - 00407240
+Done (as ＹＯＵＲ ＳＵＣＨ Ａ ＳＰＯＩＬＳＰＯＲＴ。)(23)
+
+Step 9 --------
+
+Ah, yes, I must reward you.
+
+ああ、そうだ、報酬をあげなくてはな。(19)
+Hex lines: 00407250 - 00407270
+Done (as ＡＨ， ＹＯＵＲ ＲＥＷＡＲＤ。)(16)
+
+Step 10 --------
+
+Already translated as "The reward,
+is..."
+
+Step 11 --------
+
+You can put up to 50 items in it.
+
+It’s an item bag!!
+
+なんと、アイテムを５０コまで入れられる、(21)
+Hex lines: 00409A30 - 00409A50
+Done (as ＩＴＳ Ａ ５０ ＳＬＯＴ ＩＴＥＭ，)(19)
+
+アイテム袋だ！！(8)
+Hex lines: 00409A50 - 00409A60
+Done (as ＢＡＧ！！)(5)
+
+Step 12 --------
+
+Plus, it's the perfect magic lock for a treasure room!!
+
+それに加え、宝部屋にもってこいの(17)
+Hex lines: 00409A60 - 00409A80
+Done (as ＡＮＤ ＡＬＳＯ Ａ ＩＲＯＮ，)(16)
+
+魔法の錠前だ！！(8)
+Hex lines: 00409A80 - 00409A90
+Done (as ＬＯＣＫ！)(5)
+
+Step 13 --------
+
+You don't need me to explain that it's different from last time,
+
+do you?
+
+この前と違うってのは、説明しなくても、(20)
+Hex lines: 00409AA0 - 00409AC0
+Done (as ＹＯＵ ＫＮＯＷ ＨＯＷ ＴＨＡＴ，)(18)
+
+当然、分かってくれるよねぇ。(14)
+Hex lines: 00409AC0 - 00409AE0
+Done (as ＷＯＲＫＳ ＡＬＲＥＡＤＹ。)(14)
+
+Step 14 --------
+
+"An unnecessarily large item bag"
+
+I received the Iron Lock.
+
+『むやみに大きいアイテム袋』と、(17)
+Hex lines: 00409AE0 - 00409B00
+Done (as “ＥＮＯＲＭＯＵＳ ＢＡＧ” ＆，)(17)
+
+『鉄の錠前』を受け取った。(13)
+Hex lines: 00409B00 - 00409B20
+Done (as “Ｉ。ＬＫ” ＧＩＶＥＮ。)(13)
+
+Step 15 --------
+
+Don't you think bigger is better?
+
+If you don't think so, that's boring...
+
+大きいことはイイ事だとおもわないかい？(20)
+Hex lines: 00409B20 - 00409B40
+Done (as ＤＯＮＴ ＹＯＵ ＴＨＩＮＫ，)(15)
+
+思わないのか、つまらないねぇ・・・。(18)
+Hex lines: 00409B50 - 00409B70
+Done (as ＢＩＧＧＥＲ ＩＳ ＢＥＴＴＥＲ？)(17)
+
+*=========================================================================================================*
+
+Conversation 35:
+
+Step 1 --------
+
+Already translated as "Hey -player name-!,
+Find anything?"
+
+Step 2 --------
+
+Oh, it's the meat of a blue dragon.
+
+This is rare...
+
+ほう、青子竜の肉か。(11)
+Hex lines: 00405D30 - 00405D40
+Done (as ＢＬＵＥ ＤＲＡＧＯＮ)(11)
+
+これは珍しい・・・。(10)
+Hex lines: 00405D40 - 00405D60
+Done (as ＭＥＡＴ？)(5)
+
+Step 3 --------
+
+Did you know that blue dragon meat
+
+makes a pretty tasty steak?
+
+青子竜の肉は、(8)
+Hex lines: 00405D60 - 00405D70
+Done (as ＩＴ ＭＡＫＥＳ)(8)
+
+ステーキにするとなかなかの美味だと(17)
+Hex lines: 00405D70 - 00405D90
+Done (as ＦＯＲ Ａ ＴＡＳＴＹ ＳＴＥＡＫ)(17)
+
+知っているかな？(8)
+Hex lines: 00405D90 - 00405DA0
+Done (as ＭＥＡＬ。)(5)
+
+Step 4 --------
+
+Well, it's difficult to get hold of it.
+
+まあ手に入れること自体が(13)
+Hex lines: 00405DA0 - 00405DC0
+Done (as ＲＡＲＥ ＭＥＡＴ ＴＯ，)(13)
+
+難しいのだがねぇ。(9)
+Hex lines: 00405DC0 - 00405DD0
+Done (as ＦＩＮＤ。)(5)
+
+Step 5 --------
+
+Of course, I've eaten it.
+
+I managed to get it by chance.
+
+もちろん、私は食べたことがあるぞ。(18)
+Hex lines: 00405DD0 - 00405DF0
+Done (as Ｉ ＧＯＴ ＭＹ ＨＡＮＤＳ ＯＮ，)(18)
+
+偶然手に入れることが出来てな。(15)
+Hex lines: 00405E00 - 00405E10
+Done (as ＳＯＭＥ ＯＮＣＥ。)(10)
+
+Step 6 --------
+
+It has a firm texture yet is soft, and has a 
+
+concentrated, juicy flavor.
+
+歯ごたえがしっかりとしていながらも(18)
+Hex lines: 00405E20 - 00405E40
+Done (as ＩＴＳ ＳＯＦＴ ＢＵＴ ＦＩＲＭ，)(18)
+
+柔らかく、そしてジューシーなうまみがたっぷりと(23)
+Hex lines: 00405E40 - 00405E70
+Done (as ＡＮＤ ＨＡＳ Ａ ＪＵＩＣＹ，)(16)
+
+濃縮された味・・・。(10)
+Hex lines: 00405E70 - 00405E80
+Done (as ＦＬＡＶＯＲ。。。)(9)
+
+Step 7 --------
+
+Oops, just remembering it makes me drool...
+
+おっと、思い出しただけでよだれが・・・。(21)
+Hex lines: 00405E80 - 00405EB0
+Done (as ＶＥＲＹ ＤＥＬＩＣＩＯＵＳ ＭＥＡＬ。)(20)
+
+Step 8 --------
+
+I was taught the recipe for "Blue Dragon Steak."
+
+『青子竜のステーキ』のレシピを教わった。(21)
+Hex lines: 00405EB0 - 00405EE0
+Done (as ＬＥＡＲＮＥＤ “ＢＤＲ。ＳＴＫ”。)(18)
+
+*=========================================================================================================*
+
+Conversation 36:
+
+Step 1 --------
+
+Already translated as "Hey -player name-!,
+Find anything?"
+
+Step 2 --------
+
+What?!
+
+You saw a red-scaled wyvern?!
+
+Did it come to the ruins...?
+
+なんと！(5)
+Hex lines: 00405B30
+Done (as ＲＵＢＹ，)(5)
+
+赤い鱗のワイバーンを見たとな！(15)
+Hex lines: 00405B30 - 00405B50
+Done (as ＷＹＶＥＲＮ ＩＮ ＴＨＥ，)(14)
+
+遺跡にやってきたのかね・・・。(15)
+Hex lines: 00405B50 - 00405B70
+Done (as ＲＵＩＮＳ？ ＷＯＷ。。。)(13)
+
+Step 3 --------
+
+Hmm, that's...
+
+Very, very interesting!
+
+ううむ、それは・・・(11)
+Hex lines: 00405B80 - 00405B90
+Done (as ＴＨＡＴＳ ＶＥＲＹ，)(11)
+
+非常に、非常に興味深い！(12)
+Hex lines: 00405B90 - 00405BA0
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ！)(12)
+
+Step 4 --------
+
+Ruby-like scales that shine like crimson flames...
+
+It must be very beautiful...
+
+紅蓮の炎のように輝く、(12)
+Hex lines: 00405BB0 - 00405BC0
+Done (as ＲＵＢＹ ＳＣＡＬＥＳ，)(12) 
+
+ルビーのごとき鱗・・・。(12)
+Hex lines: 00405BC0 - 00405BD0
+Done (as ＴＨＡＴ ＳＨＯＮＥ，)(10)
+
+さぞや美しいだろうねぇ・・・。(15)
+Hex lines: 00405BE0 - 00405BF0
+Done (as ＬＩＫＥ ＦＩＲＥ。。。)(12)
+
+Step 5 --------
+
+By the way, previously in the dungeon,
+
+You found a dragon puppy egg.
+
+そういえば、以前、迷宮内で(14)
+Hex lines: 00405C00 - 00405C10
+Done (as ＥＡＲＬＩＥＲ ＹＯＵ，)(12)
+
+ドラゴンパピーのタマゴを見つけていたねぇ。(21)
+Hex lines: 00405C20 - 00405C40
+Done (as ＦＯＵＮＤ Ａ ＤＲＡＧＯＮ ＰＵＰＰＹ。)(21)
+
+Step 6 --------
+
+The scales of that little dragon were sapphire blue, but perhaps we'll 
+
+find a dragon puppy with scales that shine like rubies.
+
+あの小竜の鱗はサファイアのような青い鱗だったが、(25)
+Hex lines: 00405C40 - 00405C70
+Done (as ＩＴＳ ＳＣＡＬＥＳ ＷＥＲＥ ＢＬＵＥ。)(21) 
+
+もしかしたらルビーのように輝く鱗を持った(20)
+Hex lines: 00405C70 - 00405CA0
+Done (as ＰＥＲＨＡＰＳ ＴＨＥＲＥ ＡＲＥ，)(18)
+
+ドラゴンパピーも見つかるかもしれないぞ。(20)
+Hex lines: 00405CA0 - 00405CC0
+Done (as ＯＴＨＥＲＳ ＴＨＡＴ ＡＲＥ ＲＥＤ。)(20)
+
+Step 7 --------
+
+Well then, Dungeon Maker, I look forward to seeing you find your Red-Scaled Puppy.
+
+それでは、ダンジョンメーカー君。(17)
+Hex lines: 00405CD0 - 00405CF0
+Done (as Ｉ ＬＯＯＫ ＦＯＲＷＡＲＤ ＴＯ)(17)
+
+君が赤い鱗のパピーちゃんを見つけるのを、(20)
+Hex lines: 00405CF0 - 00405D10
+Done (as ＳＥＥＩＮＧ ＹＯＵ ＦＩＮＤ Ａ，)(18)
+
+楽しみに待っているよ。(11)
+Hex lines: 00405D20 - 00405D30
+Done (as ＲＥＤ ＰＵＰＰＹ。)(10)

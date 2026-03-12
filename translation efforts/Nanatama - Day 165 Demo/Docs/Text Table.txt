@@ -1,0 +1,76 @@
+Symbols:			Special Characters:
+（ - 81, 69			＋Ａ - Direction button (All directions flash)
+） - 81, 6A  			＋Ｕ - Direction button (Up/Down directions flash)
+、 - 81, 41  			＋Ｌ - Direction buttons (Left/Right directions flash)
+，- 81, 43			× - X-button
+． - 81, 44			□ - Square -button
+： - 81, 46			○ - Circle button
+？ - 81, 48			△ - Triangle button	
+！ - 81, 49			◎Ｔ - Start button
+『 - 81, 77			◎Ｌ - L1 button
+』 - 81, 78			◎Ｒ - R1 button
+／ - 81, 5E			◎Ｅ - Select button	
+－ - 81, 7C			◎Ａ - Analog stick
+＝ - 81, 81			＋＋ - Direction buttons.
+＋ - 81, 7B			＠ＰＬＹＥＲ - Player name
+＆ - 81, 95			＠ＭＯＮ - Amount of new monsters encountered.	
+“  - 81, 67			＠ＧＩＬ - Amount of reward money. No idea where it gets its value from.		
+”  - 81, 68			＠ＰＡＳＳ - Used for passwords
+。 - 81, 42			%s - Item name
+～ - 81, 60
+↑ - 81, AA
+↓ - 81, AB
+％ - 81, 93
+＃ - 81,94  (not implemented)
+♯ - 81, F2  (not implemented)
+゛ - 81, 4A  (not implemented)
+゜ - 81, 4B  (not implemented)
+´ - 81, 4C  (not implemented)
+｀ - 81, 4D  (not implemented)
+ヽ - 81, 52  (not implemented)
+‘ - 81, 65  (not implemented)
+’ - 81, 66  (not implemented)
+° - 81, 8B  (not implemented)
+′ - 81, 8C  (not implemented)
+〝 - 87, 80  (not implemented)
+＇ - FA, 56  (not implemented)
+
+Blank space - 81, 40		
+
+０ - 82, 4F 
+１ - 82, 50
+２ - 82, 51
+３ - 82, 52
+４ - 82, 53
+５ - 82, 54
+６ - 82, 55
+７ - 82, 56
+８ - 82, 57
+９ - 82, 58
+
+Ａ - 82, 60	ａ - 82, 81
+Ｂ - 82, 61	ｂ - 82, 82 (not implemented)
+Ｃ - 82, 62	ｃ - 82, 83
+Ｄ - 82, 63	ｄ - 82, 84
+Ｅ - 82, 64	ｅ - 82, 85
+Ｆ - 82, 65	ｆ - 82, 86
+Ｇ - 82, 66	ｇ - 82, 87
+Ｈ - 82, 67	ｈ - 82, 88
+Ｉ - 82, 68	ｉ - 82, 89
+Ｊ - 82, 69	ｊ - 82, 8A (not implemented)
+Ｋ - 82, 6A	ｋ - 82, 8B
+Ｌ - 82, 6B	ｌ - 82, 8C (not implemented)
+Ｍ - 82, 6C	ｍ - 82, 8D
+Ｎ - 82, 6D	ｎ - 82, 8E
+Ｏ - 82, 6E	ｏ - 82, 8F
+Ｐ - 82, 6F	ｐ - 82, 90
+Ｑ - 82, 70	ｑ - 82, 91 (not implemented)
+Ｒ - 82, 71	ｒ - 82, 92 	
+Ｓ - 82, 72	ｓ - 82, 93 (not implemented)
+Ｔ - 82, 73	ｔ - 82, 94
+Ｕ - 82, 74	ｕ - 82, 95
+Ｖ - 82, 75	ｖ - 82, 96
+Ｗ - 82, 76	ｗ - 82, 97 (not implemented)
+Ｘ - 82, 77	ｘ - 82, 98
+Ｙ - 82, 78	ｙ - 82, 99 (not implemented)
+Ｚ - 82, 79	ｚ - 82, 9A (not implemented)

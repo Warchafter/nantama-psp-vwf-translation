@@ -1,0 +1,4813 @@
+Conversations with Vivi (CM):
+---------------------------------
+
+First conversation:
+
+Step 1 --------
+
+Hey there, adventurer.
+あらら、ちょっとそこいく冒険者さんのお兄さん。 (23)
+Hex lines: 00436C70 - 00436CA0
+Done (as ＨＥＹ ＡＤＶＥＮＴＵＲＥＲ ＮＥＥＤ，)(20)
+
+Do you have enough healing potions?
+回復薬の備えは十分ですか?(12)
+Hex lines: 00436CA0 - 00436CB0
+Done (as ＰＯＴＩＯＮＳ？)(8)
+
+Step 2 --------
+
+Recently, the number of monsters has been increasing,
+最近は魔物が増えてきていますから、(17)
+Hex lines: 00436CC0 - 00436CE0
+Done (as ＭＯＮＳＴＥＲ ＮＵＭＢＥＲＳ)(15)
+
+There's no harm in having more.
+多く持っておいて損はないですよ。(16)
+Hex lines: 00436CE0 - 00436D00
+Done (as ＨＡＶＥ ＢＥＥＮ ＲＩＳＩＮＧ)(16)
+
+Step 3 --------
+
+It's been said since ancient times that
+昔から『備えあれば嬉しいな』といいましてね♪(22)
+Hex lines: 00436D00 - 00436D30
+Done (as ＩＴＳ ＢＥＥＮ ＳＡＩＤ ＴＨＡＴ，)(19)
+
+"it's good to be prepared."
+ここで多めに買い物していっても、 (16)
+Hex lines: 00436D30 - 00436D50
+Done (as ＩＴ ＩＳ ＧＯＯＤ ＴＯ ＢＥ)(26)
+
+Even if you buy a lot here, you wont be pushed, right?
+罰は当たりませんから、ね、ねっ♪(16)
+Hex lines: 00436D50 - 00436D70
+Done (as ＰＲＥＰＡＲＥＤ．)(9)
+
+Step 4 --------
+
+Where will you go on your adventure next?
+これから何処に冒険に出るんですか? (16)
+Hex lines: 00436D70 - 00436D90
+Done (as ＷＨＥＲＥ ＷＩＬＬ ＹＯＵＲ)(15)
+
+Please get ready at our pharmacy, okay?
+準備は是非、我が薬屋で、ね、ねっ♪ (17)
+Hex lines: 00436DA0 - 00436DC0
+Done (as １ＳＴ ＡＤＶＥＮＴＵＲＥ ＢＥ？)(16)
+
+Step 5 --------
+
+...Are you going to the ruins?
+・・・遺跡に行くんですか? (12)
+Hex lines: 00436DC0 - 00436DD0
+Done (as ＴＨＥ ＲＵＩＮＳ？) (9)
+
+So, your the new investigator?
+それじゃ、お兄さんは新しい調査員!? (17)
+Hex lines: 00436DE0 - 00436E00
+Done (as ＩＮＶＥＳＴＩＧＡＴＩＮＧ？(14)
+
+Step 6 --------
+
+In that case, it's even smoother!
+それならば、なおさら、なおのさらさら〜! (20)
+Hex lines: 00436E00 - 00436E30
+Done (as ＩＮ ＴＨＡＴ ＣＡＳＥ ＢＵＹ，)(20)
+
+It's a good idea to buy plenty of
+回復薬とそれに毒回復薬も、 (13)
+Hex lines: 00436E30 - 00436E40
+Done (as ＲＥＣＯＶＥＲＹ ＡＮＤ)(12)
+
+recovery potions and poison recovery potions.
+多めに買っていった方がいいですよっ。 (18)
+Hex lines: 00436E40 - 00436E70
+Done (as ＡＮＴＩＤＯＴＥ ＰＯＴＩＯＮＳ．)(17)
+
+Step 7 --------
+
+Hey, hey!
+ね、ねっ!(5)
+Hex lines: 00436E70
+Done (as ＯＫ！)(3)
+
+*==================================================================================================================*
+
+Conversation 02:
+
+Occurs after player returns from Ruins.
+
+Step 1 --------
+
+Welcome back, Investigator Brother!
+
+お帰りなさい、調査員のお兄さん！！(18)
+Hex lines: 00436E80 - 00436EA0
+Done (as ＷＥＬＣＯＭＥ ＢＡＣＫ！！)(14)
+
+Step 2 --------
+
+You came back safely.
+
+Well, I was worried.
+
+無事に帰ってきたんですね～。(15)
+Hex lines: 00436EA0 - 00436EC0
+Done (as ＹＯＵＲ ＢＡＣＫ ＳＡＦＥ．)(15)
+
+いやぁ、心配してたんですよ。(14)
+Hex lines: 00436EC0 - 00436EE0
+Done (as Ｉ ＷＡＳ ＷＯＲＲＩＥＤ．)(14)
+
+Step 3 --------
+
+That's because no one has gone near those 
+
+ruins since ancient times. 
+
+Monsters also appear there...
+
+だって、昔からあの遺跡には、(15)
+Hex lines: 00436EE0 - 00436F00
+Done (as ＮＯＢＯＤＹＳ ＢＥＥＮ ＴＯ)(15)
+
+誰も近寄りませんから。(11)
+Hex lines: 00436F00 - 00436F10
+Done (as ＴＨＥ ＲＵＩＮＳ)(9)
+
+魔物も出ますしね・・・。(12)
+Hex lines: 00436F10 - 00436F30
+Done (as ＦＯＲ ＡＧＥＳ．)(9)
+
+Step 4 --------
+
+Is it me?
+
+I've never even been inside the ruins.
+
+あたしですか？(8)
+Hex lines: 00436F30 - 00436F40
+Done (as ＭＥ？)(3)
+
+あたしも、一回も遺跡に立ち入った事ないですよ。(23)
+Hex lines: 00436F40 - 00436F70
+Done (as ＩＶＥ ＮＥＶＥＲ ＢＥＥＮ ＴＨＥＲＥ．)(21)
+
+Step 5 --------
+
+That's why I have so much respect for the investigator.
+
+It’s amazing!!
+
+だから、調査員のお兄さんは尊敬ですよ。(20)
+Hex lines: 00436F70 - 00436F90
+Done (as Ｉ ＲＥＳＰＥＣＴ ＹＯＵＲ ＷＯＲＫ．)(20)
+
+凄いですぅ~！！(8)
+Hex lines: 00436FA0
+Done (as ＡＭＡＺＩＮＧ．)(8)
+
+Step 6 --------
+
+I'm praising you properly...
+
+ちゃんと褒めてますから・・・。(16)
+Hex lines: 00436FB0 - 00436FD0
+Done (as ＩＭ ＰＲＡＩＳＩＮＧ ＹＯＵ．)(16)
+
+Step 7 --------
+
+My name is Vivi.
+
+As you can see, I'm a witch...
+
+I'm still an apprentice...yes, I'm still training.
+
+あたし、ヴィヴィっていいます。(16)
+Hex lines: 00436FD0 - 00436FF0
+Done (as ＭＹ ＮＡＭＥ ＩＳ ＶＩＶＩ．)(16)
+
+見ての通り、魔女・・・なんですけど。(18)
+Hex lines: 00436FF0 - 00437010
+Done (as ＩＭ Ａ ＷＩＴＣＨ． ＩＭ，)(16)
+
+まだ見習いで・・・はい、修行中です。(18)
+Hex lines: 00437010 - 00437040
+Done (as ＳＴＩＬＬ ＩＮ ＴＲＡＩＮＩＮＧ．)(18)
+
+Step 8 --------
+
+So, my grandma told me... Ah... she 
+
+is a fully-fledged witch, but...
+
+で、おばあちゃんにですよ。(14)
+Hex lines: 00437040 - 00437050
+Done (as ＭＹ ＧＲＡＮＤＭＡ，)(11)
+
+あっ・・・、バリバリの現役魔女なんですけどね、(23)
+Hex lines: 00437060 - 00437080
+Done (as ＷＨＯＳＥ ＡＬＳＯ Ａ ＷＩＴＣＨ ＳＡＩＤ)(23)
+
+言われてたんです。(9)
+Hex lines: 00437090 - 004370A0
+Done (as ＤＯＮＴ ＧＯ．．)(9)
+
+Step 9 --------
+
+"Don't go near the ruins!"
+
+『遺跡には近づくな!』って。(15) 
+Hex lines: 004370A0 - 004370C0
+Done (as ＮＥＡＲ ＴＨＥ ＲＵＩＮＳ．)(15)
+
+Step 10 --------
+
+Well, it's so ingrained in me,
+
+I've been asked this question over and over again...
+
+そりゃぁ、もう刷り込まれるくらい、(18)
+Hex lines: 004370C0 - 004370E0
+Done (as ＷＥＬＬ， ＩＴＳ ＳＯ，)(14)
+
+何度も何度も聞かされちゃって・・・。(18)
+Hex lines: 004370E0 - 00437100
+Done (as ＩＮＧＲＡＩＮＥＤ ＩＮ ＭＥ．)(16)
+
+Step 11 --------
+
+So you can go to places you can't go
+
+I respect you so much,
+
+だから、自分の行けない場所に行ける(18)
+Hex lines: 00437110 - 00437130
+Done (as ＹＯＵ ＣＡＮ ＧＯ ＴＯ ＴＨＥ，)(18)
+
+お兄さんって、すごく尊敬しますよ。(17)
+Hex lines: 00437130 - 00437150
+Done (as ＦＯＲＢＩＤＤＥＮ ＰＬＡＣＥＳ．)(17)
+
+Step 12 --------
+
+So, what are 
+
+the ruins like?
+
+それで、遺跡って、(10)
+Hex lines: 00437150 - 00437160
+Done (as ＳＯ ＨＯＷ ＡＲＥ)(10)
+
+どんなところなんですか？(12)
+Hex lines: 00437160 - 00437180
+Done (as ＴＨＥ ＲＵＩＮＳ？)(10)
+
+Step 13 --------
+
+Leave this one as is.
+
+Player: "..."
+
+Step 14 --------
+
+picture? 
+
+Is it a ruin?
+
+え？(2)
+Hex lines: 00437180
+Done (as ＩＮ)(2)
+
+廃墟ですか~。(7)
+Hex lines: 00437180 - 00437190
+Done (as ＲＵＩＮＳ？)(6)
+
+Step 15 --------
+
+Don't let those dreams 
+
+be so easily dashed!
+
+そんな夢をあっさりと(11)
+Hex lines: 004371A0 - 004371B0
+Done (as ＤＯＮＴ ＬＥＴ，)(9)
+
+打ち砕かないで下さい！(11)
+Hex lines: 004371B0 - 004371C0
+Done (as ＳＵＣＨ ＤＲＥＡＭＳ)(11)
+
+Step 16 --------
+
+You don't understand romance....
+
+ロマンがわかってないなぁ・・・。(17)
+Hex lines: 004371D0 - 004371F0
+Done (as ＢＥ ＤＡＳＨＥＤ．．．)(12)
+
+*==================================================================================================================*
+
+Conversation 03:
+
+Occurs from day 2, after conversation 2 has been done.
+
+Step 1 --------
+
+Good morning, investigator brother!
+
+Is it a dungeon investigation?
+
+おはよう、調査員のお兄さん！(15)
+Hex lines: 00436610 - 00436630
+Done (as ＯＦＦ ＴＯ ＴＨＥ，)(11)
+
+迷宮調査ですか？(8)
+Hex lines: 00436630 - 00436640
+Done (as ＤＵＮＧＥＯＮ？)(8)
+
+Step 2 --------
+
+Do you have any medicine?
+
+If you forget, you'll regret it.
+
+薬は持ってますか？(10)
+Hex lines: 00436640 - 00436650
+Done (as ＤＯ ＹＯＵ，)(7)
+
+うっかり忘れると後悔しちゃいますよ。(18)
+Hex lines: 00436650 - 00436670
+Done (as ＨＡＶＥ ＭＥＤＩＣＩＮＥ？)(14)
+
+Step 3 --------
+
+I think it's best to buy it properly...
+
+ちゃんと買っておいた方が良いと、(17)
+Hex lines: 00436680 - 004366A0
+Done (as ＩＴＳ ＢＥＳＴ ＴＯ，)(12)
+
+あたしは思うなぁ・・・。(12)
+Hex lines: 004366A0 - 004366B0
+Done (as ＨＡＶＥ ＳＯＭＥ。)(10)
+
+*==================================================================================================================*
+
+Conversation 04:
+
+Occurs from day 2, after conversation 3 is done.
+
+Step 1 --------
+
+Good evening brother!!
+
+Have you properly picked the medicinal herbs near the ruins?
+
+お兄さん、こんばんは！！(13)
+Hex lines: 00436920 - 00436930
+Done (as ＧＯＯＤ ＥＶＥＮＩＮＧ！)(13)
+
+遺跡近くの薬草はちゃんと摘んでますか？(19)
+Hex lines: 00436930 - 00436950
+Done (as ＧＥＴ ＡＮＹ ＲＵＩＮ ＨＥＲＢＳ？)(19)
+
+Step 2 --------
+
+No one comes near there,
+
+It's the sole responsibility of the investigator.
+
+あの辺は誰も近づかないから、(15)
+Hex lines: 00436960 - 00436980
+Done (as ＮＯ ＯＮＥ ＥＬＳＥ，)(12)
+
+調査員さんの独占ですよね。(13)
+Hex lines: 00436980 - 00436990
+Done (as ＧＯＥＳ ＴＨＥＲＥ。)(11)
+
+*==================================================================================================================*
+
+Conversation 05:
+
+Occurs from day 3, morning.
+
+Step 1 --------
+
+Hi, Investigator Brother, how are you?
+
+I'm fine!
+
+調査員のお兄さん、元気ですか？(16)
+Hex line: 004366C0 - 004366D0
+Done (as ＨＥＬＬＯ ＨＯＷ ＡＲＥ，)(14)
+
+あたしは、元気ですよぉ！(12)
+Hex line: 004366E0 - 004366F0
+Done (as ＹＯＵ？ＩＭ ＦＩＮＥ！)(12)
+
+Step 2 --------
+
+I'm also practicing magic properly.
+
+Brother, how is the investigation going?
+
+ちゃんと、魔法の練習もしてますよ。(18)
+Hex line: 004366F0 - 00436710
+Done (as ＩＭ ＴＲＹＩＮＧ ＭＡＧＩＣ。)(16)
+
+お兄さんこそ、調査はどうなんですか？(18)
+Hex line: 00436720 - 00436740
+Done (as ＳＵＲＶＥＹ ＧＯＩＮＧ ＷＥＬＬ？)(18)
+
+*==================================================================================================================*
+
+Conversation 06:
+
+Occurs from day 3, evening.
+
+Step 1 --------
+
+Oh, big brother!
+
+You seem kind of tired.
+
+あ、お兄さん！(8)
+Hex lines: 004369A0
+Done (as ＹＯＵ ＬＯＯＫ)(8)
+
+なんだか、お疲れですね～。(13)
+Hex lines: 004369B0 - 004369C0 
+Done (as ＫＩＮＤＡ ＴＩＲＥＤ。)(12)
+
+Step 2 --------
+
+Please use your medicine properly.
+
+We have plenty prepared and waiting for you.
+
+ちゃんと、薬使って下さいね。(15)
+Hex lines: 004369C0 - 004369F0
+Done (as ＰＬＥＡＳＥ ＵＳＥ ＹＯＵＲ)(15)
+
+たくさん用意してお待ちしてますからね。(19)(34)
+Hex lines: 004369F0 - 00436A00
+Done (as ＭＥＤＩＣＩＮＥ ＰＲＯＰＥＲＬＹ。)(18)
+
+*==================================================================================================================*
+
+Conversation 07:
+
+Occurs from day 4, morning.
+
+Step 1 --------
+
+Good morning!
+
+Anything I can do for you today?
+
+おはよ～ございます！！(12)
+Hex lines: 00436740 - 00436750
+Done (as ＭＯＲＮＩＮＧ。ＮＥＥＤ)(12)
+
+今日は、何かご利用ですか？(13)
+Hex lines: 00436760 - 00436770
+Done (as ＡＮＹＴＨＩＮＧ？)(9)
+
+Step 2 --------
+
+Please keep your medicine replenished regularly.
+
+When you need it, it might not be there.
+
+薬はマメに補充しておいてくださいね。(19)
+Hex lines: 00436770 - 004367A0
+Done (as ＡＬＷＡＹＳ ＫＥＥＰ ＹＯＵＲ，)(17)
+
+いざという時に、無かったりしますからね。(20)
+Hex lines: 004367A0 - 004367C0
+Done (as ＭＥＤＩＣＩＮＥ ＳＴＯＣＫＥＤ ＵＰ。)(20)
+
+*==================================================================================================================*
+
+Conversation 08:
+
+Occurs from day 4, evening.
+
+Step 1 --------
+
+Good evening, brother!!
+
+Thank you for your hard work investigating the ruins today!
+
+こんばんは、お兄さん！！(13)
+Hex lines: 00436A10 - 00436A20
+Done (as ＧＯＯＤ ＥＶＥＮＩＮＧ！)(13)
+
+今日も遺跡調査、御苦労さまです！！(17)
+Hex lines: 00436A20 - 00436A40
+Done (as ＲＥＳＰＥＣＴ ＹＯＵＲ ＷＯＲＫ)(17)
+
+Step 2 --------
+
+
+Me?
+I was practicing magic.
+
+私？(3)
+Hex lines: 00436A50
+Done (as ＭＥ？)(3)
+
+私は、 魔法の練習してましたよ。(16)
+Hex lines: 00436A50 - 00436A70
+Done (as ＭＡＧＩＣ ＴＲＡＩＮＩＮＧ。)(15)
+
+*==================================================================================================================*
+
+Conversation 09:
+
+Occurs from day 5, evening.
+
+Step 1 --------
+
+Welcome, researcher brother.
+
+いらっしゃい、調査員のお兄さん。(17)
+Hex lines: 00436A70 - 00436A90
+Done (as ＷＥＬＣＯＭＥ ＳＵＲＶＥＹＯＲ。)(17)
+
+Step 2 --------
+
+I often hear rumors about Researcher -player name-.
+
+調査員＠ＰＬＹＥＲさんの噂、(15)
+Hex lines: 00436AA0 - 00436AB0
+Done (as Ｉ ＨＥＡＲ ＡＢＯＵＴ，)(13)
+
+よく聞きますよ。(8)(23 total)
+Hex lines: 00436AB0 - 00436AC0
+Done (as ＹＯＵ。)(4)
+
+Step 3 --------
+
+my name is...
+
+One day, I'll definitely become the greatest 
+
+witch in the world and amaze you, big brother!
+
+私の名前は・・・。(10)
+Hex lines: 00436AD0 - 00436AE0
+Done (as ＯＮＥ ＤＡＹ。。)(9)
+
+いつか、必ず、世界一の魔女になって、(18)
+Hex lines: 00436AE0 - 00436B00
+Done (as ＩＬＬ ＢＥ Ａ ＧＲＥＡＴ，)(15)
+
+お兄さんを驚かせてあげますから！！(17)(45 total)
+Hex lines: 00436B00 - 00436B20
+Done (as ＷＩＴＣＨ！！)(7)
+
+Step 4 --------
+
+Why are you laughing!!
+
+なんで、笑うんですかぁ！！(14)
+Hex lines: 00436B30 - 00436B40
+Done (as ＤＯＮＴ ＬＡＵＧＨ！！)(12)
+
+*==================================================================================================================*
+
+Conversation 10:
+
+Occurs from day 6, evening.
+
+Step 1 --------
+
+Good evening.
+
+Because no one's coming anymore,
+
+I was thinking of closing up shop.
+
+こんばんはー。(8)
+Hex lines: 00436B50
+Done (as ＥＶＥＮＩＮＧ。)(8)
+
+もう、誰も来ないから、(11)
+Hex lines: 00436B60 - 00436B70
+Done (as Ｉ ＷＡＳ ＡＢＯＵＴ)(11)
+
+店じまいにしようかと思ってましたよ。(18)
+Hex lines: 00436B70 - 00436B90
+Done (as ＴＯ ＣＬＯＳＥ ＵＰ ＳＨＯＰ。)(17)
+
+Step 2 --------
+
+I guess it's all thanks to the researcher's brother.
+
+It's hard to sell so many drugs.
+
+調査員のお兄さんのおかげですかねぇ、(19)
+Hex lines: 00436BA0 - 00436BC0
+Done (as ＩＴＳ ＨＡＲＤ ＴＯ ＳＥＬＬ ＳＯ)(19)
+
+薬がたくさん売れて大変ですよ。(15)
+Hex lines: 00436BC0 - 00436BE0
+Done (as ＭＵＣＨ ＭＥＤＩＣＩＮＥＳ。)(15)
+
+Step 3 --------
+
+Of course.
+
+I barely have time to practice magic.
+
+そりゃあもう、(8)
+Hex lines: 00436BE0 - 00436BF0
+Done (as ＩＶＥ ＨＡＤ)(7)
+
+魔法の練習をする暇もないくらいに～。(18)
+Hex lines: 00436BF0 - 00436C10
+Done (as ＮＯ ＴＩＭＥ ＴＯ ＴＲＡＩＮ。)(17)
+
+Step 4 --------
+
+And how rude!
+
+I practice properly on a regular basis.
+
+I'll surprise you next time!!
+
+し、失礼な！(7)
+Hex lines: 00436C20
+Done (as ＢＵＴ Ｉ，(6)
+
+ちゃんと普段は練習してますよぉ。(16)
+Hex lines: 00436C20 - 00436C40
+Done (as ＴＲＡＩＮ ＯＦＴＥＮ。ＩＬＬ，(15)
+
+こんど、驚かせてみせますからね！！(17)
+Hex lines: 00436C50
+Done (as ＳＵＲＰＲＩＳＥ ＹＯＵ！！)(14)
+
+*==================================================================================================================*
+
+Conversation 11:
+
+Occurs from day 8, morning.
+
+Step 1 --------
+
+Ah, the investigator's brother!
+
+How is the medicine I'm making working for you?
+
+あ、調査員のお兄さん！(12)
+Hex lines: 004367C0 - 004367E0
+Done (as ＨＯＷ ＩＳ ＴＨＥ，)(11)
+
+私の作ってる薬の効果はどうですか？(17)
+Hex lines: 004367E0 - 00436800
+Done (as ＭＥＤＩＣＩＮＥ ＷＯＲＫＩＮＧ？)(17)
+
+Step 2 --------
+
+I get worried sometimes...
+
+たまに心配になるんですよねぇ・・・。(19)
+Hex lines: 00436800 - 00436820
+Done (as Ｉ ＷＯＲＲＹ ＳＯＭＥＴＩＭＥＳ。。)(19)
+
+Step 3 --------
+
+It's not a failure or anything like that.
+
+I wonder if it's of any use to the investigator's older brother.
+
+失敗作とかそういうんじゃなくて。(17)
+Hex lines: 00436830 - 00436850
+Done (as Ｉ ＪＵＳＴ ＷＯＮＤＥＲＥＤ，)(16)
+
+調査員のお兄さんの役にたってるのかなって。(21)
+Hex lines: 00436850 - 00436870
+Done (as ＩＦ ＩＴ ＷＡＳ ＯＦ ＵＳＥ。)(17)
+
+*==================================================================================================================*
+
+Conversation 12:
+
+Occurs from day 9, morning.
+
+Step 1 --------
+
+Hmm, hmm.
+
+Hmm...
+
+うーーん、うーんん。(11)
+Hex lines: 00436880 - 00436890
+Done (as ＨＭＭ， ＨＭＭ。)(9)
+
+ううーん・・・。(8)
+Hex lines: 00436890 - 004368A0
+Done (as ＨＭＭ。。。。。)(8)
+
+Step 2 --------
+
+Ah, the investigator's brother.
+
+あ、調査員のお兄さん・・・。(15)
+Hex lines: 004368A0 - 004368C0
+Done (as ＯＨ ＨＥＹ ＠ＰＬＹＥＲ。)(14)
+
+Step 3 --------
+
+I wonder why.
+
+Maybe the mix is ​​bad...
+
+I'm overwhelmed by the efforts to create new medicines...
+
+なんでかなぁ。(8)
+Hex lines: 004368C0 - 004368D0
+Done (as ＩＴＳ ＨＡＲＤ)(8)
+
+配合が悪いのかなぁ・・・。(13)
+Hex lines: 004368D0 - 004368F0
+Done (as ＴＲＹＩＮＧ ＴＯ，)(10)
+
+新しい薬作りに息詰まっちゃってて・・・。(20)
+Hex lines: 004368F0 - 00436910
+Done (as ＭＡＫＥ ＮＥＷ ＭＥＤＩＣＩＮＥＳ。。)(20)
+
+*==================================================================================================================*
+
+Conversation 13:
+
+Occurs if player has Maneater Leaf.
+
+Step 1 --------
+
+Hello brother!
+
+Are you enthusiastic about investigating ruins today?
+
+お兄さん、こんにちは！(12)
+Hex lines: 00437FC0 - 00437FE0
+Done (as ＨＡＰＰＹ ＡＢＯＵＴ，)(12)
+
+今日も、遺跡調査張り切ってますか？(17)
+Hex lines: 00437FE0 - 00438000
+Done (as ＳＵＲＶＥＹ ＴＯＤＡＹ？)(13)
+
+Step 2 --------
+
+I haven't neglected practicing my magic either!
+
+I plan to become the greatest witch in the world.
+
+あたしも魔法の練習おこたってないですよ！(21)
+Hex lines: 00438000 - 00438030
+Done (as ＩＬＬ ＢＥ ＴＨＥ ＢＥＳＴ ＷＩＴＣＨ)(21)
+
+世界一の魔女になる予定ですから。(16)
+Hex lines: 00438030 - 00438050
+Done (as ＩＮ ＴＨＥ ＷＯＲＬＤ。)(13)
+
+Step 3 --------
+
+Oh, that's a maneater leaf...
+
+You have some very rare items.
+
+あれ、それはマンイーターリーフ・・・。(20)
+Hex lines: 00438050 - 00438070
+Done (as ＯＨ ＴＨＡＴＳ Ａ ＭＡＮＥＡＴＥＲ，)(20)
+
+ずいぶん珍しいものを持ってますね。(17)
+Hex lines: 00438070 - 00438090
+Done (as ＬＥＡＦ。ＶＥＲＹ ＲＡＲＥ。。)(16)
+
+Step 4 --------
+
+By the way, does your brother cook?
+
+It doesn't seem like that will happen.
+
+そう言えば、お兄さんは料理します？(18)
+Hex lines: 004380A0 - 004380C0
+Done (as ＢＹ ＴＨＥ ＷＡＹ， ＤＯ ＹＯＵ)(18)
+
+しなさそうですよねぇ～～。(13)
+Hex lines: 004380C0 - 004380D0
+Done (as ＣＯＯＫ？)(5)
+
+Step 5 --------
+
+If you have maneater leaves, 
+
+here's a great recipe for you.
+
+マンイーターリーフがあるなら、(15)
+Hex lines: 004380E0 - 004380F0
+Done (as Ｉ ＨＡＶＥ Ａ ＧＲＥＡＴ，)(15)
+
+とっておきのレシピがありますよ。(16)
+Hex lines: 00438100 - 00438110
+Done (as ＲＥＣＩＰＥ ＦＯＲ ＹＯＵ。)(15)
+
+Step 6 --------
+
+Maneater leaf and fresh vegetables.
+
+With this, you can make a nutritious leaf soup!
+
+マンイーターリーフと新鮮野菜。(16)
+Hex lines: 00438120 - 00438140
+Done (as ＭＡＮＥＡＴＥＲ ＆ ＦＲＥＳＨ)(16)
+
+これがあると、葉っぱの滋養スープが作れます！(22)
+Hex lines: 00438140 - 00438170
+Done (as ＶＥＧＥＴＡＢＬＥＳ ＦＯＲ ＳＯＵＰ。)(20)
+
+Step 7 --------
+
+Grandma made it well!!
+
+Well, the taste...
+
+I don't really recommend it though.
+
+おばあちゃんが良く作ってくれました！！(20)
+Hex lines: 00438170 - 00438190
+Done (as ＴＨＥ ＴＡＳＴＥ ＴＨＯＵＧＨ。。。)(19)
+
+まあ、味は・・・(8)
+Hex lines: 00438190 - 004381A0
+Done (as Ｉ ＤＯＮＴ，)(7)
+
+あんまりオススメしませんけど。(15)
+Hex lines: 004381A0 - 004381C0
+Done (as ＲＥＣＯＭＭＥＮＤ ＩＴ。)(13)
+
+Step 8 --------
+
+Please don't look disgusted.
+
+You'll get better!!
+
+嫌そうな顔しないでください。(15)
+Hex lines: 004381D0 - 004381E0
+Done (as ＤＯＮＴ ＬＯＯＫ ＬＩＫＥ，)(15)
+
+元気にはなりますから！！(12)
+Hex lines: 004381E0 - 00438200
+Done (as ＴＨＡＴ。)(5)
+
+Step 9 --------
+
+I got the recipe for "Nourishing Leaf Soup."
+
+『葉っぱの滋養スープ』のレシピを手に入れた。(23)
+Hex lines: 00438200 - 00438230
+Done (as ＬＥＡＲＮＥＤ “ＬＥＡＦ ＳＯＵＰ”。)(20)
+
+Step 10 --------
+
+As the saying goes, good medicine tastes bitter.
+
+Oh, maybe I'm not following up, hehe.
+
+良薬口に苦しといいますし～。(15)
+Hex lines: 00438230 - 00438250
+Done (as ＧＯＯＤ ＭＥＤＩＣＩＮＥ，)(14)
+
+あ、フォローになってないかも、えへ。(18)
+Hex lines: 00438250 - 00438270
+Done (as ＴＡＳＴＥＳ ＢＩＴＴＥＲ。)(14)
+
+Step 11 --------
+
+Please give it a try!
+
+ぜひ、作ってみてくださいね！(15)
+Hex lines: 00438270 - 00438290
+Done (as ＧＩＶＥ ＩＴ Ａ ＴＲＹ！)(14)
+
+*==================================================================================================================*
+
+Conversation 14:
+
+Occurs from day 16, morning.
+
+Step 1 --------
+
+The researcher's brother,
+
+You also fight against magic-using monsters.
+
+Can you use magic too?
+
+調査員のお兄さんって、(12)
+Hex lines: 00438530 - 00438540
+Done (as ＹＯＵ ＦＩＧＨＴ，)(10)
+
+魔法を使う魔物とも闘ったりするんですよね。(21)
+Hex lines: 00438540 - 00438570
+Done (as ＭＡＧＩＣ－ＵＳＩＮＧ ＭＯＮＳＴＥＲＳ。)(21)
+
+魔法も使えたりするんですか？？(15)
+Hex lines: 00438570 - 00438590
+Done (as ＣＡＮ ＹＯＵ ＵＳＥ ＩＴ？)(15)
+
+Step 2 --------
+
+I'm not good at magic...
+
+I'm thinking that I need to work hard and 
+
+practice magic.
+
+あたしって、魔法が苦手で・・・。(17)
+Hex lines: 00438590 - 004385B0
+Done (as ＩＭ ＮＯＴ ＧＯＯＤ ＡＴ，)(15)
+
+頑張って魔法の修行もしないと、(15)
+Hex lines: 004385B0 - 004385D0
+Done (as ＭＡＧＩＣ。ＮＥＥＤ ＴＯ，)(14)
+
+って思ってるんですけどね。(13)
+Hex lines: 004385D0 - 004385F0
+Done (as ＴＲＡＩＮ ＭＯＲＥ。)(11)
+
+Step 3 --------
+
+Oh, yes!!!
+
+Brother, when you go to the ruins, right?
+
+When you go to the ruins, brother, don't you encounter a monster that manipulates the wind.......
+
+あ、そうだ！！(8)
+Hex lines: 004385F0 - 00438600
+Done (as ＯＨ ＹＥＡＨ！)(8)
+
+お兄さん、遺跡に行ったときにですね、(18)
+Hex lines: 00438600 - 00438620
+Done (as ＨＡＶＥ ＹＯＵ ＭＥＴ Ａ，)(15)
+
+風を操る魔物・・・カマイタチに出会いませんか？(23)
+Hex lines: 00438620 - 00438650
+Done (as ＭＯＮＳＴＥＲ ＴＨＡＴ ＵＳＥＳ ＷＩＮＤ？)(23)
+
+Step 4 --------
+
+If possible, I'd like you to get me a Weasel sickle...
+
+もしできたら、カマイタチの鎌を手に入れてきて(23)
+Hex lines: 00438660 - 00438680
+Done (as ＩＴＳ ＣＡＬＬＥＤ ＫＡＭＡＩＴＡＣＨＩ。(22)
+
+欲しいんですけど・・・。(12)
+Hex lines: 00438680 - 004386A0
+Done (as Ｉ ＮＥＥＤ。。)(8)
+
+Step 5 --------
+
+If you had a Weasel Scythe,
+
+You might get a magical image
+
+カマイタチの鎌があれば、(13)
+Hex lines: 004386A0 - 004386C0
+Done (as ＩＴＳ ＳＣＹＴＨＥ，)(11)
+
+魔法のイメージが得られるかも(14)
+Hex lines: 004386C0 - 004386E0
+Done (as ＴＨＡＴ ＩＴ ＨＡＳ。)(12)
+
+Step 6 --------
+
+I'm wondering if you can get it?
+
+・・・なんて思ってるんでっ、(15) 
+Hex lines: 004386E0 - 00438700
+Done (as ＣＯＵＬＤ ＹＯＵ ＧＥＴ，)(14)
+
+手に入りませんかねぇ？(11)
+Hex lines: 0438700 - 0438710
+Done (as ＩＴ ＦＯＲ ＭＥ？)(10)
+
+Step 7 --------
+
+I'd really like to have it....
+
+No?
+
+Hey, hey!
+
+是非お願いしたいんですけどぉ・・・。(19)
+Hex lines: 0438720 - 0438740
+Done (as ＩＤ ＲＥＡＬＬＹ ＬＩＫＥ ＴＯ，)(18)
+
+だめですか？？(7)
+Hex lines: 0438740 - 0438750
+Done (as ＧＥＴ ＩＴ。)(7)
+
+ね、ねっ！(5)
+Hex lines: 0438750
+Done (as ＯＫ？)(3)
+
+Step 8 --------
+
+Accepted the quest "Weasel's Scythe."
+
+クエスト『イタチの鎌』を引き受けた。(19)
+Hex lines: 0438760 - 0438780
+Done (as ＡＣＣＥＰＴＥＤ “ＷＳ。ＳＣＹ”。)(18)
+
+*==================================================================================================================*
+
+Conversation 15:
+
+Occurs from day 17, morning.
+
+Step 1 --------
+
+Hello~!
+
+The researcher's brother!
+
+こんにちは～！(8)
+Hex lines: 004371F0 - 00437200
+Done (as ＨＥＬＬＯ，)(6)
+
+調査員のお兄さん！！(10)
+Hex lines: 00437200 - 00437210
+Done (as ＠ＰＬＹＥＲ！！)(8)
+
+Step 2 --------
+
+Is there anything I can help you with?
+
+Because it says on your face that you're in trouble.
+
+何かお困りですか～？(11)
+Hex lines: 00437210 - 00437230
+Done (as ＡＮＹＴＨＩＮＧ，)(9)
+
+だって、顔に困ってるって書いてありますよ。(21)
+Hex lines: 00437230 - 00437250
+Done (as Ｉ ＣＡＮ ＨＥＬＰ ＹＯＵ ＷＩＴＨ？)(20)
+
+Step 3 --------
+
+Hmmmm,
+
+Are you looking for a monster?
+
+ふむふむ、(6)
+Hex lines: 00437260
+Done (as ＡＦＴＥＲ，)(6)
+
+魔物をさがしてるんですか。(13)
+Hex lines: 00437260 - 00437280
+Done (as Ａ ＭＯＮＳＴＥＲ？)(10)
+
+Step 4 --------
+
+Wind demon...
+
+風の魔物・・・。(9)
+Hex lines: 00437280 - 00437290
+Done (as ＷＩＮＤ。。。)(7)
+
+Step 5 --------
+
+A wind monster...
+
+And it's an extremely powerful monster...
+
+風の魔物かぁ・・・。(11)
+Hex lines: 00437290 - 004372B0
+Done (as Ａ ＰＯＷＥＲＦＵＬ，)(11)
+
+それもとびきり強い魔物･･･。(15)
+Hex lines: 004372B0 - 004372C0
+Done (as ＷＩＮＤ ＭＯＮＳＴＥＲ。)(13)
+
+Step 6 --------
+
+I agree~.
+
+そうですね～。(8)
+Hex lines: 004372D0 - 004372E0
+Done (as Ｉ ＡＧＲＥＥ。)(8)
+
+Step 7 --------
+
+Come to think of it, my grandmother used to say.
+
+そういえば、おばあちゃんが言ってました。(21)
+Hex lines: 004372E0 - 00437310
+Done (as ＭＹ ＧＲＡＮＤＭＯＴＨＥＲ ＳＡＩＤ。)(20)
+
+Step 8 --------
+
+A monster that lives in the Lost Forest.
+
+There's a monster called Rafflesia.
+
+迷いの森に生息する魔物。(13)
+Hex lines: 00437310 - 00437320
+Done (as Ａ ＭＯＮＳＴＥＲ，)(10)
+
+ラフレシアっていう魔物がいるって。(17)
+Hex lines: 00437320 - 00437340
+Done (as ＣＡＬＬＥＤ ＲＡＦＦＬＥＳＩＡ。)(17)
+
+Step 9 --------
+
+Ah, grandma,
+
+I live in the Lost Forest.
+
+あ、おばあちゃん、(10)
+Hex lines: 00437350 - 00437360
+Done (as ＬＩＶＥＤ ＩＮ，)(9)
+
+迷いの森に住んでいるんですけどね。(17)
+Hex lines: 00437360 - 00437380
+Done (as ＴＨＥ ＬＯＳＴ ＦＯＲＥＳＴ。)(16)
+
+Step 10 --------
+
+Apparently, it only grows in places where the wind blows strongly.
+
+They don't live here so it's rare to see them,
+
+It seems like the worst thing you could ever meet.
+
+なんでも、風の強く吹きぬける場所にしか(20)
+Hex lines: 00437380 - 004373B0
+Done (as ＡＰＰＡＲＥＮＴＬＹ ＩＴ ＯＮＬＹ，)(19)
+
+生息しないんで、めったにお目にかかれないんだけど、(25)
+Hex lines: 004373B0 - 004373E0
+Done (as ＧＲＯＷＳ ＩＮ ＰＬＡＣＥＳ ＷＨＥＲＥ ＴＨＥ)(25)
+
+出会ったら最悪みたいで。(12)
+Hex lines: 004373E0 - 004373F0
+Done (as ＷＩＮＤ ＢＬＯＷＳ。)(11)
+
+Step 11 --------
+
+My grandma was also in trouble.
+
+おばあちゃんも困ってたな～。(15)
+Hex lines: 00437400 - 00437420
+Done (as ＯＨ ＧＲＡＮＤＭＡ。。)(12)
+
+Step 12 --------
+
+Rafflesia may be more of a plant 
+
+monster than a wind monster, but... was it of some help?
+
+ラフレシアは風と言うより、(14)
+Hex lines: 00437420 - 00437430
+Done (as ＲＡＦＦＬＥＳＩＡ ＭＡＹ，)(14)
+
+植物の魔物かもしれないけど・・・、(17)
+Hex lines: 00437440 - 00437460
+Done (as ＢＥ ＭＯＲＥ ＰＬＡＮＴ ＡＮＤ)(17)
+
+少しはお役にたてました？(12)
+Hex lines: 00437460 - 00437470
+Done (as ＬＥＳＳ ＭＯＮＳＴＥＲ)(12)
+
+*==================================================================================================================*
+
+Conversation 16:
+
+Occurs if player has quest "Weasel's Scythe" and has that item on them.
+
+Step 1 --------
+
+Ughhhh, why can't I get it right?
+
+I wonder if the image is not good enough....
+
+ううううなんで巧くいかないかなぁ。(18)
+Hex lines: 00438A00 - 00438A20
+Done (as ＵＧＨＨ。ＷＨＹ ＣＡＮＴ Ｉ，)(16)
+
+やっぱりイメージｪ不足してるのかなぁ・・・。(22)
+Hex lines: 00438A30 - 00438A50
+Done (as ＧＥＴ ＴＨＥ ＳＰＥＬＬ ＲＩＧＨＴ。。。)(22)
+
+Step 2 --------
+
+Oh, brother.
+
+Welcome.
+
+あ、お兄さん。(8)
+Hex lines: 00438A60
+Done (as ＯＨ，)(3)
+
+いらっしゃいませ。(9)
+Hex lines: 00438A70 - 00438A80
+Done (as ＨＥＬＬＯ。)(6)
+
+Step 3 --------
+
+That’s it!!
+
+W-well, maybe that's it!?
+
+Perhaps it's Weasel's Scythe!
+
+あれっ！！(6)
+Hex lines: 00438A80
+Done (as ＴＨＡＴＳ！)(6)
+
+そ、それってもしかして！？(13)
+Hex lines: 00438A90 - 00438AA0
+Done (as ＩＳ ＴＨＡＴ。。。)(10)
+
+もしかして、イタチの鎌ですか！(15)
+Hex lines: 00438AA0 - 00438AC0
+Done (as ＷＥＡＳＥＬＳ ＳＣＹＴＨＥ？)(15)
+
+Step 4 --------
+
+ヴィヴィに『イタチの鎌』を手渡した。(19)
+Hex lines: 00438AC0 - 00438AF0
+Done (as ＧＡＶＥ “ＷＳ。ＳＹ”。)(13)
+
+Step 5 --------
+
+amazing!
+
+thank you!!
+
+すごい！(5)
+Hex lines: 00438AF0
+Done (as ＹＡＹ！)(4)
+
+ありがとうございます！！(12)
+Hex lines: 00438AF0 - 00438B10
+Done (as ＴＨＡＮＫ ＹＯＵ！！)(11)
+
+Step 6 --------
+
+I feel like I can use a new magic.
+
+...It's true!
+
+新しい魔法が使えそうな気がしてきちゃった。(22)
+Hex lines: 00438B10 - 00438B40
+Done (as Ｉ ＦＥＥＬ ＬＩＫＥ Ｉ ＣＡＮ ＵＳＥ，)(22)
+
+・・・本当ですってばぁ～。(13)
+Hex lines: 00438B40 - 00438B50
+Done (as ＮＥＷ ＭＡＧＩＣ。)(10)
+
+Step 7 --------
+
+If you say so, I'll show you.
+
+Well, here we go.
+
+Picture this image of a scythe...
+
+そんなに言うなら見せてあげますよ。(18)
+Hex lines: 00438B60 - 00438B80
+Done (as ＳＯ， Ｉ ＷＩＬＬ ＳＨＯＷ，)(16)
+
+じゃあ、いきますよぉ～～。(13)
+Hex lines:  00438B80 - 00438B90
+Done (as ＹＯＵ。ＯＫ， ＴＯ)(10)
+
+この鎌のイメージを描いて・・・。(16)
+Hex lines: 00438BA0 - 00438BB0
+Done (as ＤＲＡＷ ＴＨＥ ＩＭＡＧＥ。)(15)
+
+Step 8 --------
+
+How!!
+
+どりゃぁ！！(7)
+Hex lines: 00438BC0
+Done (as ＤＯＮＥ！！)(6)
+
+Step 9 --------
+
+The wind swirled... and it was done!!
+
+The cyclone magic is complete.
+
+風が渦巻いて・・・出来た！！(15)
+Hex lines: 00438BD0 - 00438BF0
+Done (as ＴＨＥ ＣＹＣＬＯＮＥ，)(12)
+
+サイクロンの魔法完成ですぅ。(14)
+Hex lines: 00438BF0 - 00438C00
+Done (as ＳＰＥＬＬ ＩＳ ＤＯＮＥ。)(14)
+
+Step 10 --------
+
+How did you like it?
+
+Vivi is a can-do girl.
+
+・・・って、どうでしたか？(14)
+Hex lines: 00438C10 - 00438C20
+Done (as ＹＯＵ ＬＩＫＥ ＩＴ？)(12)
+
+ヴィヴィはやれば出来る子なんですよっ。(19)
+Hex lines: 00438C20 - 00438C50
+Done (as ＳＥＥ ＷＨＡＴ Ｉ ＣＡＮ ＤＯ。)(18)
+
+Step 11 --------
+
+Oh, that's right, 
+
+it's a thank you.
+
+あ、そうだ、(7)
+Hex lines: 00438C50 - 00438C60
+Done (as ＩＴＳ Ａ，)(6)
+
+お礼ですよねぇ～。(9)
+Hex lines: 00438C60 - 00438C70
+Done (as ＴＨＡＮＫ ＹＯＵ)(9)
+
+Step 12 --------
+
+So, I'll write down in your magic book how 
+
+to imagine this cyclone magic.
+
+じゃあ、お兄さんの魔法の本に、(16)
+Hex lines: 00438C70 - 00438C90
+Done (as Ｉ ＷＩＬＬ ＷＲＩＴＥ ＩＴ，)(16)
+
+このサイクロンの魔法のイメージの仕方を(19)
+Hex lines: 00438C90 - 00438CB0
+Done (as ＩＮ ＹＯＵＲ ＭＡＧＩＣ ＢＯＯＫ。)(19)
+
+書いておきますねっ。(10)
+Hex lines: 00438CC0 - 00438CD0
+Done (as ＴＯ ＵＳＥ。)(7)
+
+Step 13 --------
+
+I can now use the wind magic 『Cyclone』.
+
+風魔法『サイクロン』が使えるようになった。(22)
+Hex lines: 00438CD0 - 00438D00
+Done (as ＬＥＡＲＮＥＤ “ＣＹＣＬＯ”。)(16)
+
+Step 14 --------
+
+Now my brother too,
+
+You can now cast Cyclone with ease.
+
+これでお兄さんも、(10)
+Hex lines: 00438D00 - 00438D10
+Done (as ＮＯＷ ＹＯＵ，)(8)
+
+ばっｿりサイクロンが唱えられますよっ。(19)
+Hex lines: 00438D10 - 00438D40
+Done (as ＣＡＮ ＣＡＳＴ ＣＹＣＬＯＮＥ。)(17)
+
+*==================================================================================================================*
+
+Conversation 17:
+
+Occurs the day following convo 16.
+
+Step 1 --------
+
+This is perfect timing.
+
+I was thinking of selling new products starting today!
+
+絶妙なタイミングですねぇ。(14)
+Hex lines: 004378C0 - 004378D0
+Done (as Ｉ ＷＡＳ ＴＨＩＮＫＩＮＧ)(14)
+
+今日から新しい商品を販売しようと、(17) 
+Hex lines: 004378E0 - 00437900
+Done (as ＯＦ ＳＥＬＬＩＮＧ Ａ ＮＥＷ，)(17)
+
+思ってたんですよ！！(10)
+Hex lines: 00437900 - 00437910
+Done (as ＩＴＥＭ！)(5)
+
+Step 2 --------
+
+This time?
+
+We are selling Magic Juice!
+
+今回の商品ですか？(10)
+Hex lines: 00437910 - 00437920
+Done (as ＷＨＡＴ ＩＴＥＭ？)(10)
+
+マジックジュースを販売するんです！(17)
+Hex lines: 00437930 - 00437950
+Done (as ＭＡＧＩＣ ＪＵＩＣＥ。)(12)
+
+Step 3 --------
+
+This is a medicine to restore MP!
+
+It is a medicine to recover MP!
+
+これはですねぇ、(9)
+Hex lines: 00437950 - 00437960
+Done (as ＴＨＩＳ ＩＴＥＭ)(9)
+
+ＭＰの回復薬なんですよぉ！！(14)
+Hex lines: 00437960 - 00437980
+Done (as ＲＥＣＯＶＥＲＳ ＭＰ！！)(13)
+
+Step 4 --------
+
+I came up with the idea while I was training in magic.
+
+If you have MP recovery medicine,
+
+You can use magic as much as you want.
+
+魔法の修行する時に思いついたんです。(19)
+Hex lines: 00437980 - 004379A0
+Done (as ＷＩＴＨ ＩＴ ＹＯＵ ＣＡＮ ＵＳＥ)(19)
+
+ＭＰ回復薬があれば、(10)
+Hex lines: 004379A0 - 004379B0
+Done (as ＭＡＧＩＣ ＦＯＲ，)(10)
+
+魔法が使い放題じゃないですか。(15)
+Hex lines: 004379C0 - 004379D0
+Done (as ＭＵＣＨ ＬＯＮＧＥＲ。)(12)
+
+Step 5 --------
+
+With this, you don't have to worry about wasting a little MP.
+
+It's a quick way to recover MP when you're worried about it on the way home.
+
+これがあれば多少ＭＰを無駄使いしても安心。(22)
+Hex lines: 004379E0 - 00437A00
+Done (as ＹＯＵ ＷＯＮＴ ＨＡＶＥ ＴＯ ＷＯＲＲＹ)(22)
+
+帰りのＭＰが不安な時に、あっさり回復。(19)
+Hex lines: 00437A00 - 00437A30
+Done (as ＡＢＯＵＴ ＷＡＳＴＩＮＧ ＭＰ。)(17)
+
+Step 6 --------
+
+I was so stupid not to have 
+
+thought of it before!
+
+今まで思いつかなかったのが、(15)
+Hex lines: 00437A30 - 00437A50
+Done (as ＳＩＬＬＹ Ｉ ＤＩＤＮＴ，)(14)
+
+あたしの浅はかさでしたよ！！(14)
+Hex lines: 00437A50 - 00437A60
+Done (as ＭＡＫＥ ＩＴ ＳＯＯＮＥＲ)(14)
+
+Step 7 --------
+
+Now your brother can rest easy!
+
+If you are prepared, you will have no worries.
+
+これで、お兄さんも安心ですよね！！(18)
+Hex lines: 00437A70 - 00437A90
+Done (as ＮＯＷ ＹＯＵ ＣＡＮ ＲＥＳＴ，)(17)
+
+備えあれば憂いなしですよ。(13)
+Hex lines: 00437A90 - 00437AA0
+Done (as ＭＵＣＨ ＥＡＳＩＥＲ。)(12)
+
+Step 8 --------
+
+New on sale today!!!!!!!
+
+thank you!!
+
+今日から新発売！！(10)
+Hex lines: 00437AB0 - 00437AC0
+Done (as ＯＮ ＳＡＬＥ，)(8)
+
+よろしくお願いします！！(12)
+Hex lines: 00437AC0 - 00437AD0
+Done (as ＦＲＯＭ ＴＯＤＡＹ！！)(12)
+
+*==================================================================================================================*
+
+Conversation 18:
+
+Step 1 --------
+
+Vivi:
+
+Feel, you know a lot about medicinal herbs.
+
+It seems they also make medicine.
+
+フィールさんって薬草に詳しいですよね。(20)
+Hex lines: 0043ACB0 - 0043ACD0
+Done (as ＦＥＥＬ， ＹＯＵ ＫＮＯＷ ＭＵＣＨ)(19)
+
+薬作りもされてるみたいですし。(15)
+Hex lines: 0043ACD0 - 0043ACF0
+Done (as ＡＢＯＵＴ ＭＥＤＩＣＩＮＥ。)(15)
+
+Step 2 --------
+
+That's true.
+
+There are many medicinal herbs in the forest.
+
+I just naturally learned it.
+
+そうねー。(6)
+Hex lines: 0043ACF0 - 0043AD00
+Done (as ＴＨＥＲＥ，)(6)
+
+森には薬草がたくさんあるし。(14)
+Hex lines: 0043AD00 - 0043AD20
+Done (as ＡＲＥ ＭＡＮＹ ＨＥＲＢＳ)(14)
+
+自然と覚えちゃったのよね。(13)
+Hex lines: 0043AD20 - 0043AD30
+Done (as ＩＮ ＴＨＥ ＦＯＲＥＳＴ)(13)
+
+Step 3 --------
+
+Feel:
+
+But it's not as authentic as Vivi's.
+
+でも、ヴィヴィちゃんほど本格的ではないわよ。(23)
+Hex lines: 0043AD40 - 0043AD70
+Done (as ＮＯＴ ＡＳ ＧＯＯＤ ＡＳ ＶＩＶＩＳ。)(21)
+
+Step 4 --------
+
+That's not the case.
+
+I still have a long way to go...
+
+そんなことないです。(11)
+Hex lines: 0043AD70 - 0043AD80
+Done (as Ｉ ＳＴＩＬＬ，)(8)
+
+わたしなんてまだまだです・・・。(16)
+Hex lines: 0043AD80 - 0043ADA0
+Done (as ＨＡＶＥ ＬＯＮＧ ＴＯ ＧＯ。)(16)
+
+Step 5 --------
+
+Right now, I'm trying to create a more effective stamina recovery potion...
+
+Do you know any good medicinal herbs that can be found around here?
+
+今ですね、より効果の高い、(14)
+Hex lines: 0043ADA0 - 0043ADC0
+Done (as ＩＭ ＴＲＹＩＮＧ ＴＯ，)(13)
+
+体力回復薬を作ろうとしているんですけど・・・。(23)
+Hex lines: 0043ADC0 - 0043ADF0
+Done (as ＭＡＫＥ Ａ ＦＩＮＥＲ ＨＰ ＰＯＴＩＯＮ。)(23)
+
+このあたりで採れる、いい薬草、知ってますか？(22)
+Hex lines: 0043ADF0 - 0043AE20
+Done (as ＫＮＯＷ ＯＦ ＨＥＲＢＳ ＮＥＡＲＢＹ？)(21)
+
+Step 6 --------
+
+Let me see.
+
+I wonder if there are any medicinal plants that can restore stamina.
+
+そうねぇ。(6)
+Hex lines: 0043AE20 - 0043AE30
+Done (as ＴＨＥＲＥ，)(6)
+
+体力を回復する効果のある、(13)
+Hex lines: 0043AE30 - 0043AE40
+Done (as ＡＲＥ ＳＯＭＥ ＴＨＡＴ)(13)
+
+薬水草なら採れないかしら。(13)
+Hex lines: 0043AE50 - 0043AE60
+Done (as ＲＥＳＴＯＲＥ ＨＰ。)(11)
+
+Step 7 --------
+
+Well then, brother, that's settled!
+
+Next, please go find some medicinal plants!
+
+じゃあ、お兄さん、決まりですね！(16)
+Hex lines: 0043AE60 - 0043AE80
+Done (as ＩＴＳ ＳＥＴＴＬＥＤ。ＬＥＴＳ，)(16)
+
+次は、薬水草を探してきてください！(17)
+Hex lines: 0043AE80 - 0043AEA0
+Done (as ＦＩＮＤ ＳＯＭＥ ＰＬＡＮＴＳ！)(17)
+
+Step 8 --------
+
+Let's go look for them, since they are useful for everyone.
+
+そうねぇ。(6)
+Hex lines: 0043AEB0
+Done (as ＷＯＵＬＤ，)(6)
+
+みんなの役に立つから、探しにいきましょうか。(22)
+Hex lines: 0043AEC0 - 0043AEE0
+Done (as ＢＥ ＯＦ ＵＳＥ ＴＯ ＥＶＥＲＹＯＮＥ。)(22)
+
+Step 9 --------
+
+Well then, brother, Feel;
+
+Thank you very much!
+
+じゃあ、お兄さん、フィールさん、(16)
+Hex lines: 0043AEF0 - 0043AF10
+Done (as ＴＨＡＮＫ ＹＯＵ ＦＥＥＬ，)(15)
+
+よろしくお願いしますぅ～！(13)
+Hex lines: 0043AF10 - 0043AF20
+Done (as ＶＥＲＹ ＭＵＣＨ！)(10)
+
+Step 10 --------
+
+Accepted the quest "Medicinal Herbs."
+
+クエスト『薬水草』を引き受けた。(17)
+Hex lines: 0043AF30 - 0043AF50
+Done (as ＡＣＣＥＰＴＥＤ “Ｍ。Ｈ”。)(15)
+
+*==================================================================================================================*
+
+Conversation 19:
+
+Step 1 --------
+
+Haaaah~
+
+はぁぁぁぁぁ～。(8)
+Hex lines: 00438D40 - 00438D50
+Done (as ＨＡＡＡＡＨ。)(7)
+
+Step 2 --------
+
+Ah, big brother...
+
+What's with all that sighing?
+
+あ、お兄さん・・・。(11)
+Hex lines: 00438D50 - 00438D60
+Done (as ＷＨＡＴＳ ＷＩＴＨ，)(11)
+
+そんなに溜息ついてどうしたって？(16)
+Hex lines: 00438D60 - 00438D80
+Done (as ＡＬＬ ＴＨＥ ＳＩＧＨＩＮＧ？)(16)
+
+Step 3 --------
+
+Also, I'm kind of stuck,
+
+I can't imagine the magic. I wonder if I am not talented enough...
+
+また、手詰まりというか、(13)
+Hex lines: 00438D90 - 00438DA0
+Done (as Ｉ ＣＡＮＴ ＴＨＩＮＫ，)(13)
+
+魔法のイメージって湧かないんですよねぇ。(20)
+Hex lines: 00438DA0 - 00438DD0
+Done (as ＯＦ ＭＡＧＩＣ。ＭＡＹＢＥ ＩＭ，)(18)
+
+あたしって才能ないのかなぁ・・・。(17)
+Hex lines: 00438DD0 - 00438DF0
+Done (as ＮＯＴ ＧＯＯＤ ＥＮＯＵＧＨ。。)(17)
+
+Step 4 --------
+
+I'm pretty behind in my magical training.
+
+Can I ask you for a favor, brother?
+
+Don't look so bad.
+
+かなり魔法の修行が滞ってるんですよぉ。(20)
+Hex lines: 00438DF0 - 00438E10
+Done (as ＩＭ ＢＥＨＩＮＤ ＩＮ ＭＹ，)(16)
+
+お兄さん、依頼お願いしてもいいですか？(19)
+Hex lines: 00438E20 - 00438E40
+Done (as ＴＲＡＩＮＩＮＧ。ＣＡＮ Ｉ ＡＳＫ，)(19)
+
+・・・そんな嫌そうな顔しないでってばぁ～。(21)
+Hex lines: 00438E40 - 00438E70
+Done (as ＹＯＵ Ａ ＦＡＶＯＲ？)(12)
+
+Step 5 --------
+
+A stone that is spat out by a cruel soul... I think that if we had a 
+
+cruel soul stone, we could get a new image of magic. So, please!!
+
+冷酷な魂が吐き出す石・・・冷酷の魂石があれば、(24)
+Hex lines: 00438E70 - 00438EA0
+Done (as Ｉ ＮＥＥＤ Ａ ＣＯＬＤ ＨＥＡＲＴ，)(20)
+
+新しい魔法のイメージが得られるかと思うんです。(23)
+Hex lines: 00438EA0 - 00438ED0
+Done (as ＳＴＯＮＥ， ＴＯ ＧＥＴ Ａ ＮＥＷ，)(20)
+
+と、いう訳でお願いしますっ！！(15)
+Hex lines: 00438ED0 - 00438EF0
+Done (as ＩＭＡＧＥ ＯＦ ＭＡＧＩＣ。)(15)
+
+Step 6 --------
+
+Please~!
+
+Please, if you get it in the dungeon, bring it to me!
+
+お兄さんと見込んで！！(12)
+Hex lines: 00438EF0 - 00438F00
+Done (as ＩＦ ＹＯＵ ＦＩＮＤ，)(12)
+
+お願いしますぅ～～。(10)
+Hex lines: 00438F00 - 00438F10
+Done (as ＩＴ ＩＮ ＴＨＥ，)(10)
+
+ぜひ、迷宮で手に入ったら、持ってきてくださいね！(24)
+Hex lines: 00438F20 - 00438F50
+Done (as ＤＵＮＧＥＯＮ。ＢＲＩＮＧ ＩＴ ＴＯ ＭＥ！)(23)
+
+Step 7 --------
+
+Accepted the quest "Ruthless Soulstone."
+
+クエスト『冷酷の魂石』を引き受けた。(19)
+Hex lines: 00438F50 - 00438F70
+Done (as ＡＣＣＥＰＴＥＤ “ＣＬＤ。Ｓ”。(17)
+
+*==================================================================================================================*
+
+Conversation 20:
+
+Step 1 --------
+
+Ah, brother, that's...
+
+Maybe, maybe!!
+
+You really brought it to me...
+
+あ、お兄さん、それは・・・。(15)
+Hex lines: 004391C0 - 004391E0
+Done (as ＯＨ ＷＯＷ， ＴＨＡＴＳ。。)(15)
+
+もしかして、もしかしてですかぁ！！(17)
+Hex lines: 004391E0 - 00439200
+Done (as ＩＳ ＩＴ ＲＥＡＬＬＹ？)(13)
+
+本当に持ってきてくれたんですねぇ・・・。(20)
+Hex lines: 00439200 - 00439230
+Done (as ＹＯＵ ＧＯＴ ＴＨＥ ＳＴＯＮＥ？)(18)
+
+Step 2 --------
+
+He handed Vivi the "Cold Heart Stone".
+
+ヴィヴィに『冷酷の魂石』を手渡した。(19)
+Hex lines: 00439230 - 00439250
+Done (as ＧＡＶＥ ＶＩＶＩ “ＣＬＤ。Ｓ”。)(18)
+
+Step 3 --------
+
+This is the Cold-Hearted Soul Stone...
+
+これが、冷酷の魂石・・・。(14)
+Hex lines: 00439260 - 00439270
+Done (as ＴＨＩＳ ＩＳ ＩＴ。。。)(13)
+
+Step 4 --------
+
+It's so cold it hurts.
+
+痛いぐらい、ヒンヤリですね～。(16)
+Hex lines: 00439280 - 00439290
+Done (as ＩＴＳ ＳＯ ＣＯＬＤ。)(12)
+
+Step 5 --------
+
+A wonderful magical image came to mind.
+
+With this, you can instantly imagine the magic.
+
+すごい魔法のイメージが湧いてきました。(20)
+Hex lines: 004392A0 - 004392C0
+Done (as ＩＴ ＧＩＶＥＳ ＭＥ Ａ ＭＡＧＩＣ，)(20)
+
+これなら、一発で魔法がイメージ出来そうです。(22)
+Hex lines: 004392C0 - 004392F0
+Done (as ＩＭＡＧＥ。ＴＨＩＳ ＷＩＬＬ ＨＥＬＰ。)(21)
+
+Step 6 --------
+
+Freezing, ice magic...
+
+This image!!
+
+凍てつく、氷の魔法・・・。(14)
+Hex lines: 004392F0 - 00439310
+Done (as ＦＲＥＥＺＩＮＧ ＩＣＥ，)(13)
+
+このイメージ！！(8)
+Hex lines: 00439310 - 00439320
+Done (as ＭＡＧＩＣ！！)(7)
+
+Step 7 --------
+
+Here I go, please watch. You'll be surprised, big brother! That's it!!
+
+行きますよ、見ててください。(15)
+Hex lines: 00439320 - 00439340
+Done (as ＨＥＲＥ Ｉ ＧＯ。)(10)
+
+お兄さん、びっくりしますよぉ！(15)
+Hex lines: 00439340 - 00439360
+Done (as ＷＡＴＣＨ ＭＥ ＣＡＳＴ，)(14)
+
+それぇ～！！(6)
+Hex lines: 00439360 - 00439370
+Done (as ＩＴ！！)(4)
+
+Step 8 --------
+
+It's, it's cold!!
+
+But I did it!!
+
+Now the ice magic is complete!
+
+さ、さむぅぅい！！(10)
+Hex lines: 00439370 - 00439380
+Done (as ＩＴＳ ＣＯＬＤ！！)(10)
+
+でも、やりましたよぉ！！(12)
+Hex lines: 00439380 - 004393A0
+Done (as Ｉ ＣＡＳＴ ＩＴ！！)(11)
+
+これでアイスの魔法もばっちりです！！(18)
+Hex lines: 004393A0 - 004393C0
+Done (as ＴＨＥ ＳＰＥＬＬ ＩＳ ＤＯＮＥ！)(18)
+
+Step 9 --------
+
+I'll make sure to thank you this time, too.
+
+To your magic book.
+
+I hope that's okay.
+
+今回もちゃんと、お礼もしますね。(17)
+Hex lines: 004393C0 - 004393E0
+Done (as Ｉ ＷＩＬＬ ＡＤＤ ＩＴ ＴＯ，)(17)
+
+お兄さんの魔法の本にっと。(13)
+Hex lines: 004393E0 - 00439400
+Done (as ＹＯＵＲ ＳＰＥＬＬ，)(11)
+
+これでいいかな～～。(10)
+Hex lines: 00439400 - 00439410
+Done (as ＢＯＯＫ。)(5)
+
+Step 10 --------
+
+I have written down how to create the image.
+
+Now your brother can use magic perfectly.
+
+イメージの仕方書いておきました。(17)
+Hex lines: 00439420 - 00439440
+Done (as Ｉ ＷＲＯＴＥ ＤＯＷＮ ＨＯＷ，)(17)
+
+これで、お兄さんもバッチリ魔法が使えますよ。(22)
+Hex lines: 00439440 - 00439460
+Done (as ＴＯ ＣＡＳＴ ＩＴ ＰＥＲＦＥＣＴＬＹ。(21)
+
+Step 11 --------
+
+I can now use the ice magic "Ice".
+
+氷魔法『アイス』が使えるようになった。(20)
+Hex lines: 00439470 - 00439490
+Done (as ＬＥＡＲＮＥＤ “ＩＣＥ”。)(14)
+
+Step 12 --------
+
+Brother, if I can ask for your help again, please do so.
+
+Don't look so annoyed, okay?
+
+お兄さん、また依頼出来たらお願いしますねぇ。(23)
+Hex lines: 00439490 - 004394C0
+Done (as ＩＦ Ｉ ＮＥＥＤ ＡＮＹＴＨＩＮＧ ＥＬＳＥ)(23)
+
+嫌そうな顔しないで、ねっ、ねっ。(16)
+Hex lines: 004394C0 - 004394E0
+Done (as Ｉ ＷＩＬＬ ＡＳＫ ＹＯＵ。)(15)
+
+*==================================================================================================================*
+
+Conversation 21:
+
+
+Step 1 --------
+
+Brother, actually...
+
+お兄さん実は・・・。(11)
+Hex lines: 004394E0 -  00439500
+Done (as ＡＣＴＵＡＬＬＹ。。。)(11)
+
+Step 2 --------
+
+What!
+
+You think I don't already know?
+
+Really?
+
+えっ！！！(6)
+Hex lines: 00439500
+Done (as ＹＯＵ，)(4)
+
+もう言わないでも分かってるって？(16)
+Hex lines: 00439500 - 00439520
+Done (as ＤＯＮＴ ＡＬＲＥＡＤＹ，)(13)
+
+本当ですか？(6)
+Hex lines: 00439530
+Done (as ＫＮＯＷ？)(5)
+
+Step 3 --------
+
+Actually, I've been falling behind again in my magical training.
+
+That's what I've been doing...
+
+実は、また魔法の修行が遅れ気味だったり。(21)
+Hex lines: 00439540 - 00439560
+Done (as ＩＭ ＢＥＨＩＮＤ ＩＮ ＭＹ ＭＡＧＩＣ)(21)
+
+してたりする訳でありましてぇ・・・。(18)
+Hex lines: 00439560 - 00439580
+Done (as ＴＲＡＩＮＩＮＧ ＡＧＡＩＮ。。。)(17)
+
+Step 4 --------
+
+Why are you making that "I knew it" look on your face?
+
+It's just a poor image anyway.
+
+I'm not cut out for magic.
+
+何で、そんなやっぱりって顔するんですか。(21)
+Hex lines: 00439590 - 004395B0
+Done (as Ｉ ＣＡＮＴ ＭＡＫＥ ＡＮＹＴＨＩＮＧ，)(21)
+
+どーせ、イメージが貧相ですよぉ～だ。(18)
+Hex lines: 004395B0 - 004395D0
+Done (as ＮＥＷ。ＩＭ ＮＯＴ ＣＵＴ ＯＵＴ)(18)
+
+あたしには、魔法向いてないんだぁ。(17)
+Hex lines: 004395E0 - 00439600
+Done (as ＦＯＲ ＭＡＧＩＣ。。。)(12)
+
+Step 5 --------
+
+That's not true?
+
+Well then, will you accept my request, brother?
+
+そんな事ないって？(10)
+Hex lines: 00439600 - 00439610
+Done (as ＮＯＴ ＴＲＵＥ？)(9)
+
+じゃあ、お兄さん依頼受けてくれますよね？(20)
+Hex lines: 00439610 - 00439630
+Done (as ＷＩＬＬ ＹＯＵ ＨＥＬＰ ＭＥ？)(17)
+
+Step 6 --------
+
+There is a bracelet that contains the power of the earth, 
+
+and it's called the citrine bracelet.
+
+大地の力が封じ込められた腕輪というのがあって、(24)
+Hex lines: 00439640 - 00439670
+Done (as Ｉ ＮＥＥＤ Ａ ＢＲＡＣＥＬＥＴ ＣＡＬＬＥＤ)(24)
+
+シトリンの腕輪って言うんですけど。(17)
+Hex lines: 00439670 - 00439690
+Done (as ＣＩＴＲＩＮＥ ＢＲＡＣＥＬＥＴ。)(16)
+
+Step 7 --------
+
+With this, you can create new magical images.
+
+you might get it.
+
+Yeah, that's what I think.
+
+これさえあれば、また新しい魔法のイメージが、(23)
+Hex lines: 00439690 - 004396C0
+Done (as ＷＩＴＨ ＩＴＳ ＥＡＲＴＨ ＰＯＷＥＲ， Ｉ)(23)
+
+得られるかもしれない。(11)
+Hex lines: 004396C0 - 004396D0
+Done (as ＣＡＮ ＧＥＴ ＮＥＷ)(11)
+
+そう、思うんですよねぇ～。(13)
+Hex lines: 004396D0 - 004396F0
+Done (as ＭＡＧＩＣ ＩＤＥＡＳ。)(12)
+
+Step 8 --------
+
+Brother, please,
+
+I wonder if I can find a citrine bracelet in the dungeon? If 
+
+you do, please bring it to me!!
+
+お兄さん、そこでお願いですよ、(16)
+Hex lines: 004396F0 - 00439710
+Done (as Ｉ ＷＯＮＤＥＲ ＩＦ ＹＯＵ，)(16)
+
+シトリンの腕輪が迷宮で手に入らないかな？(20)
+Hex lines: 00439710 - 00439740
+Done (as ＣＯＵＬＤ ＳＥＡＲＣＨ ＴＨＥ，)(17)
+
+もし見つけたら、ぜひ持ってきてください！！(21)
+Hex lines: 00439740 - 00439760
+Done (as ＤＵＮＧＥＯＮ ＦＯＲ ＩＴ？)(15)
+
+Step 9 --------
+
+Accepted the quest "Citrine Bracelet."
+
+クエスト『シトリンの腕輪』を引き受けた。(21)
+Hex lines: 00439770 - 00439790
+Done (as ＡＣＣＥＰＴＥＤ “ＣＩＴ。ＢＲＣ”。)(19)
+
+*==================================================================================================================*
+
+Conversation 22:
+
+Occurs once player has the citrine bracelet.
+
+Step 1 --------
+
+Hello brother.
+
+お兄さん、こんにちは。(12)
+Hex lines: 00439990 - 004399A0
+Done (as ＨＩ ＠ＰＬＹＥＲ。)(10)
+
+Step 2 --------
+
+Is that possible?
+
+それって、もしかして？(12)
+Hex lines: 004399A0 - 004399C0
+Done (as ＹＯＵ ＨＡＶＥ ＩＴ？)(12)
+
+Step 3 --------
+
+He handed Vivi the Citrine Bracelet.
+
+ヴィヴィに『シトリンの腕輪』を手渡した。(21)
+Hex lines: 004399C0 - 004399F0
+Done (as ＧＡＶＥ “ＣＩＴ。ＢＲＣ”。)(15)
+
+Step 4 --------
+
+It's definitely a citrine bracelet!
+
+やっぱり、シトリンの腕輪ですね！！(18)
+Hex lines: 004399F0 - 00439A10
+Done (as ＣＩＴＲＩＮＥ ＢＲＡＣＥＬＥＴ！！)(18)
+
+Step 5 --------
+
+As expected from big brother.
+
+My request,
+
+You did a great job!
+
+さっすが、お兄さん。(11)
+Hex lines: 00439A10 - 00439A30
+Done (as ＹＯＵ ＤＩＤ Ａ，)(10)
+
+あたしの依頼、(7)
+Hex lines: 00439A30
+Done (as ＧＲＥＡＴ，)(6)
+
+ばっちり、こなしてくれましたね！(16)
+Hex lines: 00439A40 - 00439A60
+Done (as ＪＯＢ ＯＵＴ ＴＨＥＲＥ！)(14)
+
+Step 6 --------
+
+Then, let's get right to it with this citrine bracelet,
+
+I'm going to solidify the image of magic.
+
+じゃあ、早速このシトリンの腕輪で、(18)
+Hex lines: 00439A60 - 00439A80
+Done (as Ｉ ＷＩＬＬ ＵＳＥ ＩＴ ＴＯ，)(17)
+
+魔法のイメージを固めちゃいますよ。(17)
+Hex lines: 00439A80 - 00439AA0
+Done (as ＴＨＩＮＫ ＯＦ ＭＡＧＩＣ。)(15)
+
+Step 7 --------
+
+You can go with this.
+
+You can sense a strong sense of magic.
+
+これなら行けます。(10)
+Hex lines: 00439AA0 - 00439AB0
+Done (as Ｉ ＧＥＴ Ａ，)(8)
+
+魔法の強いイメージを感じ取れます。(17)
+Hex lines: 00439AC0 - 00439AE0
+Done (as ＳＥＮＳＥ ＯＦ Ａ ＳＰＥＬＬ。)(17)
+
+Step 8 --------
+
+The image of a solid rock spreads...
+
+Teriyaa!!
+
+岩の固いイメージが広がって・・・。(18)
+Hex lines: 00439AE0 - 00439B00
+Done (as ＯＦ ＤＲＯＰＰＩＮＧ ＢＩＧ，)(16)
+
+てりゃぁ！！(6)
+Hex lines: 00439B00 - 00439B10
+Done (as ＲＯＣＫＳ！)(6)
+
+Step 9 --------
+
+Yay, I did it!!
+
+Now I can use rock magic perfectly!
+
+Maybe I really do have a talent for magic...
+
+やったぁ、出来ちゃったぁ！！(15)
+Hex lines: 00439B10 - 00439B30
+Done (as Ｉ ＤＩＤ ＩＴ！！)(10)
+
+これで岩魔法ロックもばっちりです！(17)
+Hex lines: 00439B30 - 00439B50
+Done (as ＭＡＹＢＥ Ｉ ＤＯ ＨＡＶＥ Ａ)(17)
+
+やっぱり本当は魔法の才能あるのかなぁ・・・。(22)
+Hex lines: 00439B50 - 00439B80
+Done (as ＴＡＬＥＮＴ ＦＯＲ ＭＡＧＩＣ。。。)(19)
+
+Step 10 --------
+
+Big brother, don't look so shocked.
+
+お兄さん、呆れた顔しないのぉ。(16)
+Hex lines: 00439B80 - 00439BA0
+Done (as ＤＯＮＴ ＢＥ ＳＨＯＣＫＥＤ。)(16)
+
+Step 11 --------
+
+As a thank you, I'll write down how to imagine this magic in your magic book.
+
+お礼に、お兄さんの魔法の本に、(16) 
+Hex lines: 00439BA0 - 00439BC0
+Done (as Ｉ ＷＩＬＬ ＷＲＩＴＥ ＩＴ，)(16)
+
+この魔法のイメージの仕方を(13)
+Hex lines: 00439BC0 - 00439BE0
+Done (as ＩＮ ＹＯＵＲ ＭＡＧＩＣ)(13)
+
+書いてあげますからぁ。(11)
+Hex lines: 00439BE0 - 00439BF0
+Done (as ＢＯＯＫ。)(5)
+
+Step 12 --------
+
+The earth magic “Rock” can now be used.
+
+地魔法『ロック』が使えるようになった。(20)
+Hex lines: 00439C00 - 00439C20
+Done (as ＬＥＡＲＮＥＤ “Ｈ。Ｒ”。)(14)
+
+Step 13 --------
+
+Now I guess I'm getting closer to being a full-fledged wizard again.
+
+これで、また一人前の魔法使いに近づけたかなぁ。(24)
+Hex lines: 00439C20 - 00439C50
+Done (as Ｉ ＮＥＥＤ ＴＯ ＫＥＥＰ ＴＲＡＩＮＩＮＧ。)(24)
+
+*==================================================================================================================*
+
+Conversation 23:
+
+Occurs the day following convo 22.
+
+Step 1 --------
+
+Oh, brother!!!
+
+You have great timing today!!!!
+
+あ、お兄さん！！(9)
+Hex lines: 00437AE0 - 00437AF0
+Done (as ＹＯＵ ＨＡＶＥ，)(9)
+
+今日もいいタイミングですね！！(15)
+Hex lines: 00437AF0 - 00437B10
+Done (as ＧＲＥＡＴ ＴＩＭＩＮＧ！！)(14)
+
+Step 2 --------
+
+We have also developed new products.
+
+また新しい商品を開発したんです。(17)
+Hex lines: 00437B10 - 00437B30
+Done (as ＭＡＤＥ Ａ ＮＥＷ ＩＴＥＭ。)(16)
+
+Step 3 --------
+
+It's an MP recovery potion, but it's even more effective!
+
+ＭＰ回復薬ですけど、さらに効果ＵＰしてますよぉ！(25)
+Hex lines: 00437B30 - 00437B60
+Done (as Ａ ＢＥＴＴＥＲ ＭＰ ＰＯＴＩＯＮ。)(19)
+
+Step 4 --------
+
+To practice my newly learned magic, I boiled down the magic juice to make magic nectar!
+
+新しく覚えた魔法の修行のために、(17)
+Hex lines: 00437B60 - 00437B80
+Done (as Ｉ ＢＯＩＬＥＤ ＤＯＷＮ ＴＨＥ)(17)
+
+マジックジュースを煮詰めて、(14)
+Hex lines: 00437B80 - 00437BA0
+Done (as ＭＡＧＩＣ ＪＵＩＣＥ ＴＯ)(14)
+
+マジックネクターを作ったんです！！(17)
+Hex lines: 00437BA0 - 00437BC0
+Done (as ＭＡＫＥ ＭＡＧＩＣ ＮＥＣＴＡＲ)(17)
+
+Step 5 --------
+
+This way, too, brother,
+
+Without worrying about running out of MP,
+
+You can go deep into the ruins without worrying about running out of MP.
+
+これなら、お兄さんも、(12)
+Hex lines: 00437BD0 - 00437BE0
+Done (as ＬＥＳＳ ＮＥＥＤ ＴＯ)(12)
+
+ＭＰ切れに悩むことなく、(12)
+Hex lines: 00437BE0 - 00437BF0
+Done (as ＷＯＲＲＹ ＡＢＯＵＴ，)(12)
+
+遺跡の奥深くまで安心していけますよ。(18)
+Hex lines: 00437C00 - 00437C20
+Done (as ＲＵＮＮＩＮＧ ＯＵＴ ＯＦ ＭＰ。)(18)
+
+Step 6 --------
+
+There will be many kinds of monsters,
+
+It is better to have many means of recovery!
+
+いろんな魔物がいるでしょうし、(16)
+Hex lines: 00437C20 - 00437C40
+Done (as ＩＴＳ ＢＥＳＴ ＴＯ ＨＡＶＥ)(16)
+
+回復出来る手段はたくさんあった方がいいですよ！(23)
+Hex lines: 00437C40 - 00437C70
+Done (as ＧＯＯＤ ＭＥＡＮＳ ＯＦ ＲＥＣＯＶＥＲＹ。)(23)
+
+Step 7 --------
+
+You can easily recover even in times of crisis.
+
+大ピンチな時もあっさり回復出来ますから。(21)
+Hex lines: 00437C70 - 00437CA0
+Done (as ＥＶＥＮ ＩＮ ＨＡＲＤ ＴＩＭＥＳ。)(19)
+
+Step 8 --------
+
+Now, new release from today!!
+
+It won't hurt to buy 10 of them!!
+
+さあ、今日から新発売！！(13)
+Hex lines: 00437CA0 - 00437CB0
+Done (as ＩＴ ＷＯＮＴ ＨＵＲＴ，)(13)
+
+１０本ぐらい買っても損じゃないですよ！！(20)
+Hex lines: 00437CB0 - 00437CE0
+Done (as ＴＯ ＢＵＹ １０ ＯＦ ＴＨＥＭ！)(18)
+
+Step 9 --------
+
+Please!
+
+どうぞ～！！(7)
+Hex lines: 00437CE0 - 00437CF0
+Done (as ＰＬＥＡＳＥ！)(7)
+
+*==================================================================================================================*
+
+Conversation 24:
+
+Step 1 --------
+
+Brother, are you doing well?
+
+Things aren't going well for me.
+
+お兄さん、順調ですか？(12)
+Hex lines: 00439C60 - 00439C70
+Done (as ＨＩ。ＴＨＩＮＧＳ，)(10)
+
+あたしは、順調じゃありませんよぉ～。(18)
+Hex lines: 00439C70 - 00439C90
+Done (as ＡＲＥＮＴ ＧＯＩＮＧ ＷＥＬＬ。。)(18)
+
+Step 2 --------
+
+Also, my training in magic has been slow.
+
+I don't know, the image doesn't feel right.
+
+また、魔法の修行が滞っちゃって。(17)
+Hex lines: 00439CA0 - 00439CC0
+Done (as ＭＹ ＭＡＧＩＣ ＴＲＡＩＮＩＮＧ)(17)
+
+なんか、イメージがしっくり来ないんですよぉ。(22)
+Hex lines: 00439CC0 - 00439CE0
+Done (as ＨＡＳ ＢＥＥＮ ＳＬＯＷ ＧＯＩＮＧ。)(20)
+
+Step 3 --------
+
+If only I had the front teeth of a flame-controlling 
+
+rabbit... Then I could get a hint of new magic. 
+
+That's what I think.
+
+炎を操るウサギの前歯があれば・・・(18)
+Hex lines: 00439CF0 - 00439D10
+Done (as ＩＦ Ｉ ＨＡＤ ＴＨＥ ＦＲＯＮＴ)(18)
+
+そしたら、新たな魔法のヒントになるかなと。(21)
+Hex lines: 00439D10 - 00439D30
+Done (as ＴＥＥＴＨ ＯＦ Ａ ＦＩＲＥ ＨＡＲＥ，)(21)
+
+そう思うんですよねぇ。(11)
+Hex lines: 00439D40 - 00439D50
+Done (as ＩＴ ＭＡＹ ＨＥＬＰ)(11)
+
+Step 4 --------
+
+I think the image of magic is important after all.
+
+In that case, I'd like to ask my brother for help.
+
+やっぱり魔法ってイメージが大事だと思うんです。(24)
+Hex lines: 00439D50 - 00439D80
+Done (as ＩＴ ＭＡＹ ＧＩＶＥ ＭＥ ＮＥＷ ＭＡＧＩＣ)(24)
+
+そうなると、お兄さんに依頼したいなぁ。(19)
+Hex lines: 00439D80 - 00439DA0
+Done (as ＩＤＥＡＳ。ＰＬＥＡＳＥ ＨＥＬＰ。)(18)
+
+Step 5 --------
+
+Of course, it goes without saying that
+
+I need you to find the Fire Rabbit's front tooth.
+
+Please come and get it in the dungeon!!
+
+もちろん言うまでもなく、(13)
+Hex lines: 00439DB0 - 00439DC0
+Done (as Ｉ ＮＥＥＤ ＴＨＡＴ，)(12)
+
+火ウサギの前歯を探してきて欲しいんです。(20)
+Hex lines: 00439DC0 - 00439DF0
+Done (as ＴＥＥＴＨ。ＴＲＹ ＴＯ ＦＩＮＤ ＩＴ)(20)
+
+迷宮で手に入れて来てくださいぃ！！(17)
+Hex lines: 00439DF0 - 00439E10
+Done (as ＩＮ ＴＨＥ ＤＵＮＧＥＯＮ。)(15)
+
+Step 6 --------
+
+Please, big brother.
+
+I'm sure that even if you helped a rare wizard,
+
+It will be recorded
+
+・・・perhaps・・・。
+
+お兄さん、お願いしますね。(14)
+Hex lines: 00439E10 - 00439E30
+Done (as ＩＦ ＹＯＵ ＨＥＬＰ，)(12)
+
+きっと、希代の魔法使いの手伝いをしたって、(21)
+Hex lines: 00439E30 - 00439E50
+Done (as Ａ ＰＯＯＲ ＷＩＴＣＨ， ＴＨＥＲＥ)(19)
+
+記録に残りますよ・・・多分・・・。(17)
+Hex lines: 00439E60 - 00439E80
+Done (as ＭＡＹ ＢＥ Ａ ＲＥＷＡＲＤ。)(16)
+
+Step 7 --------
+
+Accepted the quest "Fire Rabbit's Front Teeth."
+
+クエスト『火ウサギの前歯』を引き受けた。(21)
+Hex lines: 00439E80 - 00439EA0
+Done (as ＡＣＣＥＰＴＥＤ “ＦＩ。Ｈ。ＴＨ”。)(19)
+
+*==================================================================================================================*
+
+Conversation 25:
+
+Occurs once player gets Fire Hare Teeth.
+
+Step 1 --------
+
+Ah, big brother, that, that's... that's it!!
+
+Could it be a Fire Hare's front tooth?
+
+あ、お兄さん、それは、その～それって！！(21)
+Hex lines: 0043A0E0 - 0043A110
+Done (as ＯＨ。。。ＩＳ ＴＨＡＴ Ａ ＦＩＲＥ，)(20)
+
+もしかして、火ウサギの前歯ですか！？(18)
+Hex lines: 0043A110 - 0043A130
+Done (as ＨＡＲＥＳ ＦＲＯＮＴ ＴＥＥＴＨ？)(18)
+
+Step 2 --------
+
+Well, I believed in you, brother.
+
+Now on to more magical discoveries...
+
+さっすがぁ、お兄さん信じてました。(18)
+Hex lines: 0043A130 - 0043A150
+Done (as ＮＯＷ ＯＮ ＴＯ ＭＡＧＩＣ，)(16)
+
+これで、更なる魔法の探求へ・・・。(17)
+Hex lines: 0043A160 - 0043A180
+Done (as ＤＩＳＣＯＶＥＲＩＥＳ。。。)(14)
+
+Step 3 --------
+
+He handed Vivi the Fire Rabbit's Front Tooth.
+
+ヴィヴィに『火ウサギの前歯』を手渡した。(21)
+Hex lines: 0043A180 - 0043A1A0
+Done (as ＧＡＶＥ ＶＩＶＩ “ＦＩ。Ｈ。ＴＨ”。)(20)
+
+Step 4 --------
+
+So this is the Fire Rabbit's front tooth. Hmm, this is it...:
+
+これが火ウサギの前歯かぁ。(14)
+Hex lines: 0043A1B0 - 0043A1C0
+Done (as ＳＯ ＴＨＩＳ ＩＳ ＴＨＥ)(14)
+
+ふむふむ、これなら・・・。(13)
+Hex lines: 0043A1C0 - 0043A1E0
+Done (as ＨＡＲＥＳ ＴＥＥＴＨ。。)(13)
+
+Step 5 --------
+
+Oh, wait a minute.
+
+I just got scared.
+
+あ、ちょっと待ってください。(15)
+Hex lines: 0043A1E0 - 0043A200
+Done (as ＯＫ。ＧＩＶＥ ＭＥ Ａ，(13)
+
+いま、ビビっときましたから。(14)
+Hex lines: 0043A200 - 0043A220
+Done (as ＭＯＭＥＮＴ。)(7)
+
+Step 6 --------
+
+An image of flames rising from the depths.
+
+Yes, if this is it...
+
+Let's go!
+
+深淵から吹きあがる炎のイメージ。(17)
+Hex lines: 0043A220 - 0043A240
+Done (as Ｉ ＳＥＥ ＦＬＡＭＥＳ ＲＩＳＥ)(17)
+
+そう、これなら・・・。(11)
+Hex lines: 0043A240 - 0043A250
+Done (as ＦＲＯＭ ＴＨＥ，)(9)
+
+行きますよ！(6)
+Hex lines: 0043A250 - 0043A260
+Done (as ＤＥＰＴＨＳ)(6)
+
+Step 7 --------
+
+Awesome!!!
+
+つえーーーーいぃ！(10)
+Hex lines: 0043A260 - 0043A270
+Done (as ＡＷＥＳＯＭＥ！！)(9)
+
+Step 8 --------
+
+Now it looks perfect!!
+
+The fire magic Flame is complete!
+
+I'm so wonderful...
+
+これで、ばっちり！！(11)
+Hex lines: 0043A280 - 0043A290
+Done (as ＰＥＲＦＥＣＴ！)(8)
+
+炎の魔法フレイム完成ですよ！(14)
+Hex lines: 0043A290 - 0043A2B0
+Done (as ＴＨＥ ＦＬＡＭＥ，)(10)
+
+あたしってば素敵ですよねぇ・・・。(17)
+Hex lines: 0043A2B0 - 0043A2D0
+Done (as ＳＰＥＬＬ ＩＳ ＤＯＮＥ。)(14)
+
+Step 9 --------
+
+If you have something to image,
+
+It's so easy to put together a spell.
+
+イメージするものがあれば、(14)
+Hex lines: 0043A2D0 - 0043A2F0
+Done (as ＩＴＳ ＥＡＳＹ ＴＯ，)(12)
+
+ちょちょいって魔法が組めるんだもの。(18)
+Hex lines: 0043A2F0 - 0043A310
+Done (as ＣＡＳＴ Ａ ＳＰＥＬＬ， ＯＮＣＥ)(18)
+
+Step 10 --------
+
+Big brother, don't look so displeased.
+
+お兄さん、嫌そうな顔しないのぉ。(17)
+Hex lines: 0043A320 - 0043A340
+Done (as ＹＯＵ ＫＮＯＷ ＨＯＷ。)(13)
+
+Step 11 --------
+
+Already translated as "I will write it,
+in your magic
+Book."
+
+Step 12 --------
+
+I can now use the fire magic "Flame."
+
+炎魔法『フレイム』が使えるようになった。(21)
+Hex lines: 0043A340 - 0043A360
+Done (as ＬＥＡＲＮＥＤ “ＦＬＡＭ”。)(15)
+
+Step 13 --------
+
+This is one step closer to becoming the world's greatest witch!
+
+これで、世界一の魔女に一歩前進！！(18)
+Hex lines: 0043A370 - 0043A390
+Done (as ＯＮＥ ＳＴＥＰ ＣＬＯＳＥＲ！！)(17)
+
+*==================================================================================================================*
+
+Conversation 26:
+
+Occurs after player finds the medicinal plant.
+
+Step 1 --------
+
+Vivi:
+
+Brother, Feel-san, that's a medicinal plant!
+
+お兄さん、フィールさん、(13)
+Hex lines: 0043B120 - 0043B140
+Done (as ＴＨＥ ＭＥＤＩＣＩＮＡＬ)(13)
+
+それは薬水草だよね！(10)
+Hex lines: 0043B140 - 0043B150
+Done (as ＨＥＲＢＳ！)(6)
+
+Step 2 --------
+
+Feel:
+
+Sorry to have kept you waiting.
+
+お待たせしました。(10)
+Hex lines: 0043B150 - 0043B160
+Done (as ＴＡＫＥ ＩＴ。)(8)
+
+Step 3 --------
+
+He handed Vivi the "Medicinal Water Herb."
+
+ヴィヴィに『薬水草』を手渡した。(17)
+Hex lines: 0043B170 - 0043B190
+Done (as ＧＡＶＥ ＶＩＶＩ “Ｍ。Ｈ”。)(16)
+
+Step 4 --------
+
+Thank you, Phil.
+
+Thank you too, brother!!
+
+I'm not neglecting it at all.
+
+フィールさん、ありがとうございます。(19)
+Hex lines: 0043B190 - 0043B1B0
+Done (as ＴＨＡＮＫ ＹＯＵ ＦＥＥＬ。)(15)
+
+お兄さん、も、ありがとう！！(14)
+Hex lines: 0043B1B0 - 0043B1D0
+Done (as ＴＨＡＮＫ ＹＯＵ，)(10)
+
+そんな、ないがしろになんてしてないって。(20)
+Hex lines: 0043B1D0 - 0043B200
+Done (as ＠ＰＬＹＥＲ。ＳＯ ＴＨＡＮＫＦＵＬ！)(19)
+
+Step 5 --------
+
+Feel:
+
+This seems like it would be a good medicine.
+
+これで、いい薬ができそうね。(15)
+Hex lines: 0043B200 - 0043B220
+Done (as ＰＯＷＥＲＦＵＬ ＨＥＲＢＳ。)(15)
+
+Step 6 --------
+
+Vivi:
+
+Thank you, Phil.
+
+With this, I can make a medicine that will heal you immensely.
+
+ありがとうございます、フィールさん。(19)
+Hex lines: 0043B220 - 0043B240
+Done (as ＷＩＴＨ ＴＨＩＳ Ｉ ＣＡＮ，)(16)
+
+これで、すっごい回復できる薬作っちゃいます。(22)
+Hex lines: 0043B240 - 0043B270
+Done (as ＭＡＫＥ Ａ ＧＯＯＤ ＭＥＤＩＣＩＮＥ。)(21)
+
+Step 7 --------
+
+Thank you both.
+
+I'll start making medicine right away.
+
+二人ともありがとうございました。(17)
+Hex lines: 0043B270 - 0043B290
+Done (as Ｉ ＷＩＬＬ ＳＴＡＲＴ ＯＮ，)(16)
+
+さっそく、薬作りに取り掛かるとしますねぇ。(21)
+Hex lines: 0043B290 - 0043B2C0
+Done (as ＩＴ ＲＩＧＨＴ ＡＷＡＹ。)(14)
+
+*==================================================================================================================*
+
+Conversation 27:
+
+Occurs the next day following convo 26.
+
+Step 1 --------
+
+Vivi:
+
+Brother, Feel, come on in.
+
+I was able to do it right away.
+
+Thanks to medicinal plants, a new medicine has been created!
+
+お兄さん、フィールさん、いらっしゃい。(20)
+Hex lines: 0043B2C0 - 0043B2F0
+Done (as ＦＥＥＬ，ＣＯＭＥ ＯＮ ＩＮ。Ｉ，)(18)
+
+早速できましたよ、(9)
+Hex lines: 0043B2F0 - 0043B300
+Done (as ＭＡＤＥ Ａ，)(7)
+
+薬水草のおかげで新しい薬出来ました！(18)
+Hex lines: 0043B300 - 0043B320
+Done (as ＮＥＷ ＨＥＡＬＴＨ ＰＯＴＩＯＮ。)(18)
+
+Step 2 --------
+
+Feel:
+
+Really.
+
+I'm glad I found the herb.
+
+ほんとに。(6)
+Hex lines: 0043B330
+Done (as ＧＬＡＤ，)(5)
+
+薬草を見つけてよかったわ。(13)
+Hex lines: 0043B330 - 0043B350
+Done (as ＴＯ ＨＥＡＲ ＩＴ。)(11)
+
+Step 3 --------
+
+Vivi:
+
+I owe it all to Phil and his brother.
+
+And this is the finished product!!
+
+フィールさんとお兄さんのおかげですよ。(20)
+Hex lines: 0043B350 - 0043B370
+Done (as Ｉ ＯＷＥ ＩＴ ＡＬＬ ＴＯ ＢＯＴＨ)(20)
+
+で、できあがりがこれです！！(14)
+Hex lines: 0043B380 - 0043B390
+Done (as ＯＦ ＹＯＵ ＦＯＲ ＩＴ！)(14)
+
+Step 4 --------
+
+Yay!
+
+It is a medium health potion!!
+
+じゃーん！(6)
+Hex lines: 0043B3A0
+Done (as ＩＴ ＩＳ，)(6)
+
+中回復薬です！！(8)
+Hex lines: 0043B3A0 - 0043B3B0
+Done (as ＣＡＬＬＥＤ Ａ)(8)
+
+Step 5 --------
+
+Yes, there!
+
+Don't call it a literal name!!
+
+はい、そこ！(7)
+Hex lines: 0043B3C0
+Done (as ＭＥＤＩＵＭ，)(7)
+
+そのままのネーミングとか言わない！！(18)
+Hex lines: 0043B3C0 - 0043B3F0
+Done (as ＨＥＡＬＴＨ ＰＯＴＩＯＮ！)(14)
+
+Step 6 --------
+
+Thank you both.
+
+I will give you the first completed item as a thank you.
+
+二人ともありがとうございました。(17)
+Hex lines: 0043B3F0 - 0043B410
+Done (as ＨＥＲＥ ＩＳ ＴＨＥ ＦＩＲＳＴ)(17)
+
+完成第一号を、お礼にどうぞ。(14)
+Hex lines: 0043B410 - 0043B430
+Done (as ＯＮＥ Ｉ ＭＡＤＥ。)(11)
+
+Step 7A --------
+
+I received the ``medium recovery medicine''.
+
+『中回復薬』を受け取った。(14)
+Hex lines: 0043B430 - 0043B440
+Done (as ＧＯＴ “Ｍ。ＰＴ”。)(11)
+
+Step 7B --------
+
+Since I can't carry all the items,
+
+the "Medium Recovery Potion"
+
+will be sent to my home delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 0043B450 - 0043B470
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『中回復薬』は、(8)
+Hex lines: 0043B470 - 0043B480
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 0043B480 - 0043B4A0
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 8 --------
+
+From now on, I'll be making them one after another.
+
+これから、じゃんじゃん作っていきますからね。(23)
+Hex lines: 0043B4B0 - 0043B4D0
+Done (as ＯＮ ＳＡＬＥ ＦＲＯＭ ＴＯＤＡＹ！)(19)
+
+Step 9 --------
+
+If you're in trouble, please come and buy some right away.
+
+困ったら、すぐに買いにきてくださいねぇ。(21)
+Hex lines: 0043B4E0 - 0043B500
+Done (as ＰＬＥＡＳＥ ＢＵＹ ＳＯＭＥ。)(16)
+
+*==================================================================================================================*
+
+Conversation 28:
+
+Step 1 --------
+
+Welcome, brother.
+
+I'm sorry to bother you so soon, but...
+
+お兄さん、いらっしゃい。(13)
+Hex lines: 0043B500 - 0043B520
+Done (as Ｉ ＮＥＥＤ ＹＯＵＲ，)(12)
+
+早速なんですが―――(10)
+Hex lines: 0043B520 - 0043B530
+Done (as ＨＥＬＰ。)(5)
+
+Step 2 --------
+
+But please don't be shy.
+
+It's definitely a good request.
+
+って、嫌がらないでよぉ。(13)
+Hex lines: 0043B530 - 0043B550
+Done (as ＩＴＳ Ａ ＧＯＯＤ，)(11)
+
+絶対、いい依頼なんだからぁ。(14)
+Hex lines: 0043B550 - 0043B570
+Done (as ＲＥＱＵＥＳＴ。)(8)
+
+Step 3 --------
+
+I would like you to find some nourishing herbs so that I can make a 
+
+medicine that has an even greater stamina recovery effect.
+
+さらに体力回復効果の高い薬を作りたいので、(22)
+Hex lines: 0043B570 - 0043B590
+Done (as Ｉ ＮＥＥＤ ＮＯＵＲＩＳＨＩＮＧ，)(18)
+
+滋養草を探してきて欲しいんですよ。(17)
+Hex lines: 0043B5A0 - 0043B5C0
+Done (as ＨＥＲＢＳ， ＳＯ ＴＨＡＴ Ｉ)(16)
+
+Step 4 --------
+
+No, no, no, it's more effective than medicinal herbs.
+
+It's a medicinal herb called a nourishing herb.
+
+いやいやいや、薬水草より効果の高い、(19)
+Hex lines: 0043B5C0 - 0043B5E0
+Done (as ＣＡＮ ＭＡＫＥ Ａ ＳＴＲＯＮＧＥＲ)(19)
+
+滋養草っていう薬草ですよぉ。(14)
+Hex lines: 0043B5E0 - 0043B600
+Done (as ＨＥＡＬＴＨ ＰＯＴＩＯＮ。)(14)
+
+Step 5 --------
+
+With this, more than the current medicines,
+
+I think I can recover more strength.
+
+これがあれば、今ある薬より、(14)
+Hex lines: 0043B600 - 0043B620
+Done (as ＳＨＯＵＬＤ ＲＥＣＯＶＥＲ，)(14)
+
+もっと体力を回復出来そうなんですよ。(18)
+Hex lines: 0043B620 - 0043B640
+Done (as ＭＯＲＥ ＳＴＲＥＮＧＴＨ。)(14)
+
+Step 6 --------
+
+Please be sure to find it.
+
+I'm preparing the mixture and waiting.
+
+是非とも見つけてきて下さい。(15)
+Hex lines: 0043B640 - 0043B660
+Done (as ＰＬＥＡＳＥ ＢＥ ＳＵＲＥ，)(15)
+
+調合の準備して待ってますからねぇ(16)
+Hex lines: 0043B660 - 0043B680
+Done (as ＴＯ ＦＩＮＤ ＩＴ。)(11)
+
+Step 7 --------
+
+Please be sure to find it.
+
+I'm sure they'll make an amazing medicine.
+
+絶対見つけてきてくださいよぉ。(16)
+Hex lines: 0043B680 - 0043B6A0
+Done (as ＩＭ ＳＵＲＥ ＩＴ ＷＩＬＬ，)(16)
+
+きっと、すっごい薬つくりますから。(17)
+Hex lines: 0043B6A0 - 0043B6C0
+Done (as ＢＥ ＡＭＡＺＩＮＧ。)(11)
+
+Step 8 --------
+
+I'm sure it will be beneficial 
+
+for you too. Don't forget to look for it.
+
+お兄さんにだって、(10)
+Hex lines: 0043B6D0 - 0043B6E0
+Done (as ＩＭ ＳＵＲＥ ＩＴ)(10)
+
+きっと有益になると思いますよ。(15)
+Hex lines: 0043B6E0 - 0043B700
+Done (as ＷＩＬＬ ＢＥＮＥＦＩＴ，)(13)
+
+忘れないで探してきて下さいねぇ。(16)
+Hex lines: 0043B700 - 0043B720
+Done (as ＹＯＵ ＡＳ ＷＥＬＬ。)(12)
+
+Step 9 --------
+
+Accepted the quest "Nourishing Herbs."
+
+クエスト『滋養草』を引き受けた。(17)
+Hex lines: 0043B720 - 0043B740
+Done (as ＡＣＣＥＰＴＥＤ “Ｎ。Ｈ”。)(15)
+
+*==================================================================================================================*
+
+Conversation 29:
+
+Occurs once player returns with nourishing herbs.
+
+Step 1 --------
+
+Welcome, brother.
+
+お兄さん、いらっしゃい。(13)
+Hex lines: 0043B8A0 - 0043B8B0
+Done (as ＨＥＬＬＯ ＠ＰＬＹＥＲ。)(13)
+
+Step 2 --------
+
+Did you find it!? Nourishing herb!!
+
+見つけてくれたんですか！？(14)
+Hex lines: 0043B8C0 - 0043B8D0
+Done (as ＹＯＵ ＦＯＵＮＤ ＴＨＥ，)(14)
+
+滋養草！！(5)
+Hex lines: 0043B8D0 - 0043B8E0
+Done (as ＨＥＲＢＳ)(5)
+
+Step 3 --------
+
+Now that's what I'd expect from my big brother.
+
+A huge success as expected!!
+
+もう、さすがお兄さん。(12)
+Hex lines: 0043B8E0 - 0043B8F0
+Done (as ＡＳ ＥＸＰＥＣＴＥＤ，)(12)
+
+あたしの期待通りの大活躍！！(14)
+Hex lines: 0043B900 - 0043B910
+Done (as Ａ ＢＩＧ ＳＵＣＣＥＳＳ！)(14)
+
+Step 4 --------
+
+He handed Vivi the "Nourishing Grass."
+
+ヴィヴィに『滋養草』を手渡した。(17)
+Hex lines: 0043B920 - 0043B930
+Done (as ＧＡＶＥ ＶＩＶＩ “Ｎ。Ｈ”。)(16)
+
+Step 5 --------
+
+Hmm, this is a nutritious herb.
+
+Thank you, brother.
+
+ふーむ、これが滋養草ね。(13)
+Hex lines: 0043B940 - 0043B950
+Done (as ＴＨＡＮＫ ＹＯＵ，)(10)
+
+お兄さん、ありがとう。(11)
+Hex lines: 0043B950 - 0043B970
+Done (as ＠ＰＬＹＥＲ。)(7)
+
+Step 6 --------
+
+Ah, I can already imagine the mixture.
+
+I had the mixture perfectly prepared and waiting.
+
+I'll give you some good medicine.
+
+ああ、もう、調合のイメージが湧いてきたわぁ。(23)
+Hex lines: 0043B970 - 0043B9A0
+Done (as Ｉ ＨＡＤ ＳＯＭＥ ＩＤＥＡＳ。ＳＨＯＵＬＤ)(23)
+
+完璧に、調合の準備して待ってたんだから。(20)
+Hex lines: 0043B9A0 - 0043B9C0
+Done (as ＭＡＫＥ ＦＯＲ ＳＯＭＥ ＧＯＯＤ，)(19)
+
+いいお薬にしてあげるわよぉ。(14)
+Hex lines: 0043B9D0 - 0043B9E0
+Done (as ＭＥＤＩＣＩＮＥ。)(9)
+
+Step 7 --------
+
+I'm going to start making a new medicine now.
+
+It should be ready by tomorrow, so be sure to stop by the store again.
+
+今から、新しい薬作りに取り掛かるから。(20)
+Hex lines: 0043B9F0 - 0043BA10
+Done (as ＩＬＬ ＳＴＡＲＴ ＯＮ ＩＴ ＮＯＷ。)(20)
+
+明日までにはできてるはず、(13)
+Hex lines: 0043BA10 - 0043BA30
+Done (as ＢＥ ＲＥＡＤＹ ＢＹ，)(12)
+
+また必ず店に立ち寄ってね。(13)
+Hex lines: 0043BA30 - 0043BA40
+Done (as ＴＯＭＯＲＲＯＷ。)(9)
+
+Step 8 --------
+
+Don't forget to come.
+
+I'll give you the finished medicine properly!!
+
+忘れずにきてよね。(10)
+Hex lines: 0043BA50 - 0043BA60
+Done (as ＤＯＮＴ，)(5)
+
+ちゃんと、完成した薬渡すから！！(16)
+Hex lines: 0043BA60 - 0043BA80
+Done (as ＦＯＲＧＥＴ ＴＯ ＣＯＭＥ！)(15)
+
+Step 9 --------
+
+Definitely.
+
+Awesome, I'll finish making the recovery potion!!
+
+必ずだよ。(5)
+Hex lines: 0043BA80 - 0043BA90
+Done (as ＩＬＬ，)(4)
+
+すごい、回復薬完成させておくからぁ！！(19)
+Hex lines: 0043BA90 - 0043BAB0
+Done (as ＦＩＮＩＳＨ ＭＡＫＩＮＧ ＩＴ！)(17)
+
+*==================================================================================================================*
+
+Conversation 30:
+
+Occurs the day following convo 29.
+
+Step 1 --------
+
+Already translated as "Hello -player name-."
+
+Step 2 --------
+
+The new medicine is here as promised.
+
+新しい薬、約束どおりできてるよ。(17)
+Hex lines: 0043BAB0 - 0043BAD0
+Done (as ＰＯＴＩＯＮ ＩＳ ＤＯＮＥ。)(15)
+
+Step 3 --------
+
+Huh?
+
+How effective is it?
+
+え？(3)
+Hex lines: 0043BAE0
+Done (as ＨＯＷ)(3)
+
+効果のほどはって？？(10)
+Hex lines: 0043BAE0 - 0043BAF0
+Done (as ＥＦＦＥＣＴＩＶＥ？)(10)
+
+Step 4 --------
+
+Don't worry, the nourishing herbs were extremely effective.
+
+Who did you try it on?
+
+Well, it has to be me.
+
+大丈夫、滋養草の効果はばっちりだったよ。(21)
+Hex lines: 0043BAF0 - 0043BB20
+Done (as ＩＴＳ ＶＥＲＹ ＥＦＦＥＣＴＩＶＥ。Ｉ，)(21)
+
+誰に試したのかって？(10)
+Hex lines: 0043BB20 - 0043BB30
+Done (as ＴＥＳＴＥＤ ＩＴ，)(10)
+
+そりゃ、あたしに決まってるじゃない。(18)
+Hex lines: 0043BB30 - 0043BB50
+Done (as ＯＮ ＭＹＳＥＬＦ。)(10)
+
+Step 5 --------
+
+I stayed up all night making medicine, and I recovered in one go.
+
+My recovery power was incredible.
+
+この徹夜で薬作った、あたしが一発で元気回復。(23)
+Hex lines: 0043BB60 - 0043BB90
+Done (as Ｉ ＳＴＡＹＥＤ ＵＰ ＡＬＬ ＮＩＧＨＴ，)(22)
+
+もう、ものすごい回復力だったわよ。(17)
+Hex lines: 0043BB90 - 0043BBB0
+Done (as ＭＡＫＩＮＧ ＩＴ。)(10)
+
+Step 6 --------
+
+Would you like to try it?
+
+But I'm not sure what to do...
+
+飲んでみたい？(8)
+Hex lines: 0043BBB0 - 0043BBC0
+Done (as ＬＩＫＥ ＴＯ，)(8)
+
+でも、どうしようかなぁ～。(13)
+Hex lines: 0043BBC0 - 0043BBE0
+Done (as ＴＲＹ ＳＯＭＥ？)(9)
+
+Step 7 --------
+
+...Just kidding.
+
+・・・なんてねっ。(10)
+Hex lines: 0043BBE0 - 0043BBF0
+Done (as ＮＥＶＥＲＭＩＮＤ。)(10)
+
+Step 8 --------
+
+As a special thank you to my brother,
+
+I'll give you one of these healing potions.
+
+It's called the Great Recovery Potion!
+
+お兄さんには、特別にお礼として、(17)
+Hex lines: 0043BBF0 - 0043BC10
+Done (as ＡＳ Ａ ＧＩＦＴ ＹＯＵ ＣＡＮ)(17)
+
+この回復薬を一本あげるね。(13)
+Hex lines: 0043BC10 - 0043BC30
+Done (as ＨＡＶＥ ＯＮＥ ＴＨＡＴ)(13)
+
+その名も大回復薬！！(10)
+Hex lines: 0043BC30 - 0043BC40
+Done (as Ｉ ＭＡＤＥ。)(7)
+
+Step 9A --------
+
+I received the 『Great Recovery Potion』.
+
+『大回復薬』を受け取った。(14)
+Hex lines: 0043BC50 - 0043BC60
+Done (as ＧＯＴ “Ｌ。ＰＴ”。)(11)
+
+Step 9B --------
+
+Since I can't carry all the items,
+
+the "Super Healing Potion"
+
+will be sent to my home delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 0043BC70 - 0043BC80
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『大回復薬』は、(8)
+Hex lines: 0043BC80 - 0043BC90
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 0043BCA0 - 0043BCC0
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 10 --------
+
+That's why.
+
+Normally I would laugh!!
+
+だーかーらー。(8)
+Hex lines: 0043BCC0 - 0043BCD0
+Done (as ＩＴＳ，)(4)
+
+普通って笑うなぁ！！(10)
+Hex lines: 0043BCD0 - 0043BCE0
+Done (as ＦＵＮＮＹ。)(6)
+
+Step 11 --------
+
+The name may be ordinary, but the effect is enormous.
+
+I was really hoping to give it a discount for you, but...
+
+名前は普通でも、効果は絶大なんだからね。(21)
+Hex lines: 0043BCF0 - 0043BD10
+Done (as Ｉ ＷＡＳ ＲＥＡＬＬＹ ＨＯＰＩＮＧ，)(20)
+
+せっかくお兄さんには(10)
+Hex lines: 0043BD10 - 0043BD30
+Done (as ＴＯ ＧＩＶＥ Ａ，)(10)
+
+安くしてあげようと思ったのにぃぃ～。(18)
+Hex lines: 0043BD30 - 0043BD50
+Done (as ＤＩＳＣＯＵＮＴ ＢＵＴ ＣＡＮＴ。)(18)
+
+Step 12 --------
+
+Boo.
+
+Just like everyone else, buy it for the listed price.
+
+ぶぅ～だ。(6)
+Hex lines: 0043BD50 - 0043BD60
+Done (as ＳＯ ＢＥ，)(6)
+
+みんなと同じで、金額どおりに買ってよね。(20)
+Hex lines: 0043BD60 - 0043BD80
+Done (as ＴＨＥ ＬＩＳＴＥＤ ＰＲＩＣＥ。)(17)
+
+*==================================================================================================================*
+
+Conversation 31:
+
+Occurs following Claire convo 18.
+
+Step 1 --------
+
+The investigator's brother.
+
+What happened today?
+
+調査員のお兄さん。(10)
+Hex lines: 00437480 - 00437490
+Done (as ＨＥＹ。ＨＯＷ，)(8)
+
+今日はどうかしたんですか？(13)
+Hex lines: 00437490 - 004374A0
+Done (as ＡＲＥ ＹＯＵ？)(8)
+
+Step 2 --------
+
+He has a difficult look on his face.
+
+難しい顔してますよ。(11)
+Hex lines: 004374B0 - 004374C0
+Done (as ＹＯＵ ＯＫ？)(7)
+
+Step 3 --------
+
+The sacred beast's magatama?
+
+Hmm...
+
+聖獣の勾玉？(7)
+Hex lines: 004374C0 - 004374D0
+Done (as ＳＡＣＲＥＤ，)(7)
+
+はて・・・？(6)
+Hex lines: 004374D0 - 004374E0
+Done (as ＢＥＡＳＴ？)(6)
+
+Step 4 --------
+
+Is the sacred beast a unicorn?
+
+聖獣ってユニコーンのことですかね・・・？(21)
+Hex lines: 004374E0 - 00437500
+Done (as ＩＳ ＩＴ ＦＲＯＭ Ａ ＵＮＩＣＯＲＮ？)(21)
+
+Step 5 --------
+
+Then...
+
+I have one! Here it is!
+
+それなら・・・。(9)
+Hex lines: 00437510 - 00437520
+Done (as Ｉ ＨＡＰＰＥＮ，)(9)
+
+あたし、持ってるんですよね！！(15) 
+Hex lines: 00437520 - 00437530
+Done (as ＴＯ ＨＡＶＥ ＯＮＥ，)(12)
+
+ほらここに！(6)
+Hex lines: 00437540
+Done (as ＨＥＲＥ！)(5)
+
+Step 6 --------
+
+What?!
+
+I'm really disappointed.
+
+I wonder why...
+
+えええ？！(6)
+Hex lines: 00437550
+Done (as ＷＨＡＴ？)(5)
+
+なんか、すごいガッカリされてるのは、(18)
+Hex lines: 00437550 - 00437570
+Done (as ＹＯＵＲ ＤＩＳＡＰＰＯＩＮＴＥＤ？)(18)
+
+なんでかなぁ～。(8)
+Hex lines: 00437580 - 00437590
+Done (as ＷＨＹ？)(4)
+
+Step 7 --------
+
+By the way, it's not mine.
+
+This is something my grandmother got a long time ago.
+
+ちなみに、あたしのではないですから。(19)
+Hex lines: 00437590 - 004375B0
+Done (as ＩＴＳ ＳＯＭＥＴＨＩＮＧ ＭＹ，)(17)
+
+これは、おばあちゃんが、(12)
+Hex lines: 004375B0 - 004375D0
+Done (as ＧＲＡＮＤＭＯＴＨＥＲ，)(12)
+
+昔に手に入れた物らしいです。(14)
+Hex lines: 004375D0 - 004375E0
+Done (as ＧＯＴ ＬＯＮＧ ＡＧＯ。)(13)
+
+Step 8 --------
+
+When I set out on my journey to learn magic,
+
+my grandmother gave me this as a good luck charm.
+
+魔法の修行の旅に出る時、(13)
+Hex lines: 004375F0 - 00437600
+Done (as ＳＨＥ ＧＡＶＥ ＩＴ，)(12)
+
+おばあちゃんがお守りに持たせてくれたんですよね。(24)
+Hex lines: 00437600 - 00437630
+Done (as ＴＯ ＭＥ， ＴＯ ＧＩＶＥ ＭＥ ＬＵＣＫ。)(23)
+
+Step 9 --------
+
+Apparently it's a magatama that wards off evil spirits...
+
+何でも、魔をはらう勾玉とかで・・・。(19)
+Hex lines: 00437640 - 00437660
+Done (as ＷＡＲＤＳ ＡＧＡＩＮＳＴ ＥＶＩＬ。)(19)
+
+Step 10 --------
+
+Is it necessary...?
+
+必要なんですか・・・？(12)
+Hex lines: 00437660 - 00437670
+Done (as ＹＯＵ ＮＥＥＤ ＩＴ？)(12)
+
+Step 11 --------
+
+Since it is a request from the investigator himself, yes, please.
+
+他ならぬ調査員さんのお願いですから、(19)
+Hex lines: 00437680 - 004376A0
+Done (as ＳＩＮＣＥ ＩＴＳ ＹＯＵ， ＹＥＳ)(18)
+
+はい、どうぞ。(7)
+Hex lines: 004376A0 - 004376B0
+Done (as ＰＬＥＡＳＥ。)(7)
+
+Step 12 --------
+
+I received the Unicorn Magatama.
+
+『一角獣の勾玉』を受け取った。(16)
+Hex lines: 004376B0 - 004376D0
+Done (as ＧＯＴ “ＵＮＩ。ＭＧ”。)(13)
+
+Step 13 --------
+
+Please don't break it...
+
+壊さないでくださいよ・・・。(15)
+Hex lines: 004376E0 - 004376F0
+Done (as ＤＯＮＴ ＢＲＥＡＫ ＩＴ。。)(15)
+
+*==================================================================================================================*
+
+Conversation 32:
+
+Step 1 --------
+
+Brother, brother, listen to me.
+
+I just can't do it anymore.
+
+お兄さん、お兄さん、聞いて下さいよ。(19)
+Hex lines: 0043A390 - 0043A3B0
+Done (as Ｉ ＪＵＳＴ ＣＡＮＴ ＤＯ ＩＴ，)(18)
+
+もう、まったく出来なくて。(13)
+Hex lines: 0043A3B0 - 0043A3D0
+Done (as ＡＮＹＭＯＲＥ。)(8)
+
+Step 2 --------
+
+What are you talking about? Of course,
+
+Of course it's magical training.
+
+なんの話って、それはもちろん、(16)
+Hex lines: 0043A3D0 - 0043A3F0
+Done (as ＩＭ ＴＡＬＫＩＮＧ ＡＢＯＵＴ)(16)
+
+魔法の修行に決まってるじゃないですか。(19)
+Hex lines: 0043A3F0 - 0043A420
+Done (as ＭＡＧＩＣＡＬ ＴＲＡＩＮＩＮＧ。)(17)
+
+Step 3 --------
+
+I've finally reached the final task in my magical training, 
+
+but I still don't understand it at all.
+
+ようやく、魔法の修行の最後の課題まで、(20) 
+Hex lines: 0043A420 - 0043A440
+Done (as ＩＶＥ ＲＥＡＣＨＥＤ ＴＨＥ ＬＡＳＴ)(20)
+
+たどり着いたって言うのに、(13)
+Hex lines: 0043A440 - 0043A460
+Done (as ＴＡＳＫ， ＢＵＴ Ｉ，)(12)
+
+まったくもって分からないんですよ。(17)
+Hex lines: 0043A460 - 0043A480
+Done (as ＤＯＮＴ ＵＮＤＥＲＳＴＡＮＤ。)(16)
+
+Step 4 --------
+
+What kind of challenge is it?
+
+In fact, it's holy magic.
+
+It was so vague that I couldn't picture it at all.
+
+どんな課題かっていうと、(13)
+Hex lines: 0043A480 - 0043A4A0
+Done (as ＩＴＳ ＦＯＲ Ａ，)(10)
+
+実は、聖魔法なんですよ。(12)
+Hex lines: 0043A4A0 - 0043A4B0
+Done (as ＨＯＬＹ ＳＰＥＬＬ，)(11)
+
+漠然としすぎてて、まったくイメージ湧かなくって。(24)
+Hex lines: 0043A4C0 - 0043A4E0
+Done (as ＢＵＴ Ｉ ＣＡＮＴ ＰＩＣＴＵＲＥ ＩＴ。)(22)
+
+Step 5 --------
+
+Brother, can I ask you a favor?
+
+お兄さん、依頼してもいいですか？(17)
+Hex lines: 0043A4F0 - 0043A510
+Done (as Ａ ＦＡＶＯＲ ＴＯ ＡＳＫ。)(15)
+
+Step 6 --------
+
+What is it?
+
+What about that resigned look on your face?
+
+Well, I'll tell you.
+
+なんですかぁ～。(9)
+Hex lines: 0043A510 - 0043A520
+Done (as ＤＯＮＴ ＧＩＶＥ)(9)
+
+その諦めたような顔は？(11)
+Hex lines: 0043A520 - 0043A530
+Done (as ＭＥ ＴＨＡＴ，)(8)
+
+じゃあ、言いますよ～。(11)
+Hex lines: 0043A540 - 0043A550
+Done (as ＬＯＯＫ。)(5)
+
+Step 7 --------
+
+An opal ring that holds holy power. I think that if you 
+
+have this, your vague image will become solidified.
+
+聖なる力が封じ込められたオパールの指輪。(21)
+Hex lines: 0043A550 - 0043A580
+Done (as ＩＦ Ｉ ＨＡＤ Ａ ＯＰＡＬ ＲＩＮＧ)(20)
+
+これさえあれば、漠然としてるイメージが、(20)
+Hex lines: 0043A580 - 0043A5A0
+Done (as ＩＴＳ ＨＯＬＹ ＰＯＷＥＲ ＷＯＵＬＤ)(20)
+
+固まると思うんですよ。(11)
+Hex lines: 0043A5B0 - 0043A5C0
+Done (as ＨＥＬＰ ＭＥ。)(8)
+
+Step 8 --------
+
+Please, big brother!!
+
+Is there any way to get it in the labyrinth?
+
+If I can do this, my training will be complete!
+
+お願い、お兄さん！！(11)
+Hex lines: 0043A5C0 - 0043A5D0
+Done (as ＡＮＤ Ｉ ＣＯＵＬＤ)(11)
+
+なんとか迷宮で手に入らないかな？(16)
+Hex lines: 0043A5D0 - 0043A5F0
+Done (as ＣＯＭＰＬＥＴＥ ＭＹ，)(12)
+
+これさえ出来れば、無事修行もお終いなの！！(21)
+Hex lines: 0043A600 - 0043A620
+Done (as ＴＲＡＩＮＩＮＧ！)(9)
+
+Step 9 --------
+
+Find it somehow!!
+
+なんとか見つけてきてぇ！！(14)
+Hex lines: 0043A620 - 0043A640
+Done (as ＰＬＥＡＳＥ ＧＥＴ ＩＴ！)(14)
+
+Step 10 --------
+
+Accepted the quest "Opal Ring".
+
+クエスト『オパールの指輪』を引き受けた。(21)
+Hex lines: 0043A640 - 0043A670
+Done (as ＡＣＣＥＰＴＥＤ “ＯＰＡＬ。Ｒ”。)(18)
+
+*==================================================================================================================*
+
+Conversation 33:
+
+Occurs after getting a opal ring.
+
+Step 1 --------
+
+Brother, brother, could it be?!
+
+I knew it! You're amazing!
+
+お兄さん、お兄さん、もしかして！(17)
+Hex lines: 0043A8E0 - 0043A900
+Done (as Ｉ ＫＮＥＷ ＩＴ， ＹＯＵＲ)(15)
+
+やっぱり、さっすが、すっごいね。(16)
+Hex lines: 0043A900 - 0043A920
+Done (as ＡＭＡＺＩＮＧ！)(8)
+
+Step 2 --------
+
+He handed Vivi the Opal Ring.
+
+ヴィヴィに『オパールの指輪』を手渡した。(21)
+Hex lines: 0043A920 - 0043A950
+Done (as ＧＡＶＥ ＶＩＶＩ “ＯＰＡＬ。Ｒ”。)(19)
+
+Step 3 --------
+
+Thank you.
+
+Hmm, so this is a ring that contains holy power.
+
+An opal ring...
+
+ありがとうです～。(10)
+Hex lines: 0043A950 - 0043A960
+Done (as ＡＮ ＯＰＡＬ，)(8)
+
+ふーん、これが、聖なる力が封じ込められた指輪、(23)
+Hex lines: 0043A960 - 0043A990
+Done (as ＲＩＮＧ ＴＨＡＴ ＣＯＮＴＡＩＮＳ ＨＯＬＹ)(23)
+
+オパールの指輪かぁ・・・。(13)
+Hex lines: 0043A990 - 0043A9B0
+Done (as ＰＯＷＥＲ。。。)(8)
+
+Step 4 --------
+
+Now, focus on the image of magic...
+
+The image of the sacred ring, right...?
+
+これで、魔法のイメージを集中して・・・。(21)
+Hex lines: 0043A9B0 - 0043A9D0
+Done (as ＮＯＷ ＴＯ ＦＯＣＵＳ ＯＮ ＴＨＥ，)(20)
+
+聖なる指輪のイメージよねぇ・・・。(17)
+Hex lines: 0043A9D0 - 0043A9F0
+Done (as ＩＭＡＧＥ ＯＦ Ａ ＳＰＥＬＬ。)(17)
+
+Step 5 --------
+
+This image!!
+
+このイメージで！！(10)
+Hex lines: 0043AA00 - 0043AA10
+Done (as Ｉ ＨＡＶＥ ＩＴ！)(10)
+
+Step 6 --------
+
+This is it!
+
+これよ！(5)
+Hex lines: 0043AA10 - 0043AA20
+Done (as ＡＨＡ！)(4)
+
+Step 7 --------
+
+Holy Magic Holly Ring!
+
+聖なる魔法ホリーリング！(13)
+Hex lines: 0043AA20 - 0043AA40
+Done (as ＨＯＬＹ ＲＩＮＧ！)(10)
+
+Step 8 --------
+
+With this, my magical training is...complete for now.
+
+Finally, I can concentrate on making medicine.
+
+Thank you, brother, for all your help so far.
+
+これで魔法の修行も・・・一応は終わり。(20)
+Hex lines: 0043AA40 - 0043AA60
+Done (as ＭＹ ＭＡＧＩＣ ＴＲＡＩＮＩＮＧ ＩＳ)(20)
+
+やっと、薬作りに集中できるよ。(15)
+Hex lines: 0043AA60 - 0043AA80
+Done (as ＣＯＭＰＬＥＴＥ。Ｉ ＣＡＮ，)(15)
+
+お兄さん、今まで助けてくれて、ありがとう。(21)
+Hex lines: 0043AA80 - 0043AAB0
+Done (as ＦＯＣＵＳ ＯＮ ＭＥＤＩＣＩＮＥ。)(18)
+
+Step 9 --------
+
+Thank you, thank you.
+
+I'll write how to imagine it in your magic book too.
+
+お礼、お礼。(7)
+Hex lines: 0043AAB0 - 0043AAC0
+Done (as Ｉ ＷＩＬＬ，)(7)
+
+お兄さんの魔法の本にもイメージの仕方を、(20)
+Hex lines: 0043AAC0 - 0043AAE0
+Done (as ＷＲＩＴＥ ＩＴ ＩＮ ＹＯＵＲ，)(17)
+
+書いてあげますからねぇ。(12)
+Hex lines: 0043AAF0 - 0043AB00
+Done (as ＭＡＧＩＣ ＢＯＯＫ。)(11)
+
+Step 10 --------
+
+I can now use the holy magic "Holy Ring."
+
+聖魔法『ホリーリング』が使えるようになった。(23)
+Hex lines: 0043AB00 - 0043AB30
+Done (as ＬＥＡＲＮＥＤ “ＨＯＬＹ。Ｒ”。)(17)
+
+Step 11 --------
+
+If my brother hadn't been there,
+my magic training might never have ended.
+
+お兄さんがいなかったら、(13)
+Hex lines: 0043AB30 - 0043AB50
+Done (as ＷＩＴＨＯＵＴ ＹＯＵ，)(12)
+
+魔法の修行、いつまで経っても終わらなかったかも。(24)
+Hex lines: 0043AB50 - 0043AB80
+Done (as ＩＤ ＳＴＩＬＬ ＢＥ ＩＮ ＴＲＡＩＮＩＮＧ。)(24)
+
+Step 12 --------
+
+It's all thanks to you, big brother. I'm so grateful.
+
+ホント、お兄さんのおかげ。(14) 
+Hex lines: 0043AB80 - 0043ABA0
+Done (as ＩＭ ＳＯ ＧＲＡＴＥＦＵＬ)(14)
+
+感謝、感謝ですよぉ。(10)
+Hex lines: 0043ABA0 - 0043ABB0
+Done (as ＴＯ ＹＯＵ。)(7)
+
+Step 13 --------
+
+Now that my training is over,
+
+I could go back to the lost forest...
+
+これで、いったん修行も終わりだから、(19)
+Hex lines: 0043ABB0 - 0043ABE0
+Done (as ＮＯＷ Ｉ ＣＯＵＬＤ ＧＯ ＢＡＣＫ)(19)
+
+迷いの森に帰ってもいいんだけど・・・。(19)
+Hex lines: 0043ABE0 - 0043AC00
+Done (as ＴＯ ＴＨＥ ＬＯＳＴ ＦＯＲＥＳＴ。)(19)
+
+Step 14 --------
+
+I'm starting to really enjoy making medicine,
+
+so maybe I'll keep making it in this town a little longer~.
+
+薬作りが楽しくなってきちゃったから、(19)
+Hex lines: 0043AC00 - 0043AC30
+Done (as ＢＵＴ Ｉ ＲＥＡＬＬＹ ＥＮＪＯＹ，)(19)
+
+もう少し、この町で薬作り続けようかな～。(20)
+Hex lines: 0043AC30 - 0043AC50
+Done (as ＭＡＫＩＮＧ ＭＥＤＩＣＩＮＥ。)(16)
+
+Step 15 --------
+
+Besides, you need my medicine too, right?
+
+それに、お兄さんも私の薬が必要でしょ？(20)
+Hex lines: 0043AC50 - 0043AC80
+Done (as ＹＯＵ ＮＥＥＤ ＩＴ ＲＩＧＨＴ？)(18)
+
+Step 16 --------
+
+Why the cold shoulder?
+
+なんで、そんなそっけない顔なんですか～。(21)
+Hex lines: 0043AC80 - 0043ACB0
+Done (as ＷＨＹ ＴＨＥ ＣＯＬＤ ＬＯＯＫ？)(18)
+
+*==================================================================================================================*
+
+Conversation 34:
+
+Occurs the following day after convo 33.
+
+Step 1 --------
+
+Ah, big brother, big brother!!
+
+I might be a genius!!
+
+あ、お兄さん、お兄さん！！(14)
+Hex lines: 00437CF0 - 00437D10
+Done (as ＡＨ ＠ＰＬＹＥＲ。Ｉ，)(12)
+
+あたしってば天才かも知れない！！(16)
+Hex lines: 00437D10 - 00437D30
+Done (as ＭＡＹ ＢＥ Ａ ＧＥＮＩＵＳ！)(16)
+
+Step 2 --------
+
+We've developed yet another new product. It's an 
+
+amazing healing potion that can recover more than Magic 
+
+Nectar!!
+
+またまた新しい商品を開発したんです。(19)
+Hex lines: 00437D30 - 00437D50
+Done (as ＩＶＥ ＭＡＤＥ Ａ ＰＯＴＩＯＮ，)(18)
+
+マジックネクターよりも、回復出来る、(18)
+Hex lines:  00437D50 - 00437D80
+Done (as ＴＨＡＴ ＲＥＣＯＶＥＲＳ ＥＶＥＮ)(18)
+
+すっごい、回復薬なんですよ！！(15)
+Hex lines: 00437D80 - 00437DA0
+Done (as ＭＯＲＥ ＭＡＧＩＣ！)(11)
+
+Step 3 --------
+
+Wouldn't it be great to be able to fight without worrying about MP? Isn't that right?
+
+ＭＰを気にせず戦えるって素敵じゃないですか？(23)
+Hex lines: 00437DA0 - 00437DD0
+Done (as ＮＯ ＮＥＥＤ ＴＯ ＷＯＲＲＹ ＡＢＯＵＴ，)(23)
+
+そうじゃないですか？？(11)
+Hex lines: 00437DD0 - 00437DE0
+Done (as ＭＰ ＡＮＹＭＯＲＥ。)(11)
+
+Step 4 --------
+
+When your healing potions run out.
+
+When you can no longer use healing magic.
+
+A fantastic item that restores tons of MP!!
+
+回復薬が切れたとき。(11)
+Hex lines: 00437DE0 - 00437E00
+Done (as Ａ ＩＴＥＭ ＴＨＡＴ)(11)
+
+回復魔法が使えなくなったとき。(15)
+Hex lines: 00437E00 - 00437E10
+Done (as ＲＥＳＴＯＲＥＳ ＴＯＮＳ，)(14)
+
+ＭＰをすっごく回復出来る素敵アイテム！！(20)
+Hex lines: 00437E20 - 00437E40
+Done (as ＯＦ ＭＰ！！)(7)
+
+Step 5 --------
+
+Don't you want it?
+
+No, I'm sure she'll need my healing potion to become the best witch in the world!!
+
+欲しくないですかぁ？(11)
+Hex lines: 00437E40 - 00437E60
+Done (as ＹＯＵ ＷＩＬＬ，)(9)
+
+いえ、きっと、この世界一になる魔女の、(19) 
+Hex lines: 00437E60 - 00437E80
+Done (as ＤＥＦＩＮＩＴＥＬＹ ＮＥＥＤ ＭＹ，)(19)
+
+あたしの回復薬が必要になります！！(17)
+Hex lines: 00437E80 - 00437EA0
+Done (as ＮＥＷ ＭＡＧＩＣ ＰＯＴＩＯＮ。)(17)
+
+Step 6 --------
+
+Every time I use this,
+I think of my brother's face,
+and I feel grateful to him!!
+
+これを使うたびに、あたしに感謝する、(19)
+Hex lines: 00437EB0 - 00437ED0
+Done (as ＡＰＰＲＥＣＩＡＴＥ ＭＹ ＷＯＲＫ，)(19)
+
+お兄さんの顔が思い浮かびます！！(16)
+Hex lines: 00437ED0 - 00437EF0
+Done (as ＷＨＥＮ ＹＯＵ ＵＳＥ ＩＴ！)(16)
+
+Step 7 --------
+
+Wait, is that going too far? But still, we need a way to recover!!
+
+って、それは言いすぎですかね？、(17) 
+Hex lines: 00437EF0 - 00437F10
+Done (as ＴＨＡＴ ＭＡＹ ＢＥ ＧＯＩＮＧ)(17)
+
+でもでも、回復出来る手段は必要です！！(19)
+Hex lines: 00437F10 - 00437F30
+Done (as Ａ ＢＩＴ ＴＯＯ ＦＡＲ。。。)(16)
+
+Step 8 --------
+
+What do you think??
+
+どうですか？？(8)
+Hex lines: 00437F40 - 00437F50
+Done (as ＲＩＧＨＴ？)(6)
+
+Step 9 --------
+
+A recovery medicine for emergencies.
+
+I think it's better not to forget...
+
+いざという時の回復薬。(12)
+Hex lines: 00437F50 - 00437F60
+Done (as ＩＴＳ ＢＥＳＴ ＦＯＲ)(12)
+
+忘れない方がいいと思うなぁ・・・。(17)
+Hex lines: 00437F70 - 00437F90
+Done (as ＥＭＥＲＧＥＮＣＩＥＳ。)(12)
+
+Step 10 --------
+
+Now, new release!!
+
+Please buy it~"
+
+さあ、今から新発売！！(12)
+Hex lines: 00437F90 - 00437FA0
+Done (as ＮＥＷ ＲＥＬＥＡＳＥ！)(12)
+
+買っていってくださいよ～！！(14)
+Hex lines: 00437FA0 - 00437FC0
+Done (as ＰＬＥＡＳＥ ＢＵＹ ＩＴ！)(14)
+
+*==================================================================================================================*
+
+Conversation 35:
+
+Step 1 --------
+
+Hey, big bro, you're just in time.
+
+I just had a flash of inspiration—for an amazing healing potion.
+
+お兄さん、ちょうど良い所に。(15)
+Hex lines: 0043BD90 - 0043BDB0
+Done (as Ｉ ＨＡＶＥ ＡＮ ＩＤＥＡ，)(15)
+
+今、閃いちゃったの、すっごい回復薬をね。(20)
+Hex lines: 0043BDB0 - 0043BDD0
+Done (as ＦＯＲ Ａ ＧＲＥＡＴ ＰＯＴＩＯＮ。)(19)
+
+Step 2 --------
+
+It's a medicine that will completely restore all your lost 
+
+stamina. It won't affect any of the medicines you've taken 
+
+up until now, right? After all, it's perfect.
+
+失った体力を完全に回復させる薬だよ。(19)
+Hex lines: 0043BDD0 - 0043BE00
+Done (as ＩＴＳ Ａ ＰＯＴＩＯＮ ＴＨＡＴ，)(18)
+
+今までの薬なんて問題にならないでしょ？(19)
+Hex lines: 0043BE00 - 0043BE20
+Done (as ＲＥＳＴＯＲＥＳ ＡＬＬ ＯＦ，)(16)
+
+なんてったって完全なんだから。(15)
+Hex lines: 0043BE20 - 0043BE40
+Done (as ＹＯＵＲ ＳＴＡＭＩＮＡ。)(13)
+
+Step 3 --------
+
+So, about that...
+
+Could you go find me some healing herbs?
+
+Specifically, some Fast-Heal Grass—it's a type of herb that restores stamina.
+
+そこでなんだけどぉ・・・(13)
+Hex lines: 0043BE40 - 0043BE60
+Done (as ＴＯ ＭＡＫＥ ＩＴ Ｉ，)(13)
+
+体力を回復する効果のある薬草、(15)
+Hex lines: 0043BE60 - 0043BE80
+Done (as ＷＩＬＬ ＮＥＥＤ Ａ，)(12)
+
+快癒草っていう薬草を、探してきてくれませんか？(23)
+Hex lines: 0043BE80 - 0043BEB0
+Done (as ＦＡＳＴ ＨＥＡＬＩＮＧ ＨＥＲＢ。)(18)
+
+Step 4 --------
+
+With this, you can survive
+
+no matter how dire the situation.
+
+これがあれば、どんな苦しい状態からでも、(21)
+Hex lines: 0043BEB0 - 0043BEE0
+Done (as ＳＨＯＵＬＤ ＨＥＬＰ ＯＵＴ ＩＮ，)(19)
+
+生き残れる―――(8)
+Hex lines: 0043BEE0 - 0043BEF0
+Done (as ＢＡＴＴＬＥ。)(7)
+
+Step 5 --------
+
+It seems like it could be that kind of medicine.
+
+そういう薬になりそうなの。(14)
+Hex lines: 0043BEF0 - 0043BF00
+Done (as ＶＥＲＹ ＨＡＮＤＹ。)(11)
+
+Step 6 --------
+
+So, big brother... I hope you'll accept this request.
+
+I'm sure I wasn't wrong.
+
+だから、お兄さん・・・この依頼受けてほしいな。(24)
+Hex lines: 0043BF10 - 0043BF40
+Done (as ＳＯ ＠ＰＬＹＥＲ， Ｉ ＨＯＰＥ ＹＯＵ，)(22)
+
+きっと、間違ってなかったって思うから。(19)
+Hex lines: 0043BF40 - 0043BF60
+Done (as ＷＩＬＬ ＨＥＬＰ ＭＥ ＯＵＴ。)(17)
+
+Step 7 --------
+
+Even though you make that sour face,
+
+you always get the job done...
+
+I believe in you, big brother.
+
+そうやって渋い顔をしながらも、(16)
+Hex lines: 0043BF60 - 0043BF80
+Done (as ＥＶＥＮ ＷＩＴＨ ＴＨＡＴ，)(15)
+
+ちゃんと依頼をこなしてくれる・・・(17)
+Hex lines: 0043BF80 - 0043BFA0
+Done (as ＳＯＵＲ ＬＯＯＫ ＹＯＵ，)(14)
+
+あたしは、お兄さんを信じてるからね。(18)
+Hex lines: 0043BFB0 - 0043BFD0
+Done (as ＧＥＴ ＴＨＥ ＪＯＢ ＤＯＮＥ。)(17)
+
+Step 8 --------
+
+I'll be waiting with the mixture ready.
+
+調合準備して待ってるからね。(15)
+Hex lines: 0043BFD0 - 0043BFF0
+Done (as ＩＬＬ ＢＥ ＷＡＩＴＩＮＧ。)(15)
+
+Step 9 --------
+
+Accepted the quest "Healing Grass."
+
+クエスト『快癒草』を引き受けた。(17)
+Hex lines: 0043BFF0 - 0043C010
+Done (as ＡＣＣＥＰＴＥＤ “Ｆ。Ｈ”。)(15)
+
+*==================================================================================================================*
+
+Conversation 36:
+
+Occurs once player gets the fast healing herb.
+
+Step 1 --------
+
+Already translated as "Hello -player name."
+
+Step 2 --------
+
+You really did find it for me!
+
+That's the healing herb you're holding, right?
+
+やっぱり、見つけてきてくれたんだね！(19)
+Hex lines: 0043C190 - 0043C1B0
+Done (as ＹＯＵ ＦＯＵＮＤ ＴＨＥ ＦＡＳＴ，)(19)
+
+その、持ってるのが快癒草でしょ。(16)
+Hex lines: 0043C1B0 - 0043C1D0
+Done (as ＨＥＡＬＩＮＧ ＨＥＲＢ？)(13)
+
+Step 3 --------
+
+He handed Vivi the "Healing Herb."
+
+ヴィヴィに『快癒草』を手渡した。(17)
+Hex lines: 0043C1D0 - 0043C1F0
+Done (as ＧＡＶＥ ＶＩＶＩ “Ｆ。Ｈ”。)(16)
+
+Step 4 --------
+
+You're the best, big bro.
+
+You're sticking to the request perfectly.
+
+The preparations for the mixture are all done.
+
+さっすが、お兄さん、(11)
+Hex lines: 0043C1F0 - 0043C210
+Done (as ＹＯＵＲ ＴＨＥ，)(9)
+
+依頼はきっちり守ってくれてるね。(16)
+Hex lines: 0043C210 - 0043C230
+Done (as ＢＥＳＴ。ＮＯＷ ＴＯ，)(12)
+
+調合の準備はすっかり出来てますから。(18)
+Hex lines: 0043C230 - 0043C250
+Done (as ＭＡＫＥ ＰＲＥＰＡＲＡＴＩＯＮＳ。)(18)
+
+Step 5 --------
+
+Just looking at this healing herb,
+
+I feel like I can see the ultimate form of 
+
+a new medicinal plant.
+
+この快癒草を見てるだけで、(14)
+Hex lines: 0043C250 - 0043C270
+Done (as ＩＴ ＷＩＬＬ ＢＥ ＴＨＥ)(14)
+
+新しい薬草の完成系が見えたような気がするわ。(22)
+Hex lines: 0043C270 - 0043C2A0
+Done (as ＵＬＴＩＭＡＴＥ ＰＯＴＩＯＮ。)(16)
+
+Step 6 --------
+
+Today I'm going to stay home and do some mixing.
+
+今日は、引きこもって調合だよ。(16)
+Hex lines: 0043C2A0 - 0043C2C0
+Done (as ＮＯＷ ＴＯ ＭＡＫＥ ＩＴ。。)(16)
+
+*==================================================================================================================*
+
+Conversation 37:
+
+Occurs the next day following convo 36.
+
+Step 1 --------
+
+Already translated as "Hello -player name-."
+
+Step 2 --------
+
+I've made a healing potion from healing herbs.
+
+快癒草から作った回復薬できてるよ。(18)
+Hex lines: 0043C2C0 - 0043C2E0
+Done (as Ｉ ＭＡＤＥ ＴＨＥ ＰＯＴＩＯＮ。)(18)
+
+Step 3 --------
+
+Here you go, this is a new healing potion.
+
+Its name is simply "Full Recovery Medicine"!
+
+じゃ～ん、これが新しい回復薬です。(18)
+Hex lines: 0043C2F0 - 0043C310
+Done (as “ＦＵＬＬ ＲＥＣＯＶＥＲＹ，)(15)
+
+その名もズバリ、全回復薬！！(14)
+Hex lines: 0043C310 - 0043C330
+Done (as ＰＯＴＩＯＮ”。)(8)
+
+Step 4 --------
+
+I received the "Full Recovery Potion."
+
+『全回復薬』を受け取った。(14)
+Hex lines: 0043C330 - 0043C350
+Done (as ＧＯＴ “Ｆ。ＰＴ”。)(11)
+
+Step 5A --------
+
+Since I can't carry all the items,
+
+the "Full Recovery Potion"
+
+will be sent to my home delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 0043C350 - 0043C370
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『全回復薬』は、(8)
+Hex lines: 0043C370 - 0043C380
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 0043C380 - 0043C3A0
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 5B --------
+
+Isn't that a pretty obvious name?
+
+Because I think this person will never make a mistake.
+
+当たり前すぎるネーミングだって？(17)
+Hex lines: 0043C3B0 - 0043C3D0
+Done (as ＩＳＮＴ ＩＴ Ａ ＰＲＥＴＴＹ，)(17)
+
+だってこの方が、絶対に間違えないと、(18)
+Hex lines: 0043C3D0 - 0043C3F0
+Done (as ＯＢＶＩＯＵＳ ＮＡＭＥ ＦＯＲ Ａ)(18)
+
+思うんだけどなぁ。(9)
+Hex lines: 0043C3F0 - 0043C400
+Done (as ＰＯＴＩＯＮ？)(7)
+
+Step 6 --------
+
+The best name is one that won't be mistaken even if you panic.
+
+Yes, it's a full recovery potion.
+
+Please try using it properly.
+
+慌てても間違えない名前が一番です。(18)
+Hex lines: 0043C410 - 0043C430
+Done (as ＴＨＥ ＢＥＳＴ ＮＡＭＥ ＩＳ，)(17)
+
+はい、全回復薬です。(10)
+Hex lines: 0043C430 - 0043C440
+Done (as ＯＮＥ ＹＯＵ，)(8)
+
+ちゃんと、使ってみてくださいね。(16)
+Hex lines: 0043C440 - 0043C460
+Done (as ＤＯＮＴ ＭＩＳＴＡＫＥ。)(13)
+
+Step 7 --------
+
+Your brother will be amazed at how quickly you recover.
+
+お兄さんが本当にびっくりするくらい、(19)
+Hex lines: 0043C460 - 0043C490
+Done (as ＹＯＵＬＬ ＢＥ ＡＭＡＺＥＤ ＡＴ，)(19)
+
+たちどころに回復しちゃいますから。(17)
+Hex lines: 0043C490 - 0043C4B0
+Done (as ＩＴＳ ＰＯＷＥＲ。)(10)
+
+Step 8 --------
+
+Well, I guess the only thing that can't be cured is a broken heart?
+
+Don't give me that puzzled look.
+
+これで、治らないのは、心の傷ぐらいかな？(21)
+Hex lines: 0043C4B0 - 0043C4E0
+Done (as ＯＮＬＹ Ａ ＢＲＯＫＥＮ ＨＥＡＲＴ，)(20)
+
+そんな怪訝な顔しないでくださいぃぃ。(18)
+Hex lines: 0043C4E0 - 0043C500
+Done (as ＣＡＮＴ ＢＥ ＣＵＲＥＤ。)(14)
+
+Step 9 --------
+
+Well, I guess for my big brother,
+
+it'll be the same price as everyone else this time too.
+
+もう、やっぱりお兄さんには、(15)
+Hex lines: 0043C500 - 0043C520
+Done (as ＡＬＬ ＦＯＲ Ａ ＶＥＲＹ，)(15)
+
+今回も、みんなと同じ価格で販売ですぅ。(19)
+Hex lines: 0043C520 - 0043C540
+Done (as ＣＨＥＡＰ ＰＲＩＣＥ。)(12)
+
+*======================================================================================================================*
+
+Conversation 38:
+
+Step 1 --------
+
+Welcome.
+
+Today too, he came at just the right time.
+
+いらっしゃいませー。(11)
+Hex lines: 0043C550 - 0043C560
+Done (as ＹＯＵ ＣＡＭＥ ＡＴ)(11)
+
+今日も、本当にちょうど良い時にきてくれるんだから。(25)
+Hex lines: 0043C560 - 0043C590
+Done (as ＪＵＳＴ ＴＨＥ ＲＩＧＨＴ ＴＩＭＥ。)(20)
+
+Step 2 --------
+
+I just came up with a new potion.
+
+If I can do this, I think it will be useful to my brother.
+
+今、新しい薬を思いついたの。(15)
+Hex lines: 0043C590 - 0043C5B0
+Done (as Ｉ ＪＵＳＴ ＣＡＭＥ ＵＰ，)(15)
+
+これが出来たら、お兄さんの役に立つと思うんだ。(23)
+Hex lines: 0043C5B0 - 0043C5E0
+Done (as ＷＩＴＨ Ａ ＵＳＥＦＵＬ ＰＯＴＩＯＮ。)(21)
+
+Step 3 --------
+
+I came up with a medicine that would have a healing effect 
+
+when you collapse in the dungeon and feel like you can't take it anymore, 
+
+or when your stamina is completely depleted.
+
+迷宮で、もう駄目だぁって倒れた時とか、(20)
+Hex lines: 0043C5E0 - 0043C610
+Done (as ＩＴＳ ＦＯＲ ＷＨＥＮ ＹＯＵＲ，)(18)
+
+体力が完全に無くなった時に回復効果が現れる薬、(23)
+Hex lines: 0043C610 - 0043C640
+Done (as ＣＬＯＳＥ ＴＯ ＤＥＦＥＡＴ ＩＮ ＴＨＥ，)(23)
+
+そういう薬を思いついたの。(13)
+Hex lines: 0043C640 - 0043C650
+Done (as ＤＵＮＧＥＯＮ。)(8)
+
+Step 4 --------
+
+This is a little different from what we've had before, right? It's like insurance.
+
+これは今までのとは、ちょっと違うでしょ？(21)
+Hex lines: 0043C660 - 0043C680
+Done (as ＩＴＳ ＫＩＮＤ ＯＦ ＬＩＫＥ，)(17)
+
+保険のようなものかな。(11)
+Hex lines: 0043C680 - 0043C690
+Done (as ＩＮＳＵＲＡＮＣＥ。)(10)
+
+Step 5 --------
+
+What I want you to get for me is...
+
+手に入れてきて欲しいのは～。(15)
+Hex lines: 0043C6A0 - 0043C6C0
+Done (as ＦＯＲ ＩＴ Ｉ ＮＥＥＤ。。)(15)
+
+Step 6 --------
+
+This might be a bit difficult, but please get me the skin of the water snake monster!
+
+これは、ちょっと大変だと思うんだけど、(20)
+Hex lines: 0043C6C0 - 0043C6E0
+Done (as ＴＨＥ ＳＫＩＮ ＯＦ Ａ ＷＡＴＥＲ，)(20)
+
+魔物の、水蛇の皮を手に入れてきて！！(18)
+Hex lines: 0043C6E0 - 0043C700
+Done (as ＳＮＡＫＥ ＭＯＮＳＴＥＲ！)(14)
+
+Step 7 --------
+
+Apparently, water snake skin
+
+is used as a longevity medicine
+
+in the eastern regions!
+
+なんでも、水蛇の皮は(11)
+Hex lines: 0043C710 - 0043C720
+Done (as ＵＳＥＤ ＯＦＴＥＮ，)(11)
+
+東国の方では長寿の薬になってるんだって！(20)
+Hex lines: 0043C720 - 0043C750
+Done (as ＩＮ ＥＡＳＴＥＲＮ ＲＥＧＩＯＮＳ。)(19)
+
+Step 8 --------
+
+Big Brother, I want you to accept my request!
+
+I won't let you lose anything, so please!
+
+お兄さん、お願い依頼受けてほしいの！(19)
+Hex lines: 0043C750 - 0043C770
+Done (as ＰＬＥＡＳＥ ＡＣＣＥＰＴ ＭＹ，)(17)
+
+絶対損はさせないから、お願いぃ！！(17)
+Hex lines: 0043C770 - 0043C790
+Done (as ＲＥＱＵＥＳＴ ＠ＰＬＹＥＲ。)(15)
+
+Step 9 --------
+
+I'm sure your brother will do it.
+
+I believe you and I'll be waiting here.
+
+お兄さんなら、きっとやってくれるよね。(20)
+Hex lines: 0043C7A0 - 0043C7C0
+Done (as Ｉ ＷＩＬＬ ＢＥ ＷＡＩＴＩＮＧ，)(18)
+
+信じてここで待ってるよ～。(13)
+Hex lines: 0043C7C0 - 0043C7E0
+Done (as ＦＯＲ ＹＯＵ。)(8)
+
+Step 10 --------
+
+Accepted the quest "Water Snake Skin."
+
+クエスト『水蛇の皮』を引き受けた。(18)
+Hex lines: 0043C7E0 - 0043C800
+Done (as ＡＣＣＥＰＴＥＤ “ＷＳ。Ｓ”。)(16)
+
+*======================================================================================================================*
+
+Conversation 39:
+
+Occurs once player has the Water Snake Skin.
+
+Step 1 --------
+
+Already translated as "Hello -player name."
+
+Step 2 --------
+
+What you're holding in your hand isn't a leather glove...
+
+It's water snake skin!?
+
+その手に持ってるのは、革の手袋じゃなくて・・・(24)
+Hex lines: 0043C9B0 - 0043C9D0
+Done (as ＩＳ ＴＨＡＴ ＴＨＥ ＷＡＴＥＲ ＳＮＡＫＥ，)(24)
+
+水蛇の皮！？(6)
+Hex lines: 0043C9E0
+Done (as ＳＫＩＮ？)(5)
+
+Step 3 --------
+
+He handed Vivi the "Water Snake Skin."
+
+ヴィヴィに『水蛇の皮』を手渡した。(18)
+Hex lines: 0043C9F0 - 0043CA10
+Done (as ＧＡＶＥ ＶＩＶＩ “ＷＳ。Ｓ”。)(17)
+
+Step 4 --------
+
+As expected of you, big brother.
+
+I believed you would bring me the skin of a water snake.
+
+The guy who carries out the request is so cool.
+
+さすが、お兄さん。(10)
+Hex lines: 0043CA10 - 0043CA20
+Done (as Ｉ ＢＥＬＩＥＶＥＤ)(10)
+
+水蛇の皮を持ってきてくれると信じてたよ。(20)
+Hex lines: 0043CA20 - 0043CA50
+Done (as ＹＯＵ ＷＯＵＬＤ ＦＩＮＤ ＴＨＥ，)(19)
+
+依頼を遂行してくれるお兄さん、カッコいい～。(22)
+Hex lines: 0043CA50 - 0043CA80
+Done (as ＳＮＡＫＥ ＳＫＩＮ ＦＯＲ ＭＥ。)(18)
+
+Step 5 --------
+
+This will allow you to make some amazing healing potions.
+
+Please look forward to it.
+
+これで、すっごい回復薬作れるから。(18)
+Hex lines: 0043CA80 - 0043CAA0
+Done (as Ｉ ＣＡＮ ＭＡＫＥ ＴＨＥ，)(15)
+
+楽しみにしておいてね。(11)
+Hex lines: 0043CAA0 - 0043CAB0
+Done (as ＰＯＴＩＯＮ ＮＯＷ。)(11)
+
+Step 6 --------
+
+When you're on the verge of death
+
+I'll make you a medicine that will have a healing effect.
+
+瀕死に陥ったときに(10)
+Hex lines: 0043CAC0 - 0043CAD0
+Done (as ＴＯ ＢＥ ＵＳＥＤ)(10)
+
+回復効果の現れる薬、作ってあげるから。(19)
+Hex lines: 0043CAD0 - 0043CAF0
+Done (as ＷＨＥＮ ＮＥＡＲ ＤＥＡＴＨ。)(16)
+
+Step 7 --------
+
+I won't let your efforts go to waste.
+
+お兄さんの努力は無駄にしないよ。(17)
+Hex lines: 0043CAF0 - 0043CB10
+Done (as ＳＨＯＵＬＤ ＢＥ ＵＳＥＦＵＬ。)(17)
+
+Step 8 --------
+
+I'm going to stay up all night mixing it again today.
+
+今日も、徹夜で調合しちゃうから。(17)
+Hex lines: 0043CB20 - 0043CB40
+Done (as ＮＯＷ ＴＯ ＭＡＫＥ ＩＴ。)(15)
+
+*======================================================================================================================*
+
+Conversation 40:
+
+Occurs the next day after convo 39.
+
+Step 1 --------
+
+Brother, you've come to the right place.
+
+お兄さん、いいところに来てくれたぁ～。(20)
+Hex lines: 0043CB40 - 0043CB60
+Done (as ＹＯＵＲ ＪＵＳＴ ＩＮ ＴＩＭＥ。)(18)
+
+Step 2 --------
+
+Did you notice, big brother?
+
+I just finished it.
+
+お兄さん、感づいてたのかなぁ。(16)
+Hex lines: 0043CB70 - 0043CB80
+Done (as Ｉ ＦＩＮＩＳＨＥＤ ＷＯＲＫ，)(16)
+
+たった今完成したところだよ。(14)
+Hex lines: 0043CB90 - 0043CBA0
+Done (as ＯＮ ＴＨＥ ＰＯＴＩＯＮ。)(14)
+
+Step 3 --------
+
+This time too, we are confident!
+
+But my brother brought me a water snake skin, so I was able to finish it.
+
+今回も、自信作！(9)
+Hex lines: 0043CBB0 - 0043CBC0
+Done (as ＴＨＥ ＷＡＴＥＲ)(9)
+
+でも、お兄さんが水蛇の皮を持ってきてくれたから、(24)
+Hex lines: 0043CBC0 - 0043CBF0
+Done (as ＳＮＡＫＥ ＳＫＩＮ ＡＬＬＯＷＥＤ ＭＥ ＴＯ)(24)
+
+完成したんだよね。(9)
+Hex lines: 0043CBF0 - 0043CC00
+Done (as ＭＡＫＥ ＩＴ。)(8)
+
+Step 4 --------
+
+If you drink this,
+
+When you feel like you're in so much pain you might collapse, it instantly makes you recover.
+
+It's called the Rebirth Potion!
+
+これを飲んでおけば、(11)
+Hex lines: 0043CC00 - 0043CC10
+Done (as ＷＨＥＮ ＹＯＵＲ，)(10)
+
+苦しくて倒れそうになった時に、パッと回復です。(23)
+Hex lines: 0043CC10 - 0043CC40
+Done (as ＡＢＯＵＴ ＴＯ ＣＯＬＬＡＰＳＥ，)(18)
+
+その名も、復活の薬です！！(13)
+Hex lines: 0043CC40 - 0043CC60
+Done (as ＤＲＩＮＫ ＩＴ！！)(10)
+
+Step 5 --------
+
+I think it's just another ordinary name. Easy to understand names are the best!
+
+もう、またありきたりな名前だと思ってるぅ～。(23)
+Hex lines: 0043CC60 - 0043CC90
+Done (as Ｉ ＣＡＬＬ ＩＴ ＴＨＥ ＲＥＢＩＲＴＨ，)(22)
+
+わかりやすい名前が一番なの！(14)
+Hex lines: 0043CC90 - 0043CCB0
+Done (as ＰＯＴＩＯＮ！)(7)
+
+Step 6 --------
+
+Well, I'm grateful to my brother
+
+I'll give you this freshly made one.
+
+まあ、お兄さんには感謝してるので、(18)
+Hex lines: 0043CCB0 - 0043CCD0
+Done (as ＹＯＵ ＣＡＮ ＨＡＶＥ ＴＨＥ，)(17)
+
+出来たてのこの一本、差し上げますね。(18)
+Hex lines: 0043CCD0 - 0043CCF0
+Done (as ＦＩＲＳＴ ＯＮＥ Ｉ ＭＡＤＥ。)(17)
+
+Step 7A --------
+
+Since I can't carry all the items,
+
+the "Resurrection Potion"
+
+will be sent to my home delivery box.
+
+アイテムを持ちきれないので、(15)
+Hex lines: 0043CD20 - 0043CD40
+Done (as ＩＮＶＥＮＴＯＲＹ ＩＳ，)(13)
+
+『復活の薬』は、(8)
+Hex lines: 0043CD40 - 0043CD50
+Done (as ＦＵＬＬ。ＳＯ，)(8)
+
+我が家のデリバリーボックスに送られます。(20)
+Hex lines: 0043CD50 - 0043CD70
+Done (as ＩＴＥＭ ＰＵＴ ＩＮ ＭＡＩＬＢＯＸ。)(20)
+
+Step 7B --------
+
+I received the Resurrection Potion.
+
+『復活の薬』を受け取った。(14)
+Hex lines: 0043CD00 - 0043CD10
+Done (as ＧＯＴ “Ｒ。ＰＴ”。)(11)
+
+Step 8 --------
+
+The effect is immediate, so don't worry.
+
+But please buy it next time.
+
+効果はばっちりですから、心配しないで。(20)
+Hex lines: 0043CD80 - 0043CDA0
+Done (as ＢＥ ＳＵＲＥ ＴＯ ＢＵＹ，)(15)
+
+あ、でも、次からは買ってくださいね～。(19)
+Hex lines: 0043CDA0 - 0043CDC0
+Done (as ＳＯＭＥ ＮＥＸＴ ＴＩＭＥ。)(15)
+
+*======================================================================================================================*
+
+Conversation 41:
+
+Step 1 --------
+
+Oh, big brother.
+
+あ、お兄さん。(8)
+Hex lines: 00437700
+Done (as ＯＨ！)(3)
+
+Step 2 --------
+
+Umm, there was a really loud noise coming from the ruins!!
+
+あの、遺跡の方から、(11)
+Hex lines: 00437710 - 00437720
+Done (as ＡＲＥ ＹＯＵ ＯＫ？)(11)
+
+ものすごい音がしてましたけど！！(16)
+Hex lines: 00437720 - 00437740
+Done (as Ｉ ＨＥＡＲＤ Ａ。。。)(12)
+
+Step 3 --------
+
+Bro, did you blow something up or something?
+
+Don't make that scary face.
+
+Just kidding!
+
+お兄さん、爆破でもしたんですか？(17)
+Hex lines: 00437740 - 00437760
+Done (as ＲＥＡＬＬＹ ＬＯＵＤ ＮＯＩＳＥ)(17)
+
+そんな怖い顔しないで下さい。(14)
+Hex lines: 00437760 - 00437780
+Done (as ＦＲＯＭ ＴＨＥ，)(9)
+
+冗談ですよぉ～。(8)
+Hex lines: 00437780 - 00437790
+Done (as ＲＵＩＮＳ。)(6)
+
+Step 4 --------
+
+It was a really loud noise, so I was worried.
+
+すごい音だったんで、(11)
+Hex lines: 004377A0 - 004377B0
+Done (as Ｉ ＷＡＳ ＶＥＲＹ，)(11)
+
+心配したんですから。(10)
+Hex lines: 004377B0 - 004377C0
+Done (as ＷＯＲＲＩＥＤ。)(8)
+
+Step 5 --------
+
+You were in the ruins, but nothing happened?
+
+遺跡に居たのに、何ともなかったんですか？(21)
+Hex lines: 004377C0 - 004377F0
+Done (as ＥＶＥＲＹＴＨＩＮＧ ＣＯＬＬＡＰＳＥＤ？)(21)
+
+Step 6 --------
+
+Yeah!
+
+Were you at the center of the collapse?
+
+ええー！(5)
+Hex lines: 004377F0 - 00437800
+Done (as ＹＯＵ，)(4)
+
+崩壊の中心にいたんですか！？(14)
+Hex lines: 00437800 - 00437810
+Done (as ＷＥＲＥ ＴＨＥＲＥ？)(11)
+
+Step 7 --------
+
+Good thing you were safe.
+
+良く無事でしたね。(10)
+Hex lines: 00437820 - 00437830
+Done (as ＹＯＵＲ ＳＡＦＥ。)(10)
+
+Step 8 --------
+
+Magic helped me out...
+
+魔法のおかげで助かった・・・。(16)
+Hex lines: 00437830 - 00437850
+Done (as ＭＡＧＩＣ ＳＡＶＥＤ ＹＯＵ？)(16)
+
+Step 9 --------
+
+After all, magic is useful in emergencies.
+
+やっぱり、いざという時、(13)
+Hex lines: 00437850 - 00437870
+Done (as ＩＴＳ ＧＯＯＤ ＦＯＲ，)(13)
+
+魔法は役立つんですね～。(12)
+Hex lines: 00437870 - 00437880
+Done (as ＥＭＥＲＧＥＮＣＩＥＳ。)(12)
+
+Step 10 --------
+
+I can't neglect my training either.
+
+Hmm.
+
+私も、修行をおろそかにはできませんね。(20)
+Hex lines: 00437890 - 004378B0
+Done (as Ｉ ＭＵＳＴ ＫＥＥＰ ＴＲＡＩＮＩＮＧ)(20)
+
+う～ん。(4)
+Hex lines: 004378B0
+Done (as ＴＯＯ。)(4)

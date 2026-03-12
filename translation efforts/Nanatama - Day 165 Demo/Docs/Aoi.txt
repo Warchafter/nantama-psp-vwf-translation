@@ -1,0 +1,731 @@
+Conversations with Aoi:
+------------------------
+
+First Conversation:
+-------------------
+
+Step 1 --------
+
+Aoi:
+
+No, no...
+
+Huh? What about the bull-headed monster?
+
+う、ううん・・・(9)
+Hex lines: 003FC480 - 003FC490
+Done (as ＷＨＥＲＥ ＩＳ，)(9)
+
+ハッ！？　牛頭ﾌ魔人はっ！？(14)
+Hex lines: 003FC490 - 003FC4A0
+Done (as ＴＨＥ ＭＯＮＳＴＥＲ？)(12)
+
+Step 2 --------
+
+Player: ・・・。
+
+Step 3 --------
+
+Feel:
+
+...For some reason, you were sealed inside the orb.
+
+・・・どういう理由なのか、(14)
+Hex lines: 003FC4B0 - 003FC4C0
+Done (as ＹＯＵ ＷＥＲＥ，)(9)
+
+オーブに封印されたということね。(16)
+Hex lines: 003FC4C0 - 003FC4E0
+Done (as ＳＥＡＬＥＤ ＩＮ Ａ ＯＲＢ。)(16)
+
+Step 4 --------
+
+We are looking for clues on the sealing monster.
+
+私達は、その封印の怪物の手がかりを(18)
+Hex lines: 003FC4F0 - 003FC510
+Done (as ＢＹ Ａ ＳＥＡＬＩＮＧ，)(13)
+
+探しているところなのよ。(12)
+Hex lines: 003FC510 - 003FC520
+Done (as ＭＯＮＳＴＥＲ。)(8)
+
+Step 5 --------
+
+Aoi:
+
+sealed!?
+
+封印！？(5)
+Hex lines: 003FC530
+Done (as ＳＥＡＬ？)(5)
+
+Step 6 --------
+
+Player: ・・・。
+
+Step 7 --------
+
+Aoi:
+
+Oh, no...
+
+I can't believe I was sealed up...
+
+そんな・・・(7)
+Hex lines: 003FC530 - 003FC540
+Done (as Ｉ ＣＡＮＴ，)(7)
+
+わたくしが封印されていたなんて・・・。(19)
+Hex lines: 003FC540 - 003FC560
+Done (as ＢＥＬＩＥＶＥ ＩＴ。。。)(13)
+
+Step 8 --------
+
+Feel:
+
+By the way・・
+
+Why did you come to these ruins?
+
+ところで・・・、(9)
+Hex lines: 003FC570 - 003FC580
+Done (as ＷＨＹ ＤＩＤ，)(8)
+
+あなたは、なぜこの遺跡に？(13)
+Hex lines: 003FC580 - 003FC590
+Done (as ＹＯＵ ＣＯＭＥ？)(8)
+
+Step 9 --------
+
+Aoi:
+
+My name is Aoi.
+
+A female ninja from the eastern part of Japan...
+
+I'm a female ninja.
+
+わたくしはアオイ。(10)
+Hex lines: 003FC5A0 - 003FC5B0
+Done (as ＭＹ ＮＡＭＥ ＩＳ)(10)
+
+東国からやって来たくノ一・・・(15)
+Hex lines: 003FC5B0 - 003FC5D0
+Done (as ＡＯＩ。ＩＭ Ａ ＦＥＭＡＬＥ)(15)
+
+女ニンジャでございます。(12)
+Hex lines: 003FC5D0 - 003FC5E0
+Done (as ＮＩＮＪＡ。)(6)
+
+Step 10 --------
+
+My country was at war. The constant fighting left the 
+
+people exhausted, the country in ruins, and it was hellish 
+
+life.
+
+わたくしの国は、戦をしておりました。(19)
+Hex lines: 003FC5F0 - 003FC610
+Done (as ＭＹ ＣＯＵＮＴＲＹ ＷＡＳ ＡＴ，)(18)
+
+絶えず続く戦乱に、民は疲弊し、国は荒れ、(20) 
+Hex lines: 003FC610 - 003FC640
+Done (as ＷＡＲ。ＴＨＥ ＬＡＮＤ ＷＡＳ ＩＮ，)(20)
+
+地獄のような日々でございました。(16)
+Hex lines: 003FC640 - 003FC660
+Done (as ＣＯＭＰＬＥＴＥ ＲＵＩＮ。(14)
+
+Step 11 --------
+
+Before anyone knew it, monsters had become involved in the 
+
+war, and the conflict had turned into a quagmire.
+
+いつの間にか、戦に魔物が関わるようになり、(22) 
+Hex lines: 003FC660 - 003FC690
+Done (as ＴＨＥＮ ＭＯＮＳＴＥＲＳ ＢＥＣＡＭＥ，)(21)
+
+戦乱は泥沼と化しておりました。(15)
+Hex lines: 003FC690 - 003FC6B0
+Done (as ＩＮＶＯＬＶＥＤ。)(9)
+
+Step 12 --------
+
+During the war, I
+
+I have obtained information about the leader of the monsters who have sided with the enemy.
+
+その戦の最中、わたくしは、(14)
+Hex lines: 003FC6B0 - 003FC6C0
+Done (as Ｉ ＬＥＡＲＮＥＤ，)(10)
+
+敵方に付いた魔物の総大将の情報を得たのです。(22)
+Hex lines: 003FC6D0 - 003FC6F0
+Done (as ＯＦ ＴＨＥＩＲ ＬＥＡＤＥＲ。)(16)
+
+Step 13 --------
+
+The monster's name is Tengu.
+
+A monster known for its cunning and cruelty.
+
+その魔物の名は天狗。(11)
+Hex lines: 003FC700 - 003FC710
+Done (as Ａ ＣＵＮＮＩＮＧ，)(10)
+
+狡猾で、残忍なことで有名な魔物でございます。(22)
+Hex lines: 003FC710 - 003FC740
+Done (as ＭＯＮＳＴＥＲ ＮＡＭＥＤ ＴＥＮＧＵ。)(20)
+
+Step 14 --------
+
+From that information, we, the Ninjas,
+
+He was given the task of defeating these Tengu.
+
+その情報から、わたくしたち忍衆には、(19)
+Hex lines: 003FC740 - 003FC760
+Done (as ＷＥ ＷＥＲＥ ＴＡＳＫＥＤ，)(15)
+
+その天狗たちの討伐の任が下ったのです。(19)
+Hex lines: 003FC760 - 003FC780
+Done (as ＷＩＴＨ ＤＥＦＥＡＴＩＮＧ ＩＴ。)(18)
+
+Step 15 --------
+
+However, at last, the monsters were defeated.
+
+By the time we caught up with him, the Tengu was gone.
+
+しかし、やっとのことで魔物たちを(17)
+Hex lines: 003FC790 - 003FC7B0
+Done (as ＨＯＷＥＶＥＲ ＴＥＮＧＵ，)(14)
+
+追いつめた頃には、天狗の姿はありませんでした。(23)
+Hex lines: 003FC7B0 - 003FC7E0
+Done (as ＭＡＮＡＧＥＤ ＴＯ ＥＳＣＡＰＥ。)(18)
+
+Step 16 --------
+
+and··:
+
+I set out on a journey to pursue the Tengu.
+
+そして・・・(6)
+Hex lines: 003FC7E0 - 003FC7F0
+Done (as ＡＮＤ Ｉ，)(6)
+
+わたくしは、天狗を追う旅に出たのでございます。(23)
+Hex lines: 003FC7F0 - 003FC820
+Done (as ＳＥＴ ＯＦＦ ＴＯ ＰＵＲＳＵＥ ＨＩＭ。)(22)
+
+Step 17 --------
+
+Around this ruins,
+
+Having heard rumors about the Tengu, I followed him into the ruins, but...
+
+この遺跡の周辺にて、(11)
+Hex lines: 003FC820 - 003FC830
+Done (as Ｉ ＦＯＬＬＯＷＥＤ，)(11)
+
+天狗のうわさを聞いたわたくしは、(16) 
+Hex lines: 003FC830 - 003FC850
+Done (as ＨＩＭ ＩＮＴＯ ＴＨＥ，)(13)
+
+天狗を追って遺跡に入ったのですが・・・。(20)
+Hex lines: 003FC860 - 003FC880
+Done (as ＲＵＩＮＳ， ＢＵＴ。。。)(13)
+
+Step 18 --------
+
+At that moment, in the middle of a battle with a bull-headed demon that I 
+
+encountered, I suddenly found myself like that...
+
+その時、出くわした牛頭の魔人との戦いの最中、(23)
+Hex lines: 003FC880 - 003FC8B0
+Done (as Ｉ ＦＯＵＧＨＴ Ａ ＢＵＬＬ ＭＯＮＳＴＥＲ)(23)
+
+気が付けばあのように・・・。(14)
+Hex lines: 003FC8B0 - 003FC8D0
+Done (as ＴＨＥＮ ＤＡＲＫＮＥＳＳ。)(14)
+
+Step 19 --------
+
+Player: ・・・。
+
+Step 20 --------
+
+You are my benefactor!
+
+貴方様は、わたくしの恩人でございます！(20)
+Hex lines: 003FC8D0 - 003FC8F0
+Done (as ＹＯＵＲ ＭＹ ＳＡＶＩＯＲ！)(15)
+
+Step 21 --------
+
+Whenever you need my power, please call on me!
+
+貴方様がわたくしの力を必要とされる時、(20) 
+Hex lines: 003FC900 - 003FC920
+Done (as ＣＡＬＬ ＯＮ ＭＹ ＰＯＷＥＲ ＩＦ，)(20)
+
+いつでもお呼び下さいませ！(13)
+Hex lines: 003FC920 - 003FC940
+Done (as ＹＯＵ ＮＥＥＤ ＩＴ！)(12)
+
+Step 22 --------
+
+Instead::
+
+Please,
+
+Please give me a chance to avenge my friend's death!
+
+その代わり・・・(9)
+Hex lines: 003FC940 - 003FC950
+Done (as ＡＬＬＯＷ ＭＥ，)(9)
+
+どうかわたくしに、(9)
+Hex lines: 003FC950 - 003FC960
+Done (as ＴＯ ＡＶＥＮＧＥ)(9)
+
+仲間の仇敵を討つ機会を下さいませ！(17)
+Hex lines: 003FC960 - 003FC980
+Done (as ＭＹ ＦＲＩＥＮＤＳ！)(11)
+
+Step 23 --------
+
+The Tengu killed many of my people,
+
+He is a vindictive enemy of mine.
+
+天狗は、わたくしの仲間の多くを殺した、(20)
+Hex lines: 003FC990 - 003FC9B0
+Done (as ＴＥＮＧＵ ＫＩＬＬＥＤ ＭＡＮＹ，)(18)
+
+怨敵にございます。(9)
+Hex lines: 003FC9B0 - 003FC9C0
+Done (as ＯＦ ＴＨＥＭ。)(8)
+
+Step 24 --------
+
+I must cut him off with my own hands.
+
+I cannot face the graves of my fallen comrades!
+
+わたくしの手でそっ首討ち取らねば、(18)
+Hex lines: 003FC9D0 - 003FC9F0
+Done (as Ｉ ＭＵＳＴ ＡＶＥＮＧＥ ＴＨＥＭ)(18)
+
+死んでいった仲間たちの墓前に顔向けできませぬ！(23)
+Hex lines: 003FC9F0 - 003FCA20
+Done (as ＷＩＴＨ ＭＹ ＯＷＮ ＨＡＮＤＳ！)(18)
+
+Step 25 --------
+
+Player: ・・・。
+
+Step 26 --------
+
+Feel:
+
+Maybe we should just lure him into this labyrinth?
+
+＠ＰＬＹＥＲ・・・、(11)
+Hex lines: 003FCA20 - 003FCA30
+Done (as ＳＨＯＵＬＤ ＷＥ，)(10)
+
+この迷宮に誘い込めばいいんじゃない？(18)
+Hex lines: 003FCA30 - 003FCA50
+Done (as ＴＲＹ ＴＯ ＬＵＲＥ ＩＴ？)(15)
+
+Step 27 --------
+
+It's a monster investigation, so it's part of the job, right?
+
+It was a request from a cute young lady...
+
+魔物調査なんだし、お仕事の一環でしょ？(20)
+Hex lines: 003FCA60 - 003FCA80
+Done (as ＩＴＳ ＰＡＲＴ ＯＦ ＴＨＥ ＪＯＢ，)(20)
+
+かわいいお嬢さんの頼みなんだしね・・・。(20)
+Hex lines: 003FCA80 - 003FCAA0
+Done (as ＡＦＴＥＲＡＬＬ， ＲＩＧＨＴ？)(16)
+
+Step 28 --------
+
+Player: ・・・。
+
+Step 29 --------
+
+Aoi:
+
+thank you···
+
+You are my new master.
+
+ありがとうございます・・・(14)
+Hex lines: 003FCAB0 - 003FCAC0
+Done (as ＴＨＡＮＫ ＹＯＵ。ＹＯＵ，)(14)
+
+あなた様は、わたくしの新たな主にございます。(22)
+Hex lines: 003FCAD0 - 003FCAF0
+Done (as ＡＲＥ ＭＹ ＮＥＷ ＭＡＳＴＥＲ。)(18)
+
+Step 30 --------
+
+If you ask me to,
+
+I will be a blade for you.
+
+貴方様が求められれば、(12)
+Hex lines: 003FCB00 - 003FCB10
+Done (as Ｉ ＷＩＬＬ ＢＥ，)(10)
+
+わたくしは貴方様のための刃となりましょう。(21)
+Hex lines: 003FCB10 - 003FCB40
+Done (as ＹＯＵＲ ＢＬＡＤＥ。)(11)
+
+Step 31 --------
+
+Rose:
+
+(Bull-headed demon...
+
+This girl also seems to have fought the Minotaur.
+
+（牛頭の魔人・・・(10)
+Hex lines: 003FCB40 - 003FCB50
+Done (as ＳＨＥ ＦＯＵＧＨＴ)(10)
+
+この娘も、ミノタウロスとやりあったようね）(21)
+Hex lines: 003FCB50 - 003FCB80
+Done (as ＴＨＥ ＭＩＮＯＴＡＵＲ ＡＳ ＷＥＬＬ。)(21)
+
+Step 32 --------
+
+(Hmmm...
+
+I'm still not convinced...)
+
+（うーん・・・(8)
+Hex lines: 003FCB80 - 003FCB90
+Done (as ＨＭＭ。ＩＭ，)(7)
+
+やっぱり、納得いかないわね・・・）(17)
+Hex lines: 003FCB90 - 003FCBB0
+Done (as ＳＴＩＬＬ ＮＯＴ ＳＵＲＥ。。。)(17)
+
+Step 33 --------
+
+--Unsure what triggers this step, but it's in the games code. Did not appear on my tests.
+
+(The bull-headed demon... I wonder what's going on...)
+
+（牛頭の魔人・・・(10)
+Hex lines: 003FCBB0 - 003FCBC0
+Done (as ＢＵＬＬ，)(5)
+
+どういうことかしら・・・）(13)
+Hex lines: 003FCBC0 - 003FCBE0
+Done (as ＭＯＮＳＴＥＲ。。？)(10)
+
+Step 34 --------
+
+I got the Shinobi Orb.
+
+『忍のオーブ』を手に入れた。(15)
+Hex lines: 003FCBE0 - 003FCC00
+Done (as ＧＯＴ “ＳＨ。ＯＲ”。)(12)
+
+*=====================================================================================================*
+
+Conversation 2:
+
+Occurs on encountering Tengu.
+
+Step 1 --------
+
+Aoi:
+
+That is...
+
+That monster is・・・!!
+
+あれは・・・(7)
+Hex lines: 004008A0 - 004008B0
+Done (as ＴＨＡＴ。。。)(7)
+
+あの妖怪は・・・！！(10)
+Hex lines: 004008B0 - 004008C0
+Done (as ＭＯＮＳＴＥＲ！！)(9)
+
+Step 2 --------
+
+It's Tengu!
+
+That person is the sworn enemy of my friends!
+
+天狗です！(6)
+Hex lines: 004008C0 - 004008D0
+Done (as ＴＥＮＧＵ！)(6)
+
+あれがわたくしの仲間の仇敵でございます！(20)
+Hex lines: 004008D0 - 004008F0
+Done (as ＭＹ ＳＷＯＲＮ ＥＮＥＭＹ！)(15)
+
+Step 3 --------
+
+Please, please give me the chance to defeat my sworn enemy...!!
+
+どうか、どうかわたくしに、(14)
+Hex lines: 00400900 - 00400910
+Done (as ＡＬＬＯＷ ＭＥ ＴＯ，)(12)
+
+仇敵を討ち取る機会を・・・！！(15)
+Hex lines: 00400920 - 00400930
+Done (as ＤＥＦＥＡＴ ＨＩＭ！！)(12)
+
+Step 4 --------
+
+Tengu:
+
+Hmm...this is rare.
+
+Surely, in a place like this,
+
+I never thought I'd meet a ninja from the east.
+
+ほう・・・これは珍しい。(13)
+Hex lines: 00400940 - 00400950
+Done (as ＲＡＲＥ ＴＯ ＭＥＥＴ，)(13)
+
+よもや、かような土地で、(12)
+Hex lines: 00400950 - 00400970
+Done (as Ａ ＮＩＮＪＡ ＩＮ，)(11)
+
+東国のくノ一と会うとはな。(13)
+Hex lines: 00400970 - 00400980
+Done (as ＴＨＩＳ ＰＬＡＣＥ。)(11)
+
+Step 5 --------
+
+Aoi:
+
+You... you must be the Tengu who led 
+
+the army of monsters during the wars in the eastern provinces!
+
+貴様・・・東国の戦乱で、(13)
+Hex lines: 00400990 - 004009A0
+Done (as ＹＯＵ ＬＥＤ ＡＮ，)(11) 
+
+妖怪の軍勢を率いていた天狗であろう！？(19)
+Hex lines: 004009A0 - 004009C0
+Done (as ＡＴＴＡＣＫ ＯＮ ＴＨＥ ＥＡＳＴ。)(19)
+
+Step 6 --------
+
+Tengu:
+
+If so, what will you do?
+
+Will you attack me?
+
+It won't be easy.
+
+だとしたら、如何とする？(13)
+Hex lines: 004009D0 - 004009E0
+Done (as ＹＯＵ ＷＯＮＴ ＦＩＮＤ)(13)
+
+我を討つか？(6)
+Hex lines: 004009E0 - 004009F0
+Done (as Ａ ＥＡＳＹ)(6)
+
+容易ではないぞ？(8)
+Hex lines: 004009F0 - 00400A00
+Done (as ＦＩＧＨＴ。)(6)
+
+Step 7 --------
+
+Aoi:
+
+I understand that!
+
+But now, I have an ally who is more powerful than a million soldiers.
+
+もとより承知！(8)
+Hex lines: 00400A10
+Done (as Ｉ ＫＮＯＷ！)(7)
+
+でも、今のわたくしには、(12)
+Hex lines: 00400A20 - 00400A30
+Done (as Ｉ ＨＡＶＥ，)(7)
+
+百万の軍勢よりも心強い味方がいる。(17)
+Hex lines: 00400A30 - 00400A50
+Done (as ＰＯＷＥＲＦＵＬ ＡＬＬＩＥＳ。)(16)
+
+Step 8 --------
+
+Not only did they free me from my seal,
+
+but there are people who have worked hard to fulfill my long-cherished wish!
+
+わたくしを封印から解放しただけでなく、(20)
+Hex lines: 00400A60 - 00400A80
+Done (as Ｉ ＡＭ ＦＲＥＥ ＯＦ ＴＨＥ，)(17)
+
+わたくしの悲願のため、尽力して下さった方がいる！(24)
+Hex lines: 00400A80 - 00400AB0
+Done (as ＳＥＡＬ ＡＮＤ ＳＥＥＫ ＲＥＶＥＮＧＥ！)(22)
+
+Step 9 --------
+
+Don't think that I am the same person I used to be!
+
+I am not the same person I used to be!
+
+今のわたくしを、(9)
+Hex lines: 00400AB0 - 00400AC0
+Done (as Ｉ ＡＭ ＮＯＴ，)(9)
+
+かつてのくノ一のままと思うな！！(16)
+Hex lines: 00400AC0 - 00400AE0
+Done (as ＴＨＥ ＯＮＥ Ｉ ＷＡＳ！)(14)
+
+Step 10 --------
+
+Tengu:
+
+That's very powerful...
+
+Fine, I'll be your opponent...
+
+威勢が良いな・・・。(11)
+Hex lines: 00400AF0 - 00400B00
+Done (as ＦＩＮＥ， Ｉ)(7)
+
+良かろう、相手になってやろう・・・。(18)
+Hex lines: 00400B00 - 00400B20
+Done (as ＷＩＬＬ ＦＩＧＨＴ ＹＯＵ。。。)(17)
+
+*=====================================================================================================*
+
+Conversation 3:
+
+Occurs on player being defeated in combat.
+
+Step 1 --------
+
+Ha!!
+
+-player name-・・
+
+He doesn't seem to be feeling well.
+
+はっ！！(5)
+Hex lines: 0044CE20
+Done (as ＨＡ！！)(4)
+
+＠ＰＬＹＥＲ殿・・・、(11)
+Hex lines: 0044CE20 - 0044CE30
+Done (as ＠ＰＬＹＥＲ ＤＯＥＳ)(11)
+
+どうも気分が優れないご様子。(14)
+Hex lines: 0044CE40 - 0044CE50
+Done (as ＮＯＴ ＬＯＯＫ ＷＥＬＬ。)(14)
+
+Step 2 --------
+
+I think it's probably best to wrap it up here for today...
+
+本日のところは、(9)
+Hex lines: 0044CE60 - 0044CE70
+Done (as ＦＯＲ ＴＯＤＡＹ)(9) 
+
+この辺りで一度切り上げた方が(14)
+Hex lines: 0044CE70 - 0044CE80
+Done (as ＭＩＧＨＴ ＢＥ ＢＥＳＴ，)(14)
+
+よろしいのでは・・・。(11)
+Hex lines: 0044CE90 - 0044CEA0
+Done (as ＴＯ ＧＯ ＨＯＭＥ。)(11)
+
+*=====================================================================================================*
+
+Conversation 4:
+
+Occurs on opening chest in Mystery Dungeon 16F.
+
+Step 1 --------
+
+this is··.
+
+Another strange costume...。
+
+これは・・・(7)
+Hex lines: 003FCC00 - 003FCC10
+Done (as ＡＮＯＴＨＥＲ)(7)
+
+また面妖な装束・・・。(11)
+Hex lines: 003FCC10 - 003FCC20
+Done (as ＣＯＳＴＵＭＥ。。。)(10)
+
+Step 2 --------
+
+Why is ninja gear for transforming 
+
+into a cat demon... in this strange, 
+
+foreign land...?
+
+猫又に化けるための忍装束が、(15)
+Hex lines: 003FCC30 - 003FCC40
+Done (as ＷＨＹ ＩＳ ＴＨＥＲＥ Ａ，)(15)
+
+なぜ、こんな異境の地に・・・？(15)
+Hex lines: 003FCC40 - 003FCC60
+Done (as ＣＡＴ ＣＯＳＴＵＭＥ？)(12)
+
+Step 3 --------
+
+But it would be a shame to just leave it like this.
+
+It looks like it can still be used...
+
+でも、このまま捨て置くのも勿体ないですね。(22)
+Hex lines: 003FCC70 - 003FCC90
+Done (as ＩＴ ＬＯＯＫＳ ＬＩＫＥ ＩＴ ＣＡＮ，)(21)
+
+まだまだ使えそうですし・・・。(15)
+Hex lines: 003FCC90 - 003FCCB0
+Done (as ＳＴＩＬＬ ＢＥ ＵＳＥＤ。。)(15)
+
+Step 4 --------
+
+・・・No one's watching, so let's take it home.
+
+・・・誰も見てないし、もらって帰りましょう。(23)
+Hex lines: 003FCCB0 - 003FCCE0
+Done (as ＬＥＴＳ ＴＡＫＥ ＩＴ ＨＯＭＥ。。。)(20)
+
+Step 5 --------
+
+Form exclusively for Aoi
+
+Obtained the "Cat Demon Costume."
+
+アオイ専用フォーム(10)
+Hex lines: 003FCCE0 - 003FCCF0
+Done (as ＧＯＴ ＡＯＩ，)(8)
+
+『猫又装束』を手に入れた。(13)
+Hex lines: 003FCD00 - 003FCD10
+Done (as ＦＯＲＭ： “ＮＭ。Ｃ”。)(13)

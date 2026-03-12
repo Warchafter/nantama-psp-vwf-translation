@@ -1,0 +1,4310 @@
+Conversations with Feel:
+------------------------------------
+
+First conversation:
+
+--Occurs after player first interacts with Blue Orb.
+
+Player conversation with Blue Orb:
+
+Step 1 --------
+
+Ah, aah...
+あ、ああぁ・・・. (9)
+Hex lines: 003F64F0 - 003F6500
+Done (as ＡＨＨ．．．)(7)
+
+Here, here?
+ここ、ここは・・・? (10)
+Hex lines: 003F6500 - 003F6510
+Done (as ＷＨＥＲＥ．．．．？)(10)
+
+Step 2 --------
+
+Forest ruins,
+森の遺跡・。 (6)
+Hex lines: 003F6510 - 003F6520
+Done (as ＲＵＩＮＳ．)(6)
+
+That's right......I,
+そうだわ・・・私、(9)
+Hex lines: 003F6520 - 003F6530
+Done (as ＲＩＧＨＴ． Ｉ，)(9)
+
+It's sealed here.
+ここで封印されてしまったんだわ。(16)
+Hex lines: 003F6540 - 003F6560
+Done (as ＷＡＳ ＳＥＡＬＥＤ ＨＥＲＥ．)(16)
+
+Step 3 --------
+
+Did you set me free?
+(space)あなたが、私を解放してくれたんですか?(20)
+Hex lines: 003F6560 - 003F6580
+Done (as ＤＩＤ ＹＯＵ ＳＥＴ ＭＥ ＦＲＥＥ？)(20)
+
+Step 4 --------
+
+You have a rare power for a human.
+(space)人間にしては、珍しい力をお持ちなのですね。(22)
+Hex lines: 003F6590 - 003F65B0
+Done (as ＲＡＲＥ ＰＯＷＥＲ ＦＯＲ Ａ ＨＵＭＡＮ)(22)
+
+Step 5 --------
+
+The power to free me from being sealed inside the orb.
+オーブに封印された私を解放する力。(18)
+Hex lines: 003F65C0 - 003F65E0
+Done (as ＴＯ ＢＲＥＡＫ ＴＨＥ ＳＥＡＬ．)(18)
+
+It seems like his power isn't stable yet...
+まだ、その力は安定していないようですが・・・。(23)
+Hex lines: 003F65E0 - 003F6610
+Done (as ＡＮ ＵＮＳＴＡＢＬＥ ＰＯＷＥＲ．．．)(20)
+
+Step 6 --------
+
+Leave this one as is.
+
+Player: ・・・.
+
+Step 7 --------
+
+Anyway, thank you very much.
+とにかく、ありがとうございます。(17)
+Hex lines: 003F6620 - 003F6640
+Done (as ＡＮＹＷＡＹ ＴＨＡＮＫ ＹＯＵ．)(17)
+
+Step 8 --------
+
+...There may be a powerful monster with sealing
+・・・この遺跡には封印の力を持った、(18)
+Hex lines: 003F6640 - 003F6660
+Done (as Ａ ＰＯＷＥＲＦＵＬ ＢＥＩＮＧ，)(17) 
+
+powers in these ruins.
+強い魔物がいるのかもしれません。(16)
+Hex lines: 003F6660 - 003F6680
+Done (as ＷＩＴＨ ＳＥＡＬＩＮＧ，)(13) 
+
+Step 9 --------
+
+I probably
+私はおそらく、(7)
+Hex lines: 003F6680 - 003F6690
+Done (as ＰＯＷＥＲＳ，)(7) 
+
+He must have been sealed away by that monster.
+その魔物に封印されてしまったんでしょう。(20)
+Hex lines: 003F6690 - 003F66C0
+Done (as ＭＡＹ ＢＥ ＩＮ ＴＨＥ ＲＵＩＮＳ．)(20)
+
+Step 10 --------
+
+Monster...?
+魔物・・・?(6)
+Hex lines: 003F66C0 - 003F66D0
+Done (as ＢＥＩＮＧ？)(6)
+
+Why in this ruin?
+なぜ、この遺跡に?(9)
+Hex lines: 003F66D0 - 003F66E0
+Done (as ＷＨＹ ＨＥＲＥ？)(9)
+
+・・・.
+
+Step 11 --------
+
+Yes, at that time...
+そう、あの時・・・。(10)
+Hex lines: 003F66E0 - 003F6700
+Done (as ＹＥＳ， ＪＵＳＴ，)(10)
+
+Step 12A --------
+
+Just before I lost consciousness, I definitely sensed the monster's presence.
+意識を失う直前に、確かに魔物の気配を感じたわ。(23)
+Hex lines: 003F6700 - 003F6730
+Done (as ＢＥＦＯＲＥ ＡＬＬ ＷＥＮＴ ＤＡＲＫ． Ｉ)(23)
+
+I haven't seen it, but it doesn't seem like an ordinary monster...
+姿は見ていないけど、普通の魔物ではなさそう・・。(24)
+Hex lines: 003F6730 - 003F6760
+Done (as ＳＥＮＳＥＤ Ａ ＯＤＤ ＰＲＥＳＥＮＳＥ．)(24)
+
+Step 12B --------
+
+I found a wounded animal in these ruins.
+この遺跡で、傷ついた動物を見つけたんです。(28)
+Hex lines: 003F6760 - 003F6790
+Done (as Ｉ ＦＯＵＮＤ Ａ ＷＯＵＮＤＥＤ，) (24)
+
+So I tried to treat it with the medicinal herbs I
+それで、持っていた薬草を使って (15)
+Hex lines: 003F6790 - 003F67B0
+Done (as ＡＮＩＭＡＬ ＨＥＲＥ ＡＮＤ)(15)
+
+Had with me...
+手当てをしていたのですが・・・。(16)
+Hex lines: 003F67B0 - 003F67D0
+Done (as ＴＲＩＥＤ ＴＯ ＨＥＬＰ ＩＴ)(16)
+
+Step 13 --------
+
+Leave this one as is.
+
+Player: ・・・.
+
+Step 14 --------
+
+The damage to the trees is progressing quite badly...
+ずいぶん木々の傷みが進行している・・・。(20)
+Hex lines: 003F67D0 - 003F6800
+Done (as ＴＨＥ ＦＯＲＥＳＴ ＷＯＲＳＥＮＳ，)(19)
+
+It's worse than when I got here.
+私がここに来た時よりも酷くなっているわ。(20)
+Hex lines: 003F6800 - 003F6820
+Done (as ＭＯＲＥ ＷＩＴＨ ＴＩＭＥ．)(15)
+
+Step 15 --------
+
+For quite a long time,
+かなり長い間、(7)
+Hex lines: 003F6820 - 003F6830
+Done (as ＬＯＮＧ Ｉ，)(7)
+
+It seems I was sealed inside the orb...
+私はオーブに封印されていたようですね・・・。(22)
+Hex lines: 003F6830 - 003F6860
+Done (as ＷＡＳ ＳＥＡＬＥＤ ＩＮ ＴＨＥ ＯＲＢ．)(22)
+
+Step 16 --------
+
+Leave this one as is.
+
+Player: ・・・.
+
+Step 17 --------
+
+Leave this one as is.
+
+Player: ・・・!!
+
+Step 18 --------
+
+Unfortunately, it seems your powers 
+残念ですが、あなたの力では、 (14)
+Hex lines: 003F6870 - 003F6890
+Done (as ＹＯＵＲ ＰＯＷＥＲＳ，)(12)
+
+were not enough to completely,
+私を完全にオーブから解放することは (17)
+Hex lines: 003F6890 - 003F68B0
+Done (as ＤＩＤ ＮＯＴ ＦＲＥＥ ＭＥ，)(16)
+
+free me from the orb.
+できなかったようです。(11)
+Hex lines: 003F68B0 - 003F68D0
+Done (as ＣＯＭＰＬＥＴＥＬＹ．)(11)
+
+Step 19 --------
+
+Soon I'll be back in the orb
+あと少しで、私はまたオーブの中に (16)
+Hex lines: 003F68D0 - 003F68F0
+Done (as Ｉ ＷＩＬＬ ＲＥＴＵＲＮ，)(14)
+
+I would go back.
+戻ってしまうでしょう。 (11)
+Hex lines: 003F68F0 - 003F6910
+Done (as ＳＯＯＮ．)(5)
+
+Step 20 --------
+
+It seems that the power of the seal is mighty.......................
+どうやら、封印の力は強大なようですね・・・. (22)
+Hex lines: 003F6910 - 003F6940
+Done (as ＳＴＲＯＮＧ ＩＳ ＴＨＥ ＳＥＡＬ．)(19)
+
+Step 21 --------
+
+Leave this one as is.
+
+Player: ・・・.
+
+Step 22 --------
+
+Please.
+お願いします。(7)
+Hex lines: 003F6940 - 003F6950
+Done (as ＰＬＥＡＳＥ．)(7)
+
+Could you please defeat the monsters that inhabit these ruins?
+この遺跡に巣食う魔物を倒してくれませんか。(21)
+Hex lines: 003F6950 - 003F6970
+Done (as ＤＥＦＥＡＴ ＴＨＥ ＭＯＮＳＴＥＲＳ，)(20)
+
+For the sake of this forest...!
+この森のためにも・・・!(12)
+Hex lines: 003F6980 - 003F6990
+Done (as ＦＯＲ ＴＨＥ ＳＡＫＥ)(12)
+
+Step 23 --------
+
+I will help you as much
+私も出来る限りあなたに協力します。 (18)
+Hex lines: 003F6990 - 003F69B0
+Done (as ＯＦ ＴＨＥ ＦＯＲＥＳＴ． ＩＦ，)(18)
+
+as I can. So...
+ですから・・・。(8)
+Hex lines: 003F69C0
+Done (as ＹＯＵ ＮＥＥＤ)(8)
+
+Step 24 --------
+
+Whenever you need me, raise the orb 
+必要なときに、オーブを掲げ、 (14)
+Hex lines: 003F69D0 - 003F69F0
+Done (as ＭＥ， ＲＡＩＳＥ ＴＨＥ，)(14)
+
+and call upon me.
+私を呼び出してください。(12)
+Hex lines: 003F69F0 - 003F6A00
+Done (as ＯＲＢ ＴＯ ＣＡＬＬ，)(12)
+
+Let us cooperate with you as warriors who protect the forest.
+森を護る戦士としてあなたに協力しましょう。(21)
+Hex lines: 003F6A00 - 003F6A30
+Done (as ＯＮ ＭＥ， ＴＯ ＡＳＳＩＳＴ ＹＯＵ．)(21)
+
+Step 25 --------
+
+I got the Elf Orb.
+『エルフのオーブ』を手に入れた。(7)
+Hex lines: 003F6A30 - 003F6A50
+Done (as ＧＯＴ 『ＥＬＦ ＯＲＢ』．)(14)
+
+*========================================================================================================================*
+
+Conversation 02:
+
+Occurs when player places 1st new dungeon corridor/room.
+
+Step 1 --------
+
+Ah, you...
+
+Can you create a labyrinth?
+
+あ、あなた・・・。(9)
+Hex lines: 003F6BC0 - 003F6BD0
+Done (as ＹＯＵ ＣＡＮ，)(8) 
+
+迷宮を作ることが出来るの！？(14)(23 total)
+Hex lines: 003F6BD0 - 003F6BE0
+Done (as ＣＲＥＡＴＥ Ａ ＭＡＺＥ？)(14)
+
+Step 2 --------
+
+I was surprised.
+驚いたわ・(5)
+Hex lines: 003F6BF0 - 003F6C00
+Done (as ＷＯＷ．)(4)
+
+Step 3 --------
+
+Not only does he have the power to break the seal on the orb,
+
+He even has the ability to create Dungeons/Mazes.
+
+オーブの封印を解く力だけでなく、(16)
+Hex lines: 003F6C00 - 003F6C20
+Done (as ＭＯＲＥ ＰＯＷＥＲＦＵＬ，)(14)
+
+迷宮を作る能力まで持っているなんて。(18)(34 total)
+Hex lines: 003F6C20 - 003F6C40
+Done (as ＴＨＡＮ Ｉ ＴＨＯＵＧＨＴ．)(15)
+
+Step 4 --------
+
+So now we can investigate these crumbling ruins...
+
+それで、この崩れかけの遺跡の調査が (17)
+Hex lines: 003F6C50 - 003F6C70
+Done (as ＮＯＷ ＴＯ ＥＸＰＬＯＲＥ)(14) 
+
+できるというわけね・・・。(13)(30 total)
+Hex lines: 003F6C70 - 003F6C80
+Done (as ＴＨＥ ＲＵＩＮＳ．)(10)
+
+Step 5 --------
+
+Leave this one as is.
+
+Player: ・・・.
+
+Step 6 --------
+
+That's an amazing ability...
+すばらしい能力だわ・・・。(13)
+Hex lines: 003F6C90 - 003F6CA0
+Done (as ＡＭＡＺＩＮＧ ＰＯＷＥＲ)(13)
+
+*========================================================================================================================*
+
+Conversation 03:
+
+Occurs when player enters northern area of Dungeon.
+
+Step 1 --------
+
+Oh, where is this?
+
+I feel like something feels different...
+
+あら、ここは・・・。(11)
+Hex lines: 003F6CB0 - 003F6CC0
+Done (as ＷＨＡＴＳ ＴＨＩＳ？)(10)
+
+何か感じが違うような気が・・・。(16)
+Hex lines: 003F6CC0 - 003F6CE0
+Done (as ＦＥＥＬＳ ＤＩＦＦＥＲＥＮＴ．)(16)
+
+Step 2 --------
+
+Try touching it.
+
+From here on...it's going to feel different from here on out.
+
+触ってみて。(7)
+Hex lines: 003F6CE0 - 003F6CF0
+Done (as ＦＲＯＭ，)(5)
+
+この先・・・ここから先は感触が違うわね。(20)
+Hex lines: 003F6CF0 - 003F6D10
+Done (as ＨＥＲＥ ＯＮ ＢＥ ＤＩＦＦＥＲＥＮＴ)(20)
+
+Step 3 --------
+
+It seems like the wind is blowing:
+
+風が流れているようだし・・・。(15)
+Hex lines: 003F6D20 - 003F6D30
+Done (as ＴＨＥ ＷＩＮＤ ＢＬＯＷＳ．)(15)
+
+Step 4 --------
+
+There's a passageway ahead...
+
+この先に、通路が伸びているけど・・・。(20)
+Hex lines: 003F6D40 - 003F6D60
+Done (as ＭＵＳＴ ＢＥ Ａ ＰＡＴＨ ＡＨＥＡＤ)(20)
+
+Step 5 --------
+
+Maybe it's a part of the ruins that remained intact?
+
+崩れずに残っていた遺跡の部分かしら？(19)
+Hex lines: 003F6D70 - 003F6D90
+Done (as ＰＡＲＴ ＯＦ ＴＨＥ ＲＵＩＮＳ？)(18)
+
+Step 6 --------
+
+Let's go.
+
+行ってみましょう。(9)
+Hex lines: 003F6D90 - 003F6DA0
+Done (as ＬＥＴＳ ＧＯ．)(9)
+
+Step 7 --------
+
+Leave this one as is.
+
+Player: ・・・.
+
+Step 8 --------
+
+But you never know what might happen, so don't let your guard down...
+
+でも、何があるか分からないから、(16) 
+Hex lines: 003F6DB0 - 003F6DD0
+Done (as ＢＥ ＣＡＲＥＦＵＬ ＡＮＤ，(15)
+
+油断はしないで・・・。(11)
+Hex lines: 003F6DD0 - 003F6DE0
+Done (as ＯＮ ＧＵＡＲＤ．)(9)
+
+*========================================================================================================================*
+
+Conversation 04:
+
+Occurs on approaching moving platform.
+
+Step 1 --------
+
+Like an stairwell...
+
+But it feels a little different.
+
+吹き抜けのような・・・。(12)
+Hex lines: 003F6DE0 - 003F6E00
+Done (as ＬＩＫＥ ＳＴＡＩＲＳ，)(12)
+
+でも、少し感じが違うわね。(13)(25 total)
+Hex lines: 003F6E00 - 003F6E20
+Done (as ＢＵＴ ＤＩＦＦＥＲＥＮＴ)(13)
+
+Step 2 --------
+
+What is this...?
+
+It seems to be a pretty old device.
+
+これは、何かしら・・・？(12)
+Hex lines: 003F6E20 - 003F6E30
+Done (as ＷＨＡＴＳ ＴＨＩＳ？)(11)
+
+ずいぶん古い装置のようだけど。(15)
+Hex lines: 003F6E30 - 003F6E50
+Done (as ＡＮ ＯＬＤ ＤＥＶＩＣＥ．)(14)
+
+Step 3 --------
+
+If this stone base were to move...
+
+この石台が動くのだとしたら・・・。(18)
+Hex lines: 003F6E60 - 003F6E80
+Done (as ＩＦ ＩＴ ＷＥＲＥ ＴＯ ＭＯＶＥ)(18)
+
+*========================================================================================================================*
+
+Conversation 05:
+
+Occurs after using moving platform to rise up to the Ruins ground floor.
+
+Step 1 --------
+
+Here...!?
+ここは・・・！？(8)
+Hex lines: 003F6E80 - 003F6E90
+Done (as ＨＥＲＥ．．！？)(8)
+
+Step 2 --------
+
+It looks like it's on the ground...
+
+Where in the ruins is it?
+
+どうやら地上に出たようだけど・・・。(18)
+Hex lines: 003F6E90 - 003F6EC0
+Done (as ＷＨＥＲＥ ＩＮ ＴＨＥ ＲＵＩＮＳ)(18)
+
+遺跡のどの辺かしら？(10)
+Hex lines: 003F6EC0 - 003F6ED0
+Done (as ＡＲＥ ＷＥ？)(7)
+
+Where in the ruins are we?(26)
+
+Step 3 --------
+
+This elevator,
+
+It's a convenient thing to have to transport you safely to the ground.
+
+just--
+
+この昇降機、(7)
+Hex lines: 003F6ED0 - 003F6EE0
+Done (as ＩＴＳ Ａ，)(6) 
+
+安全に地上まで運んでくれて、便利なものね。(21) 
+Hex lines: 003F6EE0 - 003F6F10
+Done (as ＣＯＮＶＥＮＩＥＮＴ ＷＡＹ ＴＯ，)(18)
+
+ただ――(5)(32 total)
+Hex lines: 003F6F10
+Done (as ＭＯＶＥ．)(5)
+
+A convenient way to travel.(27)
+
+Step 4 --------
+
+Huh...
+
+It's a feeling I'm not used to.
+
+ふう・・・。(6)
+Hex lines: 003F6F20
+Done (as ＷＥＩＲＤ．)(6)
+
+何か馴れない感覚だわ。(11)
+Hex lines: 003F6F20 - 003F6F30
+Done (as ＦＥＥＬＩＮＧ．)(8)
+
+Step 5 --------
+
+It's like my body is being pulled downwards.
+
+It's a strange floating sensation...
+
+体が、下に引っ張られるような。(15)
+Hex lines: 003F6F40 - 003F6F60
+Done (as ＢＥＩＮＧ ＰＵＬＬＥＤ)(12)
+
+変な浮遊感というか・・・。(13)(28 total)
+Hex lines: 003F6F60 - 003F6F80
+Done (as ＤＯＷＮＷＡＲＤＳ．)(10)
+
+Step 6 --------
+
+Oh, did Arc feel the same way?
+
+Hehehehe.
+
+It's convenient, but you'll have to get used to the feeling.
+
+あら、＠ＰＬＹＥＲも同じ感覚だった？(20)
+Hex lines: 003F6F80 - 003F6FA0
+Done (as ＹＯＵ ＡＧＲＥＥ ＠ＰＬＹＥＲ？)(17)
+
+うふふふ。(5)
+Hex lines: 003F6FA0 - 003F6FB0
+Done (as ＨＥＨＥ．)(5)
+
+便利だけど、この感覚には慣れないといけないわね。(24)
+Hex lines: 003F6FB0 - 003F6FEE0
+Done (as ＦＥＥＬＩＮＧ ＴＯ ＧＥＴ ＵＳＥＤ ＴＯ．)(23)
+
+
+*========================================================================================================================*
+
+Conversation 06:
+
+On attempting to use stone tablet near locked gate, in the Ruins.
+
+Step 1 --------
+
+this is···.
+
+これは・・・。(8)
+Hex lines: 003F6FE0 - 003F6FF0
+Done (as ＴＨＩＳ ＩＳ．)(8)
+
+Step 2 --------
+
+The letters are popping out...
+
+Magical power?
+
+文字が浮かび上がっているけど・・・(18)
+Hex lines: 003F6FF0 - 003F7010
+Done (as ＩＳ ＩＴ Ａ ＭＡＧＩＣＡＬ．．．)(18)
+
+魔法の力？(5)
+Hex lines: 003F7020
+Done (as ＰＯＷＥＲ)(5)
+
+Step 3 --------
+
+I wonder if this is the device to open this gate...
+
+Let's touch on it anyway.
+
+このゲートを開けるための装置かしら・・・。(22)
+Hex lines: 003F7020 - 003F7050
+Done (as Ｉ ＷＯＮＤＥＲ ＩＦ ＴＨＩＳ ＯＰＥＮＳ)(22) 
+
+とにかく触れてみましょう。(13)
+Hex lines: 003F7050 - 003F7070
+Done (as ＴＨＥ ＧＡＴＥ．)(9)
+
+Step 4 --------
+
+Ah, it seems that was expected.
+
+あら、予想通りだったみたいね。(16)
+Hex lines: 003F7070 - 003F7090
+Done (as ＡＨ ＩＴ ＷＯＲＫＥＤ．)(13)
+
+Step 5 --------
+
+Well, I wonder what's going to happen next...
+
+さて、この先はどうなっているのかしら・・・。(23)
+Hex lines: 003F7090 - 003F70C0
+Done (as Ｉ ＷＯＮＤＥＲ ＷＨＡＴＳ ＮＥＸＴ．)(20)
+
+*========================================================================================================================*
+
+Conversation 07:
+
+Occurs from day 2, on player encountering 1st monster in the Dungeon.
+
+Step 1 --------
+
+just a moment···!
+
+ちょっと、まってください・・・！(17)
+Hex lines: 003F6A50 - 003F6A70
+Done (as ＪＵＳＴ Ａ ＭＯＭＥＮＴ。。。！)(17)
+
+Step 2 --------
+
+I feel the monster's presence.
+
+Please be careful.
+
+魔物の存在を感じるわ・・・。(15)
+Hex lines: 003F6A80 - 003F6A90
+Done (as Ｉ ＳＥＮＳＥ Ａ。。。)(12)
+
+気をつけてください。(10)(25 total)
+Hex lines: 003F6A90 - 003F6AB0
+Done (as ＭＯＮＳＴＥＲ。)(8)
+
+Step 3 --------
+
+Apparently, there are monsters in this labyrinth too.
+
+It looks like it's getting in...
+
+どうやら、この迷宮の中にも魔物が(17)
+Hex lines: 003F6AB0 - 003F6AD0
+Done (as ＳＯ ＭＯＮＳＴＥＲＳ ＡＲＥ，)(16)
+
+入り込んでいるようね・・・。(14)(31 total)
+Hex lines: 003F6AD0 - 003F6AF0
+Done (as ＨＥＲＥ ＡＳ ＷＥＬＬ。。)(14)
+
+Step 4 --------
+
+If you encounter a strong monster or many monsters, please call me.
+
+I will help you.
+
+強い魔物や、たくさんの魔物に出会ったら、(21)
+Hex lines: 003F6AF0 - 003F6B10
+Done (as ＩＦ Ａ ＭＯＮＳＴＥＲ ＩＳ ＴＯＯ，)(20) 
+
+私を呼び出してください。(12)
+Hex lines: 003F6B10 - 003F6B30
+Done (as ＳＴＲＯＮＧ ＣＡＬＬ，)(12) 
+
+あなたのお力になります。(12)(45 total)
+Hex lines: 003F6B30 - 003F6B40
+Done (as ＯＮ ＭＹ ＰＯＷＥＲ。)(12) 
+
+Step 5 --------
+
+Pick up the orb and unleash its power.
+
+This will allow me to regain my physical body, 
+albeit temporarily.
+
+オーブを手に取り、力を解放してください。(21)
+Hex lines: 003F6B50 - 003F6B70
+Done (as ＡＮＤ Ｉ ＷＩＬＬ ＨＥＬＰ ＹＯＵ，)(20)
+
+そうすれば私は、一時的ですが、(15)
+Hex lines: 003F6B70 - 003F6B90
+Done (as ＡＬＢＥＩＴ ＯＮＬＹ ＦＯＲ)(15) 
+
+肉体を取り戻すことが出来ます。(15)(51 total)
+Hex lines: 003F6B90 - 003F6BB0
+Done (as Ａ ＳＨＯＲＴ ＷＨＩＬＥ。)(14)
+
+*========================================================================================================================*
+
+Conversation 08:
+
+Occurs on getting title for defeating 50 monsters. 
+
+Step 1 --------
+
+The letter has arrived...
+
+手紙が届いている・・・。(13)
+Hex lines: 00449C70 - 00449C80
+Done (as ＧＯＴ Ａ ＬＥＴＴＥＲ。)(13)
+
+Step 2 --------
+
+-player name-.
+
+In recognition of your achievement of defeating 50 monsters, we on you the title of Fighter.
+
+＠ＰＬＹＥＲ殿(7)
+Hex lines: 00449C90
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、５０匹の魔物を倒すという栄誉を称え、(22)
+Hex lines: 00449CA0 - 00449CD0
+Done (as ＡＷＡＲＤ ＯＦ ＴＩＴＬＥ：ＦＩＧＨＴＥＲ)(22)
+
+貴殿にファイターの称号を与えるものとする。(21)(43 total)
+Hex lines: 00449CD0 - 00449CF0
+Done (as ＤＥＦＥＡＴ ＯＦ ５０ ＭＯＮＳＴＥＲＳ)(21)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "Fighter" ring has been shipped.
+
+If you have any questions...
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 00449D00 - 00449D10
+Done (as ＩＮ ＲＥＷＡＲＤ：)(10)
+
+『ファイター』の指輪を発送致しました。(19)
+Hex lines: 00449D10 - 00449D40
+Done (as “ＦＩＧＨＴＥＲ ＲＩＮＧ” ＳＥＮＴ)(19)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 00449D40 - 00449D60
+Done (as ＩＮ ＴＨＥ ＭＡＩＬ。)(12)
+
+Step 4 --------
+
+-player name-,
+
+There's another package in 
+
+your delivery box.
+
+Hex lines: 00449D70
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+デリバリーボックスに、(11)
+Hex lines: 00449D80 - 00449D90
+Done (as ＴＨＥＲＥ ＩＳ Ａ，)(11)
+
+もう１つ小包が届いてるわよ。(14)
+Hex lines: 00449D90 - 00449DB0
+Done (as ＳＥＣＯＮＤ ＰＡＲＣＥＬ。)(14)
+
+Step 5 --------
+
+Ah!
+
+Isn't this something that Elena applied 
+
+for with the government?
+
+あ!(3)
+Hex lines: 00449DB0
+Done (as ＯＨ！)(3)
+
+これって、エレナさんが国に申請してくれてい(21)
+Hex lines: 00449DB0 - 00449DE0
+Done (as ＥＬＥＮＡ ＨＡＤ ＮＯＴ ＡＰＰＬＩＥＤ，)(21)
+
+モノじゃない？(7)
+Hex lines: 00449DE0 - 00449DF0
+Done (as ＦＯＲ ＩＴ？)(7)
+
+Step 6 --------
+
+It seems like you really get a reward.
+
+ホントに褒章も貰えるみたいね。(16)
+Hex lines: 00449DF0 - 00449E10
+Done (as ＥＮＪＯＹ ＴＨＥ ＲＥＷＡＲＤ)(16)
+
+*========================================================================================================================*
+
+Conversation 09:
+
+Occurs after player has used staircase for the 1st time.
+
+Step 1 --------
+
+Is this a deeper level than before?
+
+ここが、今までより深い階層・・・？(18)
+Hex lines: 0044DE70 - 0044DE90
+Done (as Ａ ＬＯＷＥＲ ＬＥＶＥＬ？)(14)
+
+Step 2 --------
+
+Hmm.
+
+Looks a little... empty.
+
+うーん。(5)
+Hex lines: 0044DEA0
+Done (as ＨＭＭ。)(4)
+
+ちょっと見た感じ・・・何もないみたいね。(20)
+Hex lines: 0044DEA0 - 0044DED0
+Done (as ＬＯＯＫＳ ＱＵＩＴＥ ＥＭＰＴＹ。)(18)
+
+Step 3 --------
+
+Leave this as is.
+
+Feel: ！！！
+
+Step 4 --------
+
+hang on!
+
+待って！(5)
+Hex lines: 0044DED0
+Done (as ＷＡＩＴ！)(5)
+
+Step 5 --------
+
+I can feel a slight breeze coming from the south.
+
+南の方から、わずかに風の流れを感じるわ。(20)
+Hex lines: 0044DEE0 - 0044DF00
+Done (as Ａ ＢＲＥＥＺＥ ＦＲＯＭ ＳＯＵＴＨ。)(20)
+
+Step 6 --------
+
+Besides, it doesn't seem like a monster...
+
+A mysterious power...
+
+それに、魔物ではない気配というか・・・、(20)
+Hex lines: 0044DF00 - 0044DF30
+Done (as Ａ ＭＹＳＴＥＲＩＯＵＳ。。。)(15)
+
+不思議な力・・・。(9)
+Hex lines: 0044DF30 - 0044DF40
+Done (as ＰＯＷＥＲ。。。)(8)
+
+Step 7 --------
+
+On the south side of this floor,
+
+There might be something to it.
+
+このフロアーの南の方に、(13)
+Hex lines: 0044DF40 - 0044DF60
+Done (as ＴＨＥＲＥ ＭＩＧＨＴ，)(12)
+
+何かあるのかもしれないわよ(13)
+Hex lines: 0044DF60 - 0044DF70
+Done (as ＢＥ ＳＯＭＥＴＨＩＮＧ。)(13)
+
+*========================================================================================================================*
+
+Conversation 10:
+
+Occurs, when player interacts with Blue Orb, in south Ruins section of 2F.
+
+Step 1 --------
+
+Woooooohooo.
+
+I finally got out!!
+
+ウォォォォォーーーー。(12)
+Hex lines: 003F9F90 - 003F9FA0
+Done (as ＷＯＯＨＯＯ。 Ｉ ＡＭ)(12)
+
+やっと出られたぞぉぉ！！(12)
+Hex lines: 003F9FB0 - 003F9FC0
+Done (as ＦＩＮＡＬＬＹ ＯＵＴ！)(12)
+
+Step 2 --------
+
+Wow!
+
+...He's quite a big man.
+
+You're okay....
+
+わっ！(4)
+Hex lines: 003F9FC0 - 003F9FD0
+Done (as ＷＯＷ！)(4)
+
+・・・ずいぶん大きな人ね。(13)
+Hex lines: 003F9FD0 - 003F9FE0
+Done (as Ａ ＢＩＧ ＭＡＮ！)(10)
+
+あなた、大丈夫・・・。(11)
+Hex lines: 003F9FF0 - 003FA000
+Done (as ＡＲＥ ＹＯＵ ＯＫ？)(11)
+
+Step 3 --------
+
+Nanda, were you the one who locked me up?
+
+You're a bad guy!!
+
+ナンダ、お前が、俺を閉じ込めていたのか？(21)
+Hex lines: 003FA000 - 003FA030
+Done (as ＤＩＤ ＹＯＵ ＬＯＣＫ ＭＥ ＵＰ？)(19)
+
+お前、悪いやつだな！！(11)
+Hex lines: 003FA030 - 003FA040
+Done (as ＹＯＵＲ ＢＡＤ！！)(10)
+
+Step 4 --------
+
+I'm going to get you for this!
+
+I'll never forgive you!
+
+閉じ込めた恨み晴らす！！(13)
+Hex lines: 003FA040 - 003FA060
+Done (as ＩＬＬ ＧＥＴ ＹＯＵ，)(12)
+
+俺、お前許さない！！(10)
+Hex lines: 003FA060 - 003FA070
+Done (as ＦＯＲ ＴＨＩＳ！！)(10)
+
+Step 5 --------
+
+So prepare yourself!!
+
+Let's go!!
+
+だから、覚悟しろ！！(11)
+Hex lines: 003FA070 - 003FA090
+Done (as ＰＲＥＰＡＲＥ ＦＯＲ)(11)
+
+さあ行くぞ！！(7)
+Hex lines: 003FA090
+Done (as ＢＡＴＴＬＥ！)(7)
+
+Step 6 --------
+
+... I think you've got it all wrong.
+
+・・・何か、勘違いしてるみたいね。(18)
+Hex lines: 003FA0A0 - 003FA0C0
+Done (as ＹＯＵ ＨＡＶＥ ＩＴ ＷＲＯＮＧ。)(18)
+
+*========================================================================================================================*
+
+Conversation 11:
+
+Occurs on player being defeated in battle.
+
+Step 1 --------
+
+Don't change this one.
+
+...-player name...
+
+-player name-!!
+
+・・・＠ＰＬＹＥＲ・・・
+
+＠ＰＬＹＥＲ！！
+
+Step 2 --------
+
+Wake up!
+
+Wake up!
+
+気を確かに！！(8)
+Hex lines: 00401FD0 - 00401FE0
+Done (as ＷＡＫＥ ＵＰ！)(8)
+
+目を覚まして！！！(9)
+Hex lines: 00401FE0 - 00401FF0
+Done (as ＷＡＫＥ ＵＰ！！)(9)
+
+Step 3 --------
+
+Ah, thank goodness.
+
+Looks like you've noticed.
+
+あぁ、よかったぁ、(10)
+Hex lines: 00401FF0 - 00402000
+Done (as ＴＨＡＮＫＦＵＬＬＹ)(10)
+
+気がついたようね。(9)
+Hex lines: 00402000 - 00402010
+Done (as ＹＯＵＲ ＯＫ。)(8)
+
+Step 4 --------
+
+-player name- is
+
+You ran out of energy in the ruins!
+
+＠ＰＬＹＥＲは、(9)
+Hex lines: 00402020 - 00402030
+Done (as ＹＯＵＲ ＯＵＴ，)(9)
+
+遺跡で力尽きたのよ！(10)
+Hex lines: 00402030 - 00402040
+Done (as ＯＦ ＥＮＥＲＧＹ！)(10)
+
+Step 5 --------
+
+Please don't push yourself too hard!
+
+くれぐれも、無理はしないように！(17)
+Hex lines: 00402040 - 00402060
+Done (as ＴＡＫＥ ＩＴ ＥＡＳＹ！)(13)
+
+Step 6 --------
+
+...However,
+
+You're going to investigate the ruins again tomorrow, right?
+
+・・・とは言っても、(11)
+Hex lines: 00402060 - 00402080
+Done (as ＨＥＡＤ ＢＡＣＫ，)(10)
+
+また明日も遺跡調査に行くんでしょ。(17)(28 total)
+Hex lines: 00402080 - 004020A0
+Done (as ＴＯＭＯＲＲＯＷ。)(9)
+
+Head back to survey tomorrow.
+
+Step 7 --------
+
+Well, let's go home now.
+
+さあ、今日はもう帰りましょう。(16)
+Hex lines: 004020A0 - 004020C0
+Done (as ＬＥＴＳ ＧＯ ＨＯＭＥ。)(13)
+
+*========================================================================================================================*
+
+Conversation 12:
+
+Occurs when player activates Guardian Jewel Door for the 1st time.
+
+Step 1 --------
+
+Hey, look!!
+
+This stone...
+
+ちょっと、見て！！(10)
+Hex lines: 003F7320 - 003F7330
+Done (as ＴＨＩＳ。。)(6)
+
+この石・・・。(7)
+Hex lines: 003F7340
+Done (as ＳＴＯＮＥ。)(6)
+
+Step 2 --------
+
+It's definitely a different vibe to other places.
+
+Something seems fishy somehow...
+
+明らかに、他の場所とは雰囲気が違うわ。(20)
+Hex lines: 003F7350 - 003F7370
+Done (as ＤＩＦＦＥＲＥＮＴ ＴＯ ＯＴＨＥＲ，)(19)
+
+なんだか、怪しい感じがする・・・。(17)
+Hex lines: 003F7370 - 003F7390
+Done (as ＰＬＡＣＥＳ ＳＯＭＥＨＯＷ。。。)(17)
+
+Step 3 --------
+
+Oh, there's a nice round hole here.
+
+To fit something in...?
+
+あら、ここに、きれいに丸く穴が空いているわ。(23)
+Hex lines: 003F7390 - 003F73C0
+Done (as ＴＨＥＲＥＳ Ａ ＲＯＵＮＤ ＨＯＬＥ ＦＯＲ)(23)
+
+何か、はめ込めむため・・・？(14)
+Hex lines: 003F73C0 - 003F73E0
+Done (as ＳＯＭＥＴＨＩＮＧ？)(10)
+
+Step 4 --------
+
+Round hole...
+
+Is there anything that can fit in here, 
+
+for example...?
+
+丸い穴・・・。(8)
+Hex lines: 003F73E0 - 003F73F0
+Done (as ＲＯＵＮＤ。。。)(8)
+
+ここに、はめ込める物って、(13)
+Hex lines: 003F73F0 - 003F7410
+Done (as Ｉ ＷＯＮＤＥＲ ＷＨＡＴ)(13)
+
+例えば何かしら・・・？(11)
+Hex lines: 003F7410 - 003F7420
+Done (as ＷＯＵＬＤ ＦＩＴ？)(10)
+
+Step 5 --------
+
+Just about the same size as the Sealing Orb...?
+
+ちょうど、封印のオーブと、同じぐらい・・・？(23)
+Hex lines: 003F7420 - 003F7450
+Done (as ＳＡＭＥ ＳＩＺＥ ＡＳ ＡＮ ＯＲＢ？)(20)
+
+Step 6 --------
+
+Player: ・・・。
+
+Step 7 --------
+
+Hey, -player name-.
+
+What are you thinking?
+
+Hey, that...a little bit...!?
+
+ちょっと、＠ＰＬＹＥＲ.(13)
+Hex lines: 003F7450 - 003F7470
+Done (as ＨＥＹ ＠ＰＬＹＥＲ。)(11)
+
+なにを考えているの？(10)
+Hex lines: 003F7470 - 003F7480
+Done (as ＷＨＡＴ ＤＯ，)(8)
+
+ねえ、あの・・・ちょっと・・・！？(17)(21)
+Hex lines: 003F7480 - 003F74A0
+Done (as ＹＯＵ ＴＨＩＮＫ？)(10)
+
+Step 8 --------
+
+あ、あいたたた・・・。(12)
+Hex lines: 003F74B0 - 003F74C0
+Done (as ＯＵＣＨ， ＯＵＣＨ。)(11)
+
+Step 9 --------
+
+W-where is this...?
+
+こ、ここは・・・？(10)
+Hex lines: 003F74C0 - 003F74D0
+Done (as ＴＨＩＳ ＩＳ？)(8)
+
+Step 10 --------
+
+Where?
+
+It's like a labyrinth I've never been to before.
+
+どこかしら？(7)
+Hex lines: 003F74E0 - 003F74F0
+Done (as Ａ ＭＡＺＥ，)(7)
+
+今まで来た事のない迷宮みたいね。(16)
+Hex lines: 003F74F0 - 003F7510
+Done (as ＩＶＥ ＮＥＶＥＲ ＢＥＥＮ。。)(16)
+
+Step 11 --------
+
+Am I alone again?
+
+私、また一人になっちゃったの・･･･？(20)
+Hex lines: 003F7510 - 003F7530
+Done (as ＡＭ Ｉ ＡＬＯＮＥ ＡＧＡＩＮ？)(17)
+
+Step 12 --------
+
+For now, I need to figure out how to get back...
+
+とりあえず、戻る方法を考えないと・・・。(21)
+Hex lines: 003F7530 - 003F7560
+Done (as ＨＯＷ ＴＯ ＧＥＴ ＢＡＣＫ。。。)(18)
+
+Step 13 --------
+
+あら？(4)
+Hex lines: 003F7560
+Done (as ＳＡＭＥ)(4)
+
+足元のこの装置、遺跡の装置と似てるわね。(20)
+Hex lines: 003F7570 - 003F7590
+Done (as ＤＥＶＩＣＥ ＡＳ ＴＨＥ ＲＵＩＮＳ。)(20)
+
+Step 14 --------
+
+...Maybe I can go back.
+
+・・・戻れるかもしれないわ。(15)
+Hex lines: 003F7590 - 003F75B0
+Done (as ＭＩＧＨＴ ＬＥＡＤ ＢＡＣＫ)(15)
+
+*========================================================================================================================*
+
+Conversation 13:
+
+Occurs on Feel returning from Guardian Door region for the 1st time.
+
+Step 1 --------
+
+Huh...
+
+It looks like I managed to get back home...
+
+ふう・・・。(7)
+Hex lines: 003F75B0 - 003F75C0
+Done (as ＨＵＨ。。。)(6)
+
+なんとか帰ってこれたみたい・・・。(17)
+Hex lines: 003F75C0 - 003F75E0
+Done (as Ｉ ＧＯＴ ＢＡＣＫ ＨＯＭＥ。。)(17)
+
+Step 2 --------
+
+Where was I? Well...
+
+どこに行ってたかって？(12)
+Hex lines: 003F75F0 - 003F7600
+Done (as ＷＨＥＲＥ ＷＡＳ Ｉ？)(12)
+
+それが・・・。(7)
+Hex lines: 003F7600 - 003F7610
+Done (as ＨＭＭ。。。)(6)
+
+Step 3 --------
+
+I don't know, but
+
+I think I was transported to another labyrinth somewhere...
+
+よく分からないけれど、(12)
+Hex lines: 003F7610 - 003F7620
+Done (as Ｉ ＴＨＩＮＫ Ｉ，)(10)
+
+どこか、別の迷宮に転送されたみたいね・・・。(22)(34 total)
+Hex lines: 003F7630 - 003F7650
+Done (as ＷＡＳ ＩＮ ＡＮＯＴＨＥＲ ＤＵＮＧＥＯＮ)(22)
+
+Step 4 --------
+
+Oh, and one more thing!
+
+From now on,
+
+Don't insert the orb carelessly
+
+あ、それからっ！(9)
+Hex lines: 003F7660 - 003F7670
+Done (as ＴＨＩＮＫ，)(6)
+
+今後は安易にオーブを差し込んだりしたら、(20)
+Hex lines: 003F7670 - 003F7690
+Done (as ＢＥＦＯＲＥ ＵＳＩＮＧ ＴＨＥ ＯＲＢ)(20)
+
+ダメよっ！！(6)(35 total)
+Hex lines: 003F7690 - 003F76A0
+Done (as ＡＧＡＩＮ！)(6)
+
+Think before using the orb again.
+
+Step 5 --------
+
+Please think about other people's troubles...
+
+人の苦労も考えてよね・・・。(15)
+Hex lines: 003F76A0 - 003F76C0
+Done (as ＴＨＩＮＫ ＯＦ ＯＴＨＥＲＳ)(15)
+
+Step 6 --------
+
+Well, it looks like I'll be able to come back, so that's good...
+
+まあ、帰ってこられるみたいだから、(18)
+Hex lines: 003F76C0 - 003F76E0
+Done (as ＬＯＯＫＳ ＬＩＫＥ Ｉ ＣＡＮ，)(17)
+
+いいんだけど・・・。(10)
+Hex lines: 003F76F0 - 003F7700
+Done (as ＧＯ ＢＡＣＫ。)(8)
+
+Step 7 --------
+
+There may be a key to unlock the 
+
+mystery of the ruins and seals...
+
+遺跡と封印の謎を解く(11)
+Hex lines: 003F7700 - 003F7710
+Done (as ＭＡＹ ＢＥ Ａ，)(9)
+
+鍵があるかもしれないし・・・。(15)(26 total)
+Hex lines: 003F7710 - 003F7730
+Done (as ＫＥＹ ＴＯ ＩＴ ＡＬＬ。。)(15)
+
+*========================================================================================================================*
+
+Conversation 14:
+
+Occurs on first use of Dimension Door in lower left section of Ruin level.
+
+Step 1 --------
+
+What is this room?
+
+I feel a great power...
+
+この部屋は何かしら？(11)
+Hex lines: 003F70C0 - 003F70D0
+Done (as Ｉ ＳＥＮＳＥ。。)(9)
+
+凄い力を感じるわ・・・。(12)(23 total)
+Hex lines: 003F70D0 - 003F70F0
+Done (as ＰＯＷＥＲ ＨＥＲＥ。。)(12)
+
+Step 2 --------
+
+Connected to another world...?
+
+Hmm...
+
+異世界に繋がる・・・？(12)
+Hex lines: 003F70F0 - 003F7100
+Done (as Ａ ＧＡＴＥＷＡＹ。。。)(12)
+
+うーん・・・。(7)(19 total)
+Hex lines: 003F7110
+Done (as ＨＭＭ。。)(5)
+
+Step 3 --------
+
+Player: ・・・。
+
+Step 4 --------
+
+Huh?
+
+えっ？(4)
+Hex lines: 003F7120
+Done (as ＨＵＨ？)(4)
+
+Step 5 --------
+
+Ah, there was writing on it...
+
+It's an ancient script though.
+
+ああ、文字が書かれていたから・・・。(19)
+Hex lines: 003F7120 - 003F7150
+Done (as ＴＨＥＲＥ ＩＳ ＡＮＣＩＥＮＴ，)(17)
+
+古代文字だけどね。(9)(28 total)
+Hex lines: 003F7150 - 003F7160
+Done (as ＷＲＩＴＩＮＧ。)(8)
+
+Step 6 --------
+
+Apparently, this place is beyond dimensions.
+
+It's like a place that connects to another world.
+
+どうやら、ここは次元を超えて、(16)
+Hex lines: 003F7160 - 003F7180
+Done (as ＴＨＩＳ ＣＯＮＮＥＣＴＳ ＴＯ)(16)
+
+別の世界に繋がる場所のようね。(15)(31 total)
+Hex lines: 003F7180 - 003F71A0
+Done (as ＡＮＯＴＨＥＲ ＷＯＲＬＤ。)(14)
+
+Step 7 --------
+
+If we don't connect with the other world,
+
+It says nothing will happen...
+
+向こうの世界と繋がらないと、(15)
+Hex lines: 003F71A0 - 003F71C0
+Done (as ＩＦ ＮＯＴ ＵＳＥＤ，)(12)
+
+何も起きないと書いてあるわ・・・。(17)(32 total)
+Hex lines: 003F71C0 - 003F71E0
+Done (as ＮＯＴＨＩＮＧ ＨＡＰＰＥＮＳ。)(16)
+
+Step 8 --------
+
+The world beyond...?
+
+What does this mean...?
+
+It doesn't make any sense to me though.
+
+向こうの世界・・・？(11)
+Hex lines: 003F71E0 - 003F7200
+Done (as Ａ ＷＯＲＬＤ，)(8)
+
+これはどういう意味かしら・・・？(16)
+Hex lines: 003F7200 - 003F7220
+Done (as ＢＥＹＯＮＤ。ＷＨＡＴ ＤＯＥＳ)(16)
+
+私にはさっぱり意味が分からないけど。(18)
+Hex lines: 003F7220 - 003F7240
+Done (as ＴＨＡＴ ＭＥＡＮ？)(10)
+
+Step 9 --------
+
+Player: ・・・。
+
+Step 10 --------
+
+What's going on with these ruins?
+
+There are so many surprising things...
+
+この遺跡はどうなってるの。(14)
+Hex lines: 003F7240 - 003F7260
+Done (as ＲＵＩＮＳ ＳＵＲＥ ＨＡＳ)(14)
+
+もう、驚く事ばかりよ・・・。(14)(28 total)
+Hex lines: 003F7260 - 003F7280
+Done (as ＩＴＳ ＳＵＲＰＲＩＳＥＳ。)(14)
+
+Step 11 --------
+
+First of all, what was the purpose of these ruins?
+
+I wonder if it was made...?
+
+そもそも、この遺跡は何の目的で(16)
+Hex lines: 003F7280 - 003F72A0
+Done (as ＷＨＡＴＳ ＴＨＥ ＰＯＩＮＴ，)(16)
+
+作られたものなのかしら・・・？(15)(31 total)
+Hex lines: 003F72A0 - 003F72C0
+Done (as ＯＦ ＴＨＥＳＥ ＲＵＩＮＳ？)(15)
+
+Step 12 --------
+
+The ruins extend deep underground,
+
+The ancient people lived
+
+It doesn't seem to be just a town...
+
+地下深くまで遺跡は広がっているし、(18)
+Hex lines: 003F72C0 - 003F72E0
+Done (as ＴＨＥ ＲＵＩＮＳ ＥＸＴＥＮＤ，)(17)
+
+古代人が住んでいた、(10)
+Hex lines: 003F72E0 - 003F72F0
+Done (as ＤＥＥＰ。。)(6)
+
+ただの町というわけでもなさそうね・・・。(20)(48 total)
+Hex lines: 003F7300 - 003F7320
+Done (as ＵＮＤＥＲＧＲＯＵＮＤ。。。)(14)
+
+Step 13 --------
+
+Player: ・・・。
+
+*========================================================================================================================*
+
+Conversation 15:
+
+Occurs from day 5, morning.
+
+Step 1 --------
+
+Arc, there's something in your Mail box.
+
+＠ＰＬＹＥＲ、デリバリーボックスに(18)
+Hex lines: 0044CA80 - 0044CAA0
+Done (as ＠ＰＬＹＥＲ， ＹＯＵ ＨＡＶＥ，)(17)
+
+何か届いてるわよ。(9)(28 total)
+Lines: 0044CAA0 - 0044CAB0
+Done (as ＭＡＩＬ。)(5)
+
+*========================================================================================================================*
+
+Conversation 16:
+
+Occurs on going home, after defeating over 500+ monsters.
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+Sir Arc, 
+
+in recognition of your achievement of defeating 500 monsters, 
+
+I will bestow upon you the title of Prominent.
+
+＠ＰＬＹＥＲ殿(7)
+Hex lines: 00449E20
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、５００匹の魔物を倒すという栄誉を称え、(23)
+Hex lines: 00449E30 - 00449E60
+Done (as ＡＷＡＲＤ ＴＩＴＬＥ：ＰＲＯＭＩＮＥＮＴ，)(22)
+
+貴殿にプロミネントの称号を与えるものとする。(22)
+Hex lines: 00449E60 - 00449E80
+Done (as ＤＥＦＥＡＴ ＯＦ ５００ ＭＯＮＳＴＥＲＳ)(22)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "Prominent" ring has been shipped.
+
+If you have any questions, please contact us.
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 00449E90 - 00449EB0
+Done (as ＩＮ ＲＥＷＡＲＤ：)(10)
+
+『プロミネント』の指輪を発送致しました。(20)
+Hex lines: 00449EB0 - 00449ED0
+Done (as “ＰＲＯＭＩＮＥＮＴ” ＳＥＮＴ。)(17)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 00449ED0 - 00449F00
+Done (as ＩＮ ＴＨＥ ＭＡＩＬ。)(12)
+
+Step 4 --------
+
+Oh, you got another title?
+
+あら、また称号を手に入れたの？(16)
+Hex lines: 00449F00 - 00449F20
+Done (as ＡＮＯＴＨＥＲ ＴＩＴＬＥ？)(14)
+
+Step 5 --------
+
+If we keep going like this, surely we can aim even higher?
+
+この調子なら、まだまだ上が目指せるんじゃない？(24)
+Hex lines: 00449F20 - 00449F50
+Done (as ＣＡＮ ＷＥ ＡＩＭ ＥＶＥＮ ＨＩＧＨＥＲ？)(23)
+
+*========================================================================================================================*
+
+Conversation 17:
+
+Occurs on reaching 3F.
+
+Step 1 --------
+
+This floor is different from the ones we've had so far.
+
+このフロアー、今までと何か違うわね。(19)
+Hex lines: 0044DF80 - 0044DFA0
+Done (as ＴＨＩＳ ＦＬＯＯＲＳ ＯＤＤ。)(17)
+
+Step 2 --------
+
+Well, the fact that the ruins are collapsing and hollowed out 
+
+is the same...
+
+いや、遺跡が崩れていて空洞化しているのは(21)
+Hex lines: 0044DFA0 - 0044DFD0
+Done (as ＲＵＩＮＳ ＡＲＥ ＣＲＵＭＢＬＩＮＧ。)(20)
+
+一緒なんだけど・・・。(11)
+Hex lines: 0044DFD0 - 0044DFE0
+Done (as ＳＩＭＩＬＡＲ。。。)(10)
+
+Step 3 --------
+
+I see!!
+
+The wind is strong.
+
+そうか！！(6)
+Hex lines: 0044DFF0
+Done (as ＳＴＲＯＮＧ)(6)
+
+風の力が強いのよ。(9)
+Hex lines: 0044DFF0 - 0044E000
+Done (as ＷＩＮＤ。。。)(7)
+
+Step 4 --------
+
+let me see·
+
+そうねぇ・・・。(9)
+Hex lines: 0044E010 - 0044E020
+Done (as ＷＨＥＲＥ。。。)(8)
+
+Step 5 --------
+
+Southwest direction maybe?
+
+南西の方角かしら・・・？(13)
+Hex lines: 0044E020 - 0044E030
+Done (as ＳＯＵＴＨＷＥＳＴ？)(10)
+
+Step 6 --------
+
+Something of a wind attribute...
+
+Maybe it’s a demon.
+
+風属性の何か・・・、(11)
+Hex lines: 0044E040 - 0044E050
+Done (as ＡＴＴＲＩＢＵＴＥ，)(10)
+
+もしかしたら魔物かもしれないわね。(17)
+Hex lines: 0044E050 - 0044E070
+Done (as ＷＩＮＤ。ＤＥＭＯＮ ＭＡＹＢＥ。)(17)
+
+*========================================================================================================================*
+
+Conversation 18:
+
+On reaching lift in Southwest Ruins 3F.
+
+Step 1 --------
+
+That, perhaps,
+
+Could it be an elevator to get to the ground?
+
+あれは、もしかして、(11)
+Hex lines: 003F7770 - 003F7780
+Done (as ＡＮ ＥＬＥＶＡＴＯＲ)(11)
+
+地上に出るための昇降機じゃないかしら？(19)
+Hex lines: 003F7780 - 003F77B0
+Done (as ＴＯ ＴＨＥ ＧＲＯＵＮＤ？)(14)
+
+Step 2 --------
+
+It looks similar to the elevator I saw before.
+
+以前見た昇降機と感じが似てる・・・。(19)
+Hex lines: 003F77B0 - 003F77E0
+Done (as ＬＩＫＥ ＴＨＥ ＯＴＨＥＲ ＯＮＥ。)(19)
+
+Step 3 --------
+
+but···
+
+It doesn't look like it's going to move at all, does it?
+
+でも・・・(6)
+Hex lines: 003F77E0
+Done (as ＮＯＴ，)(4)
+
+まったく、動きそうにないわね？(15)
+Hex lines: 003F77E0 - 003F7800
+Done (as ＭＯＶＩＮＧ ＴＨＯＵＧＨ。。)(15)
+
+Step 4 --------
+
+It seems the power isn't working.
+
+How can I make it work?
+
+動力が働いてないみたい。(13)
+Hex lines: 003F7800 - 003F7820
+Done (as ＨＯＷ ＴＯ ＭＡＫＥ，)(12)
+
+どうしたら動くのかしら？(12)
+Hex lines: 003F7820 - 003F7830
+Done (as ＩＴ ＷＯＲＫ？)(8)
+
+Step 5 --------
+
+yeah?
+
+I can feel the power of the wind spirit.
+
+ん？(3)
+Hex lines: 003F7840
+Done (as Ａ，)(2)
+
+風の精霊の力を感じるけど・・・。(16)
+Hex lines: 003F7840 - 003F7860
+Done (as ＷＩＮＤ ＳＰＩＲＩＴ ＮＥＡＲ)(16)
+
+Step 6 --------
+
+I wonder if it would move if there was something that contained the wind spirit?
+
+Shall we look for it?
+
+何か風の精霊が宿るものがあれば動くかしら？(22)
+Hex lines: 003F7860 - 003F7890
+Done (as ＭＩＧＨＴ ＢＥ ＣＯＮＴＡＩＮＥＤ ＩＮ，)(22)
+
+探してみましょうか？(10)
+Hex lines: 003F7890 - 003F78A0
+Done (as ＳＯＭＥＴＨＩＮＧ？)(10)
+
+*========================================================================================================================*
+
+Conversation 19:
+
+Occurs on encountering Rafflesia.
+
+Step 1 --------
+
+I sense a very strong magical power.
+
+Right nearby...
+
+凄く強い魔の力を感じる。(13)
+Hex lines: 003F7B30 - 003F7B40
+Done (as ＳＴＲＯＮＧ ＭＡＧＩＣ，)(13)
+
+すぐ近く・・・。(8)
+Hex lines: 003F7B40 - 003F7B50
+Done (as ＮＥＡＲＢＹ。)(7)
+
+Step 2 --------
+
+There it is!
+
+そこだわ！！(7)
+Hex lines: 003F7B60
+Done (as ＴＨＥＲＥ！！)(7)
+
+Step 3 --------
+
+あの花・・・。(8)
+Hex lines: 003F7B70
+Done (as ＩＳ ＴＨＡＴ，)(8)
+
+ラフレシアが、動いている？！(14)
+Hex lines: 003F7B80 - 003F7B90
+Done (as ＲＡＦＦＬＥＳＩＡ？)(10)
+
+Step 4 --------
+
+It’s coming!!
+
+be careful!!
+
+来るわ！！(6)
+Hex lines: 003F7BA0
+Done (as ＩＴＳ，)(4)
+
+気をつけて！！(7)
+Hex lines: 003F7BA0 - 003F7BB0
+Done (as ＣＯＭＩＮＧ！)(7)
+
+Step 5 --------
+
+ごめんなさい、お花さん・・・。(16)
+Hex lines: 003F7BB0 - 003F7BD0
+Done (as ＩＭ ＳＯＲＲＹ ＦＬＯＷＥＲ，)(16)
+
+あなたに罪はないけど、(11)
+Hex lines: 003F7BD0 - 003F7BF0
+Done (as ＢＵＴ ＷＥ ＭＵＳＴ)(11)
+
+私たちが先に進むために、切らせてもらいます！！(23)
+Hex lines: 003F7BF0 - 003F7C10
+Done (as ＣＵＴ ＹＯＵ ＤＯＷＮ！！)(23)
+
+*========================================================================================================================*
+
+Conversation 20:
+
+On reaching 4F.
+
+Step 1 --------
+
+It's getting further and further away from the ground...
+
+だんだん、地上から離れていくわね・・・。(21)
+Hex lines: 0044E070 - 0044E0A0
+Done (as ＦＵＲＴＨＥＲ ＤＯＷＮ ＷＥ ＡＲＥ。。)(21)
+
+Step 2 --------
+
+Hmmm.
+
+I'm sensing some power from this floor, too.
+
+うーん。(5)
+Hex lines: 0044E0A0 - 0044E0B0
+Done (as Ｉ ＣＡＮ)(5)
+
+このフロアーからも、何か力を感じるわ。(19)
+Hex lines: 0044E0B0 - 0044E0D0
+Done (as ＳＥＮＳＥ Ａ ＰＯＷＥＲ ＨＥＲＥ。)(19)
+
+Step 3 --------
+
+I wonder if there's a place on this floor that's 
+
+connected to the ruins, just like the floor above...?
+
+上のフロアーがそうだったように、(17)
+Hex lines: 0044E0D0 - 0044E0F0
+Done (as Ｉ ＷＯＮＤＥＲ ＩＦ ＴＨＥＲＥ)(17)
+
+このフロアーにも、どこかに遺跡とつながる場所が(23)
+Hex lines: 0044E0F0 - 0044E120
+Done (as ＩＳ Ａ ＰＡＴＨ ＴＯ ＴＨＥ ＲＵＩＮＳ，)(23)
+
+あるのかしら・・・？(10)
+Hex lines: 0044E120 - 0044E140
+Done (as ＨＥＲＥ？)(5)
+
+*========================================================================================================================*
+
+Conversation 21:
+
+Occurs once player tips the 3rd floor to wind and has attribute balance room present.
+
+Step 1 --------
+
+This feeling...is it something?
+
+There's a different atmosphere on the floor than before.
+
+この感じ・・・何かしら？(13)
+Hex lines: 003F78A0 - 003F78C0
+Done (as ＩＴＳ ＤＩＦＦＥＲＥＮＴ)(13)
+
+今までのフロアの空気と違うものが流れてる。(21)
+Hex lines: 003F78C0 - 003F78E0
+Done (as ＨＥＲＥ ＴＨＡＮ ＢＥＦＯＲＥ。)(17)
+
+Step 2 --------
+
+There's obviously something wrong.
+
+I wonder if this is a magic hole in the wind that has opened up.
+
+明らかに何かおかしいわ・・・。(16)
+Hex lines: 003F78F0 - 003F7910
+Done (as ＷＯＮＤＥＲ ＩＦ Ａ ＷＩＮＤ)(16)
+
+これって、風の魔穴が開いたんじゃないかしら。(22)
+Hex lines: 003F7910 - 003F7930
+Done (as ＭＡＧＩＣ ＨＯＬＥ ＨＡＳ ＯＰＥＮＥＤ。)(22)
+
+Step 3 --------
+
+The power of the wind spirit fills this floor.
+
+It was like I'd never felt this way before...
+
+風の精霊の力がこのフロアーに満ちているもの。(23)
+Hex lines: 003F7940 - 003F7970
+Done (as ＴＨＥ ＰＯＷＥＲ ＯＦ ＷＩＮＤ ＦＩＬＬＳ)(23)
+
+今までに感じたことがないくらいに・・・。(20)
+Hex lines: 003F7970 - 003F7990
+Done (as ＴＨＩＳ ＦＬＯＯＲ。)(11)
+
+Step 4 --------
+
+If the wind hole has opened, the elevator on this floor might be 
+
+working now.
+
+風の魔穴が開いたのなら、このフロアーの昇降機が(24)
+Hex lines: 003F7990 - 003F79C0
+Done (as ＭＡＹＢＥ ＴＨＥ ＥＬＥＶＡＴＯＲ ＨＥＲＥ，)(24)
+
+動くようになっているかもしれないわね。(19)
+Hex lines: 003F79C0 - 003F79F0
+Done (as ＩＳ ＷＯＲＫＩＮＧ ＮＯＷ。)(15)
+
+*========================================================================================================================*
+
+Conversation 22:
+
+Step 1 --------
+
+The wind spirits are gathering in great numbers...
+
+風の精霊たちが、たくさん集まっている・・・。(23)
+Hex lines: 003FF110 - 003FF130
+Done (as ＷＩＮＤ ＳＰＩＲＩＴＳ ＧＡＴＨＥＲ。。。)(22)
+
+This place looks like.
+
+Step 2 --------
+
+This place is ruled by the wind spirits.
+
+It's like an ancient ruin.
+
+ここは、風の精霊たちが支配する(16)
+Hex lines: 003FF140 - 003FF160
+Done (as ＬＩＫＥ ＡＮ ＡＮＣＩＥＮＴ，)(15)
+
+古代遺跡のようね。(9)
+Hex lines: 003FF160 - 003FF170
+Done (as ＲＵＩＮ。)(5)
+*========================================================================================================================*
+
+Conversation 23:
+
+Occurs once player reaches blue elevator on floor 5F.
+
+Step 1 --------
+
+Hey, look at that...
+
+Also, a lift?
+
+ねえ、あれを見て・・・。(13)
+Hex lines: 003F7C20 - 003F7C30
+Done (as ＨＥＹ ＬＯＯＫ。)(9)
+
+また、昇降機かしら？(10)
+Hex lines: 003F7C30 - 003F7C50
+Done (as Ａ ＬＩＦＴ。)(7)
+
+Step 2 --------
+
+No doubt about it.
+
+fault?
+
+間違いないわ。(8)
+Hex lines: 003F7C50 - 003F7C60
+Done (as ＳＵＲＥ ＩＳ。(8)
+
+あら？(3)
+Hex lines: 003F7C60
+Done (as ＯＨ？)(3)
+
+Step 3 --------
+
+Ugh...
+
+It's not moving again...
+
+う・・・(5)
+Hex lines: 003F7C60 - 003F7C70
+Done (as ＮＯＴ，)(4)
+
+また動かない・・・。(10)
+Hex lines: 003F7C70 - 003F7C80
+Done (as ＭＯＶＩＮＧ。)(7)
+
+Step 4 --------
+
+That means I need the power of the spirits... I can feel it.
+
+という事は、精霊の力が必要なのね・・・。(21)
+Hex lines: 003F7C80 - 003F7CB0
+Done (as ＷＩＬＬ ＮＥＥＤ ＴＨＥ ＳＰＩＲＩＴＳ)(21)
+
+感じるわ・・・。(8)
+Hex lines: 003F7CB0 - 003F7CC0
+Done (as ＰＯＷＥＲ。)(6)
+
+Step 5 --------
+
+I feel the power of the water spirit.
+
+水の精霊の力を感じるの。(13)
+Hex lines: 003F7CC0 - 003F7CE0
+Done (as ＷＡＴＥＲ ＰＯＷＥＲ。(12)
+
+Step 6 --------
+
+It's like a wind lift.
+
+Let's find a way to harness the power of the water spirit.
+
+風の昇降機と同じね、(11)
+Hex lines: 003F7CE0 - 003F7CF0
+Done (as ＬＥＴＳ ＵＳＥ，)(9)
+
+水の精霊の力を宿らせる方法を探しましょう。(21)
+Hex lines: 003F7CF0 - 003F7D20
+Done (as ＴＨＥ ＰＯＷＥＲ ＯＦ ＷＡＴＥＲ。)(19)
+
+*========================================================================================================================*
+
+Conversation 24:
+
+Occurs after 5F is water aligned.
+
+Step 1 --------
+
+The flow of the wind...
+
+This feeling, the density of the floor is different, I can't really explain it but--
+
+風の流れ・・・。(9)
+Hex lines: 003F7D20 - 003F7D30
+Done (as ＴＨＥ ＦＥＥＬ，)(9)
+
+この感覚、フロアの密度が違うというか、(19)
+Hex lines: 003F7D30 - 003F7D50
+Done (as ＯＦ ＴＨＥ ＦＬＯＯＲ ＨＡＳ，)(17)
+
+巧くは言えないんだけど―――(14)
+Hex lines: 003F7D60 - 003F7D70
+Done (as ＣＨＡＮＧＥＤ。)(8)
+
+Step 2 --------
+
+The presence of monsters is getting stronger.
+
+So that means a magic hole has opened up...
+
+魔物の気配が、濃厚になっているわ。(18)
+Hex lines: 003F7D80 - 003F7DA0
+Done (as ＰＥＲＨＡＰＳ Ａ ＭＡＧＩＣ，)(16)
+
+魔穴が開いたってことね・・・。(15)
+Hex lines: 003F7DA0 - 003F7DC0
+Done (as ＨＯＬＥ ＯＰＥＮＥＤ。)(12)
+
+Step 3 --------
+
+There may be strong opponents,
+
+With -player name-, it's a breeze, right?
+
+強い敵がいるかもしれないけど、(16)
+Hex lines: 003F7DC0 - 003F7DE0
+Done (as ＭＩＧＨＴ ＢＥ ＳＴＲＯＮＧ，)(16)
+
+＠ＰＬＹＥＲなら、楽勝よね？(14)
+Hex lines: 003F7DE0 - 003F7DF0
+Done (as ＭＯＮＳＴＥＲＳ。)(9)
+
+Step 4 --------
+
+Don't make that unreliable face.
+
+そんな頼りない顔をしないの。(15)
+Hex lines: 003F7E00 - 003F7E20
+Done (as ＷＨＹ ＴＨＡＴ ＬＯＯＫ？)(14)
+
+Step 5 --------
+
+Come on, let's go.
+
+There's more of the underground world out there.
+
+さあ、行きましょう。(11)
+Hex lines: 003F7E20 - 003F7E30
+Done (as ＬＥＴＳ ＧＯ。)(8)
+
+きっと更なる地下世界が広がってるわよ。(19)
+Hex lines: 003F7E30 - 003F7E50
+Done (as ＭＯＲＥ ＲＵＩＮＳ ＴＯ ＳＥＥ。)(18)
+
+*========================================================================================================================*
+
+Conversation 25:
+
+Occurs on first entry to Water Ruins.
+
+Step 1 --------
+
+This appears to be a city ruled by water spirits.
+
+ここは、水の精霊たちが支配する都のようね。(22)
+Hex lines: 003FF5F0 - 003FF620
+Done (as Ａ ＣＩＴＹ ＲＵＬＥＤ ＢＹ ＷＡＴＥＲ。)(22)
+
+
+*========================================================================================================================*
+
+Conversation 26:
+
+Occurs on getting Witch Robe, in 5F Guardian Door region.
+
+Step 1 --------
+
+Is this a robe...?
+
+これは、ローブ・・・？(12)
+Hex lines: 003F96A0 - 003F96C0
+Done (as Ａ ＲＯＢＥ？)(7)
+
+Step 2 --------
+
+After entering this dungeon,
+
+I felt like someone was calling me.
+
+この迷宮に入ってから、(12)
+Hex lines: 003F96C0 - 003F96D0
+Done (as Ｉ ＦＥＬＴ，)(7)
+
+誰かが私を呼んでいるような気がしていたけど。(22)
+Hex lines: 003F96E0 - 003F9700
+Done (as ＳＯＭＥＴＨＩＮＧ ＣＡＬＬＩＮＧ ＭＥ。)(21)
+
+Step 3 --------
+
+This guy was calling me.
+
+この子が、私を呼んでいたのね・・・。(19)
+Hex lines: 003F9710 - 003F9730
+Done (as ＩＴ ＷＡＳ ＴＨＩＳ。。。)(14)
+
+Step 4 --------
+
+You've been lonely all these years with no one to find you.
+
+Don't worry, I'll start wearing it for you today. Let's go together!
+
+ずっと誰にも見つけてもらえず寂しかったのね。(23)
+Hex lines: 003F9730 - 003F9760
+Done (as ＩＴＳ ＢＥＥＮ ＬＯＮＥＬＹ ＡＬＬ，)(20)
+
+大丈夫、今日から私が着てあげる。(16)
+Hex lines: 003F9760 - 003F9780
+Done (as ＴＨＥＳＥ ＹＥＡＲＳ。ＩＬＬ，)(16)
+
+共に行きましょう！！(10)
+Hex lines: 003F9780 - 003F9790
+Done (as ＷＥＡＲ ＹＯＵ！！)(10)
+
+Step 5 --------
+
+Feel-only form
+
+I got the "Witch Robe".
+
+フィール専用フォーム(11)
+Hex lines: 003F97A0 - 003F97B0
+Done (as ＦＥＥＬ ＦＯＲＭ：)(10)
+
+『魔女ローブ』を手に入れた。(14)
+Hex lines: 003F97B0 - 003F97D0
+Done (as ＧＯＴ “ＷＴ。ＲＢ”。)(12)
+
+*========================================================================================================================*
+
+Conversation 27:
+
+Occurs when player encounters Snowman.
+
+Step 1 --------
+
+Feel:
+
+It's quite cold here...
+
+Well, it can't be helped since it's an ice house.
+
+ここはずいぶん、寒いわね・・・。(17)
+Hex lines: 003F7E60 - 003F7E80
+Done (as ＩＴＳ ＣＯＬＤ ＨＥＲＥ ＩＮ，)(17)
+
+まあ、氷の家だから仕方ないけれど。(17)
+Hex lines: 003F7E80 - 003F7EA0
+Done (as ＴＨＩＳ ＩＣＥ ＨＯＵＳＥ。)(15)
+
+Step 2 --------
+
+Feel:
+
+Oh, no!
+
+I can feel a presence in the room.
+
+あら！？(5)
+Hex lines: 003F7EA0 - 003F7EB0
+Done (as ＴＨＥＲＥ)(5)
+
+室内に気配が感じられるわ。(13)
+Hex lines: 003F7EB0 - 003F7EC0
+Done (as ＩＳ Ａ ＰＲＥＳＥＮＳＥ)(13)
+
+Step 3 --------
+
+Feel:
+
+This atmosphere is magical...
+
+この雰囲気は魔物・・・。(13)
+Hex lines: 003F7ED0 - 003F7EE0
+Done (as ＭＡＧＩＣＡＬ。。。)(10)
+
+Step 4 --------
+
+Feel:
+
+That's a snowman!!
+
+あれは、スノーマン！！(12)
+Hex lines: 003F7EF0 - 003F7F00
+Done (as Ａ ＳＮＯＷＭＡＮ！！)(11)
+
+Step 5 --------
+
+Well, the person you're looking for got in,
+
+You're right on target.
+
+まあ、お目当ての相手が入り込んでくれて、(21)
+Hex lines: 003F7F00 - 003F7F30
+Done (as ＴＨＥ ＯＮＥ ＹＯＵ ＷＥＲＥ，)(17)
+
+狙い通りよね。(7)
+Hex lines: 003F7F30 - 003F7F40
+Done (as ＡＦＴＥＲ。)(6)
+
+Step 6 --------
+
+Sure enough, you're up for it.
+
+Though it's cold...,
+
+Arc, keep your head up!
+
+案の定、やる気満々ね。(12)
+Hex lines: 003F7F40 - 003F7F50
+Done (as ＷＥＬＬ ＹＯＵＲ ＵＰ)(12)
+
+寒いけれど・・・、(9)
+Hex lines: 003F7F60 - 003F7F70
+Done (as ＦＯＲ ＩＴ。)(7)
+
+＠ＰＬＹＥＲ、気を引き締めて！！(16)
+Hex lines: 003F7F70 - 003F7F90
+Done (as ＧＥＴ ＲＥＡＤＹ！！)(11)
+
+*========================================================================================================================*
+
+Conversation 28:
+
+Occurs when player reaches lift on the 7th floor.
+
+Step 1 --------
+
+You've come to quite a deep place.
+
+picture?
+
+Not yet, you know?
+
+随分深いところまできたわね。(15)
+Hex lines: 003F7F90 - 003F7FB0
+Done (as ＹＯＵＲ ＶＥＲＹ ＦＡＲ，)(13)
+
+え？(2)
+Hex lines: 003F7FB0
+Done (as ＩＮ)(2)
+
+まだまだ、だって？(9)
+Hex lines: 003F7FB0 - 003F7FC0
+Done (as ＮＯＷ。)(4)
+
+Step 2 --------
+
+As expected of a labyrinth master,
+
+It seems you also enjoy dungeon exploring.
+
+さすがに、迷宮師だけあって、(15)
+Hex lines: 003F7FD0 - 003F7FE0
+Done (as Ｉ ＳＥＥ ＹＯＵ ＥＮＪＯＹ)(15)
+
+ダンジョン探索の方も、お好きみたいね。(19)
+Hex lines: 003F7FE0 - 003F8010
+Done (as ＤＵＮＧＥＯＮ ＥＸＰＬＯＲＩＮＧ。)(18)
+
+Step 3 --------
+
+That said...
+
+There it is again, the elevator.
+
+それはそうと・・・。(11)
+Hex lines: 003F8010 - 003F8020
+Done (as ＨＥＲＥ ＡＧＡＩＮ，)(11)
+
+また、あったわね、昇降機。(13)
+Hex lines: 003F8020 - 003F8040
+Done (as ＡＮ ＥＬＥＶＡＴＯＲ。)(12)
+
+Step 4 --------
+
+...And sure enough, it doesn't seem to move.
+
+・・・そしてやはり、動かないみたい。(19)
+Hex lines: 003F8040 - 003F8070
+Done (as ＡＮＤ ＩＴ ＤＯＥＳＮＴ ＭＯＶＥ。)(19)
+
+Step 5 --------
+
+Here too, I feel the flow of power.
+
+Yes, this time it's the power of the earth spirit...
+
+ここでも、力の流れを感じるわ。(16)
+Hex lines: 003F8070 - 003F8090
+Done (as Ｉ ＳＥＮＳＥ ＰＯＷＥＲ ＯＦ)(16)
+
+そう、今度は大地の精霊の力を・・・。(18)
+Hex lines: 003F8090 - 003F80B0
+Done (as ＴＨＥ ＥＡＲＴＨ ＳＰＩＲＩＴ。)(17)
+
+Step 6 --------
+
+That means, this time too,
+
+We must find a way to harness the power of the earth spirit.
+
+という事は、今回も、(11)
+Hex lines: 003F80B0 - 003F80D0
+Done (as ＷＥ ＭＵＳＴ ＵＳＥ)(11)
+
+大地の精霊の力を宿らせる方法を(15)
+Hex lines: 003F80D0 - 003F80E0
+Done (as ＴＨＥ ＥＡＲＴＨ，)(10)
+
+見つけなければならないわね。(14)
+Hex lines: 003F80F0 - 003F8100
+Done (as ＳＰＩＲＩＴＳ ＰＯＷＥＲ。)(14)
+
+*========================================================================================================================*
+
+Conversation 29:
+
+Occurs on tilting 7F to Earth.
+
+Step 1 --------
+
+Ah!!
+
+あっ！！(5)
+Hex lines: 003F8110
+Done (as ＡＨ！！)(4)
+
+Step 2 --------
+
+What?
+
+What's wrong?
+
+I'm sorry, I just...
+
+え？(3)
+Hex lines: 003F8110 - 003F8120
+Done (as ＥＨ？)(3)
+
+どうかしたのかって？(10)
+Hex lines: 003F8120 - 003F8130
+Done (as ＳＯＭＥＴＨＩＮＧＳ)(10)
+
+ごめんなさい、つい・・・。(13)
+Hex lines: 003F8130 - 003F8150
+Done (as ＷＲＯＮＧ。。。)(8)
+
+Step 3 --------
+
+Don't you feel it?
+
+The presence of demons in the earth...
+
+感じない？(6)
+Hex lines: 003F8150
+Done (as ＵＮＤＥＲ，)(6)
+
+大地の魔物の気配を・・・。(13)
+Hex lines: 003F8160 - 003F8170
+Done (as ＴＨＥ ＧＲＯＵＮＤ。。。)(13)
+
+Step 4 --------
+
+As always, it seems like a bit of a dumb thing to say.
+
+相変わらず、そう言う所は鈍いみたいね。(20)
+Hex lines: 003F8170 - 003F81A0
+Done (as ＡＳ ＹＯＵ ＣＡＮ ＧＵＥＳＳ。。。)(19)
+
+Step 5 --------
+
+A hole in the earth must have opened up.
+
+I wonder if it's okay...
+
+大地の魔穴が開いたに違いないわ。(17)
+Hex lines: 003F81A0 - 003F81C0
+Done (as Ａ ＭＡＧＩＣ ＨＯＬＥ ＨＡＳ，)(17)
+
+大丈夫かしら・・・。(10)
+Hex lines: 003F81C0 - 003F81D0
+Done (as ＯＰＥＮＥＤ。)(7)
+
+Step 6 --------
+
+I don't know what kind of monsters there are,
+
+You don't mind relying on me, okay?
+
+どんな魔物がいるか分からないし、(17)
+Hex lines: 003F81E0 - 003F8200
+Done (as Ｉ ＤＯＮＴ ＫＮＯＷ ＷＨＡＴ，)(17)
+
+私に頼ってくれても構わないわよ？(16)
+Hex lines: 003F8200 - 003F8220
+Done (as ＴＯ ＥＸＰＥＣＴ。)(10)
+
+Step 7 --------
+
+Ah, don't leave me behind anymore!
+
+あ、もう、置いて行かないでぇ！(16)
+Hex lines: 003F8220 - 003F8240
+Done (as ＷＡＩＴ ＦＯＲ ＭＥ！)(12)
+
+*========================================================================================================================*
+
+Conversation 30:
+
+Occurs on player entering the Earth Ruins for the 1st time.
+
+Step 1 --------
+
+amazing··
+
+I never thought the spiritual power of the earth would feel so strong.
+
+It truly is the city of the earth spirits...
+
+すごい・・・(7)
+Hex lines: 003FF950 - 003FF960
+Done (as ＷＥ ＭＵＳＴ)(7)
+
+大地の精霊力がこんなに強く感じられるなんて。(22)
+Hex lines: 003FF960 - 003FF980
+Done (as ＢＥ ＩＮ ＴＨＥ ＣＩＴＹ ＯＦ ＴＨＥ，)(22)
+
+正に、大地の精霊の都だわ・・・。(16)
+Hex lines: 003FF990 - 003FF9A0
+Done (as ＥＡＲＴＨ ＳＰＩＲＩＴＳ。。。)(16)
+
+*========================================================================================================================*
+
+Conversation 31:
+
+Occurs when player first encounters giant worm.
+
+Step 1 --------
+
+This room・
+
+The stones are nicely laid out.
+
+この部屋・・・(8)
+Hex lines: 003F8240 - 003F8250
+Done (as ＴＨＥ ＲＯＯＭ)(8)
+
+綺麗に石が敷き詰められているわね。(17)
+Hex lines: 003F8250 - 003F8270
+Done (as ＨＥＲＥ ＩＳ ＢＩＧ。)(12)
+
+Step 2 --------
+
+But here, you can't feel the wind flow.
+
+That's a little disappointing.
+
+でも、ここでは、風の流れを感じられない。(21)
+Hex lines: 003F8270 - 003F82A0
+Done (as ＢＵＴ ＴＨＥＲＥ ＩＳ ＮＯ ＷＩＮＤ，)(21)
+
+それが少し残念だわ。(10)
+Hex lines: 003F82A0 - 003F82B0
+Done (as ＦＬＯＷ。)(5)
+
+Step 3 --------
+
+ん？(3)
+Hex lines: 003F82B0 - 003F82C0
+Done (as ＥＨ？)(3)
+
+Step 4 --------
+
+At the back of the hall...
+
+I sense a strong demonic presence.
+
+広間の奥に・・・。(10)
+Hex lines: 003F82C0 - 003F82D0
+Done (as Ｉ ＳＥＮＳＥ，)(8)
+
+強力な、魔物の気配があるわ。(14)
+Hex lines: 003F82D0 - 003F82F0
+Done (as ＳＯＭＥＴＨＩＮＧ。。。)(12)
+
+Step 5 --------
+
+This kind of damp place,
+
+That big monster seems to like it...:
+
+こういう、じめじめした場所が、(16)
+Hex lines: 003F82F0 - 003F8310
+Done (as ＴＨＡＴ ＢＩＧ ＭＯＮＳＴＥＲ)(16)
+
+あの巨大な魔物は、好きなようね・・・。(19)
+Hex lines: 003F8310 - 003F8330
+Done (as ＬＩＫＥＳ ＤＡＭＰ ＳＰＡＣＥＳ。。)(19)
+
+Step 6 --------
+
+Creepy...
+
+Ah, if I had to say, I'm not really good at that sort of thing...
+
+気色悪い・・・。(9)
+Hex lines: 003F8340 - 003F8350
+Done (as ＩＭ ＮＯＴ，)(7)
+
+あ、ああいうのはどちらかというと、(17)
+Hex lines: 003F8350 - 003F8370
+Done (as ＧＯＯＤ ＡＴ ＴＨＩＳ ＳＯＲＴ)(17)
+
+苦手なのよね・・・。(10)
+Hex lines: 003F8370 - 003F8380
+Done (as ＯＦ ＴＨＩＮＧ。。)(10)
+
+Step 7 --------
+
+Anyway, since we've gone to the trouble of summoning him, let's defeat him once and for all.
+
+と、とにかく、せっかく呼び寄せたんだから、(22)
+Hex lines: 003F8380 - 003F83B0
+Done (as ＡＮＹＷＡＹ ＬＥＴＳ ＤＥＦＥＡＴ ＩＴ，)(22)
+
+きっちり倒しましょう。(11)
+Hex lines: 003F83B0 - 003F83C0
+Done (as ＦＯＲ ＧＯＯＤ。)(9)
+
+Step 8 --------
+
+Are you ready?
+
+準備はよろしいかしら？(12)
+Hex lines: 003F83D0 - 003F83E0
+Done (as ＲＥＡＤＹ ＴＯ ＧＯ？)(12)
+
+*========================================================================================================================*
+
+Conversation 32:
+
+Occurs when player reaches lift in the Ruin section of 9F.
+
+Step 1 --------
+
+I wonder if the demons in the labyrinth are getting stronger......................
+
+Or rather, it seems that the stronger demons are entering the deeper floors of the labyrinth.
+
+It seems that the stronger demons are entering the deeper floors of the labyrinth.
+
+なんだか、迷宮内の魔物が強くなっていない？(22)
+Hex lines: 003F83E0 - 003F8410
+Done (as ＴＨＥ ＭＯＮＳＴＥＲＳ ＩＮ ＴＨＥ，)(20)
+
+・・・というより、迷宮の深いフロアーの方に(21)
+Hex lines: 003F8410 - 003F8440
+Done (as ＤＥＥＰＥＲ ＬＥＶＥＬＳ ＳＥＥＭ ＴＯ)(21)
+
+強い魔物が入り込んでいるようね。(16)
+Hex lines: 003F8440 - 003F8460
+Done (as ＢＥ ＳＴＲＯＮＧＥＲ。)(12)
+
+Step 2 --------
+
+It's clear that even in the world of monsters, there are clear rules for separating them.
+
+魔物の世界にも、ちゃんと住み分けのルールが(22)
+Hex lines: 003F8460 - 003F8490
+Done (as ＴＨＥＲＥ ＭＵＳＴ ＢＥ ＲＵＬＥＳ，)(20)
+
+あるっていうのが、よく分かるわね。(17)
+Hex lines: 003F8490 - 003F84B0
+Done (as ＳＥＰＥＲＡＴＩＮＧ ＴＨＥＭ。)(16)
+
+Step 3 --------
+
+by the way···,
+
+I wonder who built these ruins and where they came from?
+
+ところで・・・、(9)
+Hex lines: 003F84B0 - 003F84C0
+Done (as Ｉ ＷＯＮＤＥＲ，)(9)
+
+この遺跡、どこの何者が作った遺跡なのかしら？(22)
+Hex lines: 003F84C0 - 003F84F0
+Done (as ＷＨＯ ＢＵＩＬＴ ＴＨＥＳＥ ＲＵＩＮＳ？)(22)
+
+Step 4 --------
+
+There are all sorts of wondrous contraptions in there, aren't there?
+
+Most of them still seem to work...
+
+いろいろと、不思議な仕掛けがあるでしょ？(21)
+Hex lines: 003F84F0 - 003F8520
+Done (as ＭＯＳＴ ＯＦ ＴＨＥＩＲ ＳＴＲＡＮＧＥ)(21)
+
+そのほとんどは、まだ機能するようだし・・・。(22)
+Hex lines: 003F8520 - 003F8540
+Done (as ＤＥＶＩＣＥＳ ＳＴＩＬＬ ＷＯＲＫ。。。)(19)
+
+Step 5 --------
+
+It was as if they were waiting for someone to come.
+
+Maybe that's an exaggeration.
+
+まるで、誰かが来るのを待っていたかのよう・・・。(25)
+Hex lines: 003F8550 - 003F8580
+Done (as ＪＵＳＴ ＷＡＩＴＩＮＧ ＦＯＲ ＳＯＭＥＯＮＥ，)(25)
+
+それは言いすぎかしら。(11)
+Hex lines: 003F8580 - 003F8590
+Done (as ＴＯ ＣＯＭＥ。。。)(10)
+
+Step 6 --------
+
+...Just like that,
+
+Another elevator...
+
+・・・そんなこんなで、(12)
+Hex lines: 003F8590 - 003F85B0
+Done (as ＬＩＫＥ ＴＨＩＳ，)(10)
+
+また昇降機・・・。(9)
+Hex lines: 003F85B0 - 003F85C0
+Done (as ＥＬＥＶＡＴＯＲ。)(9)
+
+Step 7 --------
+
+Even if you touch it...
+
+It still doesn't move.
+
+触ってみても・・・。(11)
+Hex lines: 003F85C0 - 003F85D0
+Done (as ＷＨＩＣＨ ＤＯＥＳ，)(11)
+
+やっぱり動かないわね。(11)
+Hex lines: 003F85D0 - 003F85F0
+Done (as ＮＯＴ ＭＯＶＥ。)(9)
+
+Step 8 --------
+
+I can faintly sense the power of the fire spirit.
+
+かすかに、炎の精霊の力を感じる・・・。(20)
+Hex lines: 003F85F0 - 003F8610
+Done (as Ｉ ＳＥＮＳＥ ＴＨＥ ＰＯＷＥＲ。。。)(20)
+
+Step 9 --------
+
+Even if I stay here, I'm not going to move...
+
+ここにいても、動きそうもないし・・・。(20)
+Hex lines: 003F8620 - 003F8640
+Done (as ＯＦ ＴＨＥ ＦＩＲＥ ＳＰＩＲＩＴ。)(19)
+
+Step 10 --------
+
+Now, how to harness the power of the fire spirit?
+
+Let's go find it!!
+
+さぁ、炎の精霊の力を宿す方法を(16)
+Hex lines: 003F8650 - 003F8660
+Done (as ＬＥＴＳ ＧＯ ＡＳＫ ＨＯＷ，)(16)
+
+探しに行きましょう！！(11)
+Hex lines: 003F8670 - 003F8680
+Done (as ＴＯ ＦＩＸ ＩＴ！！)(11)
+
+*========================================================================================================================*
+
+Conversation 33:
+
+Step 1 --------
+
+what?
+
+I sense this strong monster's presence.
+
+Has a new hole opened up?
+
+何？(3)
+Hex lines: 003F8680
+Done (as Ｉ，)(2)
+
+この強い魔物の気配。(10)
+Hex lines: 003F8680 - 003F86A0
+Done (as ＳＥＮＳＥ Ａ，)(8)
+
+新たな魔穴が開いたのかしら？(14)
+Hex lines: 003F86A0 - 003F86B0
+Done (as ＳＴＲＯＮＧ ＰＯＷＥＲ。)(13)
+
+Step 2 --------
+
+I feel the power of the fire strongly.
+
+I'm sure the elevator on this floor will work.
+
+Let's go.
+
+炎の力を強く感じるわ。(12)
+Hex lines: 003F86C0 - 003F86D0
+Done (as ＨＡＳ ＴＨＥ ＨＯＬＥ)(12)
+
+きっと、このフロアーの昇降機が動くはずよ。(21)
+Hex lines: 003F86D0 - 003F8700
+Done (as ＯＰＥＮＥＤ？ＬＥＴＳ ＣＨＥＣＫ ＴＨＥ)(21)
+
+行ってみましょ。(8)
+Hex lines: 003F8700 - 003F8710
+Done (as ＥＬＥＶＡＴＯＲ)(8)
+
+*========================================================================================================================*
+
+Conversation 34:
+
+Occurs on 1st entering Fire Ruins.
+
+Step 1 --------
+
+amazing···
+
+The heat is the same, but
+
+I never thought I'd feel such a strong spiritual power of fire...
+
+すごい・・・(7)
+Hex lines: 003FFD10 - 003FFD20
+Done (as ＴＨＥＲＥＳ，)(7)
+
+熱気もそうだけど、(9)
+Hex lines: 003FFD20 - 003FFD30
+Done (as Ａ ＳＴＲＯＮＧ，)(9)
+
+こんなに強い炎の精霊力を感じるなんて・・・。(22)
+Hex lines: 003FFD30 - 003FFD60
+Done (as ＰＯＷＥＲ ＯＦ ＦＩＲＥ ＨＥＲＥ。。。)(21)
+
+*========================================================================================================================*
+
+Conversation 35:
+
+Step 1 --------
+
+It's pretty hot...
+
+ずいぶん熱いわね・・・。(13)
+Hex lines: 003F8710 - 003F8730
+Done (as ＩＴＳ ＳＯ ＨＯＴ。。。)(13)
+
+Step 2 --------
+
+I feel an unnatural heat.
+
+A blast furnace, like exposed lava...
+
+不自然な暑さを感じるわ。(13)
+Hex lines: 003F8730 - 003F8750
+Done (as ＯＦ Ａ ＦＵＲＮＡＣＥ，)(13)
+
+むき出しの溶岩のような、溶鉱炉・・・。(19)
+Hex lines: 003F8750 - 003F8770
+Done (as ＥＸＰＯＳＥＤ ＴＯ ＬＡＶＡ。。。)(18)
+
+Step 3 --------
+
+Humans create all kinds of things.
+
+In some ways, I'm impressed.
+
+人間って、いろんなものを生み出すのね。(20)
+Hex lines: 003F8770 - 003F87A0
+Done (as ＩＭ ＩＭＰＲＥＳＳＥＤ ＢＹ ＷＨＡＴ)(20)
+
+ある部分では、感心するわ。(13)
+Hex lines: 003F87A0 - 003F87B0
+Done (as ＨＵＭＡＮＳ ＭＡＫＥ。)(12)
+
+Step 4 --------
+
+yeah!?
+
+ん！？(4)
+Hex lines: 003F87C0
+Done (as ＨＵＨ？)(4)
+
+Step 5 --------
+
+The flames moved!
+
+There it is!
+
+The rumored fire demon!
+
+炎が動いた！？(8)
+Hex lines: 003F87C0 - 003F87D0
+Done (as ＩＴＳ ＴＨＥ，)(8)
+
+いるわね！(5)
+Hex lines: 003F87D0 - 003F87E0
+Done (as ＦＬＡＭＥ)(5)
+
+噂の炎の魔人！(7)
+Hex lines: 003F87E0 - 003F87F0
+Done (as ＧＩＡＮＴ！)(6)
+
+Step 6 --------
+
+You don't want to stay in this hot place for long.
+
+Let's get this done quickly!!
+
+この熱い場所に、長くいたくはないでしょ。(21)
+Hex lines: 003F87F0 - 003F8820
+Done (as ＬＥＴＳ ＧＥＴ ＴＨＩＳ ＤＯＮＥ，)(19)
+
+手早くいくわよ！！(9)
+Hex lines: 003F8820 - 003F8830
+Done (as ＱＵＩＣＫＬＹ！)(8)
+
+*========================================================================================================================*
+
+Conversation 36:
+
+Occurs on attempting to open sealed door on floor 13F.
+
+Step 1 --------
+
+Feel:
+
+Wait a minute!!
+
+ちょっと、待って！！(11)
+Hex lines: 003F8830 - 003F8840
+Done (as ＷＡＩＴ！！)(6)
+
+Step 2 --------
+
+This room...
+
+I sense a magical power within it that is stronger than anything I have ever felt before.
+
+この部屋・・・。(9)
+Hex lines: 003F8850 - 003F8860
+Done (as Ｉ ＳＥＮＳＥ Ａ)(9)
+
+この中に、今までになく強大な魔力を感じるわ。(22)
+Hex lines: 003F8860 - 003F8880
+Done (as ＰＯＷＥＲＦＵＬ ＭＡＧＩＣ ＦＯＲＣＥ。。)(22)
+
+Step 3 --------
+
+There is...
+
+Among them is a monster with the power to seal...
+
+いるわね・・・。(9)
+Hex lines: 003F8890 - 003F88A0
+Done (as Ａ ＭＯＮＳＴＥＲ)(9)
+
+この中に、封印の力を持つ魔物が・・・。(19)
+Hex lines: 003F88A0 - 003F88C0
+Done (as ＷＩＴＨ ＳＥＡＬＩＮＧ ＰＯＷＥＲ。)(19)
+
+Step 4 --------
+
+Rose:
+
+He is an unscrupulous monster who will seal away anyone, whether they be a human, demon, fairy, or monster.
+
+相手は、人間だろうと、悪魔だろうと、(19)
+Hex lines: 003FADA0 - 003FADC0
+Done (as ＩＴ ＩＳ Ａ ＥＶＩＬ ＢＥＩＮＧ，)(19)
+
+妖精だろうと、魔物だろうと、見境なく封印する(22)
+Hex lines: 003FADC0 - 003FADF0
+Done (as ＷＨＯ ＷＩＬＬ ＳＥＡＬ ＡＷＡＹ，)(19)
+
+無節操な魔物よ。(8)
+Hex lines: 003FADF0 - 003FAE00
+Done (as ＡＮＹＯＮＥ。)(7)
+
+Step 5 --------
+
+If you were to be sealed in an orb the moment you met,
+
+What are you going to do?
+
+あんた、出会い頭にオーブに封印されたら、(21)
+Hex lines: 003FAE00 - 003FAE30
+Done (as ＩＦ ＹＯＵ ＷＥＲＥ ＳＥＡＬＥＤ，)(19)
+
+どうするつもり？(8)
+Hex lines: 003FAE30 - 003FAE40
+Done (as ＢＹ ＩＴ。。。)(8)
+
+Step 6 --------
+
+This Rose-sama was unable to offer any resistance.
+
+It's such magical power that it has to be sealed away...
+
+このローズ様が、何の抵抗も出来ずに(18)
+Hex lines: 003FAE40 - 003FAE60
+Done (as Ｉ ＣＯＵＬＤ ＮＯＴ ＲＥＳＩＳＴ)(18)
+
+封印されるほどの魔力なのよ・・・。(17)
+Hex lines: 003FAE60 - 003FAE80
+Done (as ＩＴ， ＆ ＷＡＳ ＳＥＡＬＥＤ。)(17)
+
+Step 7 --------
+
+Let's turn back here for now,
+
+Bring some anti-sealing items and come back.
+
+ここはいったん引き返して、(14)
+Hex lines: 003FAE80 - 003FAEA0
+Done (as ＷＥ ＳＨＯＵＬＤ ＧＥＴ，)(14)
+
+封印対策のアイテムでも持って出直しなさい。(21)
+Hex lines: 003FAEA0 - 003FAED0
+Done (as ＡＮＴＩ－ＳＥＡＬＩＮＧ ＩＴＥＭＳ。)(19)
+
+Step 8 --------
+
+I won't cooperate with anyone who doesn't listen to my advice!!
+
+わたしの忠告を聞かないヤツになんか、(19)
+Hex lines: 003FAED0 - 003FAEF0
+Done (as ＴＨＥＮ ＲＥＴＵＲＮ ＴＯ，)(15)
+
+協力しないわよ！！(9)
+Hex lines: 003FAEF0 - 003FAF00
+Done (as ＦＩＧＨＴ ＩＴ！)(9)
+
+*========================================================================================================================*
+
+Conversation 37:
+
+Occurs on encountering Minotaur boss in 13F.
+
+Step 1 --------
+
+Feel:
+
+Amazing···。
+
+It's quite a large place.
+
+すごい・・・。(8)
+Hex lines: 00400B20 - 00400B30
+Done (as ＳＵＣＨ，)(5)
+
+ずいぶん、広い場所ね・・・。(14)
+Hex lines: 00400B30 - 00400B50
+Done (as Ａ ＬＡＲＧＥ ＰＬＡＣＥ。)(14)
+
+Step 2 --------
+
+Aoi:
+
+That is...
+
+A cow-headed monster...!?
+
+あれは・・・(7)
+Hex lines: 00400B50 - 00400B60
+Done (as Ａ ＣＯＷ，)(6)
+
+牛頭の化け物・・・！？(11)
+Hex lines: 00400B60 - 00400B70
+Done (as ＭＯＮＳＴＥＲ？)(8)
+
+Step 3 --------
+
+Bern:
+
+Certainly, it's him.
+
+It's definitely the Minotaur.
+
+確かに、あやつじゃ。(11)
+Hex lines: 00400B80 - 00400B90
+Done (as ＩＴＳ ＨＩＭ。。。)(10)
+
+ミノタウロスに間違いないぞ。(14)
+Hex lines: 00400B90 - 00400BB0
+Done (as ＴＨＥ ＭＩＮＯＴＡＵＲ。。)(14)
+
+Step 4 --------
+
+Minotaur:
+
+Hmm...
+
+What's going on... It's noisy...
+
+むぅ・・・(6)
+Hex lines: 00400BB0 - 00400BC0
+Done (as ＷＨＡＴＳ，)(6)
+
+ナニゴトだ・・・騒々しい・・・。(16)
+Hex lines: 00400BC0 - 00400BE0
+Done (as ＡＬＬ ＴＨＩＳ ＮＯＩＳＥ？)(15)
+
+Step 5 --------
+
+Rose:
+
+!?
+
+That arm... Something's wrong with it.
+
+!?(2)
+
+あの腕・・・何かおかしいわね。(15)
+Hex lines: 00400BE0 - 00400C00
+Done (as ＴＨＡＴ ＡＲＭ。。。)(11)
+
+Step 6 --------
+
+Feel:
+
+Indeed, I sense more evil magic coming 
+
+from that left arm than from the monster itself...
+
+たしかに、あの怪物自身よりも、(16)
+Hex lines: 00400C10 - 00400C20
+Done (as ＥＶＩＬ ＲＡＤＩＡＴＥＳ，)(14)
+
+あの左腕から、より邪悪な魔力を感じるわ・・・。(23)
+Hex lines: 00400C30 - 00400C50
+Done (as ＦＲＯＭ ＩＴＳ ＬＥＦＴ ＡＲＭ。。。)(20)
+
+Step 7 --------
+
+Minotaur:
+
+Huh? What is it?
+
+Could it be that those foolish humans
+
+are approaching this ruin again?
+
+あー？ 何だ？(8)
+Hex lines: 00400C60
+Done (as ＦＯＯＬＩＳＨ，)(8)
+
+まさか、また愚かな人間どもが、(15)
+Hex lines: 00400C70 - 00400C80
+Done (as ＨＵＭＡＮＳ ＦＯＲ，)(11)
+
+この遺跡に近づきだしたのか？(14)
+Hex lines: 00400C90 - 00400CA0
+Done (as ＣＯＭＩＮＧ ＨＥＲＥ。)(12)
+
+Step 8 --------
+
+Leave this one as is.
+
+...!?
+
+Step 9 --------
+
+You!
+
+That orb...
+
+Why do you have it...!?
+
+お前！！(5)
+Hex lines: 00400CB0
+Done (as ＴＨＡＴ，)(5)
+
+そのオーブ・・・(8)
+Hex lines: 00400CB0 - 00400CC0
+Done (as ＯＲＢ。ＷＨＹ，)(8)
+
+なぜお前がそれを持っている・・・！？(18)
+Hex lines: 00400CC0 - 00400CE0
+Done (as ＤＯ ＹＯＵ ＨＡＶＥ ＩＴ？)(16)
+
+Step 10 --------
+
+Rose:
+
+Hmph, listen here,
+
+your arms are quite mismatched.
+
+Is that the source of your sealing magic?
+
+ふんっ、ちょっとあんた、(13)
+Hex lines: 00400CF0 - 00400D00
+Done (as ＡＲＥ ＹＯＵＲ ＡＲＭＳ)(13)
+
+ずいぶん不釣合いな腕してるわねぇ。(17)
+Hex lines: 00400D00 - 00400D20
+Done (as ＴＨＥ ＳＯＵＲＣＥ ＯＦ，)(14)
+
+それが封印の魔力の根源なのかしら？(17)
+Hex lines: 00400D30 - 00400D50
+Done (as ＳＥＡＬＩＮＧ ＭＡＧＩＣ？)(14)
+
+Step 11 --------
+
+Minotaur:
+
+So what?
+
+The foolish nightmare has been sealed away.
+
+だったらどうした？(10)
+Hex lines: 00400D50 - 00400D60
+Done (as ＦＯＯＬＩＳＨ，)(8)
+
+封印された、間抜けな夢魔が。(14)
+Hex lines: 00400D60 - 00400D80
+Done (as ＳＵＣＣＵＢＵＳ。)(9)
+
+Step 12 --------
+
+Rose:
+
+きーっ! お黙りっ!(11)
+Hex lines: 00400D80 - 00400DA0
+Done (as ＳＨＵＴ ＵＰ！)(8)
+
+Step 13 --------
+
+Unfortunately,
+
+the power of the seal doesn't work on people who have our orb.
+
+Doesn't that mean we're in trouble?
+
+残念だけど、(7)
+Hex lines: 00400DA0
+Done (as ＴＨＥ ＯＲＢ)(7)
+
+わたしたちのオーブを持ってる人間には、(19)
+Hex lines: 00400DB0 - 00400DD0
+Done (as ＣＡＮＮＯＴ ＣＡＵＳＥ ＵＳ，)(16)
+
+封印の力は効かないわよ？(12)
+Hex lines: 00400DD0 - 00400DF0
+Done (as ＡＮＹ ＨＡＲＭ。)(9)
+
+Step 14 --------
+
+Minotaur:
+
+What!?
+
+なにっ！？(6)
+Hex lines: 00400DF0
+Done (as ＷＨＡＴ？)(5)
+
+Step 15 --------
+
+Aoi:
+
+That's not all.
+
+It was also this person who freed the one who was sealed away in these ruins!
+
+It was this person!
+
+それだけじゃない。(10)
+Hex lines: 00400E00 - 00400E10
+Done (as ＴＨＩＳ ＯＮＥ，)(9)
+
+この遺跡で封印されていた者を解放してくれたのも、(24)
+Hex lines: 00400E10 - 00400E40
+Done (as ＦＲＥＥＤ ＵＳ ＦＲＯＭ ＯＵＲ，)(18)
+
+この方ですわ！(7)
+Hex lines: 00400E40 - 00400E50
+Done (as ＳＥＡＬＳ！)(6)
+
+Step 16 --------
+
+Minotaur:
+
+Hmm...
+
+While I was sleeping...
+
+ぬう・・・(6)
+Hex lines: 00400E50 - 00400E60
+Done (as ＷＨＩＬＥ，)(6)
+
+俺が眠っている間に・・・。(13)
+Hex lines: 00400E60 - 00400E80
+Done (as Ｉ ＳＬＥＰＴ。。)(9)
+
+Step 17 --------
+
+I have no choice...
+
+Maybe I should try working again...
+
+しかたない・・・。(10)
+Hex lines: 00400E80 - 00400E90
+Done (as ＩＦ Ｉ ＣＡＮＴ，)(10)
+
+もう一働きするとしようか・・・。(16)
+Hex lines: 00400E90 - 00400EB0
+Done (as ＳＥＡＬ ＹＯＵ。。。)(11)
+
+Step 18 --------
+
+If I can't seal it in the orb, I'll just crush it with my own strength!!
+
+オーブに封印できぬなら、(13)
+Hex lines: 00400EB0 - 00400ED0
+Done (as ＴＨＥＮ Ｉ ＷＩＬＬ，)(12)
+
+力で叩き潰してやるまでよ！！(14)
+Hex lines: 00400ED0 - 00400EF0
+Done (as ＣＲＵＳＨ ＹＯＵ！)(10)
+
+*========================================================================================================================*
+
+Conversation 38:
+
+Occurs on defeat of Minotaur on 13F.
+
+Step 1 --------
+
+Feel:
+
+Oh my!
+
+This is... a blue orb.
+
+あらっ！！(6)
+Hex lines: 003FAF60 - 003FAF70
+Done (as ＯＨ ＭＹ！)(6)
+
+これは・・・青いオーブ。(12)
+Hex lines: 003FAF70 - 003FAF80
+Done (as Ａ ＢＬＵＥ ＯＲＢ。)(11)
+
+Step 2 --------
+
+The Minotaur had it...
+
+ミノタウロスが持っていた・・・？(17)
+Hex lines: 003FAF90 - 003FAFB0
+Done (as ＭＩＮＯＴＡＵＲ ＨＡＤ ＩＴ？)(16)
+
+Step 3 --------
+
+Just like the orb we're trapped in.
+
+It's the Sealing Orb.
+
+私達が閉じ込められているオーブと同じ(19)
+Hex lines: 003FAFB0 - 003FAFD0
+Done (as ＬＩＫＥ ＴＨＥ ＯＲＢＳ ＷＥ，)(17)
+
+封印のオーブよね。(9)
+Hex lines: 003FAFD0 - 003FAFE0
+Done (as ＡＲＥ ＩＮ。)(7)
+
+Step 4 --------
+
+When Arc touched it, there was no reaction.
+
+I wonder if it's an orb that no one has sealed away...
+
+＠ＰＬＹＥＲが触れても、何の反応もないし、(22)
+Hex lines: 003FAFF0 - 003FB010
+Done (as ＷＨＥＮ ＠ＰＬＹＥＲ ＴＯＵＣＨＥＤ ＩＴ)(22)
+
+誰も封印されていないオーブなのかしら・・・。(22)
+Hex lines: 003FB020 - 003FB040
+Done (as ＴＨＥＲＥ ＷＡＳ ＮＯ ＲＥＡＣＴＩＯＮ。)(22)
+
+Step 5 --------
+
+Obtained the Sealed Orb.
+
+『封印のオーブ』を手に入れた。(16)
+Hex lines: 003FB050 - 003FB060
+Done (as ＧＯＴ “ＳＬ。ＯＲＢ”。)(13)
+
+Step 6 --------
+
+Still, that's strange...
+
+Even though we defeated the Minotaur, the seal on us still won't break...
+
+それにしても、おかしいわね・・・。(18)
+Hex lines: 003FB070 - 003FB090
+Done (as ＩＴＳ ＳＴＲＡＮＧＥ。ＴＨＥ，)(16)
+
+ミノタウロスを倒したのに(12)
+Hex lines: 003FB090 - 003FB0A0
+Done (as ＳＥＡＬ ＯＮ ＵＳ，)(11)
+
+私達の封印が解けないわ・・・。(15)
+Hex lines: 003FB0B0 - 003FB0C0
+Done (as ＷＡＳ ＮＯＴ ＢＲＯＫＥＮ。)(15)
+
+Step 7 --------
+
+Rose:
+
+I knew it...
+
+I thought something was strange.
+
+やっぱりね・・・(9)
+Hex lines: 003FB0D0 - 003FB0E0
+Done (as Ｉ ＴＨＯＵＧＨＴ)(9)
+
+おかしいとは思ってたのよ。(13)
+Hex lines: 003FB0E0 - 003FB0F0
+Done (as ＴＨＡＴ ＷＡＳ ＯＤＤ。)(13)
+
+Step 8 --------
+
+Because there's no way that I,
+
+of all people, would be sealed away by a mere Minotaur, right?
+
+だって、このわたしが、(12)
+Hex lines: 003FB100 - 003FB110
+Done (as ＨＯＷ Ｉ ＣＯＵＬＤ，)(12)
+
+ミノタウロスごときに封印されるはずないじゃない？(24)
+Hex lines: 003FB110 - 003FB140
+Done (as ＢＥ ＳＥＡＬＥＤ ＢＹ Ａ ＭＩＮＯＴＡＵＲ。)(24)
+
+Step 9 --------
+
+Probably, the source of magical power that maintains the seal is
+
+an even more powerful... demon king-class magical power.
+
+おそらく、封印を維持している魔力の源は、(21)
+Hex lines: 003FB150 - 003FB170
+Done (as ＴＨＥ ＳＥＡＬ ＭＵＳＴ ＢＥ ＦＲＯＭ)(21)
+
+もっと強大な・・・魔王クラスの魔力よ。(19)
+Hex lines: 003FB170 - 003FB190
+Done (as Ａ ＰＯＷＥＲＦＵＬ ＭＯＮＳＴＥＲ。)(19)
+
+Step 10 --------
+
+Feel:
+
+・・・。
+
+Step 11 --------
+
+Bern:
+
+But before I was sealed away, I fought
+
+this Minotaur.
+
+じゃが、わしが封印される前に戦ったのは(19)
+Hex lines: 003FB1A0 - 003FB1C0
+Done (as ＴＨＩＳ ＭＩＮＯＴＡＵＲ Ｉ，)(16)
+
+このミノタウロスだったぞい。(14)
+Hex lines: 003FB1C0 - 003FB1E0
+Done (as ＦＯＵＧＨＴ ＢＥＦＯＲＥ。)(14)
+
+Step 12 --------
+
+Aoi:
+
+It was probably this Minotaur who sealed me away...
+
+わたくしを封印したのは、おそらく(17)
+Hex lines: 003FB1E0 - 003FB200
+Done (as ＩＴ ＷＡＳ ＴＨＥ ＯＮＥ，)(15)
+
+このミノタウロスだったかと・・・。(17)
+Hex lines: 003FB200 - 003FB220
+Done (as ＷＨＯ ＳＥＡＬＥＤ ＭＥ。。。)(16)
+
+Step 13 --------
+
+Leo:
+
+I don't remember very well.
+
+俺、よく覚えてない。(11)
+Hex lines: 003FB230 - 003FB240
+Done (as ＮＯＴ ＳＵＲＥ。。。)(11)
+
+Step 14 --------
+
+Feel:
+
+I'm sorry.
+
+I haven't seen any monsters...
+
+ごめんなさい。(8)
+Hex lines: 003FB240 - 003FB250
+Done (as Ｉ ＤＩＤＮＴ，)(8)
+
+わたし、魔物の姿は見ていないの・・・。(19)
+Hex lines: 003FB250 - 003FB280
+Done (as ＳＥＥ Ａ ＭＯＮＳＴＥＲ。。。)(16)
+
+Step 15 --------
+
+Player: ・・・。
+
+Step 16 --------
+
+Rose:
+
+Hmm...
+
+It seems that some people have been sealed away by the Minotaur, but we 
+
+must assume that the source of the magic that seals them is somewhere else.
+
+うーん・・。(7)
+Hex lines: 003FB280 - 003FB290
+Done (as ＴＨＥ，)(4)
+
+ミノタウロスに封印された連中もいるみたいだけど、(24) 
+Hex lines: 003FB290 - 003FB2C0
+Done (as ＳＥＡＬＩＮＧ ＭＡＧＩＣＳ ＳＯＵＲＣＥ，)(22)
+
+やはり封印の魔力の源は、別にあると考えるべきね。(24)
+Hex lines: 003FB2C0 - 003FB2F0
+Done (as ＭＵＳＴ ＢＥ ＥＬＳＥＷＨＥＲＥ。)(18)
+
+Step 17 --------
+
+Before I was sealed away,
+
+I saw two demons fighting each other
+
+as they fell into these ruins.
+
+わたしが封印される前、(12)
+Hex lines: 003FB2F0 - 003FB300
+Done (as Ｉ ＳＡＷ ＴＷＯ，)(10)
+
+二人の悪魔が戦いながら、(12)
+Hex lines: 003FB310 - 003FB320
+Done (as ＤＥＭＯＮＳ ＦＩＧＨＴ)(12)
+
+この遺跡に落ちていくのを見たの。(16)
+Hex lines: 003FB320 - 003FB340
+Done (as ＢＥＦＯＲＥ Ｉ ＷＡＳ。。。)(15)
+
+Step 18 --------
+
+Probably one of them was
+
+a demon of the devil class.
+
+多分、そのどちらかが、(12)
+Hex lines: 003FB340 - 003FB360
+Done (as ＰＥＲＨＡＰＳ ＯＮＥ，)(12)
+
+魔王クラスの悪魔だったんでしょうね。(18)
+Hex lines: 003FB360 - 003FB380
+Done (as ＷＡＳ Ａ ＤＥＭＯＮ ＫＩＮＧ。)(17)
+
+Step 19 --------
+
+Not only me, but
+
+if you want to free the others who have been sealed away, there is no other way than to defeat that demon.
+
+わたしだけでなく、(10)
+Hex lines: 003FB380 - 003FB390
+Done (as ＷＥ ＭＵＳＴ，)(8)
+
+他の封印された連中も解放したければ、(18)
+Hex lines: 003FB3A0 - 003FB3C0
+Done (as ＤＥＦＥＡＴ ＩＴ ＴＯ ＳＡＶＥ，)(18)
+
+その悪魔を倒すより道は無いわ。(15)
+Hex lines: 003FB3C0 - 003FB3E0
+Done (as ＥＶＥＲＹＯＮＥ。)(9)
+
+Step 20 --------
+
+And I feel something... about these ruins...
+
+Deep within these ruins,
+
+there is a high possibility that the devil still lurks.
+
+それに、何か感じるのよね・・・この遺跡・・・。(24)
+Hex lines: 003FB3E0 - 003FB410
+Done (as ＤＥＥＰ ＷＩＴＨＩＮ ＴＨＥＳＥ ＲＵＩＮＳ，)(24)
+
+この遺跡の奥に、(8)
+Hex lines: 003FB410 - 003FB420
+Done (as ＴＨＡＴ，)(5)
+
+まだその悪魔が潜んでいる可能性は高いわね。(21)
+Hex lines: 003FB420 - 003FB450
+Done (as ＭＯＮＳＴＥＲ ＳＴＩＬＬ ＬＵＲＫＳ。。)(21)
+
+Step 21 --------
+
+Player: ・・・。
+
+Step 22 --------
+
+What?
+
+You don't believe what Lady Rose said?
+
+何？(3)
+Hex lines: 003FB450
+Done (as ＤＯ，)(3)
+
+このローズ様の言うことが信じられないとでも！？(23)
+Hex lines: 003FB450 - 003FB480
+Done (as ＹＯＵ ＢＥＬＩＥＶＥ ＴＨＡＴ？)(17)
+
+Step 23 --------
+
+Find that devil.
+
+And then, you must defeat it...
+
+探しなさい、その悪魔を。(13)
+Hex lines: 003FB490 - 003FB4A0
+Done (as ＷＥ ＭＵＳＴ ＦＩＮＤ，)(13)
+
+そして、倒すのよ、あんたが・・・。(17)
+Hex lines: 003FB4A0 - 003FB4C0
+Done (as ＩＴ ＡＮＤ ＤＥＦＥＡＴ ＩＴ。)(17)
+
+*========================================================================================================================*
+
+Conversation 39:
+
+Occurs on activing green orb, in center right section of the Ruins.
+
+Step 1 --------
+
+What on earth is this?
+
+It's not really a decoration...
+
+これは、いったい何かしら。(14)
+Hex lines: 003F8A20 - 003F8A30
+Done (as ＴＨＩＳ ＩＳＮＴ Ａ，)(12)
+
+置物って訳じゃないわよね・・・。(16)
+Hex lines: 003F8A40 - 003F8A50
+Done (as ＤＥＣＯＲＡＴＩＯＮ。。。)(13)
+
+Step 2 --------
+
+This is just a sculpture
+
+I don't know
+
+It seems to be quite old, but do you know what it is?
+
+Option 1 - This is just a sculpture - (これは・・・ただの彫刻)(11)
+Hex lines: 003F8A90 - 003F8AA0
+Done (as Ａ ＳＣＵＬＰＴＵＲＥ)(11)
+
+Option 2 - I don't know - (分からない)(5)
+Hex lines: 003F8AA0 - 003F8AB0
+Done (as ＤＵＮＮＯ)(5)
+
+かなり古いもののようだけど、(15)
+Hex lines: 003F8A60 - 003F8A80
+Done (as ＷＨＡＴ ＣＡＮ ＩＴ，(12)
+
+何だか分かる？(7)
+Hex lines: 003F8A80
+Done (as ＢＥ？(3)
+
+Step 3A --------
+
+But it feels kind of out of place and weird, doesn't it?
+
+Oh?
+
+I wonder what this is...
+
+でもなんか異質だし、変よねこれ・・・(19)
+Hex lines: 003F8AB0 - 003F8AD0
+Done (as ＢＵＴ ＩＴ ＦＥＥＬＳ ＶＥＲＹ，)(18)
+
+あら？(3)
+Hex lines: 003F8AD0 - 003F8AE0
+Done (as ＯＵＴ)(3)
+
+これは何かしら・・・。(11)
+Hex lines: 003F8AE0 - 003F8AF0
+Done (as ＯＦ ＰＬＡＣＥ。。。)(11)
+
+Step 3B --------
+
+Oh, you don't know...?
+
+Huh?
+
+What could this be...?
+
+そう、分からないか・・・。(14)
+Hex lines: 003F8B00 - 003F8B10
+Done (as ＹＯＵ ＤＯＮＴ ＫＮＯＷ？)(14)
+
+あら？(3)
+Hex lines: 003F8B10 - 003F8B20
+Done (as 。。。)(3)
+
+これは何かしら・・・。(11)
+Hex lines: 003F8B20 - 003F8B30
+Done (as ＷＨＡＴ ＩＳ ＩＴ？)(11)
+
+Step 4 --------
+
+What's stuck here...
+
+Isn't this an orb?
+
+ここにはまっているもの・・・(15)
+Hex lines: 003F8B30 - 003F8B50
+Done (as ＷＨＡＴＳ ＳＴＵＣＫ，)(12)
+
+これって、オーブじゃない？(13)
+Hex lines: 003F8B50 - 003F8B70
+Done (as ＴＨＥＲＥ？ Ａ ＯＲＢ？)(13)
+
+Step 5 --------
+
+!!!
+
+Step 6 --------
+
+...!?
+
+Step 7 --------
+
+Oh my gosh, that scared me...
+
+What a bright light...
+
+ああぁ、びっくりした・・・(14)
+Hex lines: 003F8B80 - 003F8BA0
+Done (as ＷＨＡＴ Ａ ＢＲＩＧＨＴ，)(14)
+
+すごい光・・・。(8)
+Hex lines: 003F8BA0 - 003F8BB0
+Done (as ＬＩＧＨＴ。。。)(8)
+
+Step 8 --------
+
+What on earth is this...?
+
+これは・・・いったい・・・？(15)
+Hex lines: 003F8BB0 - 003F8BD0
+Done (as ＷＨＡＴ ＩＳ ＴＨＩＳ？)(13)
+
+Step 9 --------
+
+Ah...!
+
+あ・・・！(6)
+Hex lines: 003F8BD0 - 003F8BE0
+Done (as ＡＨ。。。！)(6)
+
+Step 10 --------
+
+My name is Holy Spirit Holly Ray.
+
+To the one who frees me, I will grant holy power.
+
+我が名は聖霊ホリーレイ。(13)
+Hex lines: 003F8BE0 - 003F8C00
+Done (as ＭＹ ＮＡＭＥ ＩＳ，)(11)
+
+我を解放せし者に、聖なる力を与えよう。(19)
+Hex lines: 003F8C00 - 003F8C20
+Done (as ＨＯＬＹ ＳＰＩＲＩＴ ＲＡＹ。)(16)
+
+Step 11 --------
+
+If you need the power of my light, 
+
+raise the orb and call upon me, 
+
+and I will destroy the darkness.
+
+我が光の力が必要ならば、(13)
+Hex lines: 003F8C30 - 003F8C40
+Done (as ＵＳＥ ＭＹ ＰＯＷＥＲ，)(13)
+
+オーブを掲げ、我を呼べ。(12) 
+Hex lines: 003F8C40 - 003F8C60
+Done (as ＴＯ ＤＥＳＴＲＯＹ，)(11)
+
+さすれば闇を滅せよう。(11)
+Hex lines: 003F8C60 - 003F8C70
+Done (as ＤＡＲＫＮＥＳＳ。)(9)
+
+Step 12 --------
+
+Looks like you've got a new friend.
+
+どうやら、新たな仲間を得たようね。(18)
+Hex lines: 003F8C70 - 003F8C90
+Done (as ＬＯＯＫＳ ＬＩＫＥ ＹＯＵ ＧＯＴ)(18)
+
+Step 13 --------
+
+Still, I was shocked...
+
+それにしても、びっくりした・・・。(18)
+Hex lines: 003F8CA0 - 003F8CC0
+Done (as Ａ ＮＥＷ ＦＲＩＥＮＤ。)(13)
+
+Step 14 --------
+
+I got Holy Ray's Orb.
+
+『ホリーレイのオーブ』を手に入れた。(19)
+Hex lines: 003F8CC0 - 003F8CF0
+Done (as ＧＯＴ “Ｈ。ＲＡＹ ＯＲＢ”。)(16)
+
+Step 15 --------
+
+You can now summon "Holy Ray."
+
+『ホリーレイ』を召喚できるようになった。(21)
+Hex lines: 003F8CF0 - 003F8D10
+Done (as ＣＡＮ ＳＵＭＭＯＮ “Ｈ。ＲＡＹ”。)(19)
+
+*========================================================================================================================*
+
+Conversation 40:
+
+Occurs on encountering Devil Tree in the dungeon.
+
+Step 1 --------
+
+The forest room is so relaxing.
+
+森林部屋って落ち着くわね。(14)
+Hex lines: 003F8D20 - 003F8D30
+Done (as ＶＥＲＹ ＲＥＬＡＸＩＮＧ。)(14)
+
+Step 2 --------
+
+The underground world is so 
+
+forgettable, The scent of greenery is 
+
+so pleasant...
+
+地下の世界って忘れるくらいに、(16) 
+Hex lines: 003F8D40 - 003F8D50
+Done (as ＴＨＥ ＳＭＥＬＬ，)(10)
+
+緑の匂いが、心地いいし・・・。(15)
+Hex lines: 003F8D60 - 003F8D70
+Done (as ＯＦ ＴＨＥ ＦＯＲＥＳＴ。。)(15)
+
+Step 3 --------
+
+I want to take it slow.
+
+ゆっくりしたいわ・・・。(13)
+Hex lines: 003F8D80 - 003F8D90
+Done (as ＲＥＦＲＥＳＨＩＮＧ。。。)(13)
+
+Step 4 --------
+
+...I would like to say,
+
+Only one, hidden among the trees,
+
+I sense something ominous going on.
+
+・・・と、言いたいところだけど、(17)
+Hex lines: 003F8D90 - 003F8DB0
+Done (as Ｉ ＳＥＮＳＥ ＳＯＭＥＴＨＩＮＧ)(17)
+
+ひとつだけ、木々にまぎれて、(14)
+Hex lines: 003F8DB0 - 003F8DD0
+Done (as ＵＮＳＥＴＴＬＩＮＧ，)(11)
+
+不穏な気配を感じるわね。(12)
+Hex lines: 003F8DD0 - 003F8DF0
+Done (as ＨＥＲＥ。ＨＩＤＥＮ。)(12)
+
+Step 5 --------
+
+この奥ね！(6)
+Hex lines: 003F8DF0 - 003F8E00
+Done (as ＴＨＥＲＥ！)(6)
+
+折角のひと時を邪魔した魔物は・・・。(18)
+Hex lines: 003F8E00 - 003F8E20
+Done (as ＩＴＳ ＤＥＶＩＬ ＴＲＥＥ。。。)(17)
+
+Step 6 --------
+
+Let's defeat them quickly and maintain the peace in this room!
+
+早く倒して、この部屋の静穏を守りましょう！！(23)
+Hex lines: 003F8E20 - 003F8E50
+Done (as ＬＥＴＳ ＦＩＮＩＳＨ ＩＴ ＱＵＩＣＫＬＹ！)(23)
+
+*========================================================================================================================*
+
+Conversation 41:
+
+Occurs on interacting with Ruins door in 19F.
+
+Step 1 --------
+
+This door...
+
+There's a hole in it.
+
+この扉・・・。(8)
+Hex lines: 003F8E50 - 003F8E60
+Done (as ＴＨＥ ＤＯＯＲ)(8)
+
+穴があいているわね。(10)
+Hex lines: 003F8E60 - 003F8E70
+Done (as ＨＡＳ ＨＯＬＥＳ。)(10)
+
+Step 2 --------
+
+seven holes
+
+七つの穴・・・。(9)
+Hex lines: 003F8E80 - 003F8E90
+Done (as ＳＥＶＥＮ。。。)(8)
+
+Step 3 --------
+
+Rose:
+
+I feel a powerful magical power.
+
+There he is, just beyond this door...
+
+強大な魔力を感じるわ。(12)
+Hex lines: 003F8E90 - 003F8EA0
+Done (as Ｉ ＦＥＥＬ ＧＲＥＡＴ)(12)
+
+いるわね、この扉の先に・・・。(15)
+Hex lines: 003F8EB0 - 003F8EC0
+Done (as ＭＡＧＩＣ ＢＥＹＯＮＤ。。。)(15)
+
+Step 4 --------
+
+Hmm.
+
+It's sealed within the seven orbs...
+
+ふーん。(5)
+Hex lines: 003F8ED0
+Done (as ＩＴＳ，)(4)
+
+七つのオーブで封印してあるわけね・・・。(20)
+Hex lines: 003F8ED0 - 003F8F00
+Done (as ＳＥＡＬＥＤ ＷＩＴＨ ７ ＯＲＢＳ。。)(20)
+
+Step 5 --------
+
+The orb was guarded by a Minotaur... That's quite elaborate...
+
+―――で、(6)
+Hex lines: 003F8F00
+Done (as ＴＨＥＹ，)(5)
+
+そのオーブをミノタウロスに守らせていたと・・・。(24)
+Hex lines: 003F8F10 - 003F8F30
+Done (as ＨＡＤ ＴＨＥ ＭＩＮＯＴＡＵＲ ＧＵＡＲＤ，)(23)
+
+手の込んだことね・・・。(12)
+Hex lines: 003F8F40 - 003F8F50
+Done (as ＴＨＡＴ ＯＲＢ。。。)(11)
+
+Step 6 --------
+
+The atmosphere beyond this door is so evil...
+
+この扉の向こうの空気・・・(14)
+Hex lines: 003F9250 - 003F9270
+Done (as ＴＨＥ ＡＩＲ ＢＥＹＯＮＤ)(14)
+
+なんて、邪悪なの・・・。(12)
+Hex lines: 003F9270 - 003F9280
+Done (as ＩＳ ＥＶＩＬ。。。)(10)
+
+Step 7 --------
+
+place
+
+do nothing
+
+Place the orb on the door?
+
+配置する(4)
+Hex lines: 003F92B0
+Done (as ＹＥＳ)(3)
+
+何もしない(5)
+Hex lines: 003F92C0
+Done (as ＮＯ)(2)
+
+オーブを扉に配置しますか？(14)
+Hex lines: 003F9290 - 003F92A0
+Done (as ＰＬＡＣＥ ＩＮ ＯＲＢＳ？)(14)
+
+Step 8 --------
+
+--If player puts the orb in the door--
+
+The seven orbs were placed on the door.
+
+七つのオーブを扉に配置した。(15)
+Hex lines: 003F92C0 - 003F92E0
+Done (as ＰＬＡＣＥＤ ＩＮ ＯＲＢＳ。)(15)
+
+Step 9 --------
+
+The seal on the Awakening Chamber has been broken.
+
+目覚めの間の封印は解かれた。(15)
+Hex lines: 003F92E0 - 003F9300
+Done (as ＳＥＡＬ ＩＳ ＢＲＯＫＥＮ。)(15)
+
+*========================================================================================================================*
+
+Conversation 42:
+
+Occurs after proceeding past the sealed door, in 19F ruins.
+
+Step 1 --------
+
+I can feel the strong vibrations...
+
+There it is!!
+
+There’s something inside here!!
+
+感じる、強い波動を・・・。(14)
+Hex lines: 00400EF0 - 00400F00
+Done (as ＳＯＭＥＴＨＩＮＧ ＩＳ，)(13)
+
+いるわ！！(5)
+Hex lines: 00400F10
+Done (as ＨＥＲＥ，)(5)
+
+この奥に何かが！！(9)
+Hex lines: 00400F10 - 00400F20
+Done (as ＷＩＴＨ ＵＳ！！)(9)
+
+Step 2 --------
+
+Feel: ・・・。
+
+Step 3 --------
+
+Kuu!
+
+Evil... waves...!
+
+No way... that...!?
+
+くぅ！(4)
+Hex lines: 00400F30
+Done (as ＨＵＨ？)(4)
+
+邪悪な・・・波動・・・！(12)
+Hex lines: 00400F30 - 00400F40
+Done (as ＳＵＣＨ。。ＥＶＩＬ。。)(12)
+
+まさか・・・そんな・・・！？(14)
+Hex lines: 00400F50 - 00400F60
+Done (as ＥＮＥＲＧＹ！)(7)
+
+Step 4 --------
+
+Hmm.
+
+うーーーむ。(7)
+Hex lines: 00400F70
+Done (as ＨＭＭ。)(4)
+
+Step 5 --------
+
+Huh...
+
+What is this... this overwhelming sense of pressure...
+
+くぅ・・・。(7)
+Hex lines: 00400F80
+Done (as Ｉ ＳＥＮＳＥ)(7)
+
+なんなの・・・この、威圧感は・・・。(18)
+Hex lines: 00400F80 - 00400FB0
+Done (as ＳＵＣＨ ＰＲＥＳＳＵＲＥ。。。)(16)
+
+Step 6 --------
+
+Presense:
+
+What's going on...:
+
+You who disturb my sleep...
+
+何事だ・・・。(8)
+Hex lines: 00400FB0 - 00400FC0
+Done (as ＷＨＯ。。。)(6)
+
+我の・・・眠りを・・・妨げる者よ・・・。(20)
+Hex lines: 00400FC0 - 00400FE0
+Done (as ＤＩＳＴＵＲＢＳ ＭＹ ＳＬＥＥＰ。。。)(20)
+
+Step 7 --------
+
+My power is...
+
+It's not complete yet...
+
+It's not time to wake up yet...
+
+我が力は・・・、(9)
+Hex lines: 00400FF0 - 00401000
+Done (as ＴＨＥ ＴＩＭＥ，)(9)
+
+まだ・・・完全ではない・・・。(15)
+Hex lines: 00401000 - 00401010
+Done (as ＦＯＲ ＭＥ ＴＯ ＷＡＫＥ，)(15)
+
+いまだ・・・目覚めの時ではない・・・。(19)
+Hex lines: 00401020 - 00401040
+Done (as ＨＡＳ ＮＯＴ ＹＥＴ ＣＯＭＥ。。。)(19)
+
+Step 8 --------
+
+Feel:
+
+Huh!?
+
+え！？(4)
+Hex lines: 00401040 - 00401050
+Done (as ＨＵＨ？)(4)
+
+Step 9 --------
+
+Whoa...!
+Whoooooo!
+
+ぬおぉ・・・！(8)
+Hex lines: 00401050 - 00401060
+Done (as ＷＨＯＡ。。。！)(8)
+
+おおおおおお！！(8)
+Hex lines: 00401060 - 00401070
+Done (as ＷＨＯＯＯＯＯ！)(8)
+
+Step 10 --------
+
+Oh my god, the floor!!
+
+ゆ、床が！！(7)
+Hex lines: 00401070 - 00401080
+Done (as ＷＨＯＡ！)(5)
+
+Step 11 --------
+
+-player name-, return!!
+
+Hurry!!
+
+＠ＰＬＹＥＲ、リターンよ！！(15)
+Hex lines: 00401080 - 004010A0
+Done (as ＣＡＳＴ ＲＥＴＵＲＮ！)(12)
+
+急いで！！(5)
+Hex lines: 004010A0 - 004010B0
+Done (as ＮＯＷ！！)(5)
+
+*========================================================================================================================*
+
+Conversation 43:
+
+Occurs on trying to enter players home without speaking with Elena first, after returning from 19F.
+
+Step 1 --------
+
+Before heading back, shouldn't we report today's events to Elena at the lab?
+
+戻る前に、研究所のエレナさんに(16)
+Hex lines: 0044CA30 - 0044CA50
+Done (as ＷＥ ＳＨＯＵＬＤ ＦＩＲＳＴ，)(16)
+
+今日のことを報告した方がいいんじゃない。(20)
+Hex lines: 0044CA50 - 0044CA70
+Done (as ＲＥＰＯＲＴ ＴＯ ＥＬＥＮＡ。)(16)
+
+*========================================================================================================================*
+
+Conversation 44:
+
+Step 1 --------
+
+Let's go to the collapsed room from yesterday.
+
+＠ＰＬＹＥＲ、(8)
+Hex lines: 003F9300 - 003F9310
+Done (as ＬＥＴＳ ＧＯ，)(8)
+
+昨日の崩壊した部屋に行ってみましょう。(19)
+Hex lines: 003F9310 - 003F9340
+Done (as ＴＯ ＳＡＴＡＮＳ ＲＯＯＭ。)(15)
+
+Step 2 --------
+
+The way it collapsed,
+
+There may have been damage to the entire ruins.
+
+あの崩壊の仕方だと、(11)
+Hex lines: 003F9340 - 003F9350
+Done (as ＴＨＥ ＥＮＴＩＲＥ，)(11)
+
+遺跡全体にダメージがあったかもしれないわね。(22)
+Hex lines: 003F9350 - 003F9380
+Done (as ＤＵＮＧＥＯＮ ＭＡＹ ＢＥ ＤＡＭＡＧＥＤ)(22)
+
+Step 3 --------
+
+Rebuilding the entire dungeon...
+
+It's nothing, right?
+
+迷宮全体を作り直し・・・。(14)
+Hex lines: 003F9380 - 003F93A0
+Done (as ＲＥＢＵＩＬＤＩＮＧ ＴＨＥ)(14)
+
+なんてことはないわよね・・・。(15)
+Hex lines: 003F93A0 - 003F93C0
+Done (as ＤＵＮＧＥＯＮ ＢＥ ＥＡＳＹ)(15)
+
+Step 4 --------
+
+Player: ・・・。
+
+Step 5 --------
+
+J-Just kidding.
+
+No, that's not true...right?
+
+じょ、冗談よ。(8)
+Hex lines: 003F93C0 - 003F93D0
+Done (as ＴＨＡＴＳ，)(6)
+
+そ、そんなこと、ないわよ・・・ね。(17)
+Hex lines: 003F93D0 - 003F93F0
+Done (as ＮＯＴ ＴＲＵＥ。。。ＲＩＧＨＴ？)(17)
+
+*========================================================================================================================*
+
+Conversation 45:
+
+Occurs on re-entering 19F, after encountering Satan.
+
+Step 1 --------
+
+A collapsed room...
+
+It was definitely this floor, right?
+
+崩壊した部屋・・・。(11)
+Hex lines: 003F93F0 - 003F9400
+Done (as ＣＯＬＬＡＰＳＥＤ，)(10)
+
+確か、このフロアだったわよね？(15)
+Hex lines: 003F9400 - 003F9420
+Done (as ＲＯＯＭ ＷＡＳ ＨＥＲＥ。)(14)
+
+Step 2 --------
+
+It seems like the old ruins are crumbling away.
+
+古い遺跡が崩れ去っているみたい・・・。(20)
+Hex lines: 003F9430 - 003F9450
+Done (as ＩＴＳ ＣＲＵＭＢＬＩＮＧ ＡＷＡＹ。。)(20)
+
+Step 3 --------
+
+Did it all collapse?
+
+Or maybe the whole room fell to the floor below?
+
+全部つぶれたの？(9)
+Hex lines: 003F9450 - 003F9460
+Done (as ＯＲ ＤＩＤ ＩＴ)(9)
+
+それとも下の階層に部屋ごと落っこちたのかしら？(23)
+Hex lines: 003F9460 - 003F9490
+Done (as ＦＡＬＬ ＩＮ ＴＯ ＴＨＥ ＧＲＯＵＮＤ？)(22) 
+
+Step 4 --------
+
+Player: ・・・。
+
+Step 5 --------
+
+I don't know anything at this stage.
+
+If you search around here, you might find something.
+
+今の段階じゃ何も分からないわね。(17)
+Hex lines: 003F94A0 - 003F94C0
+Done (as ＳＥＡＲＣＨ ＡＲＯＵＮＤ ＡＮＤ)(17)
+
+この付近をくまなく探せば、何か見つかるかも。(22)
+Hex lines: 003F94C0 - 003F94E0
+Done (as ＹＯＵ ＭＡＹ ＦＩＮＤ ＯＵＴ。)(17)
+
+Step 6 --------
+
+Don't give up, keep researching!
+
+諦めず、調査しましょう！(13)
+Hex lines: 003F94F0 - 003F9500
+Done (as ＬＥＴＳ ＳＥＥ！)(9)

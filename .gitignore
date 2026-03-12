@@ -1,0 +1,42 @@
+# ISOs (too large for git)
+isos/
+*.iso
+
+# Archives
+archives/
+
+# Ghidra installation (700MB+)
+ghidra_11.3_PUBLIC/
+
+# Ghidra project files (binary, large)
+*.gpr
+*.rep/
+Nantama VWF project.rep/
+
+# Emulator
+ppsspp.AppImage
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Game data (extracted binaries, dumps)
+game_data/
+
+# Large analysis files (5MB+ Ghidra decompilation)
+analysis/BOOT.BIN.c
+
+# Misc debug files
+misc/pluginsdk/
+misc/psp debug random/
+
+# Binary ELF files in translation data
+translation efforts/**/EBOOT.BIN
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude internal
+.claude/

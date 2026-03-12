@@ -1,0 +1,348 @@
+Conversations with Leo (Orb character):
+---------------------------------------
+
+Conversation 1:
+
+Step 1 --------
+
+Leo:
+
+I lost.
+
+You're strong, so why?
+
+俺。負けた・・・。(10)
+Hex lines: 003FA230 - 003FA240
+Done (as Ｉ ＬＯＳＴ。)(7)
+
+お前つよい、なのにどうして？(14)
+Hex lines: 003FA240 - 003FA260
+Done (as ＹＯＵＲ ＳＴＲＯＮＧ。)(12)
+
+Step 2 --------
+
+You've got me trapped in a dungeon?
+
+ひきょうにも、俺を封じ込めた？(16)
+Hex lines: 003FA260 - 003FA280
+Done (as ＹＯＵ ＴＲＡＰＰＥＤ ＭＥ？(15)
+
+Step 3 --------
+
+Player: ・・・。
+
+Step 4 --------
+
+What, you're not?
+
+なに、お前ちがうのか？(12)
+Hex lines: 003FA280 - 003FA2A0
+Done (as ＹＯＵ ＤＩＤＮＴ？)(10)
+
+Step 5 --------
+
+Wasn't it you who was sealed away?
+
+If so, hurry up and say it properly!!
+
+封じ込めた、お前じゃないのか。(16)
+Hex lines: 003FA2A0 - 003FA2C0
+Done (as ＩＦ ＹＯＵ ＳＥＡＬＥＤ ＭＥ)(16)
+
+ならば早く、お前ちゃんと言え！！(16)
+Hex lines: 003FA2C0 - 003FA2E0
+Done (as ＪＵＳＴ ＳＡＹ ＳＯ！！)(13)
+
+Step 6 --------
+
+Feel:
+
+I've told you so many times...
+
+何度も言ったわよ・・・。(13)
+Hex lines: 003FA2E0 - 003FA2F0
+Done (as Ｉ ＴＯＬＤ ＹＯＵ。。。)(13)
+
+Step 7 --------
+
+Leo:
+
+What? How many times have I told you?
+
+I was wrong...
+
+なに、何度も言った？(11)
+Hex lines: 003FA300 - 003FA310
+Done (as ＨＯＷ ＭＡＮＹ，)(9)
+
+俺の勘違い・・・。(9)
+Hex lines: 003FA310 - 003FA320
+Done (as ＴＩＭＥＳ？)(6)
+
+Step 8 --------
+
+Oh, I'm sorry about that. It was my fault.
+
+そうか、それはすまなかった。(15)
+Hex lines: 003FA320 - 003FA350
+Done (as ＳＯＲＲＹ ＡＢＯＵＴ，)(12)
+
+俺が、悪かったぞ。(9)
+Hex lines: 003FA350 - 003FA360
+Done (as ＴＨＡＴ。)(5)
+
+Step 9 --------
+
+By the way, who are you???
+
+ところで、お前なんだ？？？(14)
+Hex lines: 003FA360 - 003FA380
+Done (as ＷＨＯ ＡＲＥ ＹＯＵ？)(12)
+
+Step 10 --------
+
+Feel:
+
+I'm trapped too.
+
+Just like you.
+
+私も、閉じ込められているのよ。(16)
+Hex lines: 003FA380 - 003FA3A0
+Done (as ＩＭ ＴＲＡＰＰＥＤ ＴＯＯ。)(15)
+
+あなたと同じように。(10)
+Hex lines: 003FA3A0 - 003FA3B0
+Done (as ＬＩＫＥ ＹＯＵ。)(9)
+
+Step 11 --------
+
+Leo:
+
+Elf, you too?!
+
+エルフ、お前もか？！(11)
+Hex lines: 003FA3C0 - 003FA3D0
+Done (as ＹＯＵ ＴＯＯ？)(8)
+
+Step 12 --------
+
+If so, I'll cooperate with you.
+
+This is my wabi.
+
+ならば、俺、お前達に協力するぞ。(17)
+Hex lines: 003FA3D0 - 003FA3F0
+Done (as Ｉ ＷＩＬＬ ＣＯＯＰＥＲＡＴＥ，)(17)
+
+これが俺のワビだ。(9)
+Hex lines: 003FA3F0 - 003FA400
+Done (as ＷＩＴＨ ＹＯＵ。)(9)
+
+Step 13 --------
+
+And when I'm with you,
+
+I think I'm going to meet the person I sealed away.
+
+それと、お前といたら、(12)
+Hex lines: 003FA410 - 003FA420
+Done (as ＷＡＮＴ ＴＯ ＦＩＮＤ)(12)
+
+俺、封じ込めたやつ会えそうだ。(15)
+Hex lines: 003FA420 - 003FA440
+Done (as ＷＨＯ ＤＩＤ ＴＨＩＳ。(13)
+
+Step 14 --------
+
+Feel:
+
+oh yeah,
+
+You thought we had locked you up,
+
+Haven't you seen who locked you up?
+
+そうそう、(6)
+Hex lines: 003FA440 - 003FA450
+Done (as ＤＩＤ，)(4)
+
+あなた、私達が閉じ込めたと勘違いしてたけど、(22)
+Hex lines: 003FA450 - 003FA470
+Done (as ＹＯＵ ＳＥＥ ＴＨＥ ＯＮＥ ＷＨＯ，)(20)
+
+誰に閉じ込められたか見ていないの？(17)
+Hex lines: 003FA480 - 003FA4A0
+Done (as ＳＥＡＬＥＤ ＹＯＵ ＵＰ？)(14)
+
+Step 15 --------
+
+Leo:
+
+I didn't see it...
+
+I was walking through the ruins,
+
+And all of a sudden I was trapped.
+
+見てない・・・。(9)
+Hex lines: 003FA4A0 - 003FA4B0
+Done (as ＮＯ。Ｉ ＷＡＳ，)(9)
+
+俺、遺跡歩いてた、(9)
+Hex lines: 003FA4B0 - 003FA4C0
+Done (as ＷＡＬＫＩＮＧ，)(8)
+
+そしたら、突然閉じ込められた。(15)
+Hex lines: 003FA4C0 - 003FA4E0
+Done (as ＴＨＥＮ ＤＡＲＫＮＥＳＳ。。(15)
+
+Step 16 --------
+
+Feel:
+
+So, no clue...
+
+そう、手がかりなしか・・・。(15)
+Hex lines: 003FA4F0 - 003FA500
+Done (as ＳＯ ＮＯ ＣＬＵＥ。。。(13)
+
+Step 17 --------
+
+I obtained the "Strong Arm Demon Orb."
+
+『豪腕鬼のオーブ』を手に入れた。(17)
+Hex lines: 003FA510 - 003FA530
+Done (as ＧＯＴ “ＤＭＮ。ＯＲＢ”。)(14)
+
+*================================================================================================================*
+
+Conversation 2:
+
+Occurs on player being defeated in battle.
+
+Step 1 --------
+
+Oh, I noticed.
+
+おう、気づいた。(9)
+Hex lines: 004020C0 - 004020D0
+Done (as ＳＡＷ ＴＨＡＴ。)(9)
+
+Step 2 --------
+
+Arc, you're weak.
+
+Follow my example.
+
+＠ＰＬＹＥＲ、弱いな。(12)
+Hex lines: 004020E0 - 004020F0
+Done (as ＦＯＬＬＯＷ ＭＹ，)(10)
+
+オレをみならえ。(8)
+Hex lines: 004020F0 - 00402100
+Done (as ＥＸＡＭＰＬＥ。)(8)
+
+*================================================================================================================*
+
+Conversation 3:
+
+Occurs on opening chest in mystery dungeon 7. Playing as Leo.
+
+Step 1 -------
+
+That's it...
+
+Boring.
+
+これで終わりか・・・。(12)
+Hex lines: 003FA530 - 003FA540
+Done (as ＴＨＡＴＳ ＩＴ？)(9)
+
+つまらんぞ。(6)
+Hex lines: 003FA540 - 003FA550
+Done (as ＢＡＨ。)(4)
+
+Step 2 -------
+
+Anybody home? !
+
+Nobody?
+
+誰も居ないか！(8)
+Hex lines: 003FA550 - 003FA560
+Done (as ＡＮＹＢＯＤＹ，)(8)
+
+いないのか？(6)
+Hex lines: 003FA560 - 003FA570
+Done (as ＥＬＳＥ？)(5)
+
+Step 3 -------
+
+There was a treasure chest.
+
+What's inside?
+
+宝の箱、あった。(9)
+Hex lines: 003FA570 - 003FA580
+Done (as ＷＨＡＴＳ，)(6)
+
+中身はなんだ？(7)
+Hex lines: 003FA580 - 003FA590
+Done (as ＩＮＳＩＤＥ？)(7)
+
+Step 4 -------
+
+arm.
+
+Ah, that arm fits me perfectly.
+
+アーム。(5)
+Hex lines: 003FA5A0
+Done (as ＡＲＭ。。)(5)
+
+ああ、俺にぴったりのアームだ。(15)
+Hex lines: 003FA5A0 - 003FA5C0
+Done (as ＦＩＴＳ ＰＥＲＦＥＣＴＬＹ。)(15)
+
+Step 5 -------
+
+I can break steel with this.
+
+I'm even stronger now.
+
+これなら、鋼も、壊せそうだ。(15)
+Hex lines: 003FA5C0 - 003FA5E0
+Done (as ＣＡＮ ＢＲＥＡＫ ＳＴＥＥＬ)(15)
+
+俺、さらにつよくなった。(12)
+Hex lines: 003FA5E0 - 003FA600
+Done (as ＷＩＴＨ ＴＨＩＳ。)(10)
+
+Step 6 -------
+
+He's amazed at how strong I am.
+
+Let's go home quickly.
+
+俺のつよさ、あいつ、驚く。(14)
+Hex lines: 003FA600 - 003FA610
+Done (as ＬＥＴＳ ＧＥＴ ＯＵＴ，)(13)
+
+はやくかえろう。(8)
+Hex lines: 003FA620
+Done (as ＯＦ ＨＥＲＥ。)(8)
+
+Step 7 -------
+
+Leo exclusive form
+
+Obtained the "Land Beast King Arm".
+
+レオ専用フォーム(9)
+Hex lines: 003FA630 - 003FA640
+Done (as ＬＥＯ ＦＯＲＭ：)(9)
+
+『陸獣王アーム』を手に入れた。(15)
+Hex lines: 003FA640 - 003FA660
+Done (as ＧＯＴ “ＬＮＤ。ＡＲ”。)(13)

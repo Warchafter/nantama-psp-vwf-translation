@@ -1,0 +1,356 @@
+Conversations with Ruki:
+------------------------
+
+Starting conversation:
+
+Step 1 --------
+
+Ruki:
+
+Who will wake me from my sleep?
+
+わたしを眠りから覚ます者は誰だ・・・？(20)
+Hex lines: 003FD330 - 003FD360
+Done (as ＷＨＯ ＷＡＫＥＳ ＭＥ？)(13)
+
+Step 2 --------
+
+A human...
+
+That's right, this isn't the demon realm after all...
+
+人間か・・・。(8)
+Hex lines: 003FD360 - 003FD370
+Done (as ＴＨＩＳ ＩＳ，)(8)
+
+それもそうだな、ここは魔界ではなかったな・・・。(24)
+Hex lines: 003FD370 - 003FD3A0
+Done (as ＮＯＴ ＴＨＥ ＤＥＭＯＮ ＲＥＡＬＭ？)(20)
+
+Step 3 --------
+
+Huh...
+
+You've got the look of someone who's been through hell and back...
+
+ほう・・・。(7)
+Hex lines: 003FD3A0 - 003FD3B0
+Done (as ＹＯＵ，)(4)
+
+修羅場を潜り抜けてきた顔をしているな・・・。(22)
+Hex lines: 003FD3B0 - 003FD3E0
+Done (as ＬＯＯＫ ＬＩＫＥ ＨＥＬＬ。)(15)
+
+Step 4 --------
+
+A human with the power to break the Orb's seal... I'll test you...
+
+オーブの封印を解く力を持つ人間か・・・。(21)
+Hex lines: 003FD3E0 - 003FD410
+Done (as ＨＵＭＡＮ。。。Ｉ ＷＩＬＬ ＴＥＳＴ，)(20)
+
+試してやろう・・・。(10)
+Hex lines: 003FD410 - 003FD420
+Done (as ＹＯＵ。。。)(6)
+
+*=======================================================================================================*
+
+Conversation 2:
+
+Occurs after defeating Ruki in battle.
+
+Step 1 --------
+
+Ruki:
+
+Hmm...
+
+That's pretty good, you...
+
+ふむ・・・(6)
+Hex lines: 003FD480
+Done (as ＮＯＴ，)(4)
+
+なかなかいいぞ、お前・・・。(14)
+Hex lines: 003FD480 - 003FD4A0
+Done (as ＢＡＤ ＡＴ ＡＬＬ。。。)(13)
+
+Step 2 --------
+
+To be forced to kneel before a human being,
+
+Apparently I've been sleeping too long.
+
+人間風情に膝を着かされるとは、(16)
+Hex lines: 003FD4A0 - 003FD4C0
+Done (as ＴＯ ＢＥ ＦＯＲＣＥＤ ＴＯ，)(16)
+
+どうやら、わたしも眠りが長すぎたようだな。(21)
+Hex lines: 003FD4C0 - 003FD4F0
+Done (as ＫＮＥＥＬ ＢＥＦＯＲＥ Ａ ＨＵＭＡＮ。)(21)
+
+Step 3 --------
+
+Rose:
+
+You...
+
+The demon that was fighting the other demon back then, right?
+
+あんた・・・(7)
+Hex lines: 003FD4F0 - 003FD500
+Done (as ＹＯＵ，)(4)
+
+あの時もう一匹の悪魔と戦っていた悪魔ね？(20)
+Hex lines: 003FD500 - 003FD520
+Done (as ＦＯＵＧＨＴ Ａ ＤＥＭＯＮ？)(15)
+
+Step 4 --------
+
+Ruki:
+
+Huh...
+
+So humans can actually command succubi, huh...
+
+ほう・・・(6)
+Hex lines: 003FD530
+Done (as ＨＵＭＡＮＳ)(6)
+
+人間がサキュバスを従えているとはな・・・。(21)
+Hex lines: 003FD530 - 003FD560
+Done (as ＣＯＭＭＡＮＤ ＳＵＣＣＵＢＩ ＨＵＨ？)(20)
+
+Step 5 --------
+
+Rose:
+
+Don't get the wrong idea.
+
+I'm the one who has this person under my thumb.
+
+勘違いしないでちょうだい。(14)
+Hex lines: 003FD560 - 003FD580
+Done (as ＨＥ ＩＳ ＵＮＤＥＲ，)(12)
+
+わたしがこの人間を従えているのよ。(17)
+Hex lines: 003FD580 - 003FD5A0
+Done (as ＭＹ ＴＨＵＭＢ。。。)(11)
+
+Step 6 --------
+
+Ruki:
+
+It doesn't look like it at all.
+
+とてもそのようには見えんがな。(16)
+Hex lines: 003FD5A0 - 003FD5C0
+Done (as ＩＦ ＹＯＵ ＳＡＹ ＳＯ。)(14)
+
+Step 7 --------
+
+Rose:
+
+Shut up!
+
+Better yet, answer my question!
+
+お黙りっ！(6)
+Hex lines: 003FD5C0 - 003FD5D0
+Done (as ＳＨＨ！)(4)
+
+それより、わたしの問いに答えなさいよ！(19)
+Hex lines: 003FD5D0 - 003FD5F0
+Done (as ＡＮＳＷＥＲ ＭＹ ＱＵＥＳＴＩＯＮ！)(19)
+
+Step 8 --------
+
+Ruki:
+
+Ah, I don't know when that "that time" you're talking about was, but I certainly
+
+I came here after fighting another devil...Satan.
+
+ああ、お前が言っている“あの時”が、(19) 
+Hex lines: 003FD600 - 003FD620
+Done (as ＩＭ ＮＯＴ ＳＵＲＥ ＷＨＥＮ。)(17)
+
+いつかは知らんが、確かにわたしは、(17)
+Hex lines: 003FD620 - 003FD640
+Done (as ＢＵＴ Ｉ ＣＡＭＥ ＨＥＲＥ，)(16)
+
+もう一匹の悪魔・・・サタンと戦い、ここへ来た。(23)
+Hex lines: 003FD640 - 003FD670
+Done (as ＡＦＴＥＲ ＦＩＧＨＴＩＮＧ ＳＡＴＡＮ。)(21)
+
+Step 9 --------
+
+Rose:
+
+After all...
+
+やっぱり・・・(8)
+Hex lines: 003FD670 - 003FD680
+Done (as ＷＥＬＬ。。。)(7)
+
+Step 10 --------
+
+See?
+
+Just as I said,
+
+the source of the sealing magic's power was the Demon King Satan.
+
+ほらね？(5)
+Hex lines: 003FD690
+Done (as ＳＥＥ？)(4)
+
+わたしの言ったとおり、(11)
+Hex lines: 003FD690 - 003FD6A0
+Done (as ＴＨＥ ＳＥＡＬＩＮＧ)(11)
+
+封印の魔力の源は、魔王サタンだったのよ。(20)
+Hex lines: 003FD6B0 - 003FD6D0
+Done (as ＳＯＵＲＣＥ ＩＳ ＳＡＴＡＮ。)(16)
+
+Step 11 --------
+
+Player: ・・・。
+
+Step 12 --------
+
+Ruki:
+
+Hmm...
+
+It seems the seal hasn't been completely broken.
+
+ふむ・・・(6)
+Hex lines: 003FD6D0 - 003FD6E0
+Done (as ＭＹ，)(3)
+
+どうやら完全に封印は解けていないようだな。(21)
+Hex lines: 003FD6E0 - 003FD710
+Done (as ＳＥＡＬ ＩＳ ＮＯＴ ＢＲＯＫＥＮ。)(19)
+
+Step 13 --------
+
+Very well, I'll accompany you guys until we defeat the Demon King.
+
+いいだろう、魔王を倒すまで、(15)
+Hex lines: 003FD710 - 003FD730
+Done (as Ｉ ＷＩＬＬ ＨＥＬＰ ＹＯＵ)(15)
+
+お前らに付き合ってやろう。(13)
+Hex lines: 003FD730 - 003FD740
+Done (as ＤＥＦＥＡＴ ＳＡＴＡＮ。)(13)
+
+Step 14 --------
+
+Unless this seal is broken,
+
+I cannot properly settle things with you.
+
+この封印が解けねば、(11)
+Hex lines: 003FD750 - 003FD760
+Done (as Ｉ ＮＥＥＤ ＴＯ，)(10)
+
+満足にお前と決着をつけることもできん。(19)
+Hex lines: 003FD760 - 003FD780
+Done (as ＢＲＥＡＫ ＴＨＩＳ ＳＥＡＬ。)(16)
+
+Step 15 --------
+
+I'll fight Satan myself.
+
+I haven't settled things with that bastard yet.
+
+サタンとは、わたしが戦ってやる。(17)
+Hex lines: 003FD790 - 003FD7B0
+Done (as Ｉ ＨＡＶＥ Ａ ＳＣＯＲＥ ＴＯ)(17)
+
+ヤツとは、まだ決着がついてないんでな。(19)
+Hex lines: 003FD7B0 - 003FD7D0
+Done (as ＳＥＴＴＬＥ ＷＩＴＨ ＳＡＴＡＮ。)(18)
+
+Step 16 --------
+
+Rose:
+
+That's great, isn't it?
+
+A pretty powerful ally has joined the fight.
+
+良かったじゃない？(10)
+Hex lines: 003FD7D0 - 003FD7E0
+Done (as ＨＥ ＳＥＥＭＳ，)(9)
+
+なかなか強力な助っ人の参戦よ。(15)
+Hex lines: 003FD7F0 - 003FD800
+Done (as ＱＵＩＴＥ ＳＴＲＯＮＧ。。。)(15)
+
+Step 17 --------
+
+Obtained the Devil's Orb.
+
+『悪魔のオーブ』を手に入れた。(16)
+Hex lines: 003FD810 - 003FD820
+Done (as ＧＯＴ “ＤＶ。ＯＲＢ”。)(13)
+
+*=======================================================================================================*
+
+Conversation 3:
+
+Occurs on opening chest in Mystery Dungeon 18F.
+
+Step 1 --------
+
+Hmm, armor modeled after a black dragon.
+
+ふん、黒竜を模した甲冑か。(14)
+Hex lines: 003FD830 - 003FD840
+Done (as ＤＲＡＧＯＮ ＡＲＭＯＲ。)(13)
+
+Step 2 --------
+
+Incorporating one's natural enemy into armor design—
+
+As always, human tastes remain beyond comprehension.
+
+己の天敵を甲冑のデザインに組み込むなど、(21)
+Hex lines: 003FD850 - 003FD870
+Done (as ＩＮＣＯＲＰＯＲＡＴＩＮＧ Ａ ＥＮＥＭＹ)(21)
+
+あいかわらず、人間の趣味はよくわからんな。(21)
+Hex lines: 003FD870 - 003FD8A0
+Done (as ＩＮＴＯ ＡＲＭＯＲ ＤＥＳＩＧＮ。。。)(20)
+
+Step 3 --------
+
+Well, it's a design I like...
+
+まあ、わたし好みの意匠ではあるが・・・。(21)
+Hex lines: 003FD8A0 - 003FD8D0
+Done (as ＩＴＳ Ａ ＤＥＳＩＧＮ Ｉ ＬＩＫＥ。)(20)
+
+Step 4 --------
+
+...I'll give it a try.
+
+・・・試しに、使ってやるか。(15)
+Hex lines: 003FD8D0 - 003FD8F0
+Done (as Ｉ ＷＩＬＬ ＴＲＹ ＩＴ。)(14)
+
+Step 5 --------
+
+Ruki exclusive form
+
+Obtained the Black Dragon Armor.
+
+ルキ専用フォーム(9)
+Hex lines: 003FD8F0 - 003FD900
+Done (as ＧＯＴ ＲＵＫＩ，)(9)
+
+『黒竜甲冑』を手に入れた。(13)
+Hex lines: 003FD900 - 003FD920
+Done (as ＦＯＲＭ “ＢＤ。Ａ”。)(12)

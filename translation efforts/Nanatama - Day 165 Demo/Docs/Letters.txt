@@ -1,0 +1,1085 @@
+Letters:
+
+*======================================================================================================================*
+
+Letter 02:
+
+Step 1 --------
+
+-player name-,
+
+As a mark of the honor of having created a labyrinth with a 100 
+
+rating, we will bestow upon you the title of Dungeon Maker.
+
+＠ＰＬＹＥＲ殿、(8)
+Hex lines: 0044ABE0 - 0044ABF0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、評価１００の迷宮を作ったという栄誉を(22)
+Hex lines: 0044AC00 - 0044AC20
+Done (as ＤＵＮＧＥＯＮ ＲＡＴＩＮＧ ＯＦ １００＋。)(22)
+
+称え、貴殿に迷宮屋の称号を与えるものとする。(22)
+Hex lines: 0044AC30 - 0044AC50
+Done (as ＴＩＴＬＥ： ＤＵＮＧＥＯＮ ＭＡＫＥＲ。)(21)
+
+Step 2 --------
+
+...In addition, as a reward,
+
+The "Stone Lock" has been shipped.
+
+If you have any questions...
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044AC60 - 0044AC70
+Done (as ＲＥＷＡＲＤ： “ＳＴＯＮＥ，)(15)
+
+『石の錠前』を発送致しました。(15)
+Hex lines: 0044AC70 - 0044AC90
+Done (as ＬＯＣＫ” ＨＡＳ ＢＥＥＮ，)(15)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044AC90 - 0044ACC0
+Done (as ＳＨＩＰＰＥＤ。)(8)
+
+Step 3 --------
+
+I got the Stone Lock.
+
+『石の錠前』を手に入れた。(14)
+Hex lines: 0044ACC0 - 0044ACE0
+Done (as ＧＯＴ “Ｓ。ＬＫ”。)(11)
+
+*======================================================================================================================*
+
+Letter 03:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+This time, in honor of defeating 5,000 monsters,
+
+I confer upon you the title of High Master.
+
+＠ＰＬＹＥＲ殿(8)
+Hex lines: 00449F60
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、５０００匹の魔物を倒すという栄誉を称え、(24)
+Hex lines: 00449F70 - 00449FA0
+Done (as ＡＷＡＲＤ ＯＦ ＴＩＴＬＥ：ＨＩ－ＭＡＳＴＥＲ)(24)
+
+貴殿にハイマスターの称号を与えるものとする。(22)
+Hex lines: 00449FA0 - 00449FD0
+Done (as ＤＥＦＥＡＴ ５０００ ＭＯＮＳＴＥＲＳ。)(21)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "High Master" ring has been shipped. If you have any questions...
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 00449FD0 - 00449FF0
+Done (as ＲＥＷＡＲＤ： “ＨＩ－ＭＡＳ)(15)
+
+『ハイマスター』の指輪を発送致しました。(20) 
+Hex lines: 00449FF0 - 0044A010
+Done (as ＲＩＮＧ” ＨＡＳ ＢＥＥＮ，)(15)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044A010 - 0044A040
+Done (as ＳＨＩＰＰＥＤ。)(8)
+
+Step 4 --------
+
+Oh, no?
+
+A reward for conquering demons?
+
+あら？(4)
+Hex lines: 0044A040
+Done (as Ａ，)(2)
+
+魔物退治のご褒美？(9)
+Hex lines: 0044A050 - 0044A060
+Done (as ＲＥＷＡＲＤ？)(7)
+
+Step 5 --------
+
+Not just you,
+
+Of course, that includes my achievements too.
+
+あんただけじゃなくて、(12)
+Hex lines: 0044A060 - 0044A070
+Done (as ＴＨＡＴ ＷＯＵＬＤ，)(11)
+
+あたしの活躍も当然含まれてるわよね。(18)
+Hex lines: 0044A070 - 0044A090
+Done (as ＩＮＣＬＵＤＥ ＭＹ ＷＯＲＫ。)(16)
+
+Step 6 --------
+
+The right to have that ring...
+
+Hey, High Master.
+
+その指輪を手にする権利も・・・。(17)
+Hex lines: 0044A0A0 - 0044A0C0
+Done (as ＴＨＥ ＲＩＧＨＴ ＴＯ ＨＡＶＥ)(17)
+
+ねぇ、ハイマスターさぁん。(13)
+Hex lines: 0044A0C0 - 0044A0D0
+Done (as ＴＨＥ ＲＩＮＧ。)(9)
+
+*======================================================================================================================*
+
+Letter 04:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+Dear Mr. -player name-,
+
+In honor of your discovery of 180 different items, you are hereby awarded the title of Item Collector.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044B5F0 - 0044B600
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、１８０種のアイテムを発見したという(22)
+Hex lines: 0044B610 - 0044B630
+Done (as １８０ ＩＴＥＭＳ ＤＩＳＣＯＶＥＲＥＤ。)(21)
+
+栄誉を称え、貴殿にアイテムコレクターの称号を(22)
+Hex lines: 0044B630 - 0044B660
+Done (as ＴＩＴＬＥ： ＩＴＥＭ ＣＯＬＬＥＣＴＥＲ，)(22)
+
+与えるものとする。(9)
+Hex lines: 0044B660 - 0044B670
+Done (as ＡＷＡＲＤＥＤ。)(8)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "Mushroom Root" has been shipped.
+
+If you have any questions, please contact us.
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044B680 - 0044B690
+Done (as ＩＮ ＡＤＤＩＴＩＯＮ，)(12)
+
+『キノコの根付』を発送致しました。(17)
+Hex lines: 0044B690 - 0044B6B0
+Done (as ＲＥＷＡＲＤ： “ＭＵＳＨＲＯＯＭ)(17)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044B6C0 - 0044B6E0
+Done (as ＲＯＯＴ” ＰＯＳＴＥＤ。)(13)
+
+Step 4 --------
+
+Mushroom···?
+
+キノコ・・・？(8)
+Hex lines: 0044B6E0 - 0044B6F0
+Done (as ＭＵＳＨＲＯＯＭ)(8)
+
+Step 5 --------
+
+...It appears to be a root that has poisonous powers.
+
+Could it be poison from poisonous mushrooms?
+
+・・・どうやら、毒の力を持つ根付のようね。(22)
+Hex lines: 0044B700 - 0044B720
+Done (as ＬＯＯＫＳ ＴＯ ＨＡＶＥ Ａ ＰＯＩＳＯＮ)(22)
+
+毒キノコの毒なのかしら？(12)
+Hex lines: 0044B720 - 0044B740
+Done (as ＥＦＦＥＣＴ。)(7)
+
+*======================================================================================================================*
+
+Letter 05:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+As a recognition of your honor of learning 15 different dishes, we 
+
+are bestowing upon you the title of Family Chef.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044BB00 - 0044BB10
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、１５種の料理を覚えたという栄誉を称え、(23) 
+Hex lines: 0044BB20 - 0044BB40
+Done (as １５ ＭＥＡＬＳ ＬＥＡＲＮＥＤ。ＡＷＡＲＤ)(22)
+
+貴殿にファミリーシェフの称号を与えるものとする。(24)
+Hex lines: 0044BB40 - 0044BB70
+Done (as ＴＩＴＬＥ： “ＦＡＭＩＬＹ ＣＨＥＦ”。)(21)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The ingredients have been shipped.
+
+If you have any questions, please contact us.
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044BB80 - 0044BB90
+Done (as ＩＮ ＡＤＤＩＴＩＯＮ，)(12)
+
+『食材』を発送致しました。(13)
+Hex lines: 0044BB90 - 0044BBB0
+Done (as ＩＮＧＲＥＤＩＥＮＴＳ，)(12)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044BBB0 - 0044BBE0
+Done (as ＨＡＳ ＢＥＥＮ ＰＯＳＴＥＤ。)(16)
+
+Step 4 --------
+
+I got a lot of ingredients.
+
+たくさんの食材を手に入れた。(15)
+Hex lines: 0044BBE0 - 0044BC00
+Done (as ＧＯＴ ＩＮＧＲＥＤＩＥＮＴＳ)(15)
+
+*======================================================================================================================*
+
+Letter 06:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+Arc Palace,
+
+In recognition of your achievement of discovering 70 types of 
+
+monsters, we are bestowing upon you the title of Monster Register.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044B110 - 0044B120
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、７０種の魔物を発見したという栄誉を称え、(26)
+Hex lines: 0044B120 - 0044B150
+Done (as ７０ ＭＯＮＳＴＥＲＳ ＲＥＧＩＳＴＥＲＥＤ。)(23)
+
+貴殿にモンスターレジスターの称号を与えるものとする。(26)
+Hex lines: 0044B150 - 0044B180
+Done (as ＡＷＡＲＤ ＴＩＴＬＥ： ＭＯＮＳ。ＲＥＧＩＳＴＥＲ)(26)
+
+Step 3 --------
+
+...As a reward, we have sent you the ``Imperial Cup Armor.''
+
+If you have any questions...
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044B190 - 0044B1A0
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『賜杯の防具』を発送致しました。(16)
+Hex lines: 0044B1A0 - 0044B1C0
+Done (as “ＧＩＦＴＥＤ ＡＲＭＯＲ)(13)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044B1D0 - 0044B1F0
+Done (as ＳＥＴ” ＰＯＳＴＥＤ。)(12)
+
+Step 4 --------
+
+This means you're being praised for discovering 
+
+so many monsters.
+
+これは、モンスターをたくさん発見したことを(22)
+Hex lines: 0044B1F0 - 0044B220
+Done (as ＰＲＡＩＳＥ ＦＯＲ ＤＩＳＣＯＶＥＲＩＮＧ)(22)
+
+ほめられたって事よね。(11)
+Hex lines: 0044B220 - 0044B230
+Done (as ＳＯ ＭＡＮＹ。)(8)
+
+Step 5 --------
+
+Even so...
+
+I've received some amazing armor.
+
+それにしても・・・、(11)
+Hex lines: 0044B240 - 0044B250
+Done (as ＴＨＡＴＳ ＳＯＭＥ，)(11)
+
+なんだがすごい鎧が届いてるわよ。(16)
+Hex lines: 0044B250 - 0044B270
+Done (as ＡＭＡＺＩＮＧ ＡＲＭＯＲ。)(14)
+
+*======================================================================================================================*
+
+Letter 07:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-
+
+Now, in recognition of your achievement of defeating 20,000 monsters, I bestow upon you the title of Lord.
+
+＠ＰＬＹＥＲ殿(8)
+Hex lines: 0044A0E0 - 0044A0F0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、２００００匹の魔物を倒すという栄誉を称(24)
+Hex lines: 0044A0F0 - 0044A120
+Done (as ２００００ ＭＯＮＳＴＥＲＳ ＤＥＦＥＡＴＥＤ。)(24)
+
+え、貴殿にロードの称号を与えるものとする。(21)
+Hex lines: 0044A120 - 0044A150
+Done (as ＡＷＡＲＤ ＴＩＴＬＥ： “ＬＯＲＤ”。)(20)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "Lord" ring has been shipped.
+
+If you have any questions...
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044A150 - 0044A170
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『ロード』の指輪を発送致しました。(17)
+Hex lines: 0044A170 - 0044A190
+Done (as “ＬＯＲＤ” ＲＩＮＧ ＨＡＳ，)(16)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044A190 - 0044A1B0
+Done (as ＢＥＥＮ ＰＯＳＴＥＤ。)(12)
+
+Step 4 --------
+
+I have another letter...
+
+もう一枚手紙がある・・・。(14)
+Hex lines: 0044A1C0 - 0044A1D0
+Done (as ＡＮＯＴＨＥＲ ＬＥＴＴＥＲ)(14)
+
+Step 5 --------
+
+This Arc thing is pretty awesome.
+
+But then!!
+
+"Lord" is quite an impressive title,
+
+＠ＰＬＹＥＲとやら、なかなかやるのぅ。(20)
+Hex lines: 0044A1E0 - 0044A200
+Done (as ＴＨＥ ＴＩＴＬＥ ＯＦ “ＬＯＲＤ”，)(20)
+
+しかしじゃ！！(7)
+Hex lines: 0044A200 - 0044A210
+Done (as ＩＳ Ａ，)(5)
+
+ロードなんちゅう、たいそうな名前の称号じゃが、(23)
+Hex lines: 0044A210 - 0044A240
+Done (as ＩＭＰＲＥＳＳＩＶＥ ＴＩＴＬＥ。)(17)
+
+Step 6 --------
+
+A guy with a title like this,
+
+There are lots of them.
+
+Don't rest on your laurels and keep trying your best!!
+
+この程度の称号を持つやつなんざ、(20)
+Hex lines: 0044A240 - 0044A260
+Done (as ＨＯＷＥＶＥＲ ＭＡＮＹ ＡＬＲＥＡＤＹ(20)
+
+ゴロゴロおるわい。(9)
+Hex lines: 0044A270 - 0044A280
+Done (as ＨＡＶＥ ＴＨＥ，)(9)
+
+この程度でふんぞり返らず、もっと精進いたせ！！(23)
+Hex lines: 0044A280 - 0044A2B0
+Done (as ＴＩＴＬＥ。ＳＯ ＷＯＲＫ ＨＡＲＤＥＲ！！)(22)
+
+Step 7 --------
+
+Feel: ・・・。
+
+Step 8 --------
+
+What is it?
+
+The letter that made fun of this person!!
+
+なんなの！(6)
+Hex lines: 0044A2B0
+Done (as ＭＡＫＩＮＧ)(6)
+
+この人をバカにした手紙は！！(14)
+Hex lines: 0044A2C0 - 0044A2D0
+Done (as ＦＵＮ ＯＦ ＹＯＵ！！)(12)
+
+Step 9 --------
+
+...I wonder if it's someone's prank...
+
+・・・誰かの悪戯かしら・・・。(16)
+Hex lines: 0044A2E0 - 0044A2F0
+Done (as ＭＡＹＢＥ Ａ ＰＲＡＮＫ。。。)(16)
+
+*======================================================================================================================*
+
+Letter 08:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+Now, in recognition of your honor of discovering 300 different 
+
+items, we will bestow upon you the title of Item Mania.
+
+＠ＰＬＹＥＲ殿、(8)
+Hex lines: 0044B740 - 0044B750
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、３００種のアイテムを発見したという(22)
+Hex lines: 0044B760 - 0044B780
+Done (as ３００ ＩＴＥＭＳ ＤＩＳＣＯＶＥＲＥＤ。)(21)
+
+栄誉を称え、貴殿にアイテムマニアの称号を(20)
+Hex lines: 0044B780 - 0044B7B0
+Done (as ＴＩＴＬＥ： ＩＴＥＭ ＭＡＮＩＡ，)(18)
+
+与えるものとする。(9)
+Hex lines: 0044B7B0 - 0044B7C0
+Done (as ＡＷＡＲＤＥＤ。)(8)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "Soul-sucking root" has been shipped.
+
+If you have any questions...
+
+・・なお、褒賞としまして、(14)
+Hex lines: 0044B7C0 - 0044B7E0
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『吸魂の根付』を発送致しました。(16)
+Hex lines: 0044B7E0 - 0044B800
+Done (as “ＳＯＬ。Ｒ” ＨＡＳ ＢＥＥＮ)(16)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044B800 - 0044B820
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+Step 4 --------
+
+Rose:
+
+Ah, a soul-stealing netsuke?
+
+あら、魂を奪う根付？(11)
+Hex lines: 0044B830 - 0044B840
+Done (as ＳＯＵＬ ＲＩＰ？)(9)
+
+Step 5 --------
+
+It's perfect for me.
+
+...Hey.
+
+あたしにぴったりね。(11)
+Hex lines: 0044B840 - 0044B860
+Done (as ＢＥ ＰＥＲＦＥＣＴ，)(11)
+
+・・・ねぇ。(6)
+Hex lines: 0044B860
+Done (as ＯＮ ＭＥ。)(6)
+
+Step 6 --------
+
+... Hey, come on.
+
+・・・ねえってば。(10)
+Hex lines: 0044B870 - 0044B880
+Done (as ＣＯＭＥ ＯＮ。。。)(10)
+
+*======================================================================================================================*
+
+Letter 09:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+In recognition of the honor of discovering 100 types of monsters, 
+
+we award you the title of Monster Maniac.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044B270 - 0044B280
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、１００種の魔物を発見したという栄誉を(22)
+Hex lines: 0044B290 - 0044B2B0
+Done (as ＴＩＴＬＥ： ＭＯＮＳＴＥＲ ＭＡＮＩＡ。)(21)
+
+称え、貴殿にモンスターマニアの称号を与えるもの(23)
+Hex lines: 0044B2B0 - 0044B2E0
+Done (as １００ ＭＯＮＳＴＥＲＳ ＤＩＳＣＯＶＥＲＥＤ)(23)
+
+とする。(4)
+Hex lines: 0044B2E0 - 0044B2F0
+Done (as 。。。。)(4)
+
+
+Step 3 --------
+
+...As a reward, we have sent you a "Jeweled Bow."
+
+If you have any questions about anything...
+
+・・・なお、褒賞としまして、(15) 
+Hex lines: 0044B2F0 - 0044B310
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『宝石の弓』を発送致しました。(15)
+Hex lines: 0044B310 - 0044B330
+Done (as “ＪＬ。Ｂ” ＨＡＳ ＢＥＥＮ)(15
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044B330 - 0044B350
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+*======================================================================================================================*
+
+Letter 10:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+Arc Palace,
+
+In recognition of the honor of completing 20 requests, we are now 
+
+awarding you the title of Low Questor.
+
+＠ＰＬＹＥＲ殿、(8)
+Hex lines: 0044BD80 - 0044BD90
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、依頼を２０件解決したという栄誉を称え、(23)
+Hex lines: 0044BD90 - 0044BDC0
+Done (as ＴＩＴＬＥ： “ＬＯＷ ＱＵＥＳＴＥＲ”。)(21)
+
+貴殿にロウクエスターの称号を与えるものとする。(23)
+Hex lines: 0044BDC0 - 0044BDF0
+Done (as ２０ ＱＵＥＳＴＳ ＣＯＭＰＬＥＴＥＤ。)(20)
+
+Step 3 --------
+
+...In addition, as a reward,
+
+The "Health Ring" has been shipped.
+
+If you have any questions,
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044BDF0 - 0044BE10
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『体力稼ぎの指輪』を発送致しました。(19)
+Hex lines: 0044BE10 - 0044BE30
+Done (as “ＨＥＡＬＴ。Ｒ” ＨＡＳ ＢＥＥＮ)(19)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044BE40 - 0044BE60
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+*======================================================================================================================*
+
+Letter 11:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+In recognition of the honor of creating a dungeon with 500 ratings, we will bestow upon you the title of 
+Dungeon Writer.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044ACE0 - 0044ACF0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、評価５００の迷宮を作ったという栄誉を(22)
+Hex lines: 0044AD00 - 0044AD20
+Done (as ＴＩＴＬＥ： ＤＵＮＧＥＯＮ ＷＲＩＴＥＲ。)(22)
+
+称え、貴殿に迷宮作家の称号を与えるものとする。(23)
+Hex lines: 0044AD20 - 0044AD50
+Done (as ５００＋ ＤＵＮＧＥＯＮ ＲＡＴＩＮＧ。)(20)
+
+Step 3 --------
+
+...As a reward, we have sent you an "iron lock."
+
+If you have any questions...
+
+・・・なお、褒賞としまして、 (16)
+Hex lines: 0044AD50 - 0044AD70
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『鉄の錠前』を発送致しました。(15)
+Hex lines: 0044AD70 - 0044AD90
+Done (as “Ｉ。ＬＫ” ＨＡＳ ＢＥＥＮ)(16)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044AD90 - 0044ADC0
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+Step 4 --------
+
+I got the Iron Lock.
+
+『鉄の錠前』を手に入れた。(14)
+Hex lines: 0044ADC0 - 0044ADD0
+Done (as ＧＯＴ “Ｉ。ＬＫ”。)(11)
+
+*======================================================================================================================*
+
+Letter 12:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+In recognition of the honor of having mastered 10 types of magic,
+
+I grant you the title of Mage.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044AAC0 - 0044AAD0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、１０種の魔法を修得したという栄誉を称え、(24)
+Hex lines: 0044AAD0 - 0044AB00
+Done (as ＴＩＴＬＥ： “ＭＡＧＥ”。ＬＥＡＲＮＥＤ、)(22)
+
+貴殿にメイジの称号を与えるものとする。(19)
+Hex lines: 0044AB00 - 0044AB20
+Done (as １０ ＴＹＰＥＳ ＯＦ ＭＡＧＩＣ。)(18)
+
+Step 3 --------
+
+...As a reward, we have sent you the "Mage" ring.
+
+If you have any questions about anything...
+
+・・・なお、褒賞としまして、(15) 
+Hex lines: 0044AB30 - 0044AB40
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『メイジ』の指輪を発送致しました。(17)
+Hex lines: 0044AB40 - 0044AB60
+Done (as “ＭＡＧ” ＨＡＳ ＢＥＥＮ)(14)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044AB70 - 0044AB90
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+Step 4 --------
+
+Feel:
+
+Learn the magic and get a reward?
+
+魔法を覚えて、ご褒美を？(13)
+Hex lines: 0044AB90 - 0044ABB0
+Done (as Ａ ＭＡＧＩＣ ＲＩＮＧ？)(13)
+
+Step 5 --------
+
+That means I have to thank Vivi.
+
+ということは、ヴィヴィちゃんに感謝しないとね。(24)
+Hex lines: 0044ABB0 - 0044ABE0
+Done (as ＢＥ ＳＵＲＥ ＴＯ ＴＨＡＮＫ ＶＩＶＩ。)(22)
+
+*======================================================================================================================*
+
+Letter 13:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+This time, in honor of the fact that the INT and WIS statuses have exceeded 100,
+
+I grant you the title of Wizard.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044A860 - 0044A870
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、ＩＮＴとＷＩＳのステータスが(19)
+Hex lines: 0044A880 - 0044A8A0
+Done (as １００＋ ＩＮ ＩＮＴ ＆ ＷＩＳ。)(14) 
+
+１００を超えたという栄誉を称え、(16)
+Hex lines: 0044A8A0 - 0044A8C0
+Done (as ＴＩＴＬＥ： “ＷＩＺＡＲＤ”，)(16)
+
+貴殿にウィザードの称号を与えるものとする。(21)
+Hex lines: 0044A8C0 - 0044A8E0
+Done (as ＡＷＡＲＤＥＤ。)(8)
+
+Step 3 --------
+
+...As a reward, we have shipped you a Wizard ring.
+
+If you have any questions about anything...
+
+・・・なお、褒賞としまして、(15) 
+Hex lines: 0044A8F0 - 0044A910
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『ウィザード』の指輪を発送致しました。(19)
+Hex lines: 0044A910 - 0044A930
+Done (as “ＷＩＺＡＲ” ＨＡＳ ＢＥＥＮ，)(17)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044A930 - 0044A960
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+*======================================================================================================================*
+
+Letter 14:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+In honor of the fact that the STR and SOL status have exceeded 100,
+
+I grant you the title of Warrior.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044A620 - 0044A630
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、ＳＴＲとＳＯＬのステータスが (19)
+Hex lines: 0044A630 - 0044A650
+Done (as １００＋ ＩＮ ＳＴＲ ＆ ＳＯＬ。)(14)
+
+１００を超えたという栄誉を称え、(16)
+Hex lines: 0044A650 - 0044A670
+Done (as ＴＩＴＬＥ： “ＷＡＲＲＩＯＲ”)(16)
+
+貴殿にウオリアーの称号を与えるものとする。(21)
+Hex lines: 0044A670 - 0044A6A0
+Done (as ＨＡＳ ＢＥＥＮ ＡＷＡＲＤＥＤ。)(17)
+
+Step 3 --------
+
+...As a reward, we have sent you a Warrior ring.
+
+If you have any questions, please let us know.
+
+・・・なお、褒賞としまして、(15) 
+Hex lines: 0044A6A0 - 0044A6C0
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『ウオリアー』の指輪を発送致しました。(19)
+Hex lines: 0044A6C0 - 0044A6E0
+Done (as “ＷＡＲＲＩ” ＨＡＳ ＢＥＥＮ，)(17)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044A6F0 - 0044A710
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+*======================================================================================================================*
+
+Letter 15:
+
+Received once player fulfils the requirements for the "Dungeon Master" title.
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+In recognition of the honor of creating a dungeon with a rating of 
+
+1000, I will bestow upon you the title of Labyrinth Master.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044ADE0 - 0044ADF0
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、評価１０００の迷宮を作ったという栄誉を(24)
+Hex lines: 0044ADF0 - 0044AE20
+Done (as ＴＩＴＬＥ： ＤＵＮＧＥＯＮ ＭＡＳＴＥＲ。)(22)
+
+称え、貴殿に迷宮老師の称号を与えるものとする。(23)
+Hex lines: 0044AE20 - 0044AE50
+Done (as １０００＋ ＤＵＮＧＥＯＮ ＲＡＴＩＮＧ。)(21)
+
+Step 3 --------
+
+...As a reward, we have sent you a "Silver Lock."
+
+If you have any questions, please let us know.
+
+・・・なお、褒賞としまして、(15) 
+Hex lines: 0044AE50 - 0044AE70
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『銀の錠前』を発送致しました。(15)
+Hex lines: 0044AE70 - 0044AE90
+Done (as “ＳＩ。Ｌ” ＨＡＳ ＢＥＥＮ)(15)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044AE90 - 0044AEC0
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+Step 4 --------
+
+I got the Silver Lock.
+
+『銀の錠前』を手に入れた。(14)
+Hex lines: 0044AEC0 - 0044AED0
+Done (as ＧＯＴ “ＳＩ。Ｌ”。)(11)
+
+Step 5 --------
+
+Feel:
+
+It's about the dungeon's rating, right?
+
+迷宮の評価でしょ？(10)
+Hex lines: 0044AEE0 - 0044AEF0
+Done (as ＲＡＴＩＮＧ？)(7)
+
+Step 6 --------
+
+This is Arc's area of ​​expertise.
+
+これは、＠ＰＬＹＥＲの専門分野ですもんね。(22)
+Hex lines: 0044AEF0 - 0044AF20
+Done (as ＹＯＵＲ ＡＲＥＡ ＯＦ ＷＯＲＫ。)(18)
+
+Step 7 --------
+
+Well, anyway,
+
+It's getting pretty deep now.
+
+まあ、それにしても、(11)
+Hex lines: 0044AF20 - 0044AF40
+Done (as ＩＴＳ ＧＥＴＴＩＮＧ)(11)
+
+ずいぶんと深くなってきたわよね。(16)
+Hex lines: 0044AF40 - 0044AF60
+Done (as ＰＲＥＴＴＹ ＤＥＥＰ ＮＯＷ。)(16)
+
+*======================================================================================================================*
+
+Letter 16:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+-player name-,
+
+In recognition of your achievement of discovering 500 different 
+
+items, we are now awarding you the title of Treasure Hunter.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044B880 - 0044B890
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、５００種のアイテムを発見したという(22)
+Hex lines: 0044B8A0 - 0044B8C0
+Done (as ５００ ＩＴＥＭＳ ＤＩＳＣＯＶＥＲＥＤ。)(21)
+
+栄誉を称え、貴殿にトレジャーハンターの称号を(22)
+Hex lines: 0044B8C0 - 0044B8F0
+Done (as ＴＩＴＬＥ：ＴＲＥＡＳＵＲＥ ＨＵＮＴＥＲ)(21)
+
+与えるものとする。(9)
+Hex lines: 0044B8F0 - 0044B900
+Done (as ＡＷＡＲＤＥＤ。)(8)
+
+Step 3 --------
+
+...As a reward, we have sent you a "Fighting Wolf Netsuke."
+
+If you have any questions...:
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044B900 - 0044B920
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『闘狼の根付』を発送致しました。(16)
+Hex lines: 0044B920 - 0044B940
+Done (as “ＦＩＷ。Ｒ” ＨＡＳ ＢＥＥＮ)(16)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044B940 - 0044B970
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)
+
+Step 4 --------
+
+Aoi:
+
+Lord -player name-, were you rewarded for collecting treasure?
+
+＠ＰＬＹＥＲ殿、お宝を集めることで(17)
+Hex lines: 0044B970 - 0044B990
+Done (as ＹＯＵ ＤＩＳＣＯＶＥＲＥＤ，)(15)
+
+褒美をいただいたのですか？(13)
+Hex lines: 0044B990 - 0044B9B0
+Done (as ５００ ＩＴＥＭＳ？(10)
+
+Step 5 --------
+
+Already translated as "Ah well.."
+
+Step 6 --------
+
+Well then, you'll have to work even harder at collecting treasures.
+
+それでは、ますますお宝集めをがんばらねば(21)
+Hex lines: 0044B9B0 - 0044B9E0
+Done (as ＫＥＥＰ ＬＯＯＫＩＮＧ ＦＯＲ ＭＯＲＥ)(21)
+
+なりませんね。(7)
+Hex lines: 0044B9E0
+Done (as ＩＴＥＭＳ。)(6)
+
+Step 7 --------
+
+I must try harder too.
+
+わたくしも、がんばらねば・・・。(17)
+Hex lines: 0044B9F0 - 0044BA10
+Done (as Ｉ ＷＩＬＬ ＨＥＬＰ。。。)(14)
+
+*==================================================================================================================*
+
+Letter 17:
+
+Step 1 --------
+
+Already translated as "Got a letter."
+
+Step 2 --------
+
+Arc Palace,
+
+In recognition of your honor of completing 40 requests, we have 
+
+awarded you the title of High Quester.
+
+＠ＰＬＹＥＲ殿、(9)
+Hex lines: 0044BE60 - 0044BE70
+Done (as ＠ＰＬＹＥＲ，)(7)
+
+この度、依頼を４０件解決したという栄誉を称え、(23)
+Hex lines: 0044BE80 - 0044BEB0
+Done (as ＴＩＴＬＥ： “ＨＩ－ＱＵＥＳＴＥＲ”。)(20)
+
+貴殿にハイクエスターの称号を与えるものとする。(23)
+Hex lines: 0044BEB0 - 0044BED0
+Done (as ４０ ＱＵＥＳＴＳ ＣＯＭＰＬＥＴＥＤ。)(20)
+
+Step 3 --------
+
+...As a reward, we have sent you a "Magical Power Earning Ring."
+
+If you have any questions...
+
+・・・なお、褒賞としまして、(15)
+Hex lines: 0044BEE0 - 0044BF00
+Done (as ＡＳ ＲＥＷＡＲＤ：)(10)
+
+『魔力稼ぎの指輪』を発送致しました。(18)
+Hex lines: 0044BF00 - 0044BF20
+Done (as “ＭＡＧＩＣ。Ｒ” ＨＡＳ ＢＥＥＮ)(18)
+
+何か、ご不明な点がございましたら・・・。(20)
+Hex lines: 0044BF20 - 0044BF40
+Done (as ＰＯＳＴＥＤ ＴＯ ＭＡＩＬＢＯＸ。)(18)

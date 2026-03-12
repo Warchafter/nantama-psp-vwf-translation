@@ -1,0 +1,4269 @@
+Conversations with Guido (SMITH):
+---------------------------------
+
+First conversation:
+
+Step 1 --------
+
+What the hell, you look so weird around here.
+なんだおめえ、この辺じゃ、みねえ顔だな。 (20)
+Hex lines: 0042CE70 - 0042CEA0
+Done (as ＹＯＵ ＬＯＯＫ ＳＯ ＷＥＩＲＤ．)(18)
+
+Don't stand there like that. If your a customer,
+そんなところに突っ立ってねえで、 (16)
+Hex lines: 0042CEA0 - 0042CEE0
+Done (as ＡＣＴ ＬＩＫＥ Ａ)(10)
+
+act like a customer.
+客なら客らしくしろ。(10)
+Hex lines: 0042CEE0 - 0042CED0
+Done (as ＣＵＳＴＯＭＥＲ．)(9)
+
+Step 2 --------
+
+Well, I don't have anything particularly impressive here.
+まあ、たいしたもんなんか、揃ってねえけどな。(22)
+Hex lines: 0042CEE0 - 0042CF00
+Done (as Ｉ ＤＯＮＴ ＨＡＶＥ ＭＵＣＨ ＨＥＲＥ．)(22)
+
+If you see something you like, let me know.
+気に入ったもんがあったら言ってくれ。(18)
+Hex lines: 0042CF00 - 0042CF30
+Done (as ＳＯＭＥＴＨＩＮＧ ＹＯＵ ＬＩＫＥ)(18)
+
+I don't mind if you sell it to me.
+売ってやっても、かまわねえぜ。(15)
+Hex lines: 
+Done (as ＬＥＴ ＭＥ ＫＮＯＷ．)(12)
+
+Step 3 --------
+
+・・・。
+
+Judging from his appearance, he must be an adventurer,
+その格好からして、冒険者なんだろうが、(19)
+Hex lines: 0042CF50 - 0042CF80
+Done (as ＪＵＤＧＩＮＧ ＦＲＯＭ ＬＯＯＫ．)(18)
+
+Are you also guarding a caravan?
+キャラバンの護衛でもやってるのか? (17)
+Hex lines: 0042CF80 - 0042CFA0
+Done (as ＡＮ ＡＤＶＥＮＴＵＲＥＲ？)(14)
+
+Step 4 --------
+
+Well, whatever you do,
+まあ、何やってようが、 (11)
+Hex lines: 0042CFA0 - 0042CFC0
+Done (as ＷＥＬＬ， ＡＬＷＡＹＳ)(12)
+
+don't neglect to take good care of your weapons.
+武器の手入れは怠るなよ。(12)
+Hex lines: 0042CFC0 - 0042CFD0
+Done (as ＴＡＫＥ ＧＯＯＤ．．．)(12)
+
+Step 5 --------
+
+There's no point in having them if
+必要って時に、(7)
+Hex lines: 0042CFE0
+Done (as ＣＡＲＥ ＯＦ)(7)
+
+you can't use them when you need them....
+使い物にならなくちゃ意味がないだろ･･･。(21)
+Hex lines: 0042CFF0 - 0042D010
+Done (as ＹＯＵＲ ＷＥＡＰＯＮＳ．)(13)
+
+*====================================================================================================================*
+
+Conversation 02:
+
+Occurs after player returns from Ruins.
+
+Step 1 --------
+
+Hey, nice to meet you again, big brother.
+よお、また会ったな兄ちゃん。(14)
+Hex lines: 0042D010 - 0042D030
+Done (as ＧＲＥＥＴＩＮＧＳ．)(10)
+
+Step 2 --------
+
+By the way, you,
+
+I hear they're investigating the ruins.
+
+そういやお前さん、(9)
+Hex lines: 0042D030 - 0042D040
+Done (as Ｉ ＨＥＡＲ)(6) 
+
+遺跡の調査をしてるんだってな。(15)
+Hex lines: 0042D050 - 0042D060
+Done (as ＹＯＵＲ ＳＵＲＶＥＹＩＮＧ(14)
+
+the ruins.
+
+Step 3 --------
+
+You didn't seem like that last time I met you.
+
+Is it okay like that?
+
+前会った時は、そんな風に見えなかったぞ。(20)
+Hex lines: 0042D070 - 0042D090
+Done (as ＴＨＥ ＲＵＩＮＳ．ＤＩＤＮＴ ＳＥＥＭ)(20)
+
+そんななりで大丈夫か？(11)
+Hex lines: 0042D090 - 0042D0A0
+Done (as ＴＨＥ ＴＹＰＥ．)(9) 
+
+Step 4 --------
+
+Oh my, your armor is already covered in mud. Well, you use it to protect 
+yourself, so it's only natural that it would get damaged...
+
+なんだ、もう武具が泥だらけじゃねえか。(20)
+Hex lines: 0042D0B0 - 0042D0D0
+Done (as ＹＯＵＲ ＡＲＭＯＲ ＡＬＲＥＡＤＹ，)(19) 
+
+まあな、身を守る為に使ってんだから、(18)
+Hex lines: 0042D0D0 - 0042D0F0
+Done (as ＨＡＳ ＤＩＲＴ ＡＮＤ ＳＩＧＮＳ)(18) 
+
+傷むのは当たり前だが・・・。(14)(52 total)
+Hex lines: 0042D100 - 0042D110
+Done (as ＯＦ ＤＡＭＡＧＥ．)(10)
+
+Step 5 --------
+
+But, don't push yourself too hard.
+
+しかしだ、無理はするなよ。(13)
+Hex lines: 0042D120 - 0042D130
+Done (as ＢＥ ＣＡＲＥＦＵＬ．)(11)
+
+Step 6 --------
+
+Weapons can be repaired, but
+
+Humans are irreplaceable.
+
+武具は、修理すりゃなんとかなるが、(17)
+Hex lines: 0042D140 - 0042D150
+Done (as ＷＥＡＰＯＮＳ ＣＡＮ ＢＥ)(14)
+
+人間は、換えがきかねえからな。(15)
+Hex lines: 0042D160 - 0042D180
+Done (as ＲＥＰＡＩＲＥＤ．)(9)
+
+Step 7 --------
+
+If you have any problems with weapons, 
+
+come to me anytime.
+
+武具の事で困ったら、(11)
+Hex lines: 0042D180 - 0042D190
+Done (as ＡＮＹ ＲＥＰＡＩＲＳ)(11)
+
+いつでもわしの所にこい。(12)
+Hex lines: 0042D190 - 0042D1B0
+Done (as ＣＯＭＥ ＴＯ ＭＥ．)(11)
+
+Step 8 --------
+
+And don't neglect to take care of your weapons.
+
+If you use it properly, it will surely last a long time.
+
+それから、武具の手入れは怠るなよ。(18)
+Hex lines: 0042D1B0 - 0042D1D0
+Done (as ＴＡＫＥ ＣＡＲＥ ＯＦ ＹＯＵＲ，)(18)
+
+ちゃんと使ってやれば、きっと長く使える。(20)(38 total)
+Hex lines: 0042D1D0 - 0042D1F0
+Done (as ＷＥＡＰＯＮＳ， ＡＮＤ ＴＨＥＹ．．)(19)
+
+Step 9 --------
+
+I'll be your fighting companion.
+
+お前の戦いの友となるもんだからな。(17)
+Hex lines: 0042D200 - 0042D220
+Done (as ＷＩＬＬ ＬＡＳＴ ＬＯＮＧ．)(15)
+
+Step 10 --------
+
+If you look like that,
+
+Can you become a full-fledged adventurer?
+
+その面構えなら、(9)
+Hex lines: 0042D220 - 0042D230
+Done (as ＷＡＮＴ ＴＯ)(7)
+
+一人前の冒険者になれるか？(13)
+Hex lines: 0042D230 - 0042D250
+Done (as ＳＵＣＣＥＥＤ？)(8)
+
+Step 11 --------
+
+If you listen carefully to what I say, maybe you can become one.
+Gahahahahaha.
+
+わしの話をちゃんと聞けば、なれるかもな。(21)
+Hex lines: 0042D250 - 0042D280
+Done (as ＬＩＳＴＥＮ ＴＯ ＷＨＡＴ Ｉ ＳＡＹ)(20)
+
+ガハハハハハハ。(8)
+Hex lines: 0042D280 - 0042D290
+Done (as ＨＡＨＡ．)(5)
+
+*====================================================================================================================*
+
+Conversation 03:
+
+Occurs from day 2, after conversation 2.
+
+Step 1 --------
+
+Is it you...?
+
+It seems the investigation isn't over yet.
+
+Are you moving forward a little?
+
+お前さんか・・・。(10)
+Hex lines: 0042D290 - 0042D2A0 
+Done (as ＩＳ ＩＴ ＹＯＵ？)(10)
+
+まだ調査は終わらんみたいだな。(15)
+Hex lines: 0042D2A0 - 0042D2C0
+Done (as ＡＲＥ ＹＯＵ ＭＯＶＩＮＧ，)(15)
+
+少しは、先に進んでるのか？(13)(28 on remainder)
+Hex lines: 0042D2C0 - 0042D2E0
+Done (as ＦＯＲＷＡＲＤ？)(8)
+
+Step 2 --------
+
+Player: ・・・。
+
+Step 3 --------
+
+I see...
+
+It seems there is still a lot to come.
+
+なるほどな・・・。(10)
+Hex lines: 0042D2E0 - 0042D2F0
+Done (as Ｉ ＳＥＥ。。。)(8)
+
+まだまだ、これからということか。(16)(26 total)
+Hex lines: 0042D2F0 - 0042D310
+Done (as ＭＯＲＥ ＴＯ ＣＯＭＥ。)(13)
+
+Step 4 --------
+
+So how do you investigate this?
+
+There are monsters too?
+
+で、どうやって調査してるんだい。(17)
+Hex lines: 0042D320 - 0042D340
+Done (as ＨＯＷ ＤＯ ＹＯＵ ＳＴＵＤＹ，)(17)
+
+魔物もいるんだろ？(9)
+Hex lines: 0042D340 - 0042D350
+Done (as ＭＯＮＳＴＥＲＳ？)(9)
+
+Step 5 --------
+
+What, build a new Dungeon inside the ruins first...?
+
+何、遺跡内に新たな迷宮を作って先に・・・？(22)
+Hex lines: 0042D350 - 0042D380
+Done (as ＹＯＵ ＢＵＩＬＤ Ａ ＤＵＮＧＥＯＮ？)(21)
+
+Step 6 --------
+
+Speaking of building a labyrinth...
+
+What did you say...
+
+迷宮を作るって言えば・・・(14)
+Hex lines: 0042D380 - 0042D3A0
+Done (as ＳＰＥＡＫＩＮＧ ＯＦ，)(12)
+
+何て言ったかな・・・。(11)
+Hex lines: 0042D3A0 - 0042D3B0
+Done (as ＢＵＩＬＤＩＮＧ。。。)(11)
+
+Step 7 --------
+
+Player: ・・・。
+
+Step 8 --------
+
+Ah yeah, Dungeon Maker.
+
+そうそう、ダンジョンメーカーだよ。(18)
+Hex lines: 0042D3B0 - 0042D3D0
+Done (as ＡＨ， ＤＵＮＧＥＯＮ ＭＡＫＥＲ。)(18)
+
+Step 9 --------
+
+Well, you are not what you seem,
+
+I never thought he would have that kind of power...
+
+ほう、お前さん、見かけによらず、(17)
+Hex lines: 0042D3E0 - 0042D400
+Done (as ＹＯＵ ＡＲＥ ＮＯＴ ＷＨＡＴ，)(17)
+
+そんな力を持ってるとはな・・・。(16)(33 total)
+Hex lines: 0042D400 - 0042D420
+Done (as ＹＯＵ ＳＥＥＭ。)(9)
+
+Step 10 --------
+
+Attracting monsters into the Dungeon and investigating them?
+
+I see, so you want to make the Dungeon bigger so you can fight a lot of different monsters.
+
+迷宮に魔物を呼び込んで、魔物の調査？(19)
+Hex lines: 0042D420 - 0042D440
+Done (as ＳＯ ＹＯＵ ＷＡＮＴ Ａ ＬＡＲＧＥ)(19)
+
+そうか、迷宮の規模をでかくして、(16)
+Hex lines: 0042D440 - 0042D460
+Done (as ＤＵＮＧＥＯＮ ＴＯ ＦＩＧＨＴ)(16)
+
+いろんな魔物と闘おうってわけだな。(17)(52 total)
+Hex lines: 0042D470 - 0042D490
+Done (as ＭＯＲＥ ＭＯＮＳＴＥＲＳ。)(14)
+
+Step 11 --------
+
+...That means,
+
+Monsters with rare weapons may also appear.
+
+Does that mean...?
+
+・・・と言う事はだ、(11)
+Hex lines: 0042D490 - 0042D4A0
+Done (as ＭＡＹＢＥ ＲＡＲＥ，)(11)
+
+珍しい武具を持った魔物も現れるかもしれん(20)
+Hex lines: 0042D4A0 - 0042D4D0
+Done (as ＭＯＮＳＴＥＲＳ ＭＡＹ ＡＬＳＯ，)(18)
+
+・・・という事か？(9)(40 total)
+Hex lines: 0042D4D0 - 0042D4E0
+Done (as ＡＰＰＥＡＲ？)(7)
+
+Step 12 --------
+
+In that case, the weapons dropped by monsters,
+
+It's okay if it's a little broken, but please bring it home.
+
+それなら、魔物が落とした武具なんかは、(20)
+Hex lines: 0042D4E0 - 0042D500
+Done (as ＩＦ ＴＨＥＹ ＤＲＯＰ ＷＥＡＰＯＮＳ)(20)
+
+多少、壊れててもいいから、持ち帰ってこい。(21)(41)
+Hex lines: 0042D510 - 0042D530
+Done (as ＢＲＩＮＧ ＴＨＥＭ ＴＯ ＭＥ。)(17)
+
+Step 13 --------
+
+Then, with that material,
+
+Maybe I can create new weapons.
+
+そうすれば、その素材で、(13)
+Hex lines: 0042D530 - 0042D550
+Done (as ＰＯＳＳＩＢＬＹ ＭＡＫＥ)(13)
+
+新たな武具が作れるやもしれん。(15)(28)
+Hex lines: 0042D550 - 0042D570
+Done (as ＮＥＷ ＷＥＡＰＯＮＳ。)(12)
+
+Step 14 --------
+
+If you get it, definitely bring it!
+
+手に入れたら、絶対、持って来いよ！(18)
+Hex lines: 0042D570 - 0042D590
+Done (as ＰＬＥＡＳＥ ＢＲＩＮＧ ＴＨＥＭ。)(18)
+
+Step 15 --------
+
+It's getting interesting again after a long time.
+
+Dungeon Maker, we're waiting!
+
+久しぶりに、面白くなってきたじゃないか。(21)
+Hex lines: 0042D5A0 - 0042D5C0
+Done (as ＧＥＴＴＩＮＧ ＩＮＴＥＲＥＳＴＩＮＧ，)(20)
+
+ダンジョンメーカーさんよ、(13)
+Hex lines: 0042D5C0 - 0042D5E0
+Done (as ＡＦＴＥＲ ＳＯ ＶＥＲＹ)(13)
+
+待っとるからな！(8)(42 total)
+Hex lines: 0042D5E0 - 0042D5F0
+Done (as ＬＯＮＧ！)(5)
+
+*====================================================================================================================*
+
+Conversation 04:
+
+Occurs from day 2, after conversation 3.
+
+Step 1 --------
+
+Oh. 
+
+Are you closing up store today, too?
+
+おう。(3)
+Hex lines: 0042CB80
+Done (as ＯＨ。)(3)
+
+お前さんも、今日は店じまいか？(15)
+Hex lines: 0042CB80 - 0042CBA0
+Done (as ＣＬＯＳＩＮＧ ＵＰ ＳＯＯＮ)(15)
+
+Step 2 --------
+
+Did you find anything at the ruins?
+遺跡で何か見つかったか？(13)
+Hex lines: 0042CBA0 - 0042CBC0
+Done (as ＡＮＹ ＦＩＮＤＳ？)(10)
+
+Step 3 --------
+
+Well, I don't think you'll find anything to 
+match my weaponry, ha ha ha!
+
+まあ、わしの武具にかなうものは、(17)
+Hex lines: 0042CBC0 - 0042CBE0
+Done (as ＮＯＴＨＩＮＧ ＢＥＡＴＳ ＭＹ，)(17)
+
+見つからんとは思うがな、(12)
+Hex lines: 0042CBE0 - 0042CC00
+Done (as ＳＴＯＲＥ。)(6)
+
+がっはっはっは！(8)(37)
+Hex lines: 0042CC00 - 0042CC10
+Done (as ＨＡＨＡ。)(5)
+
+*====================================================================================================================*
+
+Conversation 05:
+
+Occurs from day 3. Morning.
+
+Step 1 --------
+
+Hey, what's up?
+
+Are there going to be ruins?
+
+よう、どうかしたか？(11)
+Hex lines: 0042C8B0 - 0042C8C0
+Done (as ＯＦＦ ＴＯ ＴＨＥ，)(11)
+
+これから遺跡か？(8)
+Hex lines: 0042C8C0 - 0042C8D0
+Done (as ＲＵＩＮＳ？)(6)
+
+Step 2 --------
+
+Since it's you, I think it'll be okay,
+
+Don't forget to take care of your weapons.
+
+お前さんの事だから、大丈夫だとは思うが、(21)
+Hex lines: 0042C8D0 - 0042C900
+Done (as ＡＬＷＡＹＳ ＴＡＫＥ ＣＡＲＥ ＯＦ，)(20)
+
+武具の手入れは忘れるなよ。(13)(34)
+Hex lines: 0042C900 - 0042C910
+Done (as ＹＯＵＲ ＷＥＡＰＯＮＳ。)(13)
+
+*====================================================================================================================*
+
+Conversation 06:
+
+Occurs from day 3. Evening.
+
+Step 1 --------
+
+Thank you for your hard work until dusk.
+
+Your armor is full of scratches.
+
+夕暮れ時まで御苦労さん。(13)
+Hex lines: 0042CC10 - 0042CC20
+Done (as ＹＯＵＲ ＡＲＭＯＲ ＩＳ)(13)
+
+お前さん、鎧が傷だらけじゃないか。(17)
+Hex lines: 0042CC20 - 0042CC50
+Done (as ＦＵＬＬ ＯＦ ＳＣＲＡＰＥＳ。)(16)
+
+Step 2 --------
+
+Before going to the ruins,
+
+I'll do proper maintenance.
+
+遺跡に行く前に、(9)
+Hex lines: 0042CC50 - 0042CC60
+Done (as Ｉ ＷＩＬＬ ＤＯ)(9)
+
+ちゃんと、メンテナンスするんだぞ。(17)
+Hex lines: 0042CC60 - 0042CC80
+Done (as ＳＯＭＥ ＲＥＰＡＩＲＳ。)(13)
+
+Step 3 --------
+
+My armor is no use if they have holes in them.
+
+わしの武具も、穴空きじゃ役には立たんからのぅ。(24)
+Hex lines: 0042CC90 - 0042CCB0
+Done (as ＫＥＥＰ ＡＲＭＯＲ ＩＮ ＧＯＯＤ ＳＨＡＰＥ)(24)
+
+*====================================================================================================================*
+
+Conversation 07:
+
+Occurs from day 4, morning.
+
+Step 1 --------
+
+Hey, big brother, let's do our best in the morning.
+
+Today as well,
+
+Looks like you're taking care of your armor.
+
+おう、兄ちゃん、朝から頑張るなぁ。(18)
+Hex lines: 0042C920 - 0042C940
+Done (as ＨＥＬＬＯ。ＹＯＵＲ ＡＲＭＯＲ，)(17)
+
+今日もちゃんと、(8)
+Hex lines: 0042C940 - 0042C950
+Done (as ＬＯＯＫＳ ＴＯ)(8)
+
+防具の手入れをしているようだな。(16)(42 total)
+Hex lines: 0042C950 - 0042C970
+Done (as ＢＥ ＩＮ ＧＯＯＤ ＳＨＡＰＥ)(16)
+
+Step 2 --------
+
+That's fine, keep up the good work!!
+
+結構結構、(6)
+Hex lines: 0042C970 - 0042C980
+Done (as ＧＯＯＤ，)(5)
+
+その調子で頑張りな！！(11)
+Hex lines: 0042C980 - 0042C990
+Done (as ＷＯＲＫ！！)(6)
+
+*====================================================================================================================*
+
+Conversation 08:
+
+Occurs from day 4, evening.
+
+Step 1 --------
+
+Oh, so you were at the ruins until this time.
+
+That must have been hard work.
+
+よう、こんな時間まで遺跡にいたのか。(19)
+Hex lines: 0042CCC0 - 0042CCE0
+Done (as ＢＡＣＫ ＦＲＯＭ ＲＵＩＮＳ。)(16)
+
+それは、御苦労なこったな。(13)
+Hex lines: 0042CCE0 - 0042CD00
+Done (as ＨＡＲＤ ＷＯＲＫ？)(10)
+
+Step 2 --------
+
+You're alive and well, aren't you?
+
+Is it because of my armor?
+
+ちゃんと、お前さんが生きとるってことは、(21)
+Hex lines: 0042CD00 - 0042CD30
+Done (as ＹＯＵＲ ＡＬＩＶＥ。ＩＳ ＩＴ ＤＵＥ，)(21)
+
+わしの武具のおかげかな？(12)(33 total)
+Hex lines: 0042CD30 - 0042CD40
+Done (as ＴＯ ＭＹ ＡＲＭＯＲ？)(12)
+
+Step 3 --------
+
+ガハハハハハっ！！(10)
+Hex lines: 0042CD40 - 0042CD50
+Done (as ＧＡＨＡＨＡＨＡ！！)(10)
+
+*====================================================================================================================*
+
+Conversation 09:
+
+Occurs if player has tanned leather on them.
+
+Step 1 --------
+
+Oh, it's my brother.
+
+Will he provide us with the weapons he collected in the labyrinth today?
+
+なんだ、兄ちゃんか。(11)
+Hex lines: 0042E260 - 0042E270
+Done (as ＤＩＤ ＹＯＵ，)(8)
+
+今日も、迷宮で集めた武具を提供してくれるのか？(23)(34 total)
+Hex lines: 0042E270 - 0042E2A0
+Done (as ＦＩＮＤ ＡＮＹ ＷＥＡＰＯＮＳ？)(17)
+
+Step 2 --------
+
+what?
+
+It's just tanned leather and can't be used as armor.
+
+なに？(4)
+Hex lines: 0042E2A0
+Done (as ＯＨ？)(3)
+
+防具としては使えない、なめし皮だと。(18)(22 total)
+Hex lines: 0042E2B0 - 0042E2D0
+Done (as ＴＡＮＮＥＤ ＬＥＡＴＨＥＲ。)(15)
+
+Step 3 --------
+
+Which one, show me...
+
+Hmm, this is playable.
+
+どれ、見せてみろ・・・。(13)
+Hex lines: 0042E2D0 - 0042E2F0
+Done (as ＨＭＭ。ＴＨＩＳ ＩＳ，)(12)
+
+ふむ、これなら再生可能だな。(14)
+Hex lines: 0042E2F0 - 0042E300
+Done (as ＷＯＲＫＡＢＬＥ。)(9)
+
+Step 4 --------
+
+Use that material to create what you want.
+
+Let's make some leather armor.
+
+Of course, I'll get a blacksmithing fee.
+
+その素材を使って、お前さんが望む、(18)
+Hex lines: 0042E310 - 0042E330
+Done (as ＬＥＴＳ ＭＡＫＥ ＳＯＭＥ，)(15)
+
+レザー防具を作ってやろうじゃないか。(18)
+Hex lines: 0042E330 - 0042E350
+Done (as ＬＥＡＴＨＥＲ ＡＲＭＯＲ， ＦＯＲ)(18)
+
+当然、鍛冶料金はもらうがな。(14)
+Hex lines: 0042E350 - 0042E370
+Done (as Ａ ＳＭＡＬＬ ＦＥＥ。)(12)
+
+Step 5 --------
+
+If you have a request,
+
+I'll make it quickly, how about it?
+
+依頼があれば、(8)
+Hex lines: 0042E370 - 0042E380
+Done (as ＰＵＴ ＩＮ Ａ)(8)
+
+早速作るが、どうだ？(10)
+Hex lines: 0042E380 - 0042E390
+Done (as ＲＥＱＵＥＳＴ。)(8)
+
+
+Step 6 --------
+
+For me, a blacksmith, it's a piece of cake!!
+
+鍛冶屋のわしにかかれば、(13)
+Hex lines: 0042E3A0 - 0042E3B0
+Done (as ＦＯＲ ＭＥ ＢＥ，)(10)
+
+ちょちょいのちょいよ！！(12)
+Hex lines: 0042E3B0 - 0042E3D0
+Done (as ＥＡＳＹ ＴＯ ＭＡＫＥ)(12)
+
+Step 7 --------
+
+You can come and tell me anytime.
+
+いつでも言いに来るんだな。(14)
+Hex lines: 0042E3D0 - 0042E3E0
+Done (as ＡＳＫ ＡＮＹＴＩＭＥ。)(12)
+
+*====================================================================================================================*
+
+Conversation 10:
+
+Step 1 --------
+
+Oh, you've come to the right place.
+
+おう、ちょうどいい所に来たな。(16)
+Hex lines: 0042F420 - 0042F440
+Done (as ＡＨ ＹＯＵＲ ＢＡＣＫ。)(13)
+
+Step 2 --------
+
+I've just finished the blacksmithing work.
+
+Good, that was good timing.
+
+たった、今しがた鍛冶の作業が終わった所よ。(22)
+Hex lines: 0042F440 - 0042F470
+Done (as Ｉ ＪＵＳＴ ＦＩＮＩＳＨＥＤ ＴＨＥ，)(20)
+
+いい、タイミングだったな。(13)(35 total)
+Hex lines: 0042F470 - 0042F480
+Done (as ＦＯＲＧＩＮＧ ＷＯＲＫ。)(13)
+
+Step 3 --------
+
+The things I made at the blacksmithing shop are on display,
+
+Feel free to take it.
+
+鍛冶で作った物は店に置いてあるから、(19)
+Hex lines: 0042F490 - 0042F4B0
+Done (as ＩＴ ＩＳ ＮＯＷ ＡＶＡＩＬＡＢＬＥ)(19)
+
+勝手に持っていっていいぞ。(13)(32 total)
+Hex lines: 0042F4B0 - 0042F4C0
+Done (as ＦＯＲ ＹＯＵ。)(8)
+
+Step 4 --------
+
+I hope this will make investigating 
+
+the ruins a little easier.
+
+これで、少しは遺跡の調査が(14)
+Hex lines: 0042F4D0 - 0042F4E0
+Done (as ＨＯＰＥ ＩＴ ＩＳ ＯＦ，)(14)
+
+楽になるといいな。(9)(23 total)
+Hex lines: 0042F4F0 - 0042F500
+Done (as ＨＥＬＰ。)(5)
+
+*====================================================================================================================*
+
+Conversation 11:
+
+Occurs from day 5, evening.
+
+Step 1 --------
+
+Hey, bro, how's the investigation at the ruins going?
+
+よう、兄ちゃん、遺跡の調査は順調かい？(20)
+Hex lines: 004305E0 - 00430600
+Done (as ＨＯＷ ＧＯＥＳ ＳＵＲＶＥＹＩＮＧ？)(19)
+
+Step 2 --------
+
+That's right, speaking of ruins,
+
+Iron ore can be found around there.
+
+そうだ、遺跡といえば、(12)
+Hex lines: 00430610 - 00430620
+Done (as ＩＲＯＮ ＯＲＥ ＣＡＮ)(12)
+
+あの辺で鉄鉱石がとれるんだったな。(17)(29 total)
+Hex lines: 00430620 - 00430640
+Done (as ＢＥ ＦＯＵＮＤ ＴＨＥＲＥ。)(15)
+
+Step 3 --------
+
+Guys, if you see me,
+
+Could you please bring it back here?
+
+お前さん、もし見かけたら、(14)
+Hex lines: 00430650 - 00430660
+Done (as ＣＯＵＬＤ ＹＯＵ ＦＩＮＤ)(14)
+
+ここまで持ち帰ってくれねえかな？(16)(30 total)
+Hex lines: 00430660 - 00430680
+Done (as ＳＯＭＥ ＦＯＲ ＭＥ？)(12)
+
+Step 4 --------
+
+There's no demand for it these days,
+
+I haven't been able to make anything big yet.
+
+最近は需要もなくて、(11)
+Hex lines: 00430690 - 004306A0
+Done (as ＴＨＥＲＥＳ ＮＯ，)(10)
+
+これと言った大物が作れてないからな。(18)(29 total)
+Hex lines: 004306A0 - 004306C0
+Done (as ＤＥＭＡＮＤ ＦＯＲ ＩＴ。)(14)
+
+Step 5 --------
+
+Please!
+
+If you bring it to me, I'll make something for you.
+
+頼む！(4)
+Hex lines: 004306C0 - 004306D0
+Done (as ＩＬＬ，)(4)
+
+持ってきてくれたら、お前さんに何か(17)
+Hex lines: 004306D0 - 004306F0
+Done (as ＭＡＫＥ ＳＯＭＥＴＨＩＮＧ，)(15)
+
+作ってやるからさ。(9)(30 total)
+Hex lines: 004306F0 - 00430700
+Done (as ＦＯＲ ＹＯＵ。)(8)
+
+Step 6 --------
+
+Yes!
+
+If I can make something big, I'll be happy.
+
+そうとも！(6)
+Hex lines: 00430700 - 00430710
+Done (as ＬＩＫＥ，)(5)
+
+わしは大物が作れれば、それで満足なんだよ。(21)
+Hex lines: 00430710 - 00430740
+Done (as ＴＯ ＭＡＫＥ ＳＯＭＥＴＨＩＮＧ ＢＩＧ)(21)
+
+Step 7 --------
+
+Accepted the quest "Iron Ore".
+
+クエスト『鉄鉱石』を引き受けた。(17)
+Hex lines: 00430740 - 00430760
+Done (as ＡＣＣＥＰＴＥＤ “Ｉ。Ｏ”。)(15)
+
+
+*====================================================================================================================*
+
+Conversation 12:
+
+Occurs in the morning, and once player has Leo in party.
+
+Step 1 --------
+
+Guido:
+
+Hey, what's wrong?
+
+Hmm, what weapon is that big guy over there holding?
+
+よお、どうかしたのか。(12)
+Hex lines: 0042D5F0 - 0042D600
+Done (as ＷＨＡＴ ＷＥＡＰＯＮ，)(12)
+
+ん、そこのでかいのが持っている武具は・・・。(22)(34 total)
+Hex lines: 0042D610 - 0042D630
+Done (as ＴＨＥ ＢＩＧ ＧＵＹ ＴＨＥＲＥ ＨＡＳ？)(22)
+
+Step 2 --------
+
+Leo:
+
+What's wrong with me?
+
+俺、どうかしたのか？(11)
+Hex lines: 0042D640 - 0042D650
+Done (as ＭＹ ＷＥＡＰＯＮ？)(10)
+
+Step 3 --------
+
+Guido:
+
+Hmmmmm...
+
+This, this weapon!!
+
+ふむむむむむ・・・。(11)
+Hex lines: 0042D650 - 0042D660
+Done (as ＴＨＡＴ。。。)(7)
+
+こ、この武器は！！(9)
+Hex lines: 0042D660 - 0042D670
+Done (as ＷＥＡＰＯＮ！！)(8)
+
+Step 4 --------
+
+That's some fine armaments!
+
+I have never seen anything like it!
+
+おおおおお!!(7)
+Hex lines: 
+Done (as ＷＯＷ！！)(5)
+
+素晴らしい腕の武装じゃないか！！(17)
+Hex lines: 0042D690 - 0042D6B0
+Done (as ＮＥＶＥＲ ＳＥＥＮ，)(11)
+
+わしは、こんなもの見た事無いぞ！！(17)
+Hex lines: 0042D6B0 - 0042D6D0
+Done (as ＡＮＹＴＨＩＮＧ ＬＩＫＥ ＩＴ！)(17)
+
+Step 5 --------
+
+Leo:
+
+Oh, did I get praised?
+
+If so, I'll be happy!!
+
+オレ、褒められたのか？(12)
+Hex lines: 0042D6D0 - 0042D6F0
+Done (as ＰＲＡＩＳＥ？)(7)
+
+だったら、オレ、嬉しいぞ！！(14)
+Hex lines: 0042D6F0 - 0042D710
+Done (as ＴＨＥＮ ＩＭ ＨＡＰＰＹ！)(14)
+
+Step 6 --------
+
+Guido:
+
+The feel!
+
+This design...and this rare material! Wonderful~!!!!
+
+この手触り！(7)
+Hex lines: 0042D710 - 0042D720
+Done (as ＦＥＥＬ，)(5)
+
+この意匠・・・そして、この稀な素材！(18)
+Hex lines: 0042D720 - 0042D740
+Done (as ＩＴＳ ＤＥＳＩＧＮ。。ＩＴＳ ＳＯ)(18)
+
+すばらしい～！！(8)
+Hex lines: 0042D740 - 0042D750
+Done (as ＡＭＡＺＩＮＧ！)(8)
+
+Step 7 --------
+
+Wow, this is definitely first class.
+
+Even though I've been a blacksmith for many years, 
+
+I'm fascinated by this work.
+
+こりゃぁ、間違いなく一級品だな。(17)
+Hex lines: 0042D750 - 0042D770
+Done (as ＴＨＩＳ ＩＳ ＦＩＲＳＴ，)(14)
+
+長年鍛冶をやってきたわしでも、(15)
+Hex lines: 0042D770 - 0042D790
+Done (as ＣＬＡＳＳ ＷＯＲＫ。ＩＭ，)(14)
+
+惚れぼれする出来よ。(10)
+Hex lines: 0042D790 - 0042D7B0
+Done (as ＴＨＲＩＬＬＥＤ。)(9)
+
+Step 8 --------
+
+This is truly the work of a master craftsman...
+
+I'm impressed that they could forge weapons to this extent.
+
+まさに匠のなせる技よのぅ・・・。(17)
+Hex lines: 0042D7B0 - 0042D7D0
+Done (as ＴＨＩＳ ＩＳ ＴＨＥ ＷＯＲＫ，)(17)
+
+ここまでの武具を鍛えるとは、恐れ入った。(20)(37 total)
+Hex lines: 0042D7D0 - 0042D7F0
+Done (as ＯＦ Ａ ＭＡＳＴＥＲ ＳＭＩＴＨ。)(18)
+
+Step 9 --------
+
+Leo:
+
+I feel happy when I am praised.
+
+My arms are strong and sturdy!
+
+褒められる、嬉しい。(11)
+Hex lines: 0042D800 - 0042D810
+Done (as ＩＴＳ ＮＩＣＥ ＴＯ)(11)
+
+俺のアーム強い、頑丈！(11)(22 total)
+Hex lines: 0042D810 - 0042D820
+Done (as ＢＥ ＰＲＡＩＳＥＤ！)(11)
+
+Step 10 --------
+
+Guido:
+
+I know, I know...
+
+Can you lend it to me once?
+
+そうだろう、そうだろう・・・。(16)
+Hex lines: 0042D830 - 0042D840
+Done (as ＷＯＵＬＤ ＹＯＵ ＬＥＮＤ，)(15)
+
+一度、わしに貸してくれんかなぁ？(16)(32 total)
+Hex lines: 0042D850 - 0042D860
+Done (as ＩＴ ＴＯ ＭＥ ＯＮＣＥ？)(14)
+
+Step 11 --------
+
+Leo:
+
+No, this is important to me.
+
+I need this to fight monsters!
+
+ダメだ、これ、オレに大事。(14)
+Hex lines: 0042D870 - 0042D880
+Done (as ＮＯ， Ｉ ＮＥＥＤ ＩＴ，)(14)
+
+魔物と闘うに、これ必要！！(13)(27 total)
+Hex lines: 0042D890 - 0042D8A0
+Done (as ＴＯ ＦＩＧＨＴ。)(9)
+
+Step 12 --------
+
+Guido:
+
+Oh, well...that's just the way it is.
+
+Well then, I shall use this as a lesson to further improve my skills,
+
+I'll use this as a springboard to further improve my skills.
+
+むぅ、そうか・・・それは仕方ない。(18)
+Hex lines: 0042D8A0 - 0042D8C0
+Done (as Ｉ ＷＩＬＬ ＵＳＥ ＴＨＩＳ ＡＳ)(18)
+
+ならば、わしはこれを糧に、(13)
+Hex lines: 0042D8D0 - 0042D8E0
+Done (as Ａ ＬＥＳＳＯＮ ＴＯ，)(12)
+
+更なる技術の向上を目指すとしようか。(18)(49 total)
+Hex lines: 0042D8E0 - 0042D900
+Done (as ＩＭＰＲＯＶＥ ＭＹ ＳＫＩＬＬＳ。)(18)
+
+Step 13 --------
+
+I've seen some exciting things.
+
+胸躍るものを見させてもらったわ。(17)
+Hex lines: 0042D910 - 0042D930
+Done (as ＳＯ ＥＸＣＩＴＩＮＧ。)(12)
+
+*====================================================================================================================*
+
+Conversation 13:
+
+Occurs from day 7, evening.
+
+Step 1 --------
+
+You've really grown into a fine young man. I can 
+
+trust you with my weapons with confidence.
+
+お前さんも、立派になってきたな。(17)
+Hex lines: 0042CD60 - 0042CD80
+Done (as ＹＯＵ ＨＡＶＥ ＧＲＯＷＮ ＩＮ)(17)
+
+わしもお前さんになら、安心して、(16)
+Hex lines: 0042CD80 - 0042CDA0
+Done (as ＴＯ Ａ ＦＩＮＥ ＹＯＵＮＧ，)(16)
+
+武具を任せられる。(9)
+Hex lines: 0042CDA0 - 0042CDB0
+Done (as ＭＡＮ。)(4)
+
+Step 2 --------
+
+You're going to the ruins tomorrow.
+
+Make sure you polish your armor properly.
+
+明日も遺跡に行くんだろ。(13)
+Hex lines: 0042CDB0 - 0042CDD0
+Done (as ＭＡＫＥ ＳＵＲＥ ＴＯ，)(13)
+
+武具をちゃんと磨いておけよ。(14)
+Hex lines: 0042CDD0 - 0042CDF0
+Done (as ＰＯＬＩＳＨ ＡＲＭＯＲ。)(13)
+
+*====================================================================================================================*
+
+Conversation 14:
+
+Occurs from day 8, morning.
+
+Step 1 --------
+
+Hey, are we at the ruins again today?
+
+At last, you seem to be getting accustomed to my weapons.
+
+よう、今日も遺跡か？(11)
+Hex lines: 0042C990 - 0042C9B0
+Done (as ＯＦＦ ＴＯ ＴＨＥ，)(11)
+
+ようやく、武具も馴染んだみたいだな。(18)
+Hex lines: 0042C9B0 - 0042C9D0
+Done (as ＲＵＩＮＳ ＡＧＡＩＮ ＴＯＤＡＹ？)(18)
+
+Step 2 --------
+
+Don't worry, it's easy.
+
+What has been worn as your armor until now has finally become your armor.
+
+なあに、簡単なこった。(12)
+Hex lines: 0042C9D0 - 0042C9E0
+Done (as ＷＨＡＴ ＩＳ ＷＯＲＮ)(12)
+
+いままで、武具に着せられてたのが、(17)
+Hex lines: 0042C9F0 - 0042CA10
+Done (as ＷＩＬＬ ＢＥＣＯＭＥ ＹＯＵＲ，)(17)
+
+ようやくお前さんの武具になった。(16)
+Hex lines: 0042CA10 - 0042CA30
+Done (as ＡＲＭＯＲ。)(6)
+
+Step 3 --------
+
+That's what happened.
+
+そういうこった。(9)
+Hex lines: 0042CA30 - 0042CA40
+Done (as ＩＮ ＴＩＭＥ。)(8)
+
+*====================================================================================================================*
+
+Conversation 15:
+
+Occurs once player returns with Iron Ore.
+
+Step 1 --------
+
+Oh!
+
+What do you have there...?
+
+お！(3)
+Hex lines: 004307C0
+Done (as ＯＨ！)(3)
+
+お前さんの持ってるそれは・・・！？(17)
+Hex lines: 004307C0 - 004307E0
+Done (as ＷＨＡＴ ＩＳ ＴＨＡＴ？)(13)
+
+Step 2 --------
+
+I gave the "Iron Ore" to Guido.
+
+ギドに『鉄鉱石』を渡した。(14)
+Hex lines: 004307F0 - 00430800
+Done (as ＧＡＶＥ “Ｉ。Ｏ”。)(11)
+
+Step 3 --------
+
+Oh, this, this!
+
+No doubt about it, this is iron ore!
+
+おおっ、これだ、これ！(12)
+Hex lines: 00430810 - 00430820
+Done (as ＯＨ ＴＨＩＳ ＩＳ！)(11)
+
+間違いない、これが鉄鉱石だよ！(15)
+Hex lines: 00430820 - 00430840
+Done (as ＩＲＯＮ ＯＲＥ！！)(10)
+
+Step 4 --------
+
+Okay, this one's for me.
+
+If only we had this iron ore...
+
+よし、こいつはわしが頂くぞ。(15)
+Hex lines: 00430840 - 00430860
+Done (as ＡＬＲＩＧＨＴ Ｉ ＷＩＬＬ，)(15)
+
+この鉄鉱石さえあれば・・・。(14)
+Hex lines: 00430860 - 00430880
+Done (as ＵＳＥ ＴＨＩＳ ＯＮＥ。。)(14)
+
+Step 5 --------
+
+Hold on. I've got something big for you.
+
+I'll make it for you.
+
+待っておれ。お前さんのために大物を(18)
+Hex lines: 00430880 - 004308A0
+Done (as ＩＬＬ ＭＡＫＥ ＳＯＭＥＴＨＩＮＧ)(18)
+
+作ってやるからな。(9)
+Hex lines: 004308A0 - 004308B0
+Done (as ＢＩＧ。)(4)
+
+Step 6 --------
+
+Haha, this is going to get me really strong.
+
+ぐふふ、こいつは今から腕がなるわい。(19)
+Hex lines: 004308B0 - 004308E0
+Done (as ＭＡＫＥ ＹＯＵ ＳＴＲＯＮＧＥＲ。)(18)
+
+*====================================================================================================================*
+
+Conversation 16:
+
+Step 1 --------
+
+Hey, you're here.
+
+Iron ore forging is done.
+
+おう、来たな。(8)
+Hex lines: 004308E0 - 004308F0
+Done (as ＩＲＯＮ ＯＲＥ)(8)
+
+鉄鉱石の鍛冶、終わったぞ。(13)
+Hex lines: 004308F0 - 00430900
+Done (as ＦＯＲＧＩＮＧ ＤＯＮＥ。)(13)
+
+Step 2 --------
+
+I made a heavy weapon for you,
+
+Take it!
+
+重量級の武器を作ってやったからな、(18)
+Hex lines: 00430910 - 00430930
+Done (as ＭＡＤＥ Ａ ＬＡＲＧＥ ＡＸＥ，)(17)
+
+持って行ってくれ！(9)
+Hex lines: 00430930 - 00430940
+Done (as ＷＥＡＰＯＮ！)(7)
+
+Step 3 --------
+
+It's been a while since I've had a good job.
+
+After all, when the materials are good, I put in more effort.
+
+久しぶりにいい仕事だったわい。(16)
+Hex lines: 00430940 - 00430960
+Done (as ＩＴＳ ＢＥＥＮ Ａ ＷＨＩＬＥ)(16)
+
+やはり素ﾞがいいと、わしも気合いの(17)
+Hex lines: 00430960 - 00430980
+Done (as ＳＩＮＣＥ ＩＶＥ ＨＡＤ Ａ，(16)
+
+入れ具合が違うからな。(11)
+Hex lines: 00430980 - 00430990
+Done (as ＧＯＯＤ ＪＯＢ。)(9)
+
+Step 4 --------
+
+Of course, it's also extremely sharp.
+
+It's not like any other thing out there.
+
+Gahahaha.
+
+もちろん、切れ味だって抜群だぞ。(17)
+Hex lines: 004309A0 - 004309C0
+Done (as ＩＴＳ ＶＥＲＹ ＳＨＡＲＰ，)(15)
+
+そこらへんのモノとはわけが違うわ。(17)
+Hex lines: 004309C0 - 004309E0
+Done (as ＴＯＯ。ＷＡＴＣＨ ＯＵＴ！！)(15)
+
+ガハハハハ。(6)
+Hex lines: 004309E0 - 004309F0
+Done (as ＧＡＨＡ。)(5)
+
+*====================================================================================================================*
+
+Conversation 17:
+
+Occurs from day 9, evening.
+
+Step 1 --------
+
+Hey, it looks like you're trying your best, big brother.
+
+Of course, that's thanks to my weapons.
+
+おう、兄ちゃん、がんばってるらしいな。(20)
+Hex lines: 0042CDF0 - 0042CE00
+Done (as ＹＯＵＲ ＤＯＩＮＧ ＷＥＬＬ ＤＵＥ，)(20)
+
+もっとも、わしの武具のお蔭じゃろう。(18)
+Hex lines: 0042CE00 - 0042CE30
+Done (as ＴＯ ＭＹ ＷＥＡＰＯＮＳ。)(14)
+
+Step 2 --------
+
+Of course,
+
+I guess your strength is there too,
+
+Gahahaha!
+
+もちろん、(6)
+Hex lines: 0042CE40
+Done (as ＡＮＤ，)(4)
+
+お前さんの力もあるだろうがな、(15)
+Hex lines: 0042CE50 - 0042CE60
+Done (as ＹＯＵＲ ＳＴＲＥＮＧＴＨ。)(14)
+
+ガハハハ！(5)
+Hex lines: 0042CE70
+Done (as ＧＡＨＡ！)(5)
+
+*====================================================================================================================*
+
+Conversation 18:
+
+Occurs from day 10, morning.
+
+Step 1 --------
+
+Good morning, are you taking good care of your gear?
+
+おはようさん、武具の手入れは十分か？(19)
+Hex lines: 0042CA40 - 0042CA70
+Done (as ＩＳ ＹＯＵＲ ＧＥＡＲ ＯＫ？)(16)
+
+Step 2 --------
+
+The danger comes when you start to get used to it!
+
+If you don't look at your feet, you won't be able to see what's ahead.
+
+慣れてきたときが危ないんだ！(15)
+Hex lines: 0042CA70 - 0042CA90
+Done (as ＤＡＮＧＥＲ ＣＯＭＥＳ，)(13)
+
+足元を見ないと、先なんて見えちゃ来ないぞ。(21)
+Hex lines: 0042CA90 - 0042CAB0
+Done (as ＷＨＥＮ ＹＯＵＲ ＮＯＴ ＡＬＥＲＴ。)(20)
+
+Step 3 --------
+
+Well, be careful and go.
+
+まあ、気をつけて行ってきな。(15)
+Hex lines: 0042CAC0 - 0042CAD0
+Done (as ＢＥ ＣＡＲＥＦＵＬ。)(11)
+
+*====================================================================================================================*
+
+Conversation 19:
+
+Occurs from day 11, morning.
+
+Step 1 --------
+
+Hey there, bro.
+
+よう、兄ちゃん。(9)
+Hex lines: 0042F500 - 0042F510
+Done (as ＨＥＬＬＯ。)(6)
+
+Step 2 --------
+
+I did the blacksmithing job you asked me to do the other day,
+
+It's ready, so take it with you.
+
+この前、頼まれた鍛冶仕事だがな、(17)
+Hex lines: 0042F510 - 0042F530
+Done (as ＴＨＥ ＦＯＲＧＩＮＧ ＪＯＢ，)(16)
+
+出来てるから持って行ってくれ。(15)
+Hex lines: 0042F530 - 0042F550
+Done (as ＩＳ ＦＩＮＩＳＨＥＤ。)(12)
+
+
+*====================================================================================================================*
+
+Conversation 20:
+
+Occurs from day 13, morning.
+
+Step 1 --------
+
+Hey, there's been a lot of talk about you around town lately.
+
+よう、最近町じゃお前さんの噂ばかりだな。(21)
+Hex lines: 0042CAE0 - 0042CB00
+Done (as ＭＵＣＨ ＴＡＬＫ ＡＢＯＵＴ ＹＯＵ。)(20)
+
+Step 2 --------
+
+As for me, providing the weapons,
+
+Your nose is a little high.
+
+武具を提供してる、わしとしても、(17)
+Hex lines: 0042CB00 - 0042CB20
+Done (as ＡＳ ＦＯＲ ＭＥ， ＭＡＫＩＮＧ)(17)
+
+ちょっとだけ、鼻が高いぞ。(13)
+Hex lines: 0042CB20 - 0042CB40
+Done (as ＷＥＡＰＯＮＳ。)(8)
+
+Step 3 --------
+
+Don't let your guard down.
+
+And don't forget to take care of your gear.
+
+油断せんようにな。(10)
+Hex lines: 0042CB40 - 0042CB50
+Done (as ＴＡＫＥ ＣＡＲＥ，)(10)
+
+それと、武具の手入れは忘れるなよ。(17)
+Hex lines: 0042CB60 - 0042CB80
+Done (as ＯＦ ＹＯＵＲ ＧＥＡＲ。)(13)
+
+*====================================================================================================================*
+
+Conversation 21:
+
+Occurs once player has broken Bronze Armor.
+
+Step 1 --------
+
+Hey, are you working hard on your research?
+
+よう、調査がんばってるか。(14)
+Hex lines: 0042E3F0 - 0042E400
+Done (as ＷＯＲＫＩＮＧ ＨＡＲＤ？)(13)
+
+Step 2 --------
+
+yeah!?
+
+Oh, you have some bronze materials too.
+
+ん！？(4)
+Hex lines: 0042E410
+Done (as ＩＳ，)(3)
+
+なんだ、ブロンズ素材も持ってるじゃないか。(21)
+Hex lines: 0042E410 - 0042E440
+Done (as ＴＨＡＴ ＢＲＯＮＺＥ ＭＡＴＥＲＩＡＬ？)(21)
+
+Step 3 --------
+
+As I said the other day,
+
+If you ask me, I'll blacksmith and make you what you want.
+
+この前も言ったが、(10)
+Hex lines: 0042E440 - 0042E450
+Done (as ＡＳＫ ＆ ＩＬＬ，)(10)
+
+依頼があれば鍛冶で希望の物を作ってやるぞ。(21)
+Hex lines: 0042E450 - 0042E480
+Done (as ＭＡＫＥ ＷＨＡＴ ＹＯＵ ＷＡＮＴ。)(19)
+
+Step 4 --------
+
+I want to reward you for your efforts.
+
+お前さんの頑張りに答えてやろうということよ。(23)
+Hex lines: 0042E480 - 0042E4B0
+Done (as Ａ ＲＥＷＡＲＤ ＦＯＲ ＴＨＥ ＷＯＲＫ。)(22)
+
+Step 5 --------
+
+Bronze material or not,
+
+I will process it in no time!
+
+ブロンズ素材だろうと、(12)
+Hex lines: 0042E4B0 - 0042E4C0
+Done (as ＢＲＯＮＺＥ ＯＲ，)(10)
+
+このわしが、あっと言う間に加工してみせるわ！(22)
+Hex lines: 0042E4D0 - 0042E4F0
+Done (as ＮＯＴ。Ｉ ＣＡＮ ＭＡＫＥ ＩＴ！)(18)
+
+Step 6 --------
+
+Well, you can always come and tell me.
+
+まあ、いつでも言いに来るんだな。(17)
+Hex lines: 0042E500 - 0042E520
+Done (as ＬＥＴ ＭＥ ＫＮＯＷ。)(12)
+
+*====================================================================================================================*
+
+Conversation 22:
+
+Occurs once player returns with some broken iron armor.
+
+Step 1 --------
+
+Hey, it's you.
+
+よう、お前さんか。(10)
+Hex lines: 0042E520 - 0042E530
+Done (as ＨＥＬＬＯ。)(6)
+
+Step 2 --------
+
+It's about time you got some new armor, right?
+
+そろそろ、新しい防具が欲しいころだろ？(20)
+Hex lines: 0042E530 - 0042E560
+Done (as ＷＡＮＴ ＳＯＭＥ ＮＥＷ ＡＲＭＯＲ？)(20)
+
+Step 3 --------
+
+That iron material that you have...
+
+Of course, it can be used as a material for blacksmithing.
+
+兄ちゃんが持ってる、そのアイアン素材・・・(22)
+Hex lines: 0042E560 - 0042E590
+Done (as ＴＨＡＴ ＩＲＯＮ ＭＡＴＥＲＩＡＬ ＹＯＵ)(22)
+
+もちろん、鍛冶の素材として使えるぞ。(18)
+Hex lines: 0042E590 - 0042E5B0
+Done (as ＨＡＶＥ ＣＡＮ ＢＥ ＵＳＥＤ。)(17)
+
+Step 4 --------
+
+You still need to investigate the ruins.
+
+Are you planning on continuing?
+
+お前さん、まだまだ遺跡調査を(15)
+Hex lines: 0042E5B0 - 0042E5D0
+Done (as ＫＥＥＰ ＧＯＩＮＧ ＴＯ，)(14)
+
+続けるつもりなんだろ？(11)
+Hex lines: 0042E5D0 - 0042E5E0
+Done (as ＴＨＥ ＲＵＩＮＳ。)(10)
+
+Step 5 --------
+
+If you request it, I'll make any armor you want.
+
+依頼さえあれば、希望の防具を作ってやるぞ。(22)
+Hex lines: 0042E5F0 - 0042E610
+Done (as ＴＯ ＧＥＴ ＭＯＲＥ ＩＲＯＮ。)(17)
+
+Step 6 --------
+
+Whether it's iron or not, I can handle it.
+
+Just a moment!
+
+Gahahahaha!!
+
+アイアンだろうと、このわしにかかれば、(20)
+Hex lines: 0042E620 - 0042E640
+Done (as ＩＲＯＮ ＯＲ ＮＯＴ， Ｉ ＣＡＮ)(18)
+
+ちょちょいのちょいよ！(11)
+Hex lines: 0042E640 - 0042E660
+Done (as ＨＡＮＤＬＥ ＩＴ！)(10)
+
+ガッハッハッハ！！(9)
+Hex lines: 0042E660 - 0042E670
+Done (as ＧＡＨＡＨＡＨＡ！)(9)
+
+*====================================================================================================================*
+
+Conversation 23:
+
+Occurs following Sophia convo 22.
+
+Step 1 --------
+
+Welcome.
+
+...Oh it's me.
+
+いらっしゃい。(8)
+Hex lines: 0042D930 - 0042D940
+Done (as ＷＥＬＣＯＭＥ。)(8)
+
+・・・なんだ兄ちゃんか。(12)
+Hex lines: 0042D940 - 0042D950
+Done (as ＨＯＷ ＡＲＥ ＹＯＵ？)(12)
+
+Step 2 --------
+
+What's wrong?
+
+どうかしたのか？(9)
+Hex lines: 0042D960 - 0042D970
+Done (as ＹＯＵ ＯＫ？)(7)
+
+Step 3 --------
+
+Player: ・・・。
+
+Step 4 --------
+
+yeah?
+
+Furnace monster...!?
+
+ん？(3)
+Hex lines: 0042D970
+Done (as Ａ，)(2)
+
+溶鉱炉の魔物・・・！？(11)
+Hex lines: 0042D970 - 0042D990
+Done (as ＦＩＲＥ ＤＥＭＯＮ？)(11)
+
+Step 5 --------
+
+Oh my goodness, that monster has appeared again!!
+
+A fire demon?
+
+なんと、あの魔物がまた現れたのか！！(18)
+Hex lines: 0042D990 - 0042D9B0
+Done (as ＩＴＳ ＢＡＣＫ？ ＴＨＥ ＦＩＲＥ，)(18)
+
+炎の魔人か・・・。(9)
+Hex lines: 0042D9B0 - 0042D9C0
+Done (as ＤＥＭＯＮ？)(6)
+
+Step 6 --------
+
+Feel:
+
+The fire demon...
+
+炎の魔人・・・。(9)
+Hex lines: 0042D9C0 - 0042D9E0
+Done (as ＤＥＭＯＮ？)(6)
+
+Step 7 --------
+
+No, no.
+
+It hasn't appeared yet,
+
+...I came to talk to you.
+
+いえいえ。(6)
+Hex lines: 0042D9E0 - 0042D9F0
+Done (as ＷＥ，)(3)
+
+まだ現れたわけではなくて、(13)
+Hex lines: 0042D9F0 - 0042DA00
+Done (as ＣＡＭＥ ＴＯ ＡＳＫ，)(12)
+
+・・・お話を伺いに来たんです。(15)
+Hex lines: 0042DA10 - 0042DA20
+Done (as ＹＯＵ ＡＢＯＵＴ ＩＴ。)(13)
+
+Step 8 --------
+
+Guido:
+
+law···。
+
+A fiery demon?・・・。
+
+ほう・・・。(7)
+Hex lines: 0042DA30
+Done (as ＦＩＲＥ。。。)(7)
+
+炎の魔人のか・・・。(10)
+Hex lines: 0042DA30 - 0042DA40
+Done (as ＤＥＭＯＮ。。。)(8)
+
+Step 9 --------
+
+Guido: ・・・。
+
+Step 10 --------
+
+Long ago, when I was still a young man, he 
+
+appeared in the largest blast furnace in 
+
+the capital.
+
+その昔、まだわしが若造だったころ、(18)
+Hex lines: 0042DA50 - 0042DA70
+Done (as ＩＴ ＡＰＰＥＡＲＥＤ ＬＯＮＧ，)(17)
+
+都にある一番大きな溶鉱炉に、(14)
+Hex lines: 0042DA70 - 0042DA90
+Done (as ＡＧＯ ＩＮ Ａ ＬＡＲＧＥ)(14)
+
+やつは現れた。(7)
+Hex lines: 0042DA90 - 0042DAA0
+Done (as ＦＵＲＮＡＣＥ)(7)
+
+Step 11 --------
+
+Even now when I think back on it, he was a scary guy.
+
+It was about five times my height...
+
+Anyway, he's a big, scary guy.
+
+今思い出しても恐ろしい奴だ。(15)
+Hex lines: 0042DAA0 - 0042DAC0
+Done (as ＩＴ ＷＡＳ ＡＢＯＵＴ ５，)(15)
+
+身の丈はワシの５倍はあったか・・・。(18)
+Hex lines: 0042DAC0 - 0042DAE0
+Done (as ＴＩＭＥＳ ＭＹ ＨＥＩＧＨＴ。)(16)
+
+とにかく、でかくて恐ろしい奴だ。(16)
+Hex lines: 0042DAE0 - 0042DB00
+Done (as ＢＩＧ ＡＮＤ ＳＣＡＲＹ。。。)(16)
+
+Step 12 --------
+
+His upper body was sticking out of the smelting 
+
+furnace and consuming flames.
+
+溶鉱炉から上半身を出し、(13)
+Hex lines: 0042DB10 - 0042DB20
+Done (as ＩＴ ＳＴＯＯＤ ＩＮ，)(12)
+
+炎を食っておった。(9)
+Hex lines: 0042DB20 - 0042DB30
+Done (as ＴＨＥ ＦＩＲＥ。)(9)
+
+Step 13 --------
+
+Are you full?
+
+Then it disappeared into the furnace:
+
+The damage was tremendous.
+
+腹一杯になったのか、(11)
+Hex lines: 0042DB40 - 0042DB50
+Done (as ＴＨＥＮ ＩＴ，)(8)
+
+やがて溶鉱炉の中へと消えていったが・・・(20)
+Hex lines: 0042DB50 - 0042DB70
+Done (as ＶＡＮＩＳＨＥＤ ＩＮＴＯ ＴＨＥ，)(18)
+
+その被害はすさまじかったぞ。(14)
+Hex lines: 0042DB80 - 0042DB90
+Done (as ＦＵＲＮＡＣＥ。。。)(10)
+
+Step 14 --------
+
+Feel:
+
+Is that the fire demon that appeared in the smelting furnace?
+
+溶鉱炉に現れた炎の魔人ですか・・・。(19)
+Hex lines: 0042DBA0 - 0042DBC0
+Done (as Ａ ＢＬＡＳＴ ＦＵＲＮＡＣＥ？)(16)
+
+Step 15 --------
+
+Mr. Guido.
+
+thank you.
+
+ギドさん。(6)
+Hex lines: 0042DBC0 - 0042DBD0
+Done (as ＴＨＡＮＫ，)(6)
+
+ありがとうございます。(11)
+Hex lines: 0042DBD0 - 0042DBE0
+Done (as ＹＯＵ ＧＵＩＤＯ。)(10)
+
+Step 16 --------
+
+Guido:
+
+Umm, I'm talking about you guys.
+
+I wonder if he's thinking about something...
+
+うむ、お前さんたちのことだ。(15)
+Hex lines: 0042DBE0 - 0042DC00
+Done (as ＷＨＡＴ ＡＲＥ ＹＯＵ，)(13)
+
+何か考えているんだろうな・・・。(16)
+Hex lines: 0042DC00 - 0042DC20
+Done (as ＣＯＮＳＩＤＥＲＩＮＧ？)(12)
+
+Step 17 --------
+
+If you do deal with it, be careful!
+
+those who approach,
+
+It attacks mercilessly with its flaming fists.
+
+やり合うなら気をつけろ！(13)
+Hex lines: 0042DC20 - 0042DC40
+Done (as ＢＥ ＣＡＲＥＦＵＬ ＩＦ)(13)
+
+近づく者を、(6)
+Hex lines: 0042DC40 - 0042DC50
+Done (as ＹＯＵＲ，)(5)
+
+炎のこぶしで容赦なく攻撃してくるからな。(20)
+Hex lines: 0042DC50 - 0042DC70
+Done (as ＧＯＩＮＧ ＴＯ ＦＩＧＨＴ ＩＴ。)(18)
+
+*====================================================================================================================*
+
+Conversation 24:
+
+Occurs after player gets some broken ice armor.
+
+Step 1 --------
+
+Hey, brother, is the investigation going well?
+
+おう、兄ちゃん、調査は順調かい。(17)
+Hex lines: 0042EA50 - 0042EA70
+Done (as ＨＯＷ ＧＯＥＳ ＳＵＲＶＥＹＳ？)(17)
+
+Step 2 --------
+
+You found some strange armor, let me see it...
+
+変わった鎧を見つけただと、(14)
+Hex lines: 0042EA70 - 0042EA90
+Done (as ＹＯＵ ＦＯＵＮＤ ＳＯＭＥ)(14)
+
+ちょっと見せてみろ・・・。(13)
+Hex lines: 0042EA90 - 0042EAB0
+Done (as ＷＥＩＲＤ ＡＲＭＯＲ？)(12)
+
+Step 3 --------
+
+A monster's armor called Ice Armor?
+
+...Water-element armor, huh?
+
+アイスアーマーという魔物の鎧？(16)
+Hex lines: 0042ED50 - 0042ED70
+Done (as ＦＲＯＭ Ａ ＩＣＥ ＡＲＭＯＲ)(16)
+
+・・・水属性の鎧か。(10)
+Hex lines: 0042ED70 - 0042ED80
+Done (as ＭＯＮＳＴＥＲ？)(8)
+
+Step 4 --------
+
+I see, it’s broken, but
+
+There's nothing that can't be fixed somehow.
+
+なるほど、壊れておるが、(13)
+Hex lines: 0042EAF0 - 0042EB00
+Done (as ＩＴＳ ＢＲＯＫＥＮ，)(11)
+
+なんとか、修復できないこともないな。(18)
+Hex lines: 0042EB00 - 0042EB20
+Done (as ＢＵＴ Ｉ ＣＡＮ ＦＩＸ ＩＴ。)(17)
+
+Step 5 --------
+
+
+Hmm,
+
+...this and...this could be used.
+
+ふむふむ、(6)
+Hex lines: 0042EB30
+Done (as ＨＭＭ。。。)(6)
+
+・・・ここと・・・ここは使えるな。(17)
+Hex lines: 0042EB30 - 0042EB50
+Done (as ＴＨＩＳ ＣＡＮ ＢＥ ＵＳＥＤ。)(17)
+
+Step 6 --------
+
+Hmm, maybe we should call him the Water God.
+
+This is a material that holds great water-elemental power.
+
+うーむ、水神とでも呼ぼうかの。(16)
+Hex lines: 0042ED80 - 0042EDA0
+Done (as ＴＨＩＳ ＭＡＴＥＲＩＡＬ，)(14)
+
+高い水属性の力を秘めておる素材だな、これは。(22)
+Hex lines: 0042EDA0 - 0042EDD0
+Done (as ＨＡＳ ＧＲＥＡＴ ＷＡＴＥＲ ＰＯＷＥＲ。)(22)
+
+Step 7 --------
+
+yeah!?
+
+Are you still there?
+
+ん！？(4)
+Hex lines: 0042EBB0
+Done (as ＨＭＭ。)(4)
+Done (as ＹＯＵ，)(4)
+
+お前さん、まだいたのか？(12)
+Hex lines: 0042EBB0 - 0042EBC0
+Done (as ＳＴＩＬＬ ＨＥＲＥ？)(11)
+
+Step 8 --------
+
+This is still not enough material.
+
+Go gather more!
+
+これじゃ、まだまだ素材が足りんぞ。(18)
+Hex lines: 0042EBD0 - 0042EBF0
+Done (as ＩＴＳ ＮＯＴ ＥＮＯＵＧＨ， ＧＯ)(18)
+
+もっと集めてくるんだ！！(12)
+Hex lines: 0042EBF0 - 0042EC00
+Done (as ＧＡＴＨＥＲ ＭＯＲＥ！)(12)
+
+*====================================================================================================================*
+
+Conversation 25:
+
+Occurs once player has some broken wind armor.
+
+Step 1 --------
+
+Welcome.
+
+Oh, it's my brother.
+
+いらっしゃい。(8)
+Hex lines: 0042EF80 - 0042EF90
+Done (as ＨＩ。ＨＯＷ，)(7)
+
+なんだ、兄ちゃんか。(10)
+Hex lines: 0042EF90 - 0042EFA0
+Done (as ＡＲＥ ＹＯＵ？)(8)
+
+Step 2 --------
+
+Also, did you get elemental armor?
+
+また、属性鎧を手に入れた？(14)
+Hex lines: 0042EFB0 - 0042EFC0
+Done (as ＭＯＲＥ ＡＲＭＯＲ？)(11)
+
+Step 3 --------
+
+What attribute is it this time?
+
+今度は、何属性だ？(10)
+Hex lines: 0042EFD0 - 0042EFE0
+Done (as ＣＡＮ Ｉ ＳＥＥ？)(10)
+
+Step 4 --------
+
+Wind armor...?
+
+...It's wind-element armor.
+
+ウインドアーマーの鎧・・・？(15)
+Hex lines: 0042EFE0 - 0042F000
+Done (as ＩＴ ＬＯＯＫＳ ＬＩＫＥ，)(14)
+
+・・・風属性の鎧だな。(11)
+Hex lines: 0042F000 - 0042F010
+Done (as ＷＩＮＤ ＡＲＭＯＲ。)(11)
+
+Step 5 --------
+
+It has quite a powerful wind attribute.
+
+Yes, let's call it “Gale.”
+
+ずいぶん高い風属性の力を秘めておるな。(20)
+Hex lines: 0042F020 - 0042F040
+Done (as ＩＴ ＨＡＳ ＳＴＲＯＮＧ ＷＩＮＤ，)(19)
+
+そうだな、疾風とでも呼ぼうかの・・・。(19)
+Hex lines: 0042F040 - 0042F060
+Done (as ＡＴＴＲＩＢＵＴＥＳ。。。)(11)
+
+Step 6 --------
+
+If you want to completely restore it, 
+
+there aren't enough pieces yet!
+
+完全に修復しようと思うなら、(15)
+Hex lines: 0042F070 - 0042F080
+Done (as Ｉ ＮＥＥＤ ＭＯＲＥ ＴＯ，)(15)
+
+まだまだ、数が足らんぞ！！(13)
+Hex lines: 0042F080 - 0042F0A0
+Done (as ＭＡＫＥ ＡＲＭＯＲ！)(11)
+
+*====================================================================================================================*
+
+Conversation 26:
+
+Step 1 --------
+
+Hey, can I ask you something?
+
+よう、ちょっといいか？(12)
+Hex lines: 004309F0 - 00430A00
+Done (as Ａ ＲＥＱＵＥＳＴ。)(10)
+
+Step 2 --------
+
+Also, there's something I'd like you to find
+
+There is...
+
+Will you ask me?
+
+また、お前さんに探してもらいたいモノが(20)
+Hex lines: 00430A10 - 00430A30
+Done (as ＴＨＥＲＥＳ ＳＯＭＥＴＨＩＮＧ ＩＤ，)(20)
+
+あるんだがな・・・(9)
+Hex lines: 00430A30 - 00430A40
+Done (as ＬＩＫＥ ＹＯＵ，)(9)
+
+頼まれてくれるか。(9)
+Hex lines: 00430A50 - 00430A60
+Done (as ＴＯ ＦＩＮＤ。)(8)
+
+Step 3 --------
+
+Recently, I have not seen them at all,
+
+It's a stone called granite...
+
+Apparently this thing is somewhere in those ruins.
+
+最近じゃ、すっかり見かけなくなった、(19)
+Hex lines: 00430A60 - 00430A80
+Done (as ＡＰＰＡＲＥＮＴＬＹ ＩＮ ＴＨＥ，)(18)
+
+御影石という石材なんだが・・・、(16)
+Hex lines: 00430A80 - 00430AA0
+Done (as ＲＵＩＮＳ ＩＳ Ａ ＳＴＯＮＥ)(16)
+
+こいつが、あの遺跡のどこかにあるらしいんだよ。(23)
+Hex lines: 00430AA0 - 00430AD0
+Done (as ＣＡＬＬＥＤ ＧＲＡＮＩＴＥ。)(15)
+
+Step 4 --------
+
+Are you still going to the ruins?
+
+If so, could you please look for it again?
+
+まだ、あの遺跡には行くんだろ？(16)
+Hex lines: 00430AD0 - 00430AF0
+Done (as ＣＯＵＬＤ ＹＯＵ ＰＬＥＡＳＥ)(16)
+
+だったらまた探してきてはくれんか。(17)
+Hex lines: 00430AF0 - 00430B10
+Done (as ＧＥＴ ＳＯＭＥ ＦＯＲ ＭＥ？)(16)
+
+Step 5 --------
+
+That unique luster and shine
+
+It's something that only that stone can produce.
+
+あの独特の光沢と艶は、(12)
+Hex lines: 00430B20 - 00430B30
+Done (as ＩＴ ＨＡＳ Ａ，)(9)
+
+あの石にしか出せぬ代物なんだよなぁ。(18)
+Hex lines: 00430B30 - 00430B50
+Done (as ＵＮＩＱＵＥ ＳＨＩＮＥ。)(13)
+
+Step 6 --------
+
+...And so,
+
+I'm counting on you, Dungeon Maker.
+
+・・・と、いうことでな、(13)
+Hex lines: 00430B60 - 00430B70
+Done (as ＩＭ ＣＯＵＮＴＩＮＧ，)(12)
+
+頼んだぞ、ダンジョンメーカー。(15)
+Hex lines: 00430B70 - 00430B90
+Done (as ＯＮ ＹＯＵ ＠ＰＬＹＥＲ。)(14)
+
+Step 7 --------
+
+Accepted the quest "Granite."
+
+クエスト『御影石』を引き受けた。(17)
+Hex lines: 00430B90 - 00430BB0
+Done (as ＡＣＣＥＰＴＥＤ “ＧＲＮ”。)(15)
+
+*====================================================================================================================*
+
+Conversation 27:
+
+Occurs once player returns with Granite Stone Slab.
+
+Step 1 --------
+
+Hey.
+
+What do you want today?
+
+よう。(4)
+Hex lines: 00430C30
+Done (as ＨＯＷ，)(4)
+
+今日は、何か用か。(9)
+Hex lines: 00430C30 - 00430C40
+Done (as ＡＲＥ ＹＯＵ？)(8)
+
+Step 2 --------
+
+Granite was found!
+
+御影石が見つかった！？(12)
+Hex lines: 00430C40 - 00430C60
+Done (as ＧＯＴ ＧＲＡＮＩＴＥ？)(12)
+
+Step 3 --------
+
+Really?
+
+Well...
+
+ほんとか？(6)
+Hex lines: 00430C60 - 00430C70
+Done (as ＹＥＡＨ？)(5)
+
+どれ・・・。(6)
+Hex lines: 00430C70
+Done (as ＷＥＬＬ。。)(6)
+
+Step 4 --------
+
+I gave Guido the Granite Slab.
+
+ギドに『御影石の石版』を渡した。(17)
+Hex lines: 00430C80 - 00430CA0
+Done (as ＧＡＶＥ “ＧＲＮ。ＳＴ”。)(14)
+
+Step 5 --------
+
+Oh!!
+
+This stone with a lustrous sheen is truly granite!
+
+おおっ！！(6)
+Hex lines: 00430CA0 - 00430CB0
+Done (as ＴＨＩＳ，)(5)
+
+この艶やかな光沢に包まれた石は、まさに御影石！！(24)
+Hex lines: 00430CB0 - 00430CE0
+Done (as ＳＴＯＮＥ ＩＳ ＩＮＤＥＥＤ ＧＲＡＮＩＴＥ！)(24)
+
+Step 6 --------
+
+Well done!
+
+It's been a while since I've seen something like this in real life.
+
+よくやったぞい。(9)
+Hex lines: 00430CE0 - 00430CF0
+Done (as ＢＥＥＮ ＡＧＥＳ)(9)
+
+わしも、こうして実物を見たのは久しぶりだな。(22)
+Hex lines: 00430CF0 - 00430D20
+Done (as ＳＩＮＣＥ ＩＶＥ ＳＥＥＮ ＯＮＥ。)(19)
+
+Step 7 --------
+
+The size and hardness are just right... Hmm,
+
+this looks like it will do a good job.
+
+大きさといい、硬度といい・・・ふむ、(19)
+Hex lines: 00430D20 - 00430D40
+Done (as ＳＨＯＵＬＤ ＢＥ ＡＢＬＥ ＴＯ，)(18)
+
+これはまた、いい仕事ができそうだ。(17)
+Hex lines: 00430D40 - 00430D60
+Done (as ＭＡＫＥ ＳＯＭＥＴＨＩＮＧ。。。)(17)
+
+Step 8 --------
+
+Stay tuned to see what we can do.
+
+何が出来るか、楽しみにしておれ。(17)
+Hex lines: 00430D70 - 00430D90
+Done (as ＣＯＭＥ ＢＡＣＫ ＬＡＴＥＲ。)(16)
+
+*====================================================================================================================*
+
+Conversation 28:
+
+Occurs the following day, after convo 27.
+
+Step 1 --------
+
+You've come to the right place.
+
+I just finished working on the granite.
+
+いいところへ来たな。(11)
+Hex lines: 00430D90 - 00430DA0
+Done (as Ｉ ＦＩＮＩＳＨＥＤ，)(11)
+
+ちょうど御影石の作業が終わったところだ。(20)
+Hex lines: 00430DA0 - 00430DD0
+Done (as ＷＯＲＫ ＯＮ ＴＨＥ ＧＲＡＮＩＴＥ。)(20)
+
+Step 2 --------
+
+It's incredibly strong and impact resistant.
+
+Well, it's my masterpiece, so please take good care of it.
+
+強度といい衝撃力は抜群だぞ。(15)
+Hex lines: 00430DD0 - 00430DF0
+Done (as ＩＴＳ ＩＮＣＲＥＤＩＢＬＹ，)(15)
+
+まあ、わしの力作だからな、可愛がってやってくれ。(24)
+Hex lines: 00430DF0 - 00430E20
+Done (as ＳＴＲＯＮＧ ＡＮＤ ＲＥＳＩＬＩＥＮＴ。)(21)
+
+*====================================================================================================================*
+
+Conversation 29:
+
+Occurs once player has some broken silver armor.
+
+Step 1 --------
+
+What?
+
+I got the silver material.
+
+なにっ？(5)
+Hex lines: 0042E670 - 0042E680
+Done (as ＹＯＵ，)(4)
+
+シルバー素材を手に入れただと。(15)
+Hex lines: 0042E680 - 0042E690
+Done (as ＨＡＶＥ ＳＩＬＶＥＲ？)(12)
+
+Step 2 --------
+
+I need stronger armor...
+
+Is that what you mean?
+
+もっと強い防具が必要・・・、(15)
+Hex lines: 0042E6A0 - 0042E6C0
+Done (as ＹＯＵ ＷＡＮＴ ＢＥＴＴＥＲ)(15)
+
+そういうことか？(8)
+Hex lines: 0042E6C0 - 0042E6D0
+Done (as ＡＲＭＯＲ？)(6)
+
+Step 3 --------
+
+If you have a request, I'll make what you want.
+
+依頼があれば希望の物を作ってやるぞ。(19)
+Hex lines: 0042E6D0 - 0042E6F0
+Done (as Ｉ ＳＨＯＵＬＤ ＢＥ ＡＢＬＥ ＴＯ)(19)
+
+Step 4 --------
+
+Even if it's made of silver, as far as I'm concerned,
+
+I'll process it into anything!
+
+シルバー素材だろうが、わしにかかれば、(20)
+Hex lines: 0042E6F0 - 0042E720
+Done (as ＭＡＫＥ ＡＲＭＯＲ ＷＩＴＨ ＩＴ。)(19)
+
+どんなもんにでも加工してやるわい！！(18)
+Hex lines: 0042E720 - 0042E740
+Done (as ＭＡＫＥ Ａ ＲＥＱＵＥＳＴ！)(15)
+
+*====================================================================================================================*
+
+Conversation 30:
+
+Occurs once player has some Broken Earth armor.
+
+Step 1 --------
+
+Hey, are we investigating ruins again today?
+
+よう、今日も遺跡調査か？(13)
+Hex lines: 0042F130 - 0042F140
+Done (as ＨＥＬＬＯ。)(6)
+
+Step 2 --------
+
+You got some elemental armor?!
+
+また、属性鎧を手に入れただと！？(17)
+Hex lines: 0042F150 - 0042F170
+Done (as ＭＯＲＥ ＡＲＭＯＲ？)(11)
+
+Step 3 --------
+
+Which one is it? Let me see it quickly.
+
+どれだどれだ、早く見せんかい。(16)
+Hex lines: 0042F170 - 0042F190
+Done (as ＣＡＮ Ｉ ＳＥＥ ＩＴ？)(13)
+
+Step 4 --------
+
+Earth Armor armor...?
+
+...It's earth-element armor.
+
+アースアーマーの鎧だと・・・？(16)
+Hex lines: 0042F190 - 0042F1B0
+Done (as ＬＯＯＫＳ ＬＩＫＥ ＥＡＲＴＨ)(16)
+
+・・・地属性の鎧だな。(11)
+Hex lines: 0042F1B0 - 0042F1C0
+Done (as ＡＲＭＯＲ。)(6)
+
+Step 5 --------
+
+It has a very high earth attribute power hidden within it.
+
+This guy could be called an Earth Dragon...
+
+ずいぶん高い地属性の力を秘めておるな。(20)
+Hex lines: 0042F1D0 - 0042F1F0
+Done (as ＩＴ ＨＡＳ ＳＴＲＯＮＧ，)(14)
+
+こいつは、地龍とでも呼ぼうかの・・・。(19)
+Hex lines: 0042F1F0 - 0042F210
+Done (as ＥＡＲＴＨ ＡＴＴＲＩＢＵＴＥＳ。。。)(19)
+
+Step 6 --------
+
+As expected...
+
+There's still not enough of this material.
+
+やっぱりなぁ・・・(10)
+Hex lines: 0042F220 - 0042F230
+Done (as Ｉ ＮＥＥＤ，)(7)
+
+この素材も、まだまだ、数が足らんわい。(19)
+Hex lines: 0042F230 - 0042F250
+Done (as ＭＯＲＥ ＴＯ ＭＡＫＥ ＡＲＭＯＲ。)(19)
+
+*====================================================================================================================*
+
+Conversation 31:
+
+Step 1 --------
+
+Hello, Dungeon Maker.
+
+Do you need something?
+
+よう、ダンジョンメーカー。(14)
+Hex lines: 0042EC10 - 0042EC20
+Done (as ＨＯＷ ＣＡＮ Ｉ ＨＥＬＰ)(14)
+
+何か用かい？(6)
+Hex lines: 0042EC30
+Done (as ＹＯＵ？)(4)
+
+Step 2 --------
+
+You got attribute armor too!
+
+また、属性鎧を手に入れただと！(16)
+Hex lines: 0042EC40 - 0042EC50
+Done (as ＭＯＲＥ ＡＲＭＯＲ？)(11)
+
+Step 3 --------
+
+Which one, show me!
+
+どれ、見せてみろ！(10)
+Hex lines: 0042EC60 - 0042EC70
+Done (as ＳＨＯＷ ＭＥ！)(8)
+
+Step 4 --------
+
+Fire Armor Armor...?
+
+...It's fire-element armor.
+
+ファイアーアーマーの鎧・・・？(16)
+Hex lines: 0042EC70 - 0042EC90
+Done (as ＬＯＯＫＳ ＬＩＫＥ ＦＩＲＥ，)(16)
+
+・・・炎属性の鎧だな。(11)
+Hex lines: 0042EC90 - 0042ECB0
+Done (as ＡＲＭＯＲ。)(6)
+
+Step 5 --------
+
+It has a very high fire attribute power hidden within it.
+
+Hmm, maybe we should call it Crimson Lotus...
+
+ずいぶん高い炎属性の力を秘めておるな。(20)
+Hex lines: 0042ECB0 - 0042ECD0
+Done (as ＩＴ ＨＡＳ ＳＴＲＯＮＧ，)(14)
+
+うーむ、紅蓮とでも呼ぼうかの・・・。(18)
+Hex lines: 0042ECD0 - 0042ECF0
+Done (as ＦＩＲＥ ＡＴＴＲＩＢＵＴＥＳ。。。)(18)
+
+Step 6 --------
+
+Bring me more of this material, brother.
+
+If you have enough, you can repair it.
+
+この素材をもっと持って来い、兄ちゃん。(20)
+Hex lines: 0042ED00 - 0042ED20
+Done (as Ｉ ＮＥＥＤ ＭＯＲＥ ＴＯ ＭＡＫＥ，)(20)
+
+数が揃えば、修復することも可能だぞ。(18)
+Hex lines: 0042ED20 - 0042ED40
+Done (as ＡＲＭＯＲ ＦＲＯＭ ＩＴ。)(14)
+
+*====================================================================================================================*
+
+Conversation 32:
+
+Occurs after Ruki joins the party.
+
+Step 1 --------
+
+Guido:
+
+Oh, it's you.
+
+おう、お前さんか。(10)
+Hex lines: 0042DC80 - 0042DC90
+Done (as ＨＥＬＬＯ。)(6)
+
+Step 2 --------
+
+What about your armor over there?
+
+そこの御仁の鎧は・・・！？(14)
+Hex lines: 0042DC90 - 0042DCB0
+Done (as ＷＨＯ ＩＳ ＴＨＡＴ？)(12)
+
+Step 3 --------
+
+Ruki:
+
+Is it about me?
+
+わたしのことか？(9)
+Hex lines: 0042DCB0 - 0042DCC0
+Done (as ＭＥ？)(3)
+
+Step 4 --------
+
+Guido:
+
+May I take a look?
+
+This is...
+
+truly magnificent armor.
+
+少し、見させてもらっても良いかな。(18)
+Hex lines: 0042DCC0 - 0042DCE0
+Done (as ＴＨＡＴ ＩＳ ＳＯＭＥ ＮＩＣＥ，)(18)
+
+これは・・・、(7)
+Hex lines: 0042DCF0
+Done (as ＡＲＭＯＲ。)(6)
+
+素晴らしい出来の鎧だのぉ。(13)
+Hex lines: 0042DD00 - 0042DD10
+Done (as ＭＡＹ Ｉ ＳＥＥ？)(10)
+
+Step 5 --------
+
+Ruki:
+
+・・・。
+
+Step 6 --------
+
+Guido:
+
+It's beyond human skill.
+
+Hmm, the more I look at it, the more amazing it is.
+
+人間技とは思えんほどだ。(13)
+Hex lines: 0042DD10 - 0042DD30
+Done (as ＹＯＵＲ ＡＲＭＯＲ ＩＳ)(13)
+
+むむむ、見れば見るほどすごいもんだなぁ。(20)
+Hex lines: 0042DD30 - 0042DD50
+Done (as ＴＲＵＬＹ ＡＭＡＺＩＮＧ。)(14)
+
+Step 7 --------
+
+If you say it's armor made by God, I believe it.
+
+神が作った鎧と言っても、わしは信じるぞ。(21)
+Hex lines: 0042DD60 - 0042DD80
+Done (as ＭＡＤＥ ＢＹ ＴＨＥ ＧＯＤＳ。。。)(19)
+
+Step 8 --------
+
+Ruki:
+
+Hmph... A god, huh.
+
+Missed by a hair... that's the one, isn't it.
+
+ふっ・・・神か。(9)
+Hex lines: 0042DD80 - 0042DD90
+Done (as ＨＭＰＨ。。。)(7)
+
+あたらずも・・・というやつだな。(16)
+Hex lines: 0042DD90 - 0042DDB0
+Done (as ＴＨＥ ＧＯＤＳ， ＨＵＨ。)(14)
+
+Step 9 --------
+
+Guido: 
+
+Are you going to leave already?
+
+Hey Dungeon Maker,
+
+Is there anything we can do about this orb?
+
+もう、行ってしまうんか・・・。(16)
+Hex lines: 0042DDC0 - 0042DDD0
+Done (as ＡＲＥ ＹＯＵ ＧＯＩＮＧ，)(14)
+
+おい、ダンジョンメーカー、(13)
+Hex lines: 0042DDE0 - 0042DDF0
+Done (as ＴＯ ＬＥＡＶＥ，)(9)
+
+そのオーブとやら何とかならんのか。(17)
+Hex lines: 0042DDF0 - 0042DE10
+Done (as ＡＬＲＥＡＤＹ？)(8)
+
+Step 10 --------
+
+Still, there are some outstanding things out there.
+
+I could look at it all day and never get bored.
+
+In the sense of divine craftsmanship, it's truly divine armor.
+
+それにしても、傑物というものはあるもんだな。(23)
+Hex lines: 0042DE20 - 0042DE40
+Done (as ＩＮ ＴＨＥ ＳＥＮＳＥ ＯＦ ＤＩＶＩＮＥ，)(23)
+
+一日中、眺めていても飽きないぞ、あれは。(20)
+Hex lines: 0042DE40 - 0042DE70
+Done (as ＣＲＡＦＴＭＡＮＳＨＩＰ， ＩＴＳ)(17)
+
+神業と言う意味で、神の鎧だな。(15)
+Hex lines: 0042DE70 - 0042DE90
+Done (as ＤＩＶＩＮＥ ＡＲＭＯＲ。)(13)
+
+Step 11 --------
+
+What's wrong?
+
+Did I say something weird?
+
+どうした。(6)
+Hex lines: 0042DE90 - 0042DEA0
+Done (as ＷＨＡＴＳ，)(6)
+
+わしが変な事を言ったか？(12)
+Hex lines: 0042DEA0 - 0042DEB0
+Done (as ＷＲＯＮＧ？)(6)
+
+*====================================================================================================================*
+
+Conversation 33:
+
+Occurs once player has the moonstone.
+
+Step 1 --------
+
+Oh, it's you...
+
+なんだ、お前さんか・・・。(14)
+Hex lines: 0042F850 - 0042F860
+Done (as ＯＨ， ＨＥＬＬＯ。)(10)
+
+Step 2 --------
+
+What should I say?
+
+I'd love to try making some special armor that's not just ordinary.
+
+何と言うかな。(8)
+Hex lines: 0042F870
+Done (as Ｉ ＲＥＡＬＬＹ)(8)
+
+ありきたりじゃない特別な防具、(15) 
+Hex lines: 0042F880 - 0042F890
+Done (as ＷＡＮＴ ＴＯ ＭＡＫＥ，)(13)
+
+そういった物を作ってみたいもんだな・・・。(21)
+Hex lines: 0042F8A0 - 0042F8C0
+Done (as ＳＯＭＥＴＨＩＮＧ ＳＰＥＣＩＡＬ。)(18)
+
+Step 3 --------
+
+However, I guess only a handful of blacksmiths are blessed with such an opportunity...
+
+しかし、そんな機会に恵まれる鍛冶師は(19)
+Hex lines: 0042F8C0 - 0042F8F0
+Done (as ＢＵＴ ＯＰＰＯＲＴＵＮＩＴＩＥＳ，)(18)
+
+ほんの一握りなんだろうな・・・。(16)
+Hex lines: 0042F8F0 - 0042F910
+Done (as ＲＡＲＥＬＹ ＣＯＭＥ。。。)(14)
+
+Step 4 --------
+
+Player: ・・・。
+
+Step 5 --------
+
+What?
+
+You mean I have to grab it myself?
+
+なに？(4)
+Hex lines: 0042F910
+Done (as ＧＯＴ，)(4)
+
+自分でつかみ取れだと？(11)
+Hex lines: 0042F910 - 0042F930
+Done (as ＳＯＭＥ ＯＲＥ？)(9)
+
+Step 6 --------
+
+I gave the Moonstone to Guido.
+
+ギドに『ムーンストーン』を渡した。(18)
+Hex lines: 0042F930 - 0042F950
+Done (as ＧＡＶＥ “ＭＯＯＮ。ＳＴ”。)((15)
+
+Step 7 --------
+
+W-what is this?!
+
+A gently glowing ore...?
+
+こ、これは何だ！？(10)
+Hex lines: 0042F950 - 0042F960
+Done (as Ａ ＧＥＮＴＬＹ，)(9)
+
+じんわりと光る鉱石・・・？(13)
+Hex lines: 0042F970 - 0042F980
+Done (as ＧＬＯＷＩＮＧ ＯＲＥ？)(12)
+
+Step 8 --------
+
+It's not a strong light, but it's soothing.
+
+Like the moon shining in the darkness...
+
+決して強い光ではないが、癒される。(18)
+Hex lines: 0042F980 - 0042F9A0
+Done (as ＮＯＴ Ａ ＳＴＲＯＮＧ ＬＩＧＨＴ)(18)
+
+まるで闇を照らす月のようじゃ・・・(17)
+Hex lines: 0042F9B0 - 0042F9D0
+Done (as ＢＵＴ ＩＴＳ ＳＯＯＴＨＩＮＧ。)(17)
+
+Step 9 --------
+
+Could this really be... a moonstone?
+
+これは、まさか・・・ムーンストーンか！？(21)
+Hex lines: 0042F9D0 - 0042F9F0
+Done (as ＩＳ ＩＴ Ａ ＭＯＯＮ ＳＴＯＮＥ？)(19)
+
+Step 10 --------
+
+He got it from the ruins!!
+
+What the hell...
+
+So it's come around.
+
+遺跡で手に入れただと！！(13)
+Hex lines: 0042FA00 - 0042FA10
+Done (as ＹＯＵ ＦＯＵＮＤ ＩＴ，)(13)
+
+何てこった・・・(8)
+Hex lines: 0042FA10 - 0042FA20
+Done (as ＩＮ ＴＨＥ，)(7)
+
+めぐってきたってことか。(12)
+Hex lines: 0042FA20 - 0042FA40
+Done (as ＲＵＩＮＳ？ ＷＯＷ！)(11)
+
+Step 11 --------
+
+Okay, leave it to me!
+
+A special, one-of-a-kind piece of armor just for you.
+
+I'll make it!
+
+よし、わしに任せろ！(11)
+Hex lines: 0042FA40 - 0042FA50
+Done (as ＩＬＬ ＭＡＫＥ，)(9)
+
+お前さん専用の、特別、一品もんの防具を(19)
+Hex lines: 0042FA50 - 0042FA80
+Done (as Ａ ＳＰＥＣＩＡＬ ＡＲＭＯＲ，)(16)
+
+作ってやるわい！(8)
+Hex lines: 0042FA80 - 0042FA90
+Done (as ＷＩＴＨ ＩＴ！)(8)
+
+Step 12 --------
+
+Hey, Dungeon Maker.
+
+You're pretty good at this, aren't you?
+
+なあ、ダンジョンメーカー。(14)
+Hex lines: 0042FA90 - 0042FAB0
+Done (as Ａ ＯＮＥ ＯＦ Ａ，)(11)
+
+お前さん、なかなかやるのぅ。(14)
+Hex lines: 0042FAB0 - 0042FAC0
+Done (as ＫＩＮＤ ＡＲＭＯＲ。)(11)
+
+*====================================================================================================================*
+
+Conversation 34:
+
+Occurs the next day after convo 33.
+
+Step 1 --------
+
+Oh, it's you.
+
+I've been waiting.
+
+おお、お前さんか。(10)
+Hex lines: 0042FAD0 - 0042FAE0
+Done (as ＩＶＥ ＢＥＥＮ，)(9)
+
+待っておったぞ。(8)
+Hex lines: 0042FAE0 - 0042FAF0
+Done (as ＷＡＩＴＩＮＧ。)(8)
+
+Step 2 --------
+
+A set of armor made from moonstone
+
+It's completed!
+
+ムーンストーンで作った防具一式が(17)
+Hex lines: 0042FAF0 - 0042FB10
+Done (as Ｉ ＭＡＤＥ ＴＨＥ ＭＯＯＮ，)(16)
+
+完成したぞ！(6)
+Hex lines: 0042FB10 - 0042FB20
+Done (as ＡＲＭＯＲ！)(6)
+
+Step 3 --------
+
+Take it!
+
+It's armor made for you.
+
+持って行ってくれ！(10)
+Hex lines: 0042FB20 - 0042FB30
+Done (as ＴＡＫＥ ＩＴ！)(8)
+
+お前さんのために作った防具だからな。(18)
+Hex lines: 0042FB40 - 0042FB60
+Done (as Ｉ ＭＡＤＥ ＩＴ ＦＯＲ ＹＯＵ。)(18)
+
+Step 4 --------
+
+Because it has the protection of the goddess who protects the moon,
+
+It should be especially strong against dark guardian monsters.
+
+月守護の女神の加護を得ているから、(18)
+Hex lines: 0042FB60 - 0042FB80
+Done (as ＩＴＳ ＳＴＲＯＮＧ ＡＧＡＩＮＳＴ)(18)
+
+闇守護の魔物に対しては特に強いはずだ。(19)
+Hex lines: 0042FB80 - 0042FBB0
+Done (as ＤＡＲＫＮＥＳＳ ＭＯＮＳＴＥＲＳ。)(18)
+
+Step 5 --------
+
+I know I'm saying this myself, but...
+
+It's incomparable to other armor out there.
+
+It's sure to stand out!!
+
+自分で言うのも何だがな・・・(15)
+Hex lines: 0042FBB0 - 0042FBD0
+Done (as ＩＴＳ ＮＯＴＨＩＮＧ，)(12)
+
+そこいらの防具とは比べ物にならんぞ。(18)
+Hex lines: 0042FBD0 - 0042FBF0
+Done (as ＬＩＫＥ ＯＴＨＥＲ ＡＲＭＯＲＳ，)(18)
+
+目立つこと間違いなし！！(12)
+Hex lines: 0042FBF0 - 0042FC00
+Done (as ＯＵＴ ＴＨＥＲＥ。)(10)
+
+Step 6 --------
+
+It was the first time in a while that something got me this fired up.
+
+Actually, this is the first time I've ever been this passionate about something.
+
+久々に熱くなる素材だった。(14)
+Hex lines: 0042FC10 - 0042FC20
+Done (as ＮＯＴ ＢＥＥＮ ＴＨＩＳ，)(14)
+
+いや、こんなに燃えたのは初めてだな。(18)
+Hex lines: 0042FC30 - 0042FC50
+Done (as ＦＩＲＥＤ ＵＰ ＩＮ ＡＧＥＳ。)(17)
+
+Step 7 --------
+
+I've made up my mind!
+
+I'm going to back you up all the way.
+
+わしは決めたからな！(11)
+Hex lines: 0042FC50 - 0042FC60
+Done (as ＩＭ ＢＡＣＫＩＮＧ，)(11)
+
+お前さんを全面的にバックアップすることをさ。(22)
+Hex lines: 0042FC60 - 0042FC90
+Done (as ＹＯＵ ＵＰ ＡＬＬ ＴＨＥ ＷＡＹ。)(19)
+
+Step 8 --------
+
+You might find more valuable materials.
+
+I’m sure it can be done!
+
+お前さんなら、もっと貴重な素材を見つけることも(24)
+Hex lines: 0042FC90 - 0042FCC0
+Done (as ＹＯＵ ＭＡＹ ＦＩＮＤ ＥＶＥＮ ＢＥＴＴＥＲ)(24)
+
+出来るに違いない！(9)
+Hex lines: 0042FCC0 - 0042FCD0
+Done (as ＳＴＯＮＥＳ。)(7)
+
+Step 9 --------
+
+I can't wait to see what kind of material comes next.
+
+Wahahaha...
+
+次はどんな素材が来るか楽しみだぜ。(18)
+Hex lines: 0042FCE0 - 0042FD00
+Done (as ＢＲＩＮＧ ＴＨＥＭ ＴＯ ＭＥ。)(17)
+
+わっはっはっ・・・。(10)
+Hex lines: 0042FD00 - 0042FD10
+Done (as ＷＡＨＡＨＡ。)(7)
+
+*====================================================================================================================*
+
+Conversation 35:
+
+Occurs once player has some Broken Gold Armor.
+
+Step 1 --------
+
+Hey, what's that blinding light?
+
+Gold ornaments... made of gold?
+
+おい、なんだ、そのまぶしい光は？(17)
+Hex lines: 0042E740 - 0042E760
+Done (as ＨＥＹ ＷＨＡＴ ＩＳ ＴＨＡＴ？)(17)
+
+金飾り・・・ゴールド素材だと？(15)
+Hex lines: 0042E760 - 0042E780
+Done (as ＧＯＬＤ ＭＡＴＥＲＩＡＬ？)(14)
+
+Step 2 --------
+
+Did gold-adorned monsters start gathering here?
+
+It seems like this is getting quite a big deal.
+
+Your labyrinth too...
+
+金飾りをつけた魔物が集まるようになったのか？(23)
+Hex lines: 0042E790 - 0042E7B0
+Done (as ＤＩＤ ＧＯＬＤ－ＡＲＭＯＲＥＤ，)(17)
+
+だいぶ大掛かりになってきたようだな。(18)
+Hex lines: 0042E7B0 - 0042E7E0
+Done (as ＭＯＮＳＴＥＲＳ ＳＴＡＲＴ，)(15)
+
+お前さんの迷宮も・・・。(12)
+Hex lines: 0042E7E0 - 0042E7DF0
+Done (as ＡＰＰＥＡＲＩＮＧ？)(10)
+
+Step 3 --------
+
+Alright, got it.
+
+I'll use that to
+
+make some new armor for you.
+
+よし、分かった。(9)
+Hex lines: 0042E800 - 0042E810
+Done (as ＩＬＬ ＵＳＥ，)(8)
+
+それを使って、(7)
+Hex lines: 0042E810
+Done (as ＩＴ ＴＯ，)(6)
+
+新たな防具をつくってやるわい。(15)
+Hex lines: 0042E820 - 0042E830
+Done (as ＭＡＫＥ ＡＲＭＯＲ。)(11)
+
+Step 4 --------
+
+The monsters are getting stronger too, right?
+
+If you have even stronger armor, you'll have no worries.
+
+魔物も強くなってきてるんだろう？(17)
+Hex lines: 0042E840 - 0042E860
+Done (as ＳＴＲＯＮＧＥＲ ＡＲＭＯＲ，)(15)
+
+さらに強い防具あれば、憂いなしってもんよ。(21)
+Hex lines: 0042E860 - 0042E880
+Done (as ＭＥＡＮＳ ＬＥＳＳ ＷＯＲＲＩＥＳ。)(19)
+
+*====================================================================================================================*
+
+Conversation 36:
+
+Occurs after Elena convo 89.
+
+Step 1 --------
+
+Guido:
+
+Oh, it's you.
+
+What's wrong?
+
+おう、お前さんか。(10)
+Hex lines: 0042DEC0 - 0042DED0
+Done (as ＨＩ。ＷＨＡＴＳ，)(9)
+
+どうかしたのか？(8)
+Hex lines: 0042DED0 - 0042DEE0
+Done (as ＷＲＯＮＧ？)(6)
+
+Step 2 --------
+
+A long time ago, a series of 
+
+child disappearances occurred in this town...
+
+昔、この町で起きた、(11)
+Hex lines: 0042DEE0 - 0042DEF0
+Done (as ＬＯＮＧ ＡＧＯ，)(9)
+
+子供の連続失踪事件だと・・・。(15)
+Hex lines: 0042DEF0 - 0042DF10
+Done (as ＭＡＮＹ ＣＨＩＬＤＲＥＮ。。)(15)
+
+Step 3 --------
+
+Come to think of it, there was such an incident.
+
+そういえば、そんな事件があったな。(18)
+Hex lines: 0042DF20 - 0042DF40
+Done (as ＷＥＮＴ ＭＩＳＳＩＮＧ。)(13)
+
+Step 4 --------
+
+Feel:
+
+At that time, rumors of monsters were circulating, I hear. Do you remember?
+
+その時に、魔物の噂が流れたそうなんですが、(22)
+Hex lines: 0042DF40 - 0042DF70
+Done (as ＴＨＥＲＥ ＷＡＳ ＲＵＭＯＲＳ ＯＦ Ａ，)(22)
+
+覚えていらっしゃいますか？(13)
+Hex lines: 0042DF70 - 0042DF80
+Done (as ＭＯＮＳＴＥＲ？)(8)
+
+Step 5 --------
+
+Guido:
+
+Rumors of Monsters.
+
+魔物の噂・・・。(9)
+Hex lines: 0042DF90 - 0042DFA0
+Done (as ＹＥＳ。。。)(6)
+
+Step 6 --------
+
+・・・。
+
+Step 7 --------
+
+The devil's tree...
+
+悪魔の木か・・・。(10)
+Hex lines: 0042DFA0 - 0042DFB0
+Done (as ＤＥＶＩＬ ＴＲＥＥ)(10)
+
+Step 8 --------
+
+It was a pretty common story.
+
+At night, if you enter the northern forest, you'll be attacked by the demon tree...
+
+よくありそうな話だったな。(14)
+Hex lines: 0042DFB0 - 0042DFD0
+Done (as ＡＴＴＡＣＫＳ ＡＴ，)(11)
+
+夜、北の森に入ると悪魔の木に襲われる・・・。(22)
+Hex lines: 0042DFD0 - 0042E000
+Done (as ＮＩＧＨＴ ＩＮ ＴＨＥ ＦＯＲＥＳＴ。。。)(22)
+
+Step 9 --------
+
+Apparently someone saw a child going into the forest.
+
+子供が森に入っていくのを見た人がいたとかでな。(24)
+Hex lines: 0042E000 - 0042E030
+Done (as Ａ ＣＨＩＬＤ ＷＡＳ ＳＥＥＮ ＧＯ ＩＮ。)(23)
+
+Step 10 --------
+
+Feel:
+
+Is that the devil's tree in the forest?
+
+森にいる悪魔の木ですか・・・。(16)
+Hex lines: 0042E030 - 0042E050
+Done (as ＴＯ ＴＨＥ ＦＯＲＥＳＴ？)(14)
+
+Step 11 --------
+
+Guido:
+
+Did you come here to hear this gossip?
+
+こんな噂話を聞きに来たのか？(15)
+Hex lines: 0042E060 - 0042E070
+Done (as ＷＡＮＴ ＴＯ ＫＮＯＷ？)(13)
+
+Step 12 --------
+
+Feel:
+
+Yes, Guido.
+
+thank you very much.
+
+ええ、ギドさん。(9)
+Hex lines: 0042E080 - 0042E090
+Done (as ＹＥＳ ＧＵＩＤＯ)(9)
+
+ありがとうございました。(12)
+Hex lines: 0042E090 - 0042E0A0
+Done (as ＴＨＡＮＫ ＹＯＵ。)(10)
+
+Step 13 --------
+
+Guido:
+
+Come to think of it...
+
+Originally, the northern part of town had a lot of monsters, but
+
+そういえば・・・、(10)
+Hex lines: 0042E0A0 - 0042E0B0
+Done (as ＭＯＮＳＴＥＲＳ，)(9)
+
+元々、町の北側は魔物が多かったんだが―――(21)
+Hex lines: 0042E0C0 - 0042E0E0
+Done (as ＦＲＥＱＵＥＮＴＥＤ ＴＨＥ ＮＯＲＴＨ。)(19)
+
+Step 14 --------
+
+There was that incident,
+
+Those who approach the northern forests and ruins
+
+Gradually, they disappeared...
+
+あの事件があって、(10)
+Hex lines: 0042E0E0 - 0042E0F0
+Done (as ＴＨＥＹ ＡＬＬ，)(9)
+
+北の森や遺跡に近づく人が、(13)
+Hex lines: 0042E100 - 0042E110
+Done (as ＶＡＮＩＳＨＥＤ ＩＮ，)(12)
+
+だんだん、いなくなっていったんだったな・・・。(23)
+Hex lines: 0042E110 - 0042E140
+Done (as ＦＯＲＥＳＴ ＬＩＫＥ ＴＨＡＴ ＣＨＩＬＤ。)(23)
+
+*====================================================================================================================*
+
+Conversation 37:
+
+Step 1 --------
+
+Already translated as "Hello."
+
+Step 2 --------
+
+Oh, it's you, big brother.
+
+By the way, there was a terrible noise coming from the ruins.
+
+Did something happen?
+
+おう、兄ちゃんか。(10)
+Hex lines: 0042E160 - 0042E170
+Done (as ＴＨＥＲＥ ＷＡＳ，)(10)
+
+そういえば、遺跡の方で物凄い音がしてたが(20)
+Hex lines: 0042E170 - 0042E190
+Done (as ＬＯＵＤ ＮＯＩＳＥＳ ＦＲＯＭ ＴＨＥ)(20)
+
+何かあったのか？(8)
+Hex lines: 0042E190 - 0042E1A0
+Done (as ＲＵＩＮＳ。)(6)
+
+Step 3 --------
+
+The ruins have collapsed!
+
+遺跡が崩れただと！！(11)
+Hex lines: 0042E1B0 - 0042E1C0
+Done (as ＣＯＬＬＡＰＳＥＤ？)(10)
+
+Step 4 --------
+
+··but,
+
+You... you seem to be okay.
+
+・・・でも、(7)
+Hex lines: 0042E1C0 - 0042E1D0
+Done (as ＢＵＴ ＹＯＵ)(7)
+
+お前さん・・・無事なようだな。(15)
+Hex lines: 0042E1D0 - 0042E1F0
+Done (as ＳＥＥＭ ＴＯ ＢＥ ＯＫ。)(14)
+
+Step 5 --------
+
+That was good.
+
+...But just like weapons, do ruins that haven't been touched by human hands crumble to pieces...?
+
+そいつは良かった。(10)
+Hex lines: 0042E1F0 - 0042E200
+Done (as ＤＯ ＲＵＩＮＳ，)(9)
+
+・・・しかし、武具と同じで人の手がはいってない(23)
+Hex lines: 0042E200 - 0042E230
+Done (as ＣＲＵＭＢＬＥ ＴＯ ＰＩＥＣＥＳ， ＪＵＳＴ)(23)
+
+遺跡はボロボロと崩れるのか・・・。(17)
+Hex lines: 0042E230 - 0042E250
+Done (as ＬＩＫＥ ＷＥＡＰＯＮＳ？)(13)
+
+*====================================================================================================================*
+
+Conversation 38:
+
+Step 1 --------
+
+Welcome, welcome.
+
+I was waiting for you to come.
+
+よく来た、よく来た。(11)
+Hex lines: 00430E20 - 00430E30
+Done (as ＨＥＬＬＯ。Ｉ ＷＡＳ)(11)
+
+お前さんが来るのを待ってたんだ。(16)
+Hex lines: 00430E30 - 00430E50
+Done (as ＷＡＩＴＩＮＧ ＦＯＲ ＹＯＵ。)(16)
+
+Step 2 --------
+
+Hey, you know what a Mirrorstone is?
+
+お前さん、ミラーストーンという石、(18)
+Hex lines: 00430E60 - 00430E80
+Done (as ＨＥＡＲＤ ＯＦ ＭＩＲＲＯＲ，)(16)
+
+知ってるか？(6)
+Hex lines: 00430E80
+Done (as ＳＴＯＮＥ？)(6)
+
+Step 3 --------
+
+Oh, I see. You don't know?
+
+・・・そうか、知らんか。(13)
+Hex lines: 00430E90 - 00430EA0
+Done (as ＹＯＵ ＨＡＶＥＮＴ？)(11)
+
+Step 4 --------
+
+Mirror stone reflects like a mirror
+
+It's a beautiful mineral.
+
+ミラーストーンというのは鏡のように反射する(22)
+Hex lines: 00430EB0 - 00430ED0
+Done (as ＩＴ ＲＥＦＬＥＣＴＳ ＬＩＫＥ Ａ，)(19)
+
+それは美しい鉱石でな。(11)
+Hex lines: 00430ED0 - 00430EF0
+Done (as ＭＩＲＲＯＲ。)(7)
+
+Step 5 --------
+
+I've always wanted to try machining it myself,
+
+but maybe you could find one.
+
+一度、加工してみたいと思っていたんだが、(21)
+Hex lines: 00430EF0 - 00430F10
+Done (as ＩＤ ＬＩＫＥ ＴＯ ＴＲＹ ＭＡＫＩＮＧ)(21)
+
+兄ちゃんなら、見つけられるかもしれん。(19)
+Hex lines: 00430F10 - 00430F40
+Done (as ＳＯＭＥＴＨＩＮＧ ＷＩＴＨ ＩＴ。)(18)
+
+Step 6 --------
+
+That's not to say,
+
+I've heard that there are monsters who collect mirror stones.
+
+と言うのもな、(8)
+Hex lines: 00430F40 - 00430F50
+Done (as ＴＨＥＲＥ，)(6)
+
+ミラーストーンを集めてる魔物がいると、(19)
+Hex lines: 00430F50 - 00430F70
+Done (as ＡＲＥ ＭＯＮＳＴＥＲＳ ＷＨＯ，)(17)
+
+聞いたことがあるんだよ。(12)
+Hex lines: 00430F80 - 00430F90
+Done (as ＣＯＬＬＥＣＴ ＩＴ。)(11)
+
+Step 7 --------
+
+So, once you get the Mirror stone,
+bring it back here.
+
+そこでな、ミラーストーンを手に入れたら、(21)
+Hex lines: 00430F90 - 00430FC0
+Done (as ＩＦ ＹＯＵ ＦＩＮＤ ＯＮＥ ＢＲＩＮＧ)(21)
+
+持ち帰ってきてくれ。(10)
+Hex lines: 00430FC0 - 00430FD0
+Done (as ＩＴ ＨＥＲＥ。)(8)
+
+Step 8 --------
+
+Even if it's just a rock, I can use it as armor.
+
+I'll process it for you.
+
+Well then, I'm counting on you, Dungeon Maker.
+
+ただの石っころでも、俺が使える防具に(19)
+Hex lines: 00430FD0 - 00431000
+Done (as ＥＶＥＮ ＩＦ ＩＴＳ ＪＵＳＴ Ａ，)(19)
+
+加工してやるからさ。(10)
+Hex lines: 00431000 - 00431010
+Done (as ＲＯＣＫ Ｉ ＣＡＮ)(10)
+
+それじゃあ、頼むぜ、ダンジョンメーカー。(20)
+Hex lines: 00431010 - 00431030
+Done (as ＵＳＥ ＩＴ ＦＯＲ ＡＲＭＯＲ。)(17)
+
+Step 9 --------
+
+Accepted the quest "Mirror Stone."
+
+クエスト『ミラーストーン』を引き受けた。(21)
+Hex lines: 00431040 - 00431060
+Done (as ＡＣＣＥＰＴＥＤ “ＭＩＲ。ＳＴＮ”。)(19)
+
+*====================================================================================================================*
+
+Conversation 39:
+
+Step 1 --------
+
+As you may know, there are some 
+
+goblins who are blacksmiths, just like me.
+
+お前さんなら知ってるだろうが、(16)
+Hex lines: 00431350 - 00431360
+Done (as ＴＨＥＲＥ ＡＲＥ ＫＮＯＷＮ，)(16)
+
+ゴブリンの中には、わしと同じように(17)
+Hex lines: 00431370 - 00431390
+Done (as ＴＯ ＢＥ ＧＯＢＬＩＮ，)(13)
+
+鍛冶をする者がいるそうだな。(14)
+Hex lines: 00431390 - 004313A0
+Done (as ＢＬＡＣＫＳＭＩＴＨＳ。)(12)
+
+Step 2 --------
+
+If I had the red-hot lava rock,
+
+Maybe we can create weapons with the power of fire.
+
+そいつが持つ、灼熱の溶岩石があれば、(19)
+Hex lines: 004313B0 - 004313D0
+Done (as ＴＨＥＹ ＨＡＶＥ ＬＡＶＡ ＲＯＣＫ)(19)
+
+炎の力を持つ武器が作れるかもしれん。(18)
+Hex lines: 004313D0 - 004313F0
+Done (as ＷＨＩＣＨ Ｉ ＮＥＥＤ。)(13)
+
+Step 3 --------
+
+Hey, you're interested too, aren't you?
+
+な、お前さんも興味が出てきただろ？(18)
+Hex lines: 00431400 - 00431420
+Done (as ＩＮＴＥＲＥＳＴＥＤ？)(11)
+
+Step 4 --------
+
+So, defeat that goblin
+
+Get me the lava rock!
+
+そこでなぁ、そのゴブリンを倒して(17)
+Hex lines: 00431420 - 00431440
+Done (as ＤＥＦＥＡＴ ＴＨＥＭ ＆ ＧＥＴ)(17)
+
+溶岩石を奪ってきてくれ！(12)
+Hex lines: 00431440 - 00431460
+Done (as ＩＴ ＦＯＲ ＭＥ！)(10)
+
+Step 5 --------
+
+If you can get it,
+
+This could be an incredible weapon.
+
+もし手に入れば、(9)
+Hex lines: 00431460 - 00431470
+Done (as ＴＨＥＮ Ｉ，)(7)
+
+こいつはとんでもない武器が完成するかもしれんぞ。(24)
+Hex lines: 00431470 - 004314A0
+Done (as ＣＡＮ ＭＡＫＥ Ａ ＧＲＥＡＴ ＷＥＡＰＯＮ。)(24)
+
+Step 6 --------
+
+Accepted the quest "Scorching Lava Stone."
+
+クエスト『灼熱の溶岩石』を引き受けた。(20)
+Hex lines: 004314A0 - 004314C0
+Done (as ＡＣＣＥＰＴＥＤ “ＬＡＶ。ＳＴ”。)(18)
+
+*====================================================================================================================*
+
+Conversation 40:
+
+Step 1 --------
+
+Hello, Dungeon Maker.
+
+Did you find anything interesting?
+
+よう、ダンジョンメーカー。(14)
+Hex lines: 00431070 - 00431080
+Done (as ＦＩＮＤ ＡＮＹＴＨＩＮＧ，)(14)
+
+おもしろいもんでも見つけたか？(15)
+Hex lines: 00431080 - 004310A0
+Done (as ＩＮＴＥＲＥＳＴＩＮＧ？)(12)
+
+Step 2 --------
+
+If you find a mirror stone, bring it to me.
+
+ミラーストーンを見つけたら、(15)
+Hex lines: 004310A0 - 004310C0
+Done (as ＭＩＲＲＯＲ ＳＴＯＮＥ？)(13)
+
+持って来いよ。(7)
+Hex lines: 004310C0 - 004310D0
+Done (as ＮＯ？)(3)
+
+Step 3 --------
+
+Mirror Stone is a stone that you can tell at a glance.
+
+I know, it's a beautiful mineral.
+
+ミラーストーンは一目見ただけでソレと(19)
+Hex lines: 004310D0 - 00431100
+Done (as ＩＴＳ Ａ ＢＥＡＵＴＩＦＵＬ，)(16)
+
+わかる美しい鉱石だからな。(13)
+Hex lines: 00431100 - 00431110
+Done (as ＭＩＮＥＲＡＬ。)(8)
+
+*====================================================================================================================*
+
+Conversation 41:
+
+Step 1 --------
+
+Wow, did you find some red-hot lava rock?
+
+おおっ、灼熱の溶岩石が見つかったのか？(20)
+Hex lines: 004314D0 - 004314F0
+Done (as ＦＩＮＤ ＴＨＥ ＬＡＶＡ ＲＯＣＫ？)(19)
+
+Step 2 --------
+
+···what!?
+
+Still can't find it?
+
+・・・なに！？(8)
+Hex lines: 00431500 
+Done (as ＣＡＮＴ，)(6)
+
+まだ見つからんか。(9)
+Hex lines: 00431510 - 00431520
+Done (as ＦＩＮＤ ＩＴ？)(8)
+
+*====================================================================================================================*
+
+Conversation 42:
+
+Step 1 --------
+
+Oh, it's you.
+
+What's up today?
+
+なんだ、お前さんか。(11)
+Hex lines: 00431120 - 00431130
+Done (as ＷＨＡＴＳ ＵＰ，)(9)
+
+今日はどうしたんだ？(10)
+Hex lines: 00431130 - 00431140
+Done (as ＴＯＤＡＹ？)(6)
+
+Step 2 --------
+
+Hmm...
+
+The shining ore in his hand could be...
+
+んっ・・・。(7)
+Hex lines: 00431140 - 00431150
+Done (as ＷＨＡＴ ＩＳ)(7)
+
+その手にある、光り輝く鉱石はまさか―――(20)
+Hex lines: 00431150 - 00431180
+Done (as ＴＨＡＴ ＯＲＥ ＹＯＵ ＨＡＶＥ？)(18)
+
+Step 3 --------
+
+no doubt,
+
+It's a mirror stone!
+
+間違いない、(7)
+Hex lines: 00431180 - 00431190
+Done (as ＴＨＡＴＳ，)(6)
+
+それはミラーストーンだな！(13)
+Hex lines: 00431190 - 004311A0
+Done (as ＭＩＲＲＯＲ ＳＴＯＮＥ！)(13)
+
+Step 4 --------
+
+Oh, I see, you found it!
+
+そうかそうか、(8)
+Hex lines: 004311B0
+Done (as Ｉ ＳＥＥ，)(6)
+
+見つけてきてくれたのか！(12)
+Hex lines: 004311C0 - 004311D0
+Done (as ＹＯＵ ＧＯＴ ＩＴ！)(11)
+
+Step 5 --------
+
+I gave the Mirror Stone to Guido.
+
+ギドに『ミラーストーン』を渡した。(18)
+Hex lines: 004311D0 - 004311F0
+Done (as ＧＡＶＥ “ＭＩＲ。ＳＴＮ”。)(15)
+
+Step 6 --------
+
+Oh, how beautiful...!
+
+You really found it.
+
+おお、なんと美しい・・・！(14)
+Hex lines: 00431200 - 00431210
+Done (as ＨＯＷ ＢＥＡＵＴＩＦＵＬ，)(14)
+
+よく探し出してくれたな。(12)
+Hex lines: 00431220 - 00431230
+Done (as ＩＴ ＩＳ。。。)(8)
+
+Step 7 --------
+
+Okay, wait a minute.
+
+I will put my heart and soul into creating an interesting weapon from this mirror stone.
+
+よし、待っててくれ。(11)
+Hex lines: 00431230 - 00431250
+Done (as Ｉ ＷＩＬＬ ＭＡＫＥ)(11)
+
+このミラーストーンから面白い武具を、(18)
+Hex lines: 00431250 - 00431270
+Done (as ＹＯＵ Ａ ＧＲＥＡＴ ＳＨＩＥＬＤ)(18)
+
+わしが魂をこめて作ってやる。(14)
+Hex lines: 00431270 - 00431290
+Done (as ＷＩＴＨ ＩＴ！)(8)
+
+*====================================================================================================================*
+
+Conversation 43:
+
+Step 1 --------
+
+what?
+
+I think I found a new material...
+
+なに？(4)
+Hex lines: 0042E890
+Done (as ＦＩＮＤ)(4)
+
+新しい素材を見つけただと・・・。(16)
+Hex lines: 0042E890 - 0042E8B0
+Done (as Ａ ＮＥＷ ＭＡＴＥＲＩＡＬ？)(15)
+
+Step 2 --------
+
+Yeah?
+
+Is this... platinum?
+
+Isn't it platinum material?
+
+ん？(3)
+Hex lines: 0042E8C0
+Done (as ＩＳ，)(3)
+
+これは・・・白金？(9)
+Hex lines: 0042E8C0 - 0042E8D0
+Done (as ＴＨＩＳ。。。)(7)
+
+プラチナ素材じゃないか。(12)
+Hex lines: 0042E8D0 - 0042E8F0
+Done (as ＰＬＡＴＩＮＵＭ？)(9)
+
+Step 3 --------
+
+this is···.
+
+It's one of the finest materials that blacksmiths generally handle.
+
+これは・・・。(8)
+Hex lines: 0042E8F0 - 0042E900
+Done (as ＩＴＳ ＯＮＥ，)(8)
+
+一般に鍛冶屋が扱う素材では、(14)
+Hex lines: 0042E900 - 0042E910
+Done (as ＯＦ ＴＨＥ ＦＩＮＥＳＴ，)(14)
+
+最高峰ともいえるもんだぞ。(13)
+Hex lines: 0042E910 - 0042E930
+Done (as ＭＡＴＥＲＩＡＬＳ。)(10)
+
+Step 4 --------
+
+What kind of monsters are you fighting?
+
+お前さん、いったいどんな魔物と戦ってるんだ？(23)
+Hex lines: 0042E940 - 0042E960
+Done (as Ａ ＭＯＮＳＴＥＲ ＤＲＯＰＰＥＤ ＩＴ？)(21)
+
+Step 5 --------
+
+Not far from this town,
+
+a great many monsters must be gathering...
+
+この町から、大して離れていない場所に、(20)
+Hex lines: 0042E970 - 0042E990
+Done (as ＭＡＮＹ ＭＯＮＳＴＥＲＳ ＭＵＳＴ，)(19)
+
+よほどの魔物が集まっているんだな・・・。(20)
+Hex lines: 0042E990 - 0042E9B0
+Done (as ＢＥ ＧＡＴＨＥＲＩＮＧ。。。)(15)
+
+Step 6 --------
+
+If you don't want to die, review your equipment.
+
+This is the basic principle of fighting!
+
+死にたくなければ、装備を見直す。(17)
+Hex lines: 0042E9C0 - 0042E9E0
+Done (as ＢＥ ＳＵＲＥ ＴＯ ＲＥＶＩＥＷ)(17)
+
+これこそが、戦うものの基本原則！(16)
+Hex lines: 0042E9E0 - 0042EA00
+Done (as ＹＯＵＲ ＥＱＵＩＰＭＥＮＴ。)(15)
+
+Step 7 --------
+
+Leave the platinum materials to me.
+
+This looks like a job worth doing for the first time in ages.
+
+プラチナ素材もわしにまかせろ。(16)
+Hex lines: 0042EA00 - 0042EA20
+Done (as ＬＥＡＶＥ ＡＮＹ，)(10)
+
+これは、久々にやりがいある仕事ができそうだな。(23)
+Hex lines: 0042EA20 - 0042EA50
+Done (as ＰＬＡＴＩＮＵＭ ＷＩＴＨ ＭＥ。)(17)
+
+*====================================================================================================================*
+
+Conversation 44:
+
+Occurs the day after convo 42.
+
+Step 1 --------
+
+Hey, you're here.
+
+The shield made from mirror stone is finished.
+
+おう、来たな。(8)
+Hex lines: 00431290 - 004312A0
+Done (as ＦＩＮＩＳＨＥＤ)(8)
+
+完成しておるぞ、ミラーストーンから作った盾が。(23)
+Hex lines: 004312A0 - 004312D0
+Done (as ＭＡＫＩＮＧ ＴＨＥ ＳＨＩＥＬＤ。)(18)
+
+Step 2 --------
+
+I finally made something I've wanted to make for a long time.
+
+前々から、作りたかった物がやっと作れたぞ。(22)
+Hex lines: 004312D0 - 00431300
+Done (as ＩＭ ＶＥＲＹ ＰＲＯＵＤ ＯＦ ＩＴ。)(20)
+
+Step 3 --------
+
+Of course, I made it for you,
+
+Please use it carefully.
+
+もちろん、お前さんのために作ったんだから、(22)
+Hex lines: 00431300 - 00431330
+Done (as Ｉ ＭＡＤＥ ＩＴ ＦＯＲ ＹＯＵ。ＵＳＥ，)(22)
+
+大事に使ってやってくれよ。(13)
+Hex lines: 00431330 - 00431340
+Done (as ＩＴ ＣＡＲＥＦＵＬＬＹ。)(13)
+
+*====================================================================================================================*
+
+Conversation 45:
+
+Occurs once player gets the lava stone.
+
+Step 1 --------
+
+what?
+
+You brought that lava rock?
+
+なに？(4)
+Hex lines: 00431520
+Done (as ＹＯＵ，)(4)
+
+例の溶岩石を持ってきただと？(14)
+Hex lines: 00431520 - 00431540
+Done (as ＧＯＴ ＴＨＥ ＳＴＯＮＥ？)(14)
+
+Step 2 --------
+
+I gave Guido the Scorching Lava Stone.
+
+ギドに『灼熱の溶岩石』を渡した。(17)
+Hex lines: 00431540 - 00431560
+Done (as ＧＡＶＥ “ＬＡＶ。ＳＴ”。)(14)
+
+Step 3 --------
+
+let's see·….
+
+Oh, this is it!
+
+This is truly scorching hot lava rock!
+
+どれどれ・・・。(9)
+Hex lines: 00431570 - 00431580
+Done (as ＬＥＴＳ ＳＥＥ。)(9)
+
+おおっ、これだ！(8)
+Hex lines: 00431580 - 00431590
+Done (as ＹＥＳ ＴＨＩＳ)(8)
+
+まさしくこれは灼熱の溶岩石！(14)
+Hex lines: 00431590 - 004315A0
+Done (as ＩＳ ＴＨＥ ＯＮＥ！)(11)
+
+Step 4 --------
+
+Good job on taking it from the goblins.
+
+It's a dungeon maker after all.
+
+He's definitely a man I had high hopes for.
+
+よくぞゴブリンから奪い取ってくれた。(19)
+Hex lines: 004315B0 - 004315D0
+Done (as ＧＯＯＤ ＪＯＢ ＯＮ ＴＡＫＩＮＧ，)(19)
+
+さすがはダンジョンメーカーといったところか。(22)
+Hex lines: 004315D0 - 00431600
+Done (as ＩＴ ＦＲＯＭ ＴＨＥ ＧＯＢＬＩＮＳ。)(20)
+
+わしが見込んだ男だけのことはある。(17)
+Hex lines: 00431600 - 00431620
+Done (as Ｉ ＨＡＤ ＨＩＧＨ ＨＯＰＥＳ。)(17)
+
+Step 5 --------
+
+My heart burns as bright as the flame that lies dormant within this stone.
+
+この石に眠る炎ぐらい、(12)
+Hex lines: 00431620 - 0043140
+Done (as Ｉ ＷＩＬＬ ＧＥＴ，)(11)
+
+わしの心は燃えておるぞ。(12)
+Hex lines: 0043140 - 0043150
+Done (as ＳＴＡＲＴＥＤ。)(8)
+
+Step 6 --------
+
+Ok, let's get started right away!
+
+よし、さっそく作業開始といくか！(17)
+Hex lines: 0043160 - 0043180
+Done (as ＭＡＫＩＮＧ Ａ ＷＥＡＰＯＮ。)(16)
+
+*====================================================================================================================*
+
+Conversation 46:
+
+Occurs the next day after convo 45.
+
+Step 1 --------
+
+Oh, you've come to the right place.
+
+It's done, go and see it.
+
+おう、いいところに来たな。(14)
+Hex lines: 00431680 - 00431690
+Done (as ＴＨＥ ＷＥＡＰＯＮ ＩＳ，)(14)
+
+出来てるぞ、見て行ってくれ。(14)
+Hex lines: 004316A0 - 004316B0
+Done (as ＤＯＮＥ。)(5)
+
+Step 2 --------
+
+A flaming spear made from red-hot lava rock.
+
+灼熱の溶岩石で作った炎の槍さ。(16)
+Hex lines: 004316C0 - 004316D0
+Done (as Ａ ＦＬＡＭＩＮＧ ＳＰＥＡＲ。)(16)
+
+Step 3 --------
+
+Here, take it with you.
+
+A weapon only shows its true power
+
+when it's used.
+
+ほら、持って行くがいい。(13)
+Hex lines: 004316E0 - 004316F0
+Done (as Ａ ＷＥＡＰＯＮ ＯＮＬＹ)(13)
+
+武器は使ってもらって、(11)
+Hex lines: 004316F0 - 00431710
+Done (as ＳＨＯＷＳ ＩＴＳ，)(10)
+
+初めてその威力を発揮するからな。(16)
+Hex lines: 00431710 - 00431730
+Done (as ＰＯＷＥＲ ＷＨＥＮ ＵＳＥＤ。)(16)
+
+Step 4 --------
+
+This is a masterpiece I'm proud of.
+
+Use it with care.
+
+わしの自信作だ。(9)
+Hex lines: 00431730 - 00431740
+Done (as ＵＳＥ ＩＴ，)(7)
+
+心して使うんだぞ。(9)
+Hex lines: 00431740 - 00431750
+Done (as ＷＥＬＬ。)(5)
+
+*====================================================================================================================*
+
+Conversation 47:
+
+Step 1 --------
+
+Dungeon maker.
+
+Recently, I've been seeing what looks like a flying dragon flying over the ruins...
+
+ダンジョンメーカーよ。(12)
+Hex lines: 00431760 - 00431770
+Done (as Ａ ＤＲＡＧＯＮ ＨＡＳ)(12)
+
+最近、遺跡辺りの上空を飛竜らしきものが(19)
+Hex lines: 00431770 - 00431790
+Done (as ＢＥＥＮ ＳＥＥＮ ＦＬＹＩＮＧ，)(17)
+
+飛んでいるのを見かけるな・・・。(16)
+Hex lines: 004317A0 - 004317B0
+Done (as ＯＶＥＲ ＴＨＥ ＲＵＩＮＳ。。)(16)
+
+Step 2 --------
+
+So, I have a favor to ask of you.
+
+そこで、お前さんを見込んで頼みがある。(20)
+Hex lines: 004317C0 - 004317E0
+Done (as ＳＯ Ｉ ＮＥＥＤ Ａ ＦＡＶＯＲ。)(18)
+
+Step 3 --------
+
+I hear that once you defeat the flying dragon,
+you can obtain scales said to be harder than metal.
+
+飛竜を倒したら、金属よりも硬いと言われる鱗が(23)
+Hex lines: 004317F0 - 00431810
+Done (as ＩＴ ＨＡＳ ＶＥＲＹ ＳＴＲＯＮＧ，)(19)
+
+手に入ると聞く。(8)
+Hex lines: 00431810 - 00431820
+Done (as ＳＣＡＬＥＳ。)(7)
+
+Step 4 --------
+
+Just hearing that makes your heart tremble with excitement?
+
+それを聞いただけで、胸が熱く震えてこぬか？(22)
+Hex lines: 00431830 - 00431850
+Done (as ＤＯＥＳ ＴＨＩＳ ＥＸＣＩＴＥ ＹＯＵ？)(21)
+
+Step 5 --------
+
+Hey, please.
+
+Could you please somehow get hold of some flying dragon scales and bring them to me?
+
+なあ、頼む。(7)
+Hex lines: 00431860
+Done (as ＰＬＥＡＳＥ，)(7)
+
+どうにかして、飛竜の鱗を手に入れ、(17) 
+Hex lines: 00431860 - 00431880
+Done (as ＧＥＴ ＭＥ ＳＯＭＥ ＯＦ，)(15)
+
+持ってきてくれないか。(11)
+Hex lines: 00431890 - 004318A0
+Done (as ＩＴＳ ＳＣＡＬＥＳ。)(11)
+
+Step 6 --------
+
+Materials are materials... If we had wyvern scales,
+
+This may be the greatest masterpiece of my life.
+
+素材が素材じゃ・・・もし飛竜の鱗があれば、(22)
+Hex lines: 004318A0 - 004318D0
+Done (as Ｉ ＣＯＵＬＤ ＭＡＫＥ ＳＯＭＥＴＨＩＮＧ)(22)
+
+わしの生涯での最高傑作が作れるかもしれん。(21)
+Hex lines: 004318D0 - 00431900
+Done (as ＷＯＮＤＥＲＯＵＳ ＷＩＴＨ ＩＴ。)(18)
+
+Step 7 --------
+
+This old body's last hope.
+
+With your strength, you should be able to defeat even a flying dragon!
+
+この老体、最後の望みだ。(13)
+Hex lines: 00431900 - 00431910
+Done (as ＹＯＵ ＳＨＯＵＬＤ ＢＥ)(13)
+
+お前さんの実力なら飛竜をも倒せるはずだ！(20)
+Hex lines: 00431910 - 00431940
+Done (as ＡＢＬＥ ＴＯ ＤＥＦＥＡＴ ＩＴ！)(18)
+
+Step 8 --------
+
+Accepted the quest "Wing Dragon's Scales."
+
+クエスト『飛竜の鱗』を引き受けた。(18)
+Hex lines: 00431940 - 00431960
+Done (as ＡＣＣＥＰＴＥＤ “ＤＲ。Ｓ”。)(16)
+
+*====================================================================================================================*
+
+Conversation 48:
+
+Step 1 --------
+
+How can I get my hands on some flying dragon scales?
+
+飛竜の鱗、何とか手に入らんものか？(18)
+Hex lines: 00431970 - 00431990
+Done (as ＦＩＮＤ ＴＨＥ ＳＣＡＬＥ？)(15)
+
+Step 2 --------
+
+I'm sure you can do it.
+
+お前さんなら、やれるはずだ。(15)
+Hex lines: 00431990 - 004319B0
+Done (as ＤＯＮＴ ＧＩＶＥ ＵＰ。)(13)
+
+*====================================================================================================================*
+
+Conversation 49:
+
+Occurs once player returns with either the Saphire Wyvern Scales or Ruby Wyvern Scales.
+
+Step 1 --------
+
+What?
+
+You defeated a wyvern?
+
+なんだと？(6)
+Hex lines: 004319B0 - 004319C0
+Done (as ＹＯＵ，)(4)
+
+ワイバーンを倒してきただと！？(15)
+Hex lines: 004319C0 - 004319E0
+Done (as ＢＥＡＴ Ａ ＷＹＶＥＲＮ？)(14)
+
+Step 2 --------
+
+Oh!
+
+What do you have, that is...?
+
+おおっ！(5)
+Hex lines: 004319E0
+Done (as ＷＨＡＴ，)(5)
+
+お前さんの持ってる、それは・・・？(17)
+Hex lines: 004319E0 - 00431A00
+Done (as ＩＳ ＴＨＡＴ ＴＨＥＲＥ？)(14)
+
+Step 3A --------
+
+I gave the Red Dragon Scale to Guido.
+
+ギドに『紅飛竜の鱗』を渡した。(16)
+Hex lines: 0042FD80 - 0042FD90
+Done (as ＧＡＶＥ “ＲＷＹ。Ｓ”。)(13)
+
+Step 3B --------
+
+I gave the Blue Dragon Scale to Guido.
+
+ギドに『青飛竜の鱗』を渡した。(16)
+Hex lines: 0042FD50 - 0042FD70
+Done (as ＧＡＶＥ “ＳＷＹ。Ｓ”。)(13)
+
+Step 4 --------
+
+This is the first time I've seen the real thing...
+
+Are these the flying dragon scales I've heard rumors about?
+
+このわしも実物を見るのは初めて・・・(19)
+Hex lines: 00431A10 - 00431A30
+Done (as ＩＳ ＴＨＩＳ ＴＨＥ ＤＲＡＧＯＮ，)(19)
+
+これが、あの噂に聞く飛竜の鱗か。(16)
+Hex lines: 00431A30 - 00431A50
+Done (as ＳＣＡＬＥＳ？)(7)
+
+Step 5 --------
+
+With this,
+
+something incredible might just be possible.
+
+これがあれば、(8)
+Hex lines: 00431A50 - 00431A60
+Done (as Ｉ ＣＯＵＬＤ，)(8)
+
+とんでもないモノが出来るかもしれんぞ。(19)
+Hex lines: 00431A60 - 00431A90
+Done (as ＭＡＫＥ Ａ ＧＲＥＡＴ ＩＴＥＭ。)(18)
+
+Step 6A --------
+
+It truly shines like a ruby.
+
+I'll definitely be keeping the Crimson Wyvern's scales.
+
+まさに、ルビーのごとき輝きを放っているな。(22)
+Hex lines: 00431AE0 - 00431B10
+Done (as ＩＴ ＴＲＵＬＹ ＳＨＩＮＥＳ ＬＩＫＥ，)(21)
+
+紅飛竜の鱗、確かに預からせてもらうぞ。(19)
+Hex lines: 00431B10 - 00431B30
+Done (as Ａ ＲＥＤ ＲＵＢＹ。)(15)
+
+Step 6B --------
+
+It truly shines like a sapphire.
+
+I'll definitely keep the Blue Dragon's scales.
+
+まさに、サファイアのごとき輝きを放っているな。(24)
+Hex lines: 00431A90 - 00431AC0
+Done (as ＩＴ ＴＲＵＬＹ ＳＨＩＮＥＳ ＬＩＫＥ，)(21)
+
+青飛竜の鱗、確かに預からせてもらうぞ。(19)
+Hex lines: 00431AC0 - 00431AE0
+Done (as Ａ ＢＬＵＥ ＳＡＰＨＩＲＥ。)(15)
+
+Step 7 --------
+
+You risked your life to get this for me.
+
+お前さんは命をかけてこれを(14)
+Hex lines: 00431B40 - 00431B50
+Done (as ＹＯＵ ＲＩＳＫＥＤ，)(11)
+
+手に入れて来てくれたんだ。(13)
+Hex lines: 00431B50 - 00431B70
+Done (as ＹＯＵＲ ＬＩＦＥ。。。)(12)
+
+Step 8 --------
+
+This is the job of a lifetime for me too—
+I'll rise to the occasion.
+
+わしも一世一代の仕事で、その期待に(18)
+Hex lines: 00431B70 - 00431B90
+Done (as Ｉ ＷＩＬＬ ＷＯＲＫ ＨＡＲＤ，)(17)
+
+応えようじゃないか。(10)
+Hex lines: 00431B90 - 00431BA0
+Done (as ＯＮ ＴＨＩＳ。)(8)
+
+*====================================================================================================================*
+
+Conversation 50:
+
+Step 1 --------
+
+Hey, here we come, Dungeon Maker.
+
+おう、来たな、ダンジョンメーカー。(18)
+Hex lines: 00431BB0 - 00431BD0
+Done (as ＨＩ ＤＵＮＧＥＯＮ ＭＡＫＥＲ。)(17)
+
+Step 2 --------
+
+It's done.
+
+A set of armor made from wyvern scales.
+
+出来てるぞ。(7)
+Hex lines: 00431BD0 - 00431BE0
+Done (as Ｉ ＭＡＤＥ，)(7)
+
+飛竜の鱗から作った防具一式がな。(16)
+Hex lines: 00431BE0 - 00431C00
+Done (as Ａ ＳＥＴ ＯＦ ＡＲＭＯＲ。)(15)
+
+Step 3 --------
+
+I put all my skills into it,
+
+It's a work I'm proud of.
+
+わしの持てる技術の、全てを注ぎ込んで、(20)
+Hex lines: 00431C00 - 00431C30
+Done (as Ｉ ＰＵＴ ＡＬＬ ＭＹ ＥＦＦＯＲＴ，)(20)
+
+作った自信作だ。(8)
+Hex lines: 00431C30 - 00431C40
+Done (as ＩＮＴＯ ＩＴ。)(8)
+
+Step 4 --------
+
+No compromises on defense, appearance, or usability.
+
+It might just be my masterpiece.
+
+防御力、外観、使いやすさ、どこも妥協はなしだ。(24)
+Hex lines: 00431C40 - 00431C70
+Done (as ＩＴ ＭＩＧＨＴ ＪＵＳＴ ＢＥ ＭＹ，)(20)
+
+最高傑作と言えるかもしれんな。(15)
+Hex lines: 00431C70 - 00431C90
+Done (as ＭＡＳＴＥＲＰＩＥＣＥ。)(12) 
+
+Step 5 --------
+
+I can confidently hand it over to you.
+
+自信を持って、お前さんに譲れるよ。(18)
+Hex lines: 00431C90 - 00431CB0
+Done (as Ｉ ＡＭ ＰＲＯＵＤ ＯＦ ＩＴ。)(17)
+
+Step 6 --------
+
+This sense of accomplishment is unlike anything I've ever felt before.
+
+Thanks a lot.
+
+All of this is thanks to you, buddy.
+
+こんな達成感は、生まれて初めてだ。(18)
+Hex lines: 00431CC0 - 00431CE0
+Done (as ＡＬＬ ＯＦ ＩＴ ＩＳ，)(13)
+
+ありがとうよ。(7)
+Hex lines: 00431CE0 - 00431CF0
+Done (as ＴＨＡＮＫＳ，)(7)
+
+これも全て、お前さんのおかげだな。(17)
+Hex lines: 00431CF0 - 00431D10
+Done (as ＴＯ ＹＯＵＲ ＥＦＦＯＲＴＳ。)(16)
