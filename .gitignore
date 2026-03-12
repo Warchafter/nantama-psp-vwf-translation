@@ -2,8 +2,9 @@
 isos/
 *.iso
 
-# Archives
+# Archives and release zips
 archives/
+releases/
 
 # Ghidra installation (700MB+)
 ghidra_11.3_PUBLIC/
